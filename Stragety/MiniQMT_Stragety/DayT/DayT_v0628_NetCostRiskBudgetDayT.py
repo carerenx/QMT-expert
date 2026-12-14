@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""v0628: net-cost admission and confirmed-fill accounting for per-holding DayT.
+"""v0628: per-holding DayT with confirmed-fill accounting.
 
 Check only (no connection):
 python run_bigqmt.py --bridge pipe --strategy Stragety/MiniQMT_Stragety/DayT/DayT_v0628_NetCostRiskBudgetDayT.py --check
@@ -15,12 +15,12 @@ REV-T: final confirmation = ceil_tick(base ATR line*1.0015), then peak
 pullback >=0.20% and >=2 subsequent distinct quote timestamps. First sale 60%, later
 100%, subject to sellable holdings; actual sell fills lock buyback targets.
 Buyback: ATR*.15 bull/sideways, *.20 bear; touch plus .10% rebound.
-After >30 continuous-session seconds, price > sell*.995 tightens the
+After >10 continuous-session minutes, price > sell*.995 tightens the
 retracement to 60% of its locked distance. Lunch/out of hours do not count.
 FWD-T: open-3%/observed-price-2% trailing floor, .10% bounce; actual buy
 +1.2% sell watch followed by .10% peak pullback. Stock/fund grids .01/.001.
-New legs: target space >=1.5*stress round-trip costs +0.2% notional;
-size follows existing position/cash limits; no equity/ATR risk-budget cap.
+New legs: net cost admission is disabled for REV-T and FWD-T.
+Size follows position, cash and lot limits; fees still enter cash and PnL.
 No new stop-loss/timeout exit.
 Own-fill marked attribution includes ESTIMATED fees, not broker net PnL.
 Quotes: age <=10s, future skew <=2s; final recheck, bounded FIX orders.
@@ -135,7 +135,8 @@ TERMINAL_ORDER_STATUSES = (53, 54, 56, 57)
 T_TARGET_VALUE = 40000.0
 T_POSITION_FRACTION = 0.40
 SYMBOL_LOT_OVERRIDES = {}
-BUYBACK_TIGHTEN_TRADING_SECONDS = 30.0
+BUYBACK_TIGHTEN_TRADING_SECONDS = 600.0
+ENABLE_NET_COST_ADMISSION = False
 SEED_MINIMUM_COVERAGE = 0.95
 STOCK_FEES = FeeEstimate()
 FUND_FEES = FeeEstimate(stock_sell_tax=0.0, stock_transfer_rate=0.0)
@@ -1047,7 +1048,7 @@ class StrategyRunner:
             self._log('[{} SKIP] {} 不足: planned {} actual {}'.format(
                 label, '可卖' if side == 'SELL' else '现金', planned, actual))
             return 'SKIP', 0
-        if is_new_leg and not self._net_admission(actual, price, side):
+        if is_new_leg and ENABLE_NET_COST_ADMISSION and not self._net_admission(actual, price, side):
             return 'SKIP', 0
         if self.dry_run:
             self._log('[SIGNAL-ORDER] {} {} shares={} price={}'.format(
@@ -2948,8 +2949,10 @@ def main():
     set_logger(logger)
     try:
         source_path = os.path.abspath(__file__)
-        _log('[POLICY] entry-risk-budget=REMOVED; position/cash/lot and net-cost checks retained; '
-             'fees=ESTIMATES; no new stop-loss/timeout exits; cross-day cycle behavior unchanged')
+        _log('[POLICY] entry-risk-budget=REMOVED; net-cost-admission={}; '
+             'buyback-tighten-after={:g} trading seconds; position/cash/lot checks retained; '
+             'fees=ESTIMATES'.format('ON' if ENABLE_NET_COST_ADMISSION else 'OFF',
+                                    BUYBACK_TIGHTEN_TRADING_SECONDS))
         _log('[SOURCE] path={} mtime={} sha256={}'.format(
             source_path,
             datetime.fromtimestamp(os.path.getmtime(source_path)).isoformat(),
