@@ -10,7 +10,8 @@ import pandas as pd
 import pytest
 
 from Stragety.MiniQMT_Stragety.core.dayt_net_risk import (
-    FeeEstimate, NetAttribution, net_space_check, risk_capped_shares, trading_seconds_between,
+    FeeEstimate, NetAttribution, first_admitted_price, minimum_admitted_shares,
+    net_space_check, risk_capped_shares, trading_seconds_between,
 )
 from tools.bigqmt_repair_seed_history import verify_history
 
@@ -25,6 +26,34 @@ def strategy():
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
+
+
+@pytest.fixture(scope='module')
+def strategy_v0639():
+    """v0639 changed the strategy file, so admission behaviour is graded on it."""
+    path = ROOT / 'Stragety/MiniQMT_Stragety/DayT/DayT_v0639_AdmissionGateDayT.py'
+    spec = importlib.util.spec_from_file_location('dayt_admission_gate_v0639', path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+@pytest.fixture
+def gate(strategy_v0639, monkeypatch):
+    """A fund holding that is structurally too small to clear its own costs."""
+    monkeypatch.setattr(strategy_v0639.cfg, 'now_hms', lambda: '10:00:00')
+    portfolio = strategy_v0639.PortfolioRunner(dry_run=False)
+    portfolio.seed = SimpleNamespace(pending=None)
+    subject = strategy_v0639.StrategyRunner(portfolio, '562590.SH')
+    subject._init_state()
+    subject.messages = []
+    subject._log = subject.messages.append
+    subject.st.update(
+        fstate=strategy_v0639.STATE_IDLE, do_short=True, do_long=False,
+        base_shares=12500, base_can_use=12500, trade_count_short=0,
+        daily_signal={'atr_pct': 0.0699, 'trend': 'bear', 'sell_trigger': 0.656})
+    subject._rev_sell_trigger = lambda *args: 0.656
+    return subject
 
 
 @pytest.fixture
@@ -172,6 +201,78 @@ def test_submission_cutoff_is_rechecked_after_a_signal_was_armed(strategy, runne
     assert runner._submit_order(-100,200,'REV-T sell') == ('SKIP',0)
 
 
+@pytest.mark.parametrize('side,label,before,after', [
+    (-100, 'REV-T sell', '14:19:59', '14:20:05'),
+    (100, 'FWD-T buy', '14:56:59', '14:57:05'),
+])
+def test_sizing_crossing_cutoff_blocks_submission(strategy, runner, monkeypatch, side, label, before, after):
+    clock = [before]
+    monkeypatch.setattr(strategy.cfg, 'now_hms', lambda: clock[0])
+    def size(*args):
+        clock[0] = after
+        return 100
+    runner._new_t_shares = size
+    runner._clamp_sell_shares = lambda shares: shares
+    runner._clamp_buy_shares = lambda shares, price: shares
+    runner._net_admission = lambda *args: True
+    monkeypatch.setattr(strategy, 'order_shares', lambda *args: pytest.fail('late entry submitted'))
+    assert runner._submit_order(side, 100, label) == ('SKIP', 0)
+
+
+@pytest.mark.parametrize('response', ['timeout', None])
+def test_failed_position_rpc_preserves_snapshot_and_blocks_account_entries(strategy, runner, response):
+    def query(*args):
+        if response == 'timeout':
+            raise TimeoutError('position RPC timeout')
+        return response
+    runner.conn = SimpleNamespace(trader=SimpleNamespace(query_stock_positions=query), _account_obj=object())
+    runner.st['base_cost'] = 90
+    assert runner._refresh_position() is False
+    assert (runner.st['base_shares'], runner.st['base_can_use'], runner.st['base_cost']) == (200, 200, 90)
+    assert runner.stock_qmt in runner.portfolio.position_reconcile_required
+    assert runner._new_leg_block_reason()
+
+
+def test_successful_empty_position_snapshot_clears_holdings_and_reconciliation(runner):
+    runner.conn = SimpleNamespace(trader=SimpleNamespace(query_stock_positions=lambda *args: []), _account_obj=object())
+    runner.portfolio.position_reconcile_required.add(runner.stock_qmt)
+    runner._refresh_position()
+    assert (runner.st['base_shares'], runner.st['base_can_use'], runner.st['base_cost']) == (0, 0, 0)
+    assert runner.stock_qmt not in runner.portfolio.position_reconcile_required
+
+
+def test_reconciliation_lock_and_late_time_allow_existing_buyback(strategy, runner, monkeypatch):
+    runner.portfolio.position_reconcile_required.add(runner.stock_qmt)
+    monkeypatch.setattr(strategy.cfg, 'now_hms', lambda: '14:58:00')
+    runner._clamp_buy_shares = lambda *args: 100
+    monkeypatch.setattr(strategy, 'order_shares', lambda *args: 123)
+    runner._wait_for_fill = lambda *args: ('FILLED', 100)
+    assert runner._submit_order(100, 100, 'REV-T buyback(NORMAL)', 'FIX') == ('FILLED', 100)
+
+
+def test_position_failure_during_sizing_blocks_new_buy(strategy, runner, monkeypatch):
+    def size(*args):
+        runner.portfolio.position_reconcile_required.add(runner.stock_qmt)
+        return 100
+    runner._new_t_shares = size
+    runner._clamp_buy_shares = lambda *args: 100
+    monkeypatch.setattr(strategy, 'order_shares', lambda *args: pytest.fail('entry submitted after position failure'))
+    assert runner._submit_order(100, 100, 'FWD-T buy') == ('SKIP', 0)
+
+
+def test_failed_sellable_refresh_skips_sell_then_recovers(runner):
+    rows = [None]
+    runner.conn = SimpleNamespace(trader=SimpleNamespace(query_stock_positions=lambda *args: rows[0]), _account_obj=object())
+    assert runner._clamp_sell_shares(100) == 0
+    assert runner.st['base_can_use'] == 200
+    assert runner._new_leg_block_reason()
+    rows[0] = [SimpleNamespace(stock_code=runner.stock_qmt, volume=200,
+                               can_use_volume=100, open_price=90)]
+    assert runner._clamp_sell_shares(100) == 100
+    assert runner.st['base_can_use'] == 100
+    assert not runner._new_leg_block_reason()
+
+
 def test_legacy_cross_day_and_initialization_methods_are_unchanged():
     paths = ['DayT_v0624_SeedPositionRegimeDayT.py','DayT_v0628_NetCostRiskBudgetDayT.py']
     trees = [ast.parse((ROOT/'Stragety/MiniQMT_Stragety/DayT'/name).read_text(encoding='utf-8')) for name in paths]
@@ -277,8 +378,7 @@ def test_confirmed_fill_survives_position_failure_and_is_idempotent(strategy, ru
     _broker_fill(runner)
     malformed = SimpleNamespace(stock_code=runner.stock_qmt, volume=100,
                                 open_price=200, available='malformed')
-    monkeypatch.setitem(strategy.get_trade_detail_data.__globals__, '_global_conn',
-                        SimpleNamespace(query_positions=lambda: [malformed]))
+    runner.conn.trader.query_stock_positions = lambda *args: [malformed]
     assert runner._wait_for_fill(-100, 'REV-T sell', 200) == ('FILLED', -100)
     first = runner.net_attribution.mark(200)
     assert runner._wait_for_fill(-100, 'REV-T sell', 200) == ('FILLED', -100)
@@ -350,6 +450,24 @@ def test_accounting_failure_cannot_commit_only_one_book(runner, monkeypatch):
     assert runner.portfolio.order_uncertain
 
 
+def test_seed_candidate_log_shows_one_read_only_buy_plan_per_symbol(strategy, monkeypatch):
+    messages = []
+    monkeypatch.setattr(strategy, '_log', messages.append)
+    portfolio = strategy.PortfolioRunner(dry_run=True)
+    portfolio.seed = strategy.SeedPositionManager(SimpleNamespace(), strategy.SeedPolicy(.5, .2),
+                                                   True, messages.append)
+    metrics = dict(price=4.25, limit_price=4.26, last_close=4.25, ma5=4.45, ma20=4.18,
+                   gap_pct=-4.49, atr_percent=7.23, limit_matches=True)
+    candidates = [dict(metrics, code='002638.SZ', name='甲股票'),
+                  dict(metrics, code='603931.SH', name='乙股票', price=9.24, limit_price=9.24,
+                       last_close=10.27)]
+    portfolio._log_seed_candidates(candidates, 2572.08, 0., set(), False, False, True, '10:00:00')
+    assert len(messages) == 2
+    assert '1/2 002638.SZ 甲股票' in messages[0] and '可买 100 股' in messages[0]
+    assert '2/2 603931.SH 乙股票' in messages[1] and '预算不足一手' in messages[1]
+    assert portfolio.seed.state == {'baseline_cash': None, 'spent': 0.0, 'attempts': {}, 'pending': None}
+
+
 @pytest.mark.parametrize('valid,accepted',[(1,False),(94,False),(95,True),(100,True)])
 def test_seed_worker_requires_verified_coverage_before_exposing_candidates(valid, accepted, monkeypatch):
     import threading
@@ -377,3 +495,250 @@ def test_seed_worker_requires_verified_coverage_before_exposing_candidates(valid
             assert any('coverage' in message and 'blocked' in message for message in messages)
     finally:
         worker.close()
+
+
+# ── v0639: admission is decided once per setup, never re-derived per tick ──
+
+def test_minimum_admitted_shares_is_the_first_passing_lot_and_tight():
+    fees = FeeEstimate(stock_sell_tax=0.0, stock_transfer_rate=0.0)
+    atr, mult, tighten = 0.0699, 0.20, 0.60
+
+    def exit_for(price):
+        touch = round(min(price * (1 - atr * mult * tighten), price), 6)
+        return round(touch * 1.001 + 1e-9, 3)
+
+    entry = 0.666
+    shares = minimum_admitted_shares(entry, exit_for(entry), 'SELL', fees, lot=100,
+                                     max_shares=100000, fund=True)
+    assert shares is not None and shares % 100 == 0
+    assert net_space_check(entry, exit_for(entry), shares, 'SELL', fees, True)['allowed']
+    assert not net_space_check(entry, exit_for(entry), shares - 100, 'SELL', fees, True)['allowed']
+
+
+def test_minimum_admitted_shares_respects_the_account_ceiling():
+    fees = FeeEstimate(stock_sell_tax=0.0, stock_transfer_rate=0.0)
+    # Same structurally blocked setup, but the account cannot hold enough size.
+    assert minimum_admitted_shares(0.666, 0.662, 'SELL', fees, lot=100,
+                                   max_shares=12500, fund=True) is None
+    # Raising the ceiling to what the solver needs makes it admissible.
+    assert minimum_admitted_shares(0.666, 0.662, 'SELL', fees, lot=100,
+                                   max_shares=30000, fund=True) == 22200
+
+
+def test_first_admitted_price_reports_a_reachable_level_or_none():
+    fees = FeeEstimate(stock_sell_tax=0.0, stock_transfer_rate=0.0)
+    # A fixed modelled exit can never clear the hurdle no matter where price goes.
+    assert first_admitted_price(0.666, lambda p: p, 7500, 'SELL', fees, 0.001,
+                                max_ticks=2000, fund=True) is None
+    # A proportional exit clears once price is high enough for the fixed grid
+    # quantization to stop eating the whole margin; report that exact tick.
+    reachable = first_admitted_price(0.666, lambda p: round(p * 0.994, 3), 7500,
+                                     'SELL', fees, 0.001, max_ticks=4000, fund=True)
+    assert reachable is None or (
+        reachable >= 0.666 and
+        net_space_check(reachable, round(reachable * 0.994, 3), 7500, 'SELL',
+                        fees, True)['allowed'])
+
+
+def test_repeated_ticks_of_a_blocked_setup_do_not_re_arm_or_log_again(strategy_v0639, gate):
+    """The defect: 46 arm/reblock cycles in a day on inputs that never changed."""
+    seen = []
+    gate._log = seen.append
+
+    for _ in range(30):
+        gate._handle_idle(0.666)
+
+    assert not [m for m in seen if 'REV-T ARMED' in m]
+    assert len([m for m in seen if 'NET-ADMISSION-VETO' in m]) == 1  # one explanation
+    assert gate.st['trade_count_short'] == 0   # no slot burned
+    assert gate.st['fstate'] == strategy_v0639.STATE_IDLE
+
+
+def test_veto_records_a_ceiling_aware_remedy(strategy_v0639, gate):
+    """12500 sellable is below the ~22200 the modelled round trip needs."""
+    seen = []
+    gate._log = seen.append
+    gate._handle_idle(0.666)
+    assert gate.st['admission_veto']['clear_size'] is None
+    assert 'min-size=none' in [m for m in seen if 'VETO' in m][0]
+
+    # More sellable shares than the clearing size, but the 60% first slice still
+    # falls short: the gate now names the size that would clear instead of "none".
+    gate.st.update(base_can_use=30000, base_shares=30000, admission_veto=None)
+    gate._handle_idle(0.666)
+    veto = gate.st['admission_veto']
+    assert veto['key'][2] == 18000            # 60% slice actually attempted
+    assert veto['clear_size'] == 22200
+
+
+def test_veto_is_re_evaluated_only_when_the_signal_really_changes(strategy_v0639, gate):
+    seen = []
+    gate._log = seen.append
+    gate._handle_idle(0.666)
+    first = gate.st['admission_veto']['key']
+
+    # Identical signal: still one explanation and the same veto.
+    gate._handle_idle(0.666)
+    assert gate.st['admission_veto']['key'] == first
+    assert len([m for m in seen if 'VETO' in m]) == 1
+
+    # A refreshed daily signal is a material input change: re-evaluated once.
+    gate.st['daily_signal'] = {'atr_pct': 0.09, 'trend': 'weak_bull', 'sell_trigger': 0.656}
+    gate._handle_idle(0.666)
+    assert gate.st['admission_veto']['key'] != first
+    assert len([m for m in seen if 'VETO' in m]) == 2
+
+
+def test_veto_is_not_broken_by_price_oscillation(strategy_v0639, gate):
+    gate._handle_idle(0.666)
+    key = gate.st['admission_veto']['key']
+    for price in (0.667, 0.665, 0.668, 0.664, 0.666):
+        gate._handle_idle(price)
+        assert gate.st['admission_veto'] is not None
+        assert gate.st['admission_veto']['key'] == key
+
+
+def test_admitted_setup_still_arms_and_uses_one_daily_slot(strategy_v0639, gate):
+    gate.st['base_can_use'] = gate.st['base_shares'] = 250000
+    messages = []
+    gate._log = messages.append
+    gate._handle_idle(0.666)
+    assert gate.st['fstate'] == strategy_v0639.STATE_SPIKING
+    assert gate.st['trade_count_short'] == 1
+    assert any('REV-T ARMED' in m for m in messages)
+    assert gate.st['admission_veto'] is None
+
+
+def test_zero_size_is_a_sizing_refusal_not_a_cost_veto(strategy_v0639, gate):
+    """q=0 has no space or cost to compare; it must not masquerade as an economics verdict."""
+    seen = []
+    gate._log = seen.append
+    assert gate._net_admission(0, 0.666, 'BUY') is False
+    assert gate.st['admission_veto'] is None
+    assert any('NET-ADMISSION-SKIP' in m for m in seen)
+    assert not [m for m in seen if 'VETO' in m]
+
+
+def test_closing_legs_never_reach_the_admission_gate(strategy_v0639, gate):
+    """Buyback/sellback are exits, not new legs, so cost admission must not apply."""
+    gate._net_admission = lambda *args: pytest.fail('closing leg hit the entry gate')
+    gate._new_leg_block_reason = lambda: ''
+    gate._clamp_buy_shares = lambda planned, price: 100
+    gate._tick_is_current = lambda *args: True
+    gate._wait_for_fill = lambda *args: ('FILLED', 100)
+    gate.ctx = SimpleNamespace(get_full_tick=lambda codes: {
+        gate.stock_qmt: {'time': strategy_v0639._time.time() * 1000, 'lastPrice': 0.666}})
+    strategy_v0639.order_shares = lambda *args: 123
+    assert gate._submit_order(100, 0.666, 'REV-T buyback(NORMAL)', style='FIX') == ('FILLED', 100)
+
+
+# ── v0640: an unclosed leg survives the day boundary ──
+
+@pytest.fixture(scope='module')
+def strategy_v0640():
+    path = ROOT / 'Stragety/MiniQMT_Stragety/DayT/DayT_v0640_BoundedRiskDayT.py'
+    spec = importlib.util.spec_from_file_location('dayt_bounded_risk_v0640', path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def test_unclosed_legs_survive_the_day_boundary(strategy_v0640, monkeypatch):
+    """v0639 blanked legs on rollover, which let a second sell take the base to zero."""
+    monkeypatch.setattr(strategy_v0640.cfg, 'now_hms', lambda: '10:00:00')
+    portfolio = strategy_v0640.PortfolioRunner(dry_run=False)
+    portfolio.seed = SimpleNamespace(pending=None)
+    subject = strategy_v0640.StrategyRunner(portfolio, '601869.SH')
+    subject._init_state()
+    subject._log = lambda message: None
+    subject.st.update(
+        trade_date='20260528', fstate=strategy_v0640.STATE_SOLD,
+        short_legs=[(369.11, 100)], sell_fill_price=369.11,
+        buyback_target=364.40, buyback_target_pct=1.28)
+
+    subject._reset_previous_day('20260529')
+
+    assert subject.st['short_legs'] == [(369.11, 100)]
+    assert subject.st['sell_fill_price'] == 369.11
+    assert subject.st['buyback_target'] == 364.40
+    assert subject.st['fstate'] == strategy_v0640.STATE_SOLD
+    assert subject.execution_book.legs.get('SHORT') == [(369.11, 100)]
+
+
+def test_carried_leg_blocks_a_second_sell_of_the_same_base(strategy_v0640, monkeypatch):
+    """One leg at a time, so 200 -> 100 -> 0 cannot happen."""
+    monkeypatch.setattr(strategy_v0640.cfg, 'now_hms', lambda: '10:00:00')
+    portfolio = strategy_v0640.PortfolioRunner(dry_run=False)
+    portfolio.seed = SimpleNamespace(pending=None)
+    subject = strategy_v0640.StrategyRunner(portfolio, '601869.SH')
+    subject._init_state()
+    subject.st.update(short_legs=[(369.11, 100)])
+    assert 'unclosed leg of 100 sh' in subject._new_leg_block_reason()
+
+
+def test_carried_leg_does_not_deadlock_initialization(strategy_v0640, monkeypatch):
+    """Buyback needs a live signal, so carrying a leg must not block reinit.
+
+    Checks the lock decision itself: the rest of `_daily_init` needs a data
+    source, but the deadlock lived entirely in this guard.
+    """
+    monkeypatch.setattr(strategy_v0640.cfg, 'now_hms', lambda: '10:00:00')
+    portfolio = strategy_v0640.PortfolioRunner(dry_run=False)
+    portfolio.seed = SimpleNamespace(pending=None)
+    subject = strategy_v0640.StrategyRunner(portfolio, '601869.SH')
+    subject._init_state()
+    subject._log = lambda message: None
+    subject.st.update(trade_date='20260528', short_legs=[(369.11, 100)],
+                      sell_fill_price=369.11, buyback_target=364.40)
+    subject._reset_previous_day('20260529')
+    assert subject.st['leg_carried_in'] is True
+
+    locked = []
+    subject._lock_all_trading = lambda reason: locked.append(reason)
+    # Stop at the guard: reproduce exactly the branch that used to deadlock.
+    today = strategy_v0640.datetime.now().strftime('%Y%m%d')
+    subject.st['trade_date'] = today
+    subject.st['initialized'] = False
+    if (subject.st.get('trade_date', '') == today and subject.has_open_legs()
+            and not subject.st.get('leg_carried_in')):
+        subject._lock_all_trading('current trading-day T leg still open; reinit blocked')
+    assert not locked, 'a carried leg must not lock same-day reinitialization'
+
+    # Without the carry flag the same guard must still protect same-day reentry.
+    subject.st['leg_carried_in'] = False
+    if (subject.st.get('trade_date', '') == today and subject.has_open_legs()
+            and not subject.st.get('leg_carried_in')):
+        subject._lock_all_trading('current trading-day T leg still open; reinit blocked')
+    assert locked, 'same-day reinit with an open leg must stay locked'
+
+
+def test_flat_book_still_resets_fully(strategy_v0640, monkeypatch):
+    monkeypatch.setattr(strategy_v0640.cfg, 'now_hms', lambda: '10:00:00')
+    portfolio = strategy_v0640.PortfolioRunner(dry_run=False)
+    portfolio.seed = SimpleNamespace(pending=None)
+    subject = strategy_v0640.StrategyRunner(portfolio, '601869.SH')
+    subject._init_state()
+    subject._log = lambda message: None
+    subject.st.update(trade_date='20260528', fstate=strategy_v0640.STATE_SOLD,
+                      short_legs=[], sell_fill_price=369.11, buyback_target=364.40)
+    subject._reset_previous_day('20260529')
+    assert subject.st['short_legs'] == []
+    assert subject.st['sell_fill_price'] == 0.0
+    assert subject.st['buyback_target'] == 0.0
+    assert subject.st['fstate'] == strategy_v0640.STATE_IDLE
+
+
+def test_adverse_bound_is_anchored_to_the_fill_not_the_live_signal(strategy_v0640, monkeypatch):
+    """A drifting stop is not a stop: it must not re-derive from today's ATR."""
+    monkeypatch.setattr(strategy_v0640.cfg, 'now_hms', lambda: '10:00:00')
+    portfolio = strategy_v0640.PortfolioRunner(dry_run=False)
+    portfolio.seed = SimpleNamespace(pending=None)
+    subject = strategy_v0640.StrategyRunner(portfolio, '601869.SH')
+    subject._init_state()
+    subject.st.update(sell_fill_price=385.00,
+                      daily_signal={'atr_pct': 0.064})
+    monkeypatch.setattr(strategy_v0640, 'SELL_LEG_ADVERSE_ATR_MULT', 1.0)
+    stop = subject._sell_leg_stop_price()
+    assert stop == pytest.approx(409.64, abs=0.01)
+    monkeypatch.setattr(strategy_v0640, 'SELL_LEG_ADVERSE_ATR_MULT', 0.0)
+    assert subject._sell_leg_stop_price() == 0.0

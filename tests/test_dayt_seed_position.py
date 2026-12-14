@@ -74,6 +74,52 @@ def test_signal_mode_neither_submits_nor_writes_checkpoint():
     assert controller.journal.writes == 0
 
 
+@pytest.mark.parametrize('share_cap,expected', [(99, 0), (350, 300), (2000, 900)])
+def test_seed_share_cap_applies_to_persisted_order(share_cap, expected):
+    controller = manager()
+    calls = []
+
+    def submit(code, shares, price, remark):
+        calls.append(shares)
+        assert controller.journal.saved['seed']['pending']['shares'] == shares
+        return 101
+
+    result = admit(controller, share_cap=share_cap, submit=submit)
+    if expected:
+        assert result == 'submitted'
+        assert calls == [expected]
+    else:
+        assert result == 'risk budget insufficient for one lot'
+        assert calls == []
+        assert controller.pending is None
+
+
+@pytest.mark.parametrize('cash,reserved,accepted', [
+    (19_999.99, 0., False), (20_000., 0., True),
+    (21_000., 1_000.01, False), (21_000., 1_000., True),
+])
+def test_minimum_free_cash_applies_before_automatic_entry(cash, reserved, accepted):
+    journal = MemoryJournal()
+    controller = SeedPositionManager(journal, SeedPolicy(minimum_free_cash=20_000.),
+                                     False, lambda text: None)
+    plan = controller.plan('600000.SH', 10., 10., cash, reserved, set(), False,
+                           True, True, '10:00:00')
+    calls = []
+
+    def submit(*args):
+        calls.append(args)
+        return 101
+
+    result = admit(controller, cash=cash, reserved=reserved, submit=submit)
+    if accepted:
+        assert plan['shares'] >= 100
+        assert result == 'submitted' and len(calls) == 1
+    else:
+        assert plan['shares'] == 0
+        assert result == 'available cash below seed minimum'
+        assert calls == [] and journal.writes == 0 and controller.pending is None
+
+
 def test_intent_persisted_before_submission_and_restart_does_not_repeat():
     journal = MemoryJournal()
     controller = manager(journal=journal)

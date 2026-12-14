@@ -1,7 +1,6 @@
 import ast
 from pathlib import Path
 import math
-import json
 from types import SimpleNamespace
 
 import pandas as pd
@@ -101,8 +100,13 @@ def test_scan_distinguishes_data_coverage_from_technical_rejections():
     data.get_full_tick = lambda codes: {
         code: {'lastPrice': 0 if code == '600005.SH' else 110.0} for code in codes}
     messages = []
-    assert shared.screen_main_board(data, '20261116', messages.append) == ['600000.SH']
-    audit = json.loads(next(line.split('] ', 1)[1] for line in messages if line.startswith('[SEED-COVERAGE]')))
+    audit = {}
+    assert shared.screen_main_board(data, '20261116', messages.append,
+                                    report_callback=audit.update) == ['600000.SH']
+    assert ('[SEED-COVERAGE] 有效 2/7（28.57%） | 应有最新日线 20261113 | '
+            '过期 1，缺口或不足 1，无历史 1，坏K线 1，无效报价 1 | 技术未通过 0，名称排除 1') in messages
+    assert ('[SEED-COVERAGE-SAMPLE] 过期 600003.SH（最新 20261112，缺 1 日） | '
+            '缺口 600002.SH（最新 20261113，缺 16 日）') in messages
     assert audit['coverage'] == 'PARTIAL'
     assert audit['counts'] == {'empty_history': 1, 'stale_history': 1,
                                'gapped_or_short_history': 1, 'invalid_price': 1,
@@ -112,6 +116,21 @@ def test_scan_distinguishes_data_coverage_from_technical_rejections():
     assert audit['name_excluded'] == 1
     assert audit['expected_last_complete'] == '20261113'
     assert audit['examples']['stale_history'][0]['code'] == '600003.SH'
+
+
+def test_candidate_details_include_name_and_buy_limit_from_scan():
+    data = FakeData()
+    data.get_full_tick = lambda codes: {
+        code: {'lastPrice': 110.0, 'askPrice': [110.005], 'lastClose': 120.0} for code in codes}
+    data.get_instrument_detail = lambda code: {
+        'InstrumentName': data.names[code], 'PriceTick': .01, 'UpStopPrice': 132., 'DownStopPrice': 108.}
+    audit = {}
+    assert shared.screen_main_board(data, '20261116', lambda message: None,
+                                    report_callback=audit.update) == ['600000.SH']
+    candidate, = audit['candidates']
+    assert (candidate['code'], candidate['name'], candidate['price'],
+            candidate['limit_price'], candidate['last_close']) == ('600000.SH', '普通股票', 110., 110.01, 120.)
+    assert candidate['limit_matches']
 
 
 def test_completed_rows_exclude_current_bar():
@@ -134,11 +153,12 @@ def test_background_scan_does_not_block_scheduler_and_stale_results_expire(monke
     entered = threading.Event()
     release = threading.Event()
     cleaned = threading.Event()
+    messages = []
 
     def screen(*args):
         entered.set()
         assert release.wait(3)
-        return ['600000.SH']
+        return ['600001.SH', '600000.SH']
 
     monkeypatch.setattr(shared, 'screen_main_board', screen)
     def data_factory():
@@ -146,7 +166,7 @@ def test_background_scan_does_not_block_scheduler_and_stale_results_expire(monke
         data.client = SimpleNamespace(_transport_instance=SimpleNamespace(stop=cleaned.set))
         return data
 
-    worker = shared.SeedSelectionWorker(data_factory, lambda text: None)
+    worker = shared.SeedSelectionWorker(data_factory, messages.append)
     try:
         worker.request('20261116')
         assert entered.wait(1)
@@ -156,7 +176,8 @@ def test_background_scan_does_not_block_scheduler_and_stale_results_expire(monke
         # close() joins the worker; its completed snapshot remains inspectable.
         worker.close()
         snapshot = worker.snapshot('20261116')
-        assert snapshot['codes'] == ('600000.SH',)
+        assert snapshot['codes'] == ('600001.SH', '600000.SH')
+        assert messages == ['[SEED-CANDIDATES] 候选 2 只（按与 MA5 的偏离率升序） | 600001.SH、600000.SH']
         assert cleaned.is_set()
         assert worker.snapshot('20261117') is None
         monkeypatch.setattr(shared.time, 'monotonic', lambda: snapshot['completed_at'] + 901)

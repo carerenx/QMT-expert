@@ -18,6 +18,7 @@ class SeedPolicy:
     end: str = '14:00:00'
     maximum_gain: float = 0.02
     order_timeout: float = 30.0
+    minimum_free_cash: float = 0.0
 
     def __post_init__(self):
         if not 0 < self.symbol_fraction <= self.total_fraction <= 1:
@@ -26,6 +27,8 @@ class SeedPolicy:
             raise ValueError('invalid seed order window')
         if not 0 < self.maximum_gain <= 0.1 or self.order_timeout <= 0:
             raise ValueError('invalid seed price/order limits')
+        if not math.isfinite(self.minimum_free_cash) or self.minimum_free_cash < 0:
+            raise ValueError('invalid minimum free cash')
 
 
 def seed_shares(budget, limit_price):
@@ -118,7 +121,7 @@ class SeedPositionManager:
             self.log('[SEED-CANCEL] timeout; awaiting broker terminal state')
 
     def plan(self, code, price, last_close, cash, reserved, held, active_orders,
-             selection_ok, trading_day, hms):
+             selection_ok, trading_day, hms, *, share_cap=None):
         """Read-only preview using the exact sizing and guards used to submit."""
         result = dict(code=code, price=price, shares=0, budget=0.0,
                       cash=cash, reserved=reserved, baseline=0.0,
@@ -136,7 +139,9 @@ class SeedPositionManager:
             total_cap = baseline * self.policy.total_fraction
             remaining = max(0.0, total_cap - self.state['spent'])
             budget = min(baseline * self.policy.symbol_fraction, remaining, free)
-            quantity = seed_shares(budget, price)
+            quantity = seed_shares(budget, price) if free >= self.policy.minimum_free_cash else 0
+            if share_cap is not None:
+                quantity = min(quantity, max(0, share_cap) // 100 * 100)
             result.update(baseline=baseline, total_cap=total_cap, remaining=remaining,
                           budget=budget, shares=quantity,
                           estimated_cost=buy_cost(price, quantity) if quantity else 0.0)
@@ -149,8 +154,12 @@ class SeedPositionManager:
             result['reason'] = 'already held or attempted'
         elif not valid:
             result['reason'] = 'invalid price/cash'
+        elif free < self.policy.minimum_free_cash:
+            result['reason'] = 'available cash below seed minimum'
         elif not selection_ok or price > result['chase_cap']:
             result['reason'] = 'selection or price condition not met'
+        elif share_cap is not None and share_cap < 100:
+            result['reason'] = 'risk budget insufficient for one lot'
         elif result['shares'] < 100:
             result['reason'] = 'budget insufficient for 100 shares including costs'
         return result
@@ -169,9 +178,9 @@ class SeedPositionManager:
                      **plan, status=plan['reason'] or ('SIGNAL-ONLY' if self.dry_run else 'READY')))
 
     def admit(self, code, price, last_close, cash, reserved, held, active_orders,
-              selection_ok, trading_day, now, today, hms, submit):
+              selection_ok, trading_day, now, today, hms, submit, *, share_cap=None):
         plan = self.plan(code, price, last_close, cash, reserved, held,
-                         active_orders, selection_ok, trading_day, hms)
+                         active_orders, selection_ok, trading_day, hms, share_cap=share_cap)
         self.log_plan(plan)
         if plan['reason']:
             return plan['reason']

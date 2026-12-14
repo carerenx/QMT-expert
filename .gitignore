@@ -23,6 +23,7 @@ tests/
 tests/*
 !tests/test_dayt_v0565_epoch_peak_multivote.py
 !tests/test_dayt_seed_position.py
+!tests/test_dayt_atr_seed_budget.py
 !tests/test_dayt_buyback_tightening.py
 !tests/test_dayt_regime_minute_lab.py
 !tests/test_ma5_ma20_seed_selection.py
@@ -39,6 +40,16 @@ backtest/*
 !backtest/research_dayt_cost_space.py
 !backtest/audit_dayt_cost_space.py
 !backtest/research_dayt_empirical_edge.py
+!backtest/prepare_v0628_qmt.py
+!backtest/replay_v0628_qmt.py
+!backtest/prepare_dayt_archive_overlap.py
+!backtest/dayt_single_stock_regime.py
+!backtest/dayt_transfer_validation.py
+!backtest/dayt_pullback_validation.py
+!backtest/dayt_breadth_reversal_validation.py
+!backtest/dayt_breadth_independent_minutes.py
+!tests/test_v0628_qmt_replay.py
+!tests/test_dayt_single_stock_regime.py
 !tests/test_dayt_empirical_edge_lab.py
 !tests/test_dayt_sell_confirmation_line.py
 !tests/test_dayt_etf_adaptation.py

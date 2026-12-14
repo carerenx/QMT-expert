@@ -5,10 +5,11 @@ Only the pure rules are reused; this module never imports a versioned strategy
 or chooses Redis. Background scanning uses a caller-supplied read-only API.
 """
 import math
-import json
 from datetime import datetime
 import threading
 import time
+
+from .dayt_execution_safety import bounded_buy_limit
 
 SHORT_MA_DAYS = 5
 LONG_MA_DAYS = 20
@@ -162,6 +163,7 @@ def screen_main_board(data, today, log, stopped=lambda: False, universe=(), repo
             heal=False, subscribe=False) or {}
         ticks = data.get_full_tick(batch) or {}
         for code in batch:
+            tick = ticks.get(code) or {}
             frame = history.get(code)
             if frame is None or frame.empty:
                 reject('empty_history', code, [])
@@ -173,30 +175,41 @@ def screen_main_board(data, today, log, stopped=lambda: False, universe=(), repo
                           else 'gapped_or_short_history')
                 reject(reason, code, row_dates)
                 continue
-            if _positive((ticks.get(code) or {}).get('lastPrice')) is None:
+            if _positive(tick.get('lastPrice')) is None:
                 reject('invalid_price', code, row_dates)
                 continue
             rows = _completed_rows(frame, today)
-            result = calculate_ma_candidate(rows, (ticks.get(code) or {}).get('lastPrice'))
+            result = calculate_ma_candidate(rows, tick.get('lastPrice'))
             if result is None:
                 reject('invalid_ohlc', code, row_dates)
                 continue
             valid += 1
             counts['valid'] += 1
             if result['matched']:
-                selected.append((result['gap_pct'], code))
-        log('[SEED-SCREEN] history {}/{} checked; valid={} technical={}'.format(
-            min(offset + len(batch), len(codes)), len(codes), valid, len(selected)))
+                selected.append((result['gap_pct'], code, result, rows, tick))
+        checked = offset + len(batch)
+        if checked % 500 == 0 or checked == len(codes):
+            log('[SEED-SCREEN] history {}/{} checked; valid={} technical={}'.format(
+                checked, len(codes), valid, len(selected)))
     selected.sort(key=lambda item: (item[0], item[1]))
     result_codes = []
-    for item in selected:
+    candidates = []
+    for _, code, metrics, rows, tick in selected:
         if stopped():
             return []
-        code = item[1]
         detail = data.get_instrument_detail(code) or {}
         name = detail.get('InstrumentName')
         if allowed_name(name) and '退' not in str(name):
             result_codes.append(code)
+            if report_callback is not None:
+                asks = tick.get('askPrice')
+                limit_price = bounded_buy_limit(asks[0] if asks is not None and len(asks) else 0, 0, detail)
+                if limit_price >= (_positive(detail.get('UpStopPrice')) or 0):
+                    limit_price = 0.0
+                at_limit = calculate_ma_candidate(rows, limit_price)
+                candidates.append(dict(metrics, code=code, name=name, limit_price=limit_price,
+                                       last_close=_positive(tick.get('lastClose')) or 0.0,
+                                       limit_matches=bool(at_limit and at_limit['matched'])))
     log('[SEED-SCREEN-DONE] universe={} valid={} selected={}; MA5-gap ascending'.format(
         len(codes), valid, len(result_codes)))
     coverage_report = {
@@ -206,8 +219,21 @@ def screen_main_board(data, today, log, stopped=lambda: False, universe=(), repo
         'technical_miss': valid - len(selected),
         'name_excluded': len(selected) - len(result_codes),
         'examples': examples,
+        'candidates': candidates,
     }
-    log('[SEED-COVERAGE] ' + json.dumps(coverage_report, ensure_ascii=False, sort_keys=True))
+    log('[SEED-COVERAGE] 有效 {}/{}（{:.2%}） | 应有最新日线 {} | '
+        '过期 {stale_history}，缺口或不足 {gapped_or_short_history}，无历史 {empty_history}，'
+        '坏K线 {invalid_ohlc}，无效报价 {invalid_price} | 技术未通过 {}，名称排除 {}'.format(
+            valid, len(codes), valid / len(codes), expected_dates[-1],
+            coverage_report['technical_miss'], coverage_report['name_excluded'], **counts))
+    samples = []
+    for key, label in (('stale_history', '过期'), ('gapped_or_short_history', '缺口')):
+        if examples.get(key):
+            sample = examples[key][0]
+            samples.append('{} {}（最新 {}，缺 {} 日）'.format(
+                label, sample['code'], sample['last_complete'] or '无', sample['missing_days']))
+    if samples:
+        log('[SEED-COVERAGE-SAMPLE] ' + ' | '.join(samples))
     if report_callback is not None:
         report_callback(coverage_report)
     return result_codes
@@ -215,7 +241,8 @@ def screen_main_board(data, today, log, stopped=lambda: False, universe=(), repo
 
 class SeedSelectionWorker:
     """Read-only scanning on its own client/thread; caller never waits for it."""
-    def __init__(self, data_factory, log, universe=(), refresh_seconds=300, minimum_coverage=0.0):
+    def __init__(self, data_factory, log, universe=(), refresh_seconds=300, minimum_coverage=0.0,
+                 log_candidates=True):
         self.data_factory = data_factory
         self.log = log
         self.universe = universe
@@ -223,6 +250,7 @@ class SeedSelectionWorker:
         if not 0 <= minimum_coverage <= 1:
             raise ValueError('minimum coverage must be in [0, 1]')
         self.minimum_coverage = minimum_coverage
+        self.log_candidates = log_candidates
         self._guard = threading.Lock()
         self._wake = threading.Event()
         self._stop = threading.Event()
@@ -276,6 +304,9 @@ class SeedSelectionWorker:
                             ratio, self.minimum_coverage))
                 else:
                     codes = screen_main_board(data, today, self.log, self._stop.is_set, self.universe)
+                if codes and self.log_candidates:
+                    self.log('[SEED-CANDIDATES] 候选 {} 只（按与 MA5 的偏离率升序） | {}'.format(
+                        len(codes), '、'.join(codes)))
                 result = {'date': today, 'codes': tuple(codes), 'error': '', 'coverage': coverage}
             except Exception as error:
                 self.log('[SEED-SCREEN-ERROR] {}; no candidates from this round'.format(error))

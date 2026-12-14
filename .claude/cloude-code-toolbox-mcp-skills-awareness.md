@@ -1,6 +1,6 @@
 # Claude Code ToolBox — MCP & Skills awareness
 
-_Generated: 2026-10-15T01:23:17.131Z_
+_Generated: 2026-12-14T01:02:01.195Z_
 
 ## How to use this report
 
@@ -26,9 +26,9 @@ _No active workspace servers in mcp.json._
 | Server id | Kind | Detail |
 |-----------|------|--------|
 | pptmasterdeck-mcp | http | https://pptmasterdeck.clauxel.com/mcp |
+| drawio | stdio | cmd /c npx -y drawio-mcp-server --editor |
 | ppt-mcp | stdio | uvx ppt-mcp |
 | pptogo-mcp | http | https://pptogo.com/api/mcp |
-| drawio | stdio | cmd /c npx -y drawio-mcp-server --editor |
 
 ## Skills (local `SKILL.md` folders)
 

@@ -10,7 +10,8 @@ python run_bigqmt.py --bridge pipe --strategy Stragety/MiniQMT_Stragety/DayT/Day
 
 Seed: main-board non-ST, price < dynamic MA5*97%, > dynamic MA20,
 completed ATR14/close >=7%; 09:45-14:00 excluding lunch, >=95% valid
-input coverage. Cash campaign cap 50%, per-symbol 20%; seed fills join T+1.
+input coverage. Free cash after T reserves must be >= CNY 20,000 before
+submission. Cash campaign cap 50%, per-symbol 20%; seed fills join T+1.
 REV-T: final confirmation = ceil_tick(base ATR line*1.0015), then peak
 pullback >=0.20% and >=2 subsequent distinct quote timestamps. First sale 60%, later
 100%, subject to sellable holdings; actual sell fills lock buyback targets.
@@ -24,6 +25,8 @@ Size follows position, cash and lot limits; fees still enter cash and PnL.
 No new stop-loss/timeout exit.
 Own-fill marked attribution includes ESTIMATED fees, not broker net PnL.
 Quotes: age <=10s, future skew <=2s; final recheck, bounded FIX orders.
+Entry cutoffs rechecked immediately before submit; failed position queries
+retain the last snapshot and freeze account entries until a valid refresh.
 Confirmed fills commit once; inconsistent reports freeze new submissions.
 Odd residuals require manual review; cash sizing includes minimum fees.
 Dividends/outside trades are excluded. Cross-day/reset/restart T-cycle
@@ -38,6 +41,7 @@ SEED_SELECTION_ENABLED = True
 SEED_STOCK_POOL = ()
 SEED_TOTAL_CASH_FRACTION = 0.50
 SEED_SYMBOL_CASH_FRACTION = 0.20
+SEED_MINIMUM_FREE_CASH = 15000
 SEED_SCAN_SEC = 60.0
 TRADE_PLAN_INTERVAL_SEC = 60.0
 
@@ -115,7 +119,7 @@ from Stragety.MiniQMT_Stragety.DayT.infra.logger import (
     FileLogger, set_logger, get_logger, _log, _log_file_only,
 )
 from Stragety.MiniQMT_Stragety.DayT.infra.connector import (
-    MiniQMTConnector, MockContextInfo,
+    MiniQMTConnector, MockContextInfo, MockPosition,
     get_trade_detail_data, order_shares, set_global_conn,
     _normalize_trade_date,
 )
@@ -812,27 +816,35 @@ class StrategyRunner:
         self.st['initialized'] = True
 
     def _refresh_position(self):
-        positions = get_trade_detail_data(ACCOUNT, 'STOCK', 'POSITION')
-        found = False
-        for pos in positions:
-            if pos.m_strInstrumentID == self.stock_code:
-                self.st['base_shares'] = pos.m_nVolume
-                self.st['base_can_use'] = getattr(
-                    pos, 'm_nCanUseVolume', pos.m_nVolume)
-                self.st['base_cost'] = pos.m_dOpenPrice
-                found = True
-                break
-        if not found:
-            self.st['base_shares'] = 0
-            self.st['base_can_use'] = 0
-            self.st['base_cost'] = 0.0
+        try:
+            # Query directly: the legacy wrapper converts RPC failures to [].
+            positions = self.conn.trader.query_stock_positions(self.conn._account_obj)
+            if positions is None:
+                raise RuntimeError('position query returned None')
+            snapshot = dict(base_shares=0, base_can_use=0, base_cost=0.0)
+            for row in positions:
+                pos = MockPosition(row)
+                if pos.m_strInstrumentID == self.stock_code:
+                    snapshot = dict(base_shares=pos.m_nVolume,
+                                    base_can_use=pos.m_nCanUseVolume,
+                                    base_cost=pos.m_dOpenPrice)
+            self.st.update(snapshot)
+        except Exception as error:
+            self._position_refresh_failed = True
+            self.portfolio.position_reconcile_required.add(self.stock_qmt)
+            self._safe_execution_log('[POSITION-RECONCILE] snapshot retained; ' + str(error))
+            return False
+        self._position_refresh_failed = False
+        self.portfolio.position_reconcile_required.discard(self.stock_qmt)
+        return True
 
     def _refresh_capacity(self):
         st = self.st
         signal = st.get('daily_signal') or {}
         if not signal:
             return
-        self._refresh_position()
+        if self._refresh_position() is False:
+            return
         price = self._cur_price()
         cash = max(0.0, self._available_cash())
         reserved = self._leg_shares(st.get('long_legs', []))
@@ -890,7 +902,8 @@ class StrategyRunner:
         return capacity
 
     def _clamp_sell_shares(self, planned):
-        self._refresh_position()
+        if self._refresh_position() is False:
+            return 0
         return int(min(planned, self.st.get('base_can_use', 0)))
 
     def _clamp_buy_shares(self, planned, price):
@@ -1033,6 +1046,8 @@ class StrategyRunner:
         else:
             actual = self._clamp_buy_shares(planned, price)
         actual = actual // self.trade_lot * self.trade_lot
+        if is_new_leg and self._new_leg_block_reason():
+            return 'SKIP', 0
         if is_new_leg:
             if side == 'SELL':
                 sizing = 'sellable-fraction={:.0f}% (first sale 60%, later remaining)'.format(
@@ -1062,6 +1077,11 @@ class StrategyRunner:
         final_tick = self.ctx.get_full_tick([self.stock_qmt]).get(self.stock_qmt, {})
         final_now = _time.time()
         if not self._tick_is_current(final_tick, datetime.fromtimestamp(final_now).strftime('%Y%m%d'), final_now):
+            return 'SKIP', 0
+        submit_hms = cfg.now_hms()
+        if is_new_leg and ((side == 'SELL' and submit_hms >= SHORT_NEW_ENTRY_CUTOFF)
+                           or submit_hms >= '14:57:00'):
+            self._log('[ORDER-SKIP] new-leg submission cutoff after final checks')
             return 'SKIP', 0
         order_id = order_shares(
             self.stock_qmt, signed, style, price, self.ctx, ACCOUNT)
@@ -1151,7 +1171,8 @@ class StrategyRunner:
                         self._fill_results[cache_key] = (request_key, result, actual_price)
                         # Auxiliary I/O cannot turn a known fill into an unknown order.
                         try:
-                            self._refresh_position()
+                            if self._refresh_position() is False:
+                                raise RuntimeError('position refresh failed')
                             self._position_refresh_failed = False
                             self.portfolio.position_reconcile_required.discard(self.stock_qmt)
                         except Exception as error:
@@ -2640,16 +2661,18 @@ class PortfolioRunner:
         journal = ExecutionJournal(
             os.path.join(os.path.dirname(__file__), 'state', 'seed_v0624_{}.json'.format(ACCOUNT)), ACCOUNT)
         self.seed = SeedPositionManager(
-            journal, SeedPolicy(SEED_TOTAL_CASH_FRACTION, SEED_SYMBOL_CASH_FRACTION),
+            journal, SeedPolicy(SEED_TOTAL_CASH_FRACTION, SEED_SYMBOL_CASH_FRACTION,
+                                minimum_free_cash=SEED_MINIMUM_FREE_CASH),
             self.dry_run, _log)
         self._seed_selector = SeedSelectionWorker(self._seed_selection_data, _log, SEED_STOCK_POOL,
-                                                  minimum_coverage=SEED_MINIMUM_COVERAGE)
+                                                  minimum_coverage=SEED_MINIMUM_COVERAGE, log_candidates=False)
         _log('[SEED-START] pool={} total={:.0%} each={:.0%} mode={}; '
              'v11 MA5-discount>=3% MA20-support ATR14>=7%; auto-main-board if pool empty'.format(
                  SEED_STOCK_POOL, SEED_TOTAL_CASH_FRACTION,
                  SEED_SYMBOL_CASH_FRACTION, 'SIGNAL' if self.dry_run else 'LIVE'))
         _log('[交易计划-规则] 自动选股：主板非ST，现价<动态MA5×97%、>动态MA20、'
-             'ATR14≥7%；09:45—14:00排除午休；100股取整，建仓成交后遵守T+1。')
+             'ATR14≥7%；扣除做T预留后可用现金≥{:,.0f}元；09:45—14:00排除午休；'
+             '100股取整，建仓成交后遵守T+1。'.format(SEED_MINIMUM_FREE_CASH))
 
     @staticmethod
     def _seed_selection_data():
@@ -2668,6 +2691,33 @@ class PortfolioRunner:
         return self.conn.trader.order_stock(
             self.conn._account_obj, code, xtconstant.STOCK_BUY, quantity,
             xtconstant.FIX_PRICE, price, 'DayT_v0628_SEED', remark)
+
+    def _log_seed_candidates(self, candidates, cash, reserved, held, active, t_open, trading_day, hms):
+        reasons = {
+            'outside entry session': '建仓时段外',
+            'unresolved or active account order': '账户有未完成委托',
+            'already held or attempted': '已持仓或已有建仓尝试',
+            'invalid price/cash': '报价或资金不可用',
+            'available cash below seed minimum': '扣除做T预留后可用现金 {:.2f} 元，低于 {:,.0f} 元'.format(
+                max(0.0, cash - reserved), self.seed.policy.minimum_free_cash),
+            'selection or price condition not met': '参考限价未通过筛选或追价检查',
+            'budget insufficient for 100 shares including costs': '预算不足一手（含费用）',
+        }
+        for rank, candidate in enumerate(candidates, 1):
+            price = candidate['limit_price']
+            plan = self.seed.plan(candidate['code'], price, candidate['last_close'], cash, reserved,
+                                  held, active, candidate['limit_matches'], trading_day, hms)
+            reason = plan['reason']
+            status = '已有做T周期，等待结束' if t_open else '等待下单前复核'
+            if reason:
+                status = reasons.get(reason, reason)
+            _log('[SEED-CANDIDATES] {}/{} {} {} | 筛选价 {:.2f} MA5 {:.2f} MA20 {:.2f} '
+                 '偏离 {:+.2f}% ATR14 {:.2f}% | 建仓预案：限价买入 {}，预算 {:.2f} 元，'
+                 '可买 {} 股，预估占用 {:.2f} 元 | {}'.format(
+                     rank, len(candidates), candidate['code'], candidate['name'], candidate['price'],
+                     candidate['ma5'], candidate['ma20'], candidate['gap_pct'], candidate['atr_percent'],
+                     '{:.2f} 元'.format(price) if price else '待报价', plan['budget'], plan['shares'],
+                     plan['estimated_cost'], status))
 
     def _scan_seed(self, now, wall, trading_day):
         interval = 2.0 if self.seed.pending else SEED_SCAN_SEC
@@ -2696,18 +2746,19 @@ class PortfolioRunner:
             if selection is None:
                 _log('[SEED-WAIT] background selection not yet ready or stale')
                 return
-            if self._seed_selection_generation != selection['completed_at']:
+            new_selection = self._seed_selection_generation != selection['completed_at']
+            if new_selection:
                 self._seed_selection_generation = selection['completed_at']
                 self._seed_candidate_queue = list(selection['codes'])
             if not self._seed_candidate_queue:
                 _log('[SEED-WAIT] no remaining v11 candidates in current scan')
                 return
-            if any(runner.has_open_legs() for runner in self.runners.values()):
-                _log('[SEED-WAIT] existing T cycle must close before seed admission')
-                return
+            t_open = any(runner.has_open_legs() for runner in self.runners.values())
             active = any(int(row['order_status']) not in TERMINAL_ORDER_STATUSES for row in orders)
-            if active:
-                _log('[SEED-WAIT] account has an active order')
+            blocked = ('existing T cycle must close before seed admission' if t_open
+                       else 'account has an active order' if active else '')
+            if blocked and not new_selection:
+                _log('[SEED-WAIT] ' + blocked)
                 return
             positions = self.conn.trader.query_stock_positions(self.conn._account_obj)
             asset = self.conn.trader.query_stock_asset(self.conn._account_obj)
@@ -2727,6 +2778,12 @@ class PortfolioRunner:
             if float(self._seed_field(asset, 'market_value') or 0) > 0 and not held:
                 raise RuntimeError('empty positions conflict with positive account market value')
             reserved = self.reserved_cash(None)
+            if new_selection:
+                self._log_seed_candidates(selection['coverage'].get('candidates', ()), cash, reserved, held,
+                                          active, t_open, trading_day, hms)
+            if blocked:
+                _log('[SEED-WAIT] ' + blocked)
+                return
             selected_codes = []
             while self._seed_candidate_queue:
                 code = self._seed_candidate_queue.pop(0)
@@ -2817,7 +2874,7 @@ class PortfolioRunner:
                         not 0 <= submit_time.timestamp() - stamp <= 10):
                     continue
                 result = self.seed.admit(
-                    code, price, last_close, cash, reserved, held, active,
+                    code, price, last_close, cash, self.reserved_cash(None), held, active,
                     selection_ok, trading_day, submit_time.timestamp(), today,
                     submit_time.strftime('%H:%M:%S'), self._seed_submit)
                 _log('[SEED-CHECK] {} {}'.format(code, result))
