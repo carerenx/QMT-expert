@@ -12,6 +12,7 @@ Seed: main-board non-ST, price < dynamic MA5*97%, > dynamic MA20,
 completed ATR14/close >=7%; 09:45-14:00 excluding lunch, >=95% valid
 input coverage. Free cash after T reserves must be >= CNY 20,000 before
 submission. Cash campaign cap 50%, per-symbol 20%; seed fills join T+1.
+The background seed scan can refresh missing completed daily bars from 09:26 via BigQMT Pipe.
 REV-T: final confirmation = ceil_tick(base ATR line*1.0015), then peak
 pullback >=0.20% and >=2 subsequent distinct quote timestamps. First sale 60%, later
 100%, subject to sellable holdings; actual sell fills lock buyback targets.
@@ -25,6 +26,7 @@ Size follows position, cash and lot limits; fees still enter cash and PnL.
 No new stop-loss/timeout exit.
 Own-fill marked attribution includes ESTIMATED fees, not broker net PnL.
 Quotes: age <=10s, future skew <=2s; final recheck, bounded FIX orders.
+Daily init: a fresh quote's one-session-old lastClose can use verified daily data.
 Entry cutoffs rechecked immediately before submit; failed position queries
 retain the last snapshot and freeze account entries until a valid refresh.
 Confirmed fills commit once; inconsistent reports freeze new submissions.
@@ -693,7 +695,7 @@ class StrategyRunner:
         snapshot = self.conn.load_daily_snapshot(
             snapshot_length, today=today, tick_last_close=last_close,
             tick_time=tick_data.get('timetag') or tick_data.get('time'),
-            retries=1, retry_delay=0.0)
+            retries=1, retry_delay=0.0, allow_stale_tick_last_close=True)
         if snapshot is None:
             self.st.update({
                 'risk_ready': False,
@@ -702,6 +704,12 @@ class StrategyRunner:
             self._refresh_position()
             self._lock_all_trading('daily data unavailable or stale')
             return
+        if snapshot.get('tick_last_close_one_day_stale'):
+            now_ts = _time.time()
+            if not self._tick_is_current(tick_data, today, now_ts):
+                self._lock_all_trading('quote expired during daily data validation')
+                return
+            last_close = snapshot['verified_last_close']
         self._update_risk_switch(
             today, tick_data, last_close, snapshot=snapshot)
 
@@ -1578,10 +1586,10 @@ class StrategyRunner:
                   'touch <= Y{:.2f} (-{:.2f}%) then rebound >= {:.2f}% from low',
                       shares, sell_price, normal_target, buyback_pct * 100,
                       cfg.BOUNCE_PCT * 100))
-        self._log(self._fmt('[NEXT-PLAN] when elapsed continuous-session seconds > 30, if price > Y{:.2f}, '
+        self._log(self._fmt('[NEXT-PLAN] when elapsed continuous-session seconds > {:g}, if price > Y{:.2f}, '
                   'activate and retain touch <= Y{:.2f} (-{:.2f}%) for this cycle | '
                   'no end-of-day forced close; unclosed legs remain open',
-                      tighten_condition, tightened_target,
+                      BUYBACK_TIGHTEN_TRADING_SECONDS, tighten_condition, tightened_target,
                       tightened_pct * 100))
 
     def _handle_sold(self, price):
@@ -2665,7 +2673,8 @@ class PortfolioRunner:
                                 minimum_free_cash=SEED_MINIMUM_FREE_CASH),
             self.dry_run, _log)
         self._seed_selector = SeedSelectionWorker(self._seed_selection_data, _log, SEED_STOCK_POOL,
-                                                  minimum_coverage=SEED_MINIMUM_COVERAGE, log_candidates=False)
+                                                  minimum_coverage=SEED_MINIMUM_COVERAGE,
+                                                  log_candidates=False, repair_history=True)
         _log('[SEED-START] pool={} total={:.0%} each={:.0%} mode={}; '
              'v11 MA5-discount>=3% MA20-support ATR14>=7%; auto-main-board if pool empty'.format(
                  SEED_STOCK_POOL, SEED_TOTAL_CASH_FRACTION,
@@ -2738,10 +2747,12 @@ class PortfolioRunner:
             self.seed.reconcile(orders, wall.timestamp(), today, self.conn.cancel_order)
             if (not SEED_SELECTION_ENABLED or self.seed.pending or self.order_uncertain or self.manual_review
                     or self.position_reconcile_required
-                    or not trading_day or not '09:45:00' <= hms <= '14:00:00'
+                    or not trading_day or not DAILY_PLAN_TIME <= hms <= '14:00:00'
                     or '11:30:00' <= hms < '13:00:00'):
                 return
             self._seed_selector.request(today)
+            if hms < '09:45:00':
+                return
             selection = self._seed_selector.snapshot(today)
             if selection is None:
                 _log('[SEED-WAIT] background selection not yet ready or stale')
