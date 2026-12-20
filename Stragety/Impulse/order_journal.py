@@ -1,4 +1,4 @@
-"""Transactional single-day rehearsal only. No broker calls or account access."""
+"""Transactional order rehearsal only. No broker calls or account access."""
 from contextlib import closing
 import hashlib
 import json
@@ -16,13 +16,23 @@ def digest(payload):
     return hashlib.sha256(payload.encode()).hexdigest()
 
 
-def initialize(path,**configuration):
+def initialize(path,*,calendar=None,universe=None,**configuration):
     state = start(**configuration)
+    config = None
+    if calendar is not None or universe is not None:
+        from session_guard import schedule
+        config = encode(schedule(calendar,universe))
+        guard(state["day"]==calendar[0],"not first session")
+        guard((set(state["positions"])|set(state["targets"]))<=set(universe[1:]),"unknown symbol")
+        state.update(claims={},sealed=False,schedule=digest(config))
     with Path(path).open("xb"):
         pass
     with closing(sqlite3.connect(path)) as db,db:
         db.execute("BEGIN IMMEDIATE")
         db.execute("CREATE TABLE events(seq INTEGER PRIMARY KEY,command TEXT NOT NULL,payload TEXT NOT NULL,checksum TEXT NOT NULL)")
+        if config is not None:
+            db.execute("CREATE TABLE schedule(data TEXT NOT NULL)")
+            db.execute("INSERT INTO schedule VALUES(?)",(config,))
         append(db,dict(init=configuration),state)
 
 
@@ -49,18 +59,40 @@ def apply(path,day,command,**data):
         db.execute("PRAGMA synchronous=FULL")
         db.execute("BEGIN IMMEDIATE")
         state = read(db)
-        guard(state["day"]==day,"wrong session")
-        if command=="intent":
+        if state["day"]!=day and command=="report":
+            state["halt"] = "out-of-session report"
+            error = ValueError(state["halt"])
+        elif state["day"]!=day:
+            raise ValueError("wrong session")
+        elif command=="roll":
+            from session_guard import open_next
+            guard("schedule" in state,"single session")
+            config = db.execute("SELECT data FROM schedule").fetchone()[0]
+            guard(digest(config)==state["schedule"],"calendar damaged")
+            try:
+                current = open_next(state,json.loads(config),**data)
+                current["schedule"] = state["schedule"]
+                state = current
+            except (ValueError,KeyError,TypeError) as exc:
+                state["halt"] = str(exc)
+                error = exc
+        elif command=="intent":
+            guard(not state.get("sealed"),"session closed")
             created = prepare(state,**data)
+        elif command=="report" and state.get("sealed"):
+            state["halt"] = "report after close"
+            error = ValueError(state["halt"])
         elif command=="report":
             try:
                 report(state,**data)
             except (ValueError,TypeError) as exc:
                 state["halt"] = str(exc)
                 error = exc
-        elif command=="snapshot":
+        elif command in ("snapshot","seal"):
             try:
                 matched = reconcile(state,**data)
+                if matched and command=="seal":
+                    state["sealed"] = True
             except (ValueError,TypeError) as exc:
                 state["halt"] = str(exc)
                 error = exc
