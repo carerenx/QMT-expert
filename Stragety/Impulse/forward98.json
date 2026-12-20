@@ -1,0 +1,13 @@
+{
+  "day": "2026-12-21",
+  "version": "V81-4_12_2.5_3",
+  "files": {
+    "observation_core.py": "08e0be036a0e6a2b2e25443f415eb9968b37570335bbe13beb718916c9fc6fad",
+    "original105.csv": "415de8ae65645c5317c9b4397a5600feed28612a985666a34dd3288036463dbe",
+    "check94.py": "0d57aa0caffc1aa64d7c885a48f0414bf784c5ff6b4e80ffcc7b7ed66760cb81",
+    "quotes94.py": "fb1834cf23e9d4f5ab6ac7ebfe03a6d76935bfcbeed9e50fbe4a81333acf77e1",
+    "Impulse_v98_forward.py": "9f51035fd1df7758a2a8cdfaaf346d975063ecf38c32c682b92eb54949230128"
+  },
+  "window": "[10:01,10:05) UTC+08",
+  "inputs": "77ebd08ddafd1290af4024a45ca291994dd818ba2e6feb8cfca3148e048d5444"
+}
