@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 
 
-def replay(m, plan, year, capital, length, stress, folder=None, stop=None, return_curve=False, *, execution="legacy", participation=.05, on_target=None):
+def replay(m, plan, year, capital, length, stress, folder=None, stop=None, return_curve=False, *, execution="legacy", participation=.05, on_target=None, order_window=None):
     assert 0 < participation <= .05
     if execution not in ("legacy","prior","directional","board","wide_buy","wide_sell"):
         raise ValueError(execution)
@@ -49,6 +49,8 @@ def replay(m, plan, year, capital, length, stress, folder=None, stop=None, retur
             j = held if side < 0 else target
             cursor = max(cursor, minute+(3 if side > 0 else 2))
             for t in range(cursor, cursor+length):
+                if order_window is not None and order_window.blocked(i,t):
+                    continue
                 prev = m.bars[i, t-1, j]
                 bar = m.bars[i, t, j]
                 limit = prev[3]*1.01
@@ -73,7 +75,11 @@ def replay(m, plan, year, capital, length, stress, folder=None, stop=None, retur
                 if length == 1 and capacity < need:
                     break
                 submitted = need if capacity >= need else capacity//100*100
-                if not submitted or bar[5] <= 0:
+                if not submitted:
+                    continue
+                if order_window is not None:
+                    order_window.submit(i,t,codes[j],side,submitted,limit if side>0 else floor)
+                if bar[5] <= 0:
                     continue
                 price = bar[0] if stress != "adverse" else bar[1 if side > 0 else 2]
                 if execution=="legacy" and abs(price/m.reference[i,j]-1) >= .095:
@@ -86,6 +92,8 @@ def replay(m, plan, year, capital, length, stress, folder=None, stop=None, retur
                 filled = submitted if volume >= submitted else volume//100*100
                 if not filled:
                     continue
+                if order_window is not None:
+                    order_window.fill(filled)
                 partial += int(filled < submitted)
                 value = price*filled
                 fee = cost*(max(5, .0003*value)+(.0005+levy)*value)

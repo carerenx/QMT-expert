@@ -36,7 +36,8 @@ def verify(m, row, folder, *, execution="legacy", participation=.05):
                 cash += dividend
             else:
                 unpaid += dividend
-                due[m.pay[i,j]] += dividend
+                if m.pay[i,j]<len(due):
+                    due[m.pay[i,j]] += dividend
         portfolio = np.floor(portfolio*m.split[i]+1e-8)
         previous = 0
         first_buy = 0
