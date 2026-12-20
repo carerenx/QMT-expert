@@ -1,0 +1,10 @@
+# V81 offline verification hashes the original source bytes, including mixed line endings.
+portfolio_core.py -text whitespace=cr-at-eol
+regime_core.py -text whitespace=cr-at-eol
+breadth_core.py -text whitespace=cr-at-eol
+horizon_core.py -text whitespace=cr-at-eol,-blank-at-eof
+main_core.py -text whitespace=cr-at-eol
+main_data.py -text whitespace=cr-at-eol
+validation_core.py -text whitespace=cr-at-eol
+sensitivity_core.py -text whitespace=cr-at-eol
+check81.py -text whitespace=cr-at-eol,-blank-at-eol
