@@ -8,8 +8,8 @@ from validation_core import check_lock
 OUT = ROOT/"v92"
 
 
-def verify(m,targets,x):
-    folder = OUT/m.pool/x.key
+def verify(m,targets,x,root=OUT):
+    folder = root/m.pool/x.key
     orders = pd.read_csv(folder/"orders.csv",dtype={"code":str},parse_dates=["date"])
     daily = pd.read_csv(folder/"daily.csv",index_col=0,parse_dates=True)
     assert orders.date.is_monotonic_increasing
