@@ -45,7 +45,7 @@ def verify(m,targets,x,root=OUT):
             previous = t
             assert 0<=abs(a.qty)<=a.submit and a.side in (-1,1) and a.side*a.qty>=0
             earliest[j] = t+1+(x.wait if abs(a.qty)<a.submit else 0)
-            prev = m.bars[i,t-1,j]
+            prev = m.bars[i,t-getattr(x,"age",1),j]
             bar = m.bars[i,t,j]
             ref = m.reference[i,j]
             assert a.submit<=prev[4]*rate and abs(a.qty)<=bar[4]*rate
