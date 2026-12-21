@@ -65,6 +65,8 @@ backtest/*
 !backtest/fiber_lastlot.py
 !backtest/fiber_gapfade.py
 !backtest/fiber_onemore.py
+!backtest/fiber_attribution.py
+!tests/test_fiber_attribution.py
 !tests/test_fiber_onemore.py
 !tests/test_fiber_gapfade.py
 !tests/test_fiber_cycle.py
