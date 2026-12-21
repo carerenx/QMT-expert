@@ -1,0 +1,14 @@
+{
+  "day": "2026-12-22",
+  "window": "[10:02,10:05) UTC+08",
+  "input": "0c537170199e9b317d1f71731dcfd5a7e3a51103576c1878a785c7d1cf265f0e",
+  "files": {
+    "Impulse_v107_next.py": "664f7a53d33c4acd55fa787c19ddd7c41e2609222371e6502637e81241bb7179",
+    "verify106.py": "c6a6f4714a9110878a4ac76ebe58bb3bdb375b17340998eb4332ff370f471a4e",
+    "quotes94.py": "fb1834cf23e9d4f5ab6ac7ebfe03a6d76935bfcbeed9e50fbe4a81333acf77e1",
+    "observation_core.py": "08e0be036a0e6a2b2e25443f415eb9968b37570335bbe13beb718916c9fc6fad",
+    "rolling_core.py": "1be0347cc1c5b13d054d15ab66f8dbaa5bde263988e956a3280d572270d0b8a0",
+    "paired_core.py": "335d6554fc301214fe317e04e06eeedb83366c0d67b42b909ef5711ef7c708b3",
+    "original105.csv": "415de8ae65645c5317c9b4397a5600feed28612a985666a34dd3288036463dbe"
+  }
+}
