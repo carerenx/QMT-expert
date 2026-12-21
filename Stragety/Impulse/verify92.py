@@ -64,6 +64,7 @@ def verify(m,targets,x,root=OUT):
                 assert a.qty%100==0 or -a.qty==positions[j]
                 baseline = 32
                 limit = np.ceil(max(ref*.905,prev[3]*.99)*100-1e-8)/100
+            baseline += getattr(x,"latency",0)
             assert baseline+3*stress<=t<baseline+3*stress+20 and abs(limit-a.limit)<1e-6
             if a.qty:
                 assert bar[5]>0 and not (bar[1]==bar[2] and abs(bar[3]/ref-1)>.045)

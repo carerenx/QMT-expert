@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 
 
-def replay(m,plan,capital,stress,wait,lag,year=2021,freeze=frozenset()):
+def replay(m,plan,capital,stress,wait,lag,year=2021,freeze=frozenset(),latency=0):
     start = m.days.searchsorted(str(year))
     cash = float(capital)
     due = np.zeros(len(m.days)+lag)
@@ -12,7 +12,8 @@ def replay(m,plan,capital,stress,wait,lag,year=2021,freeze=frozenset()):
     orders = []
     daily = []
     rate = .01 if stress else .02
-    delay = 3 if stress else 0
+    assert type(latency) is int and 0<=latency<=30
+    delay = latency+(3 if stress else 0)
     for i in range(start,len(m.days)):
         rights = pos@m.div[i]
         due[i+lag] += rights
