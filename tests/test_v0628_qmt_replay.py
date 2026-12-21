@@ -5,7 +5,8 @@ import pandas as pd
 import pytest
 
 from backtest.replay_v0628_qmt import Broker, Clock, Selector
-from backtest.fiber_lastlot import attribution, fill_stamps
+from backtest.fiber_lastlot import attribution, fill_stamps, surplus_stats
+from Stragety.MiniQMT_Stragety.DayT.DayT_v0683_Surplus import exit_quantity
 from Stragety.MiniQMT_Stragety.DayT.DayT_v0681_Overnight import Overnight
 from Stragety.MiniQMT_Stragety.DayT.DayT_v0682_CashGate import can_restore
 from Stragety.MiniQMT_Stragety.DayT.DayT_v0680_LastLot import protected_size
@@ -18,6 +19,23 @@ def test_last_lot_only_reduces_planned_reverse_sale():
     assert protected_size(200,200,100)==100
     assert protected_size(100,400,100)==100
     assert protected_size(200,250,100)==100
+
+
+def test_surplus_only_sells_above_target_and_ma20_needs_strict_break():
+    history = pd.Series([20.]*20)
+    assert exit_quantity('trim',200,history)==0
+    assert exit_quantity('trim',300,history)==100
+    assert exit_quantity('ma20',300,history)==0
+    history.iloc[-1] = 19.
+    assert exit_quantity('ma20',400,history)==200
+    assert exit_quantity('ma20',100,history)==0
+
+
+def test_surplus_attribution_uses_prior_inventory_through_no_trade_days():
+    close = pd.Series([20.,23.,22.,21.],index=['20250102','20250103','20250106','20250107'])
+    fills = pd.DataFrame(dict(time=['2025-01-02','2025-01-02','2025-01-06'],
+                              position=[200,300,200],label=['A','B','SURPLUS']))
+    assert surplus_stats(fills,close,[0.,.5,0.,0.])==dict(extra_days=2,extra_pnl=250.,exits=1,final_shares=200)
 
 
 def test_cash_gate_requires_round_trip_costs_and_scales_with_order():

@@ -374,7 +374,7 @@ def main():
     parser.add_argument('--t-only-symbol', help='Start with one settled holding and disable automatic seed admission')
     parser.add_argument('--initial-shares', type=int, default=0)
     parser.add_argument('--protect-last-lot', action='store_true', help='Offline v0680 reverse sell cap')
-    parser.add_argument('--overnight', choices=['restore','dip','gate'])
+    parser.add_argument('--overnight', choices=['restore','dip','gate','trim','ma20'])
     parser.add_argument('--strict-volume', action='store_true')
     parser.add_argument('--trend-campaign-atr', type=float, help='Research trend exit overlay for one settled holding')
     args = parser.parse_args()
@@ -506,7 +506,11 @@ def main():
                 planned = original_size(base_can_use,lot_size,fraction)
                 return protected_size(planned,base_can_use,lot_size)
             stack.enter_context(patch.object(mod,'calculate_rev_t_sell_shares',capped))
-        if args.overnight=='gate':
+        manage_extra = args.overnight in ('trim','ma20')
+        if manage_extra:
+            from Stragety.MiniQMT_Stragety.DayT.DayT_v0683_Surplus import exit_quantity
+        extra = False
+        if args.overnight=='gate' or manage_extra:
             from Stragety.MiniQMT_Stragety.DayT.DayT_v0682_CashGate import can_restore
             sizing = mod.StrategyRunner._new_t_shares
             def guarded(runner,price,side):
@@ -531,6 +535,13 @@ def main():
             if symbol and phase == 'PREOPEN':
                 if overnight:
                     overnight.prepare(exchange.shares,broker.fills)
+                    extra = manage_extra and exchange.shares>200
+                    if extra:
+                        assert not any(o.order_status in (50,55) for o in exchange.orders.values())
+                        closes = daily[symbol].close
+                        completed = closes.loc[closes.index<broker.day].tail(20)
+                        assert len(completed)==20 and completed.gt(0).all()
+                        trim = exit_quantity(args.overnight,exchange.shares,completed)
                     if overnight.sale is not None:
                         assert exchange.shares==100
                         assert not any(o.order_status in (50,55) for o in exchange.orders.values())
@@ -580,16 +591,22 @@ def main():
                             quantity = min(args.initial_shares // 100, lots_affordable) * 100
                             if quantity:
                                 campaign.pending_order = broker.submit(symbol, quantity, 'FIX', limit)
-            if overnight and overnight.sale is not None:
+            if overnight and (overnight.sale is not None or extra):
                 if overnight.pending is not None:
                     broker.cancel_order(overnight.pending)
                     overnight.pending = None
                 tick = broker.ticks.get(symbol,{})
                 if Clock.current.strftime('%H%M')=='0935' and tick.get('time')==Clock.time()*1000:
-                    limit = overnight.limit(tick['lastPrice'],exchange.cash)
-                    if limit is not None:
-                        broker.label = 'OVERNIGHT'
-                        overnight.pending = broker.submit(symbol,100,'FIX',limit)
+                    if extra:
+                        if trim:
+                            broker.label = 'SURPLUS'
+                            limit = round(tick['lastPrice']*.997,2)
+                            overnight.pending = broker.submit(symbol,-trim,'FIX',limit)
+                    else:
+                        limit = overnight.limit(tick['lastPrice'],exchange.cash)
+                        if limit is not None:
+                            broker.label = 'OVERNIGHT'
+                            overnight.pending = broker.submit(symbol,100,'FIX',limit)
             elif not args.seed_only and (campaign is None or campaign.phase == 'dayt'):
                 portfolio.refresh_holdings(Clock.monotonic())
                 portfolio._run_due_tasks(Clock.monotonic())
