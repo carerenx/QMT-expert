@@ -1,6 +1,6 @@
 import numpy as np
 import pandas as pd
-from backtest.fiber_choice import inventory
+from backtest.fiber_choice import EarlyRelease, inventory
 from backtest.fiber_choice import BankChoice, ReservedChoice, Secondary, select, allocation, CODES, cost
 from test_fiber_secondary import bank
 from test_fiber_carry import bars
@@ -10,6 +10,32 @@ def test_reference_inventory_includes_no_trade_days_and_partial_fills():
     trades = pd.DataFrame(dict(day=['02','03','05'],shares=[0,100,300]))
     assert inventory(trades,{'01','02','03','04','05'}).tolist()==[200,0,100,100,300]
     assert inventory(trades.iloc[:0],{'01'}).tolist()==[200]
+
+
+def test_release_stays_locked_until_main_target_returns():
+    for price in (55.,95.):
+        gate = EarlyRelease()
+        assert not gate.exit_bank(False,80.,100.)
+        assert gate.exit_bank(False,price,100.)
+        assert gate.exit_bank(False,75.,100.)
+        assert gate.exit_bank(True,101.,0.)
+        assert not gate.exit_bank(False,80.,100.)
+
+
+def test_release_frees_cash_before_reentry_without_advancing_main_buy():
+    b = bars()
+    for key in ('mark','open','close','volume','previous','div'):
+        b[key] = np.repeat(b[key],2,axis=0)
+    b['days'] = np.array(['20250102','20250103','20250106','20250107','20250108','20250109'])
+    b['history'] = pd.Series([40.]*59+[100.,80.,80.,95.,90.,101.])
+    b['eligible'] = np.ones(6,dtype=bool)
+    leg = Secondary(b,1.)
+    policy = BankChoice([leg],[0]*6,True)
+    _,trades,_ = cost.run(b,cost.PARAMS.assign(window=2),trace=True,strict_volume=True,
+                          secondary=policy,release=EarlyRelease())
+    assert [order['day'] for order in leg.orders]==['20250106','20250107']
+    assert trades.day.tolist()==['20250103','20250109']
+    assert trades.quantity.tolist()==[-200,200]
 
 
 def test_selection_filters_before_ranking_and_breaks_ties_by_code_order():

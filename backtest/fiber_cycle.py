@@ -79,7 +79,8 @@ def grid():
 
 def run(b, params, start=0, end=None, offset=4, slip=0, trace=False, fee_scale=1.,
         cash_start=CASH, fast=None, one=False, strict_volume=False, instructions=None, guard=None,
-        intraday=None, carry=None, budget=None, timing=None, add_minute=None, cap_add=False, secondary=None):
+        intraday=None, carry=None, budget=None, timing=None, add_minute=None, cap_add=False, secondary=None,
+        release=None):
     days = b['days']
     end = end or len(days)
     low_windows, low_idx = np.unique(params.window, return_inverse=True)
@@ -164,7 +165,10 @@ def run(b, params, start=0, end=None, offset=4, slip=0, trace=False, fee_scale=1
                 half = staged.half_target(state, shares[0], affordable)
             last_state = state
         if secondary is not None:
-            session = secondary.session(i,cash[0],shares[0],np.asarray(target).item(),slip)
+            exit_bank = np.asarray(target).item()
+            if release is not None:
+                exit_bank = release.exit_bank(exit_bank,past[i],peak[0])
+            session = secondary.session(i,cash[0],shares[0],exit_bank,slip)
             cash[0] = session[0]
             fees += session[2]
             count += session[2]>0

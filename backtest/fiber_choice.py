@@ -8,6 +8,7 @@ import pandas as pd
 from backtest.fiber_secondary import history, cost, SOURCE, PRIOR, OUT as PREV, BANK, repair, Secondary, codes, starts, LENGTH
 from Stragety.MiniQMT_Stragety.DayT.DayT_v0676_BankChoice import CODES, BankChoice, select
 from Stragety.MiniQMT_Stragety.DayT.DayT_v0677_OneLot import allocation
+from Stragety.MiniQMT_Stragety.DayT.DayT_v0678_EarlyRelease import EarlyRelease
 
 OUT = SOURCE/'choice'
 
@@ -76,6 +77,8 @@ def replay(job):
         choices = {'without_boc':select(banks,True)}
     if mode=='reserve':
         choices = {'reserve':choices[BANK]}
+    if mode=='release':
+        choices = {'release':choices[BANK]}
     if group=='sample':
         b = pd.read_pickle(SOURCE/(code+'.pkl'))
         indices = starts(b['days'])[::6]
@@ -123,7 +126,8 @@ def replay(job):
                             policy = BankChoice(legs,picks,delay)
                         if len(events):
                             result,trades,curve = cost.run(local,cost.PARAMS,start=start,end=start+length,
-                                slip=slip,trace=True,strict_volume=True,secondary=policy)
+                                slip=slip,trace=True,strict_volume=True,secondary=policy,
+                                release=EarlyRelease() if mode=='release' else None)
                             assert trades.cash.ge(0).all() and trades.shares.ge(0).all()
                             assert abs(result.end.iat[0]-curve[-1])<1e-5
                             net = result.net.iat[0]
@@ -161,6 +165,26 @@ def study(mode='study'):
             print(group,len(data),flush=True)
 
 
+def release_report():
+    keys = ['fraction','slip','delay']
+    for group,count in [('fiber',1),('recent',219),('sample',654)]:
+        old = pd.read_csv(OUT/(group+'.csv'))
+        new = pd.read_csv(OUT/(group+'_release.csv'))
+        pairs = new.merge(old[old.rule==BANK],on=['code','start']+keys,
+                          suffixes=('','_old'),validate='one_to_one')
+        assert len(pairs)==len(new)==8*count and pairs.groupby(keys).size().eq(count).all()
+        assert pairs.base.eq(pairs.base_old).all() and pairs.rebuys.eq(pairs.rebuys_old).all()
+        pairs['gain'] = pairs.net-pairs.net_old
+        pairs['risk'] = pairs.dd-pairs.dd_old
+        pairs['wins'] = pairs.gain>1e-9
+        pairs['losses'] = pairs.gain< -1e-9
+        stats = pairs.groupby(keys).agg(dict(net_old='mean',net='mean',gain='mean',risk='mean',
+            wins='sum',losses='sum',deficit_old='sum',deficit='sum',reference='sum',
+            missed_old='sum',missed='sum',rebuys='sum'))
+        stats.to_csv(OUT/(group+'_release_summary.csv'))
+        print(group,stats.round(5).to_string())
+
+
 def report():
     for group,count in [('fiber',1),('recent',219),('sample',109*6)]:
         data = pd.read_csv(OUT/(group+'.csv'))
@@ -185,7 +209,7 @@ def report():
 
 if __name__=='__main__':
     OUT.mkdir(exist_ok=True)
-    if sys.argv[1] in ('study','exclude','reserve'):
+    if sys.argv[1] in ('study','exclude','reserve','release'):
         study(sys.argv[1])
     else:
-        {'collect':collect,'report':report}[sys.argv[1]]()
+        {'collect':collect,'report':report,'release_report':release_report}[sys.argv[1]]()
