@@ -80,7 +80,7 @@ def grid():
 def run(b, params, start=0, end=None, offset=4, slip=0, trace=False, fee_scale=1.,
         cash_start=CASH, fast=None, one=False, strict_volume=False, instructions=None, guard=None,
         intraday=None, carry=None, budget=None, timing=None, add_minute=None, cap_add=False, secondary=None,
-        release=None):
+        release=None, shares_start=200):
     days = b['days']
     end = end or len(days)
     low_windows, low_idx = np.unique(params.window, return_inverse=True)
@@ -111,9 +111,9 @@ def run(b, params, start=0, end=None, offset=4, slip=0, trace=False, fee_scale=1
         half = 0
     invested = np.ones(n, dtype=bool)
     peak = np.zeros(n)
-    shares = np.full(n, 200.)
+    shares = np.full(n, float(shares_start))
     cash = np.full(n, cash_start, dtype=float)
-    initial = cash_start + 200 * b['open'][start,0]
+    initial = cash_start + shares_start * b['open'][start,0]
     if fast is not None:
         fast_low = history.rolling(fast[0]).min().to_numpy()[59:]
         fast_avg = history.rolling(fast[4]).mean().to_numpy()[59:]
@@ -214,7 +214,7 @@ def run(b, params, start=0, end=None, offset=4, slip=0, trace=False, fee_scale=1
                 trades.append([days[i], int(qty[0]), price[0], fee[0], cash[0], int(shares[0])])
         if trace:
             after = cash[0] + shares[0] * b['mark'][i,offset+1:]
-        if intraday is not None and target[0] and settled >= 100 and shares[0] >= 100:
+        if intraday is not None and np.asarray(target).item() and settled >= 100 and shares[0] >= 100:
             for minute, size, fill, cost in intraday(b,i,cash[0],slip,settled):
                 cash[0] -= size*fill + cost
                 shares[0] += size
@@ -238,7 +238,7 @@ def run(b, params, start=0, end=None, offset=4, slip=0, trace=False, fee_scale=1
         assert n == 1
         curve = np.r_[initial, np.concatenate(equity)]
         result['dd'] = (1-curve/np.maximum.accumulate(curve)).max()
-        result['hold'] = (cash_start + 200*(b['div'][start:end].sum()+b['close'][end-1,-1]))/initial-1
+        result['hold'] = (cash_start + shares_start*(b['div'][start:end].sum()+b['close'][end-1,-1]))/initial-1
         return result, pd.DataFrame(trades,columns=['day','quantity','price','fee','cash','shares']), curve
     return result
 

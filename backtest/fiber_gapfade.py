@@ -10,8 +10,7 @@ from Stragety.MiniQMT_Stragety.DayT.DayT_v0684_GapFade import session
 OUT = cost.ROOT/'gapfade'
 
 
-def evaluate(job):
-    group,code,folder = job
+def load_sample(group,code,folder):
     if group=='history':
         b = pd.read_pickle(folder/(code+'.pkl'))
     elif group=='recent':
@@ -27,6 +26,13 @@ def evaluate(job):
     assert len(days)==dict(history=1152,recent=473,fiber=1625)[group]
     assert b['volume'].shape==(len(days),240) and (b['volume'].sum(axis=1)>0).all()
     assert all(np.isfinite(b[key]).all() for key in ['mark','open','previous','volume','div'])
+    return b
+
+
+def evaluate(job):
+    group,code,folder = job
+    b = load_sample(group,code,folder)
+    days = b['days']
     rows = []
     events = []
     for start in ([0,len(days)-242] if group=='fiber' else [0]):
@@ -83,13 +89,18 @@ def cash_check(delta):
     return rows
 
 
-def main():
+def sample_jobs():
     audit = pd.read_csv(cost.history.OUT/'audit.csv')
     jobs = [('history',c,cost.history.OUT) for c in audit[audit.status=='valid'].code]
     for folder in cost.recent.OLD+[cost.recent.OUT]:
         file = 'results.csv' if folder==cost.recent.source.OUT else 'validate.csv'
         jobs.extend(('recent',c,folder) for c in pd.read_csv(folder/file).code.unique())
     jobs.append(('fiber','601869.SH',None))
+    return jobs
+
+
+def main():
+    jobs = sample_jobs()
     OUT.mkdir(exist_ok=True)
     with ProcessPoolExecutor(max_workers=8) as workers:
         results = list(workers.map(evaluate,jobs))
