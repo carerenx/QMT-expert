@@ -367,11 +367,14 @@ def main():
     parser.add_argument('--seed-only', action='store_true', help='Run automatic seed admission, then hold without DayT legs')
     parser.add_argument('--t-only-symbol', help='Start with one settled holding and disable automatic seed admission')
     parser.add_argument('--initial-shares', type=int, default=0)
+    parser.add_argument('--protect-last-lot', action='store_true', help='Offline v0680 reverse sell cap')
     parser.add_argument('--trend-campaign-atr', type=float, help='Research trend exit overlay for one settled holding')
     args = parser.parse_args()
     if not math.isfinite(args.initial_cash) or args.initial_cash <= 0:
         parser.error('--initial-cash must be positive and finite')
     symbol = args.t_only_symbol
+    if args.protect_last_lot and (not symbol or args.strategy or args.trend_campaign_atr is not None):
+        parser.error('--protect-last-lot requires the default single-stock v0628 replay')
     strategy_path = args.strategy or STRATEGY
     if symbol and (args.seed_only or args.initial_shares <= 0 or args.minimum_seed_cash is not None
                    or args.seed_cash_fractions is not None):
@@ -481,6 +484,13 @@ def main():
             portfolio._seed_selector = Selector(broker, potential, coverage['valid_by_day'], coverage['universe'])
             portfolio._seed_selector.portfolio = portfolio
         original_submit = mod.StrategyRunner._submit_order
+        if args.protect_last_lot:
+            from Stragety.MiniQMT_Stragety.DayT.DayT_v0680_LastLot import protected_size
+            original_size = mod.calculate_rev_t_sell_shares
+            def capped(base_can_use, lot_size, fraction):
+                planned = original_size(base_can_use,lot_size,fraction)
+                return protected_size(planned,base_can_use,lot_size)
+            stack.enter_context(patch.object(mod,'calculate_rev_t_sell_shares',capped))
         def submit(runner, shares, price, label, style='COMPETE'):
             broker.label = label
             return original_submit(runner, shares, price, label, style)
@@ -580,7 +590,7 @@ def main():
         'strategy_sha256': hashlib.sha256(strategy_path.read_bytes()).hexdigest()}
     if symbol:
         hold = pd.Series([initial_equity] + [row['hold_equity'] for row in broker.equity])
-        result.update(symbol=symbol, hold_final_equity=float(hold.iloc[-1]),
+        result.update(symbol=symbol, protect_last_lot=args.protect_last_lot, hold_final_equity=float(hold.iloc[-1]),
                       hold_return=float(hold.iloc[-1] / initial_equity - 1),
                       hold_max_drawdown=float((1 - hold / hold.cummax()).max()),
                       incremental_vs_hold=float(equity.iloc[-1] - hold.iloc[-1]))

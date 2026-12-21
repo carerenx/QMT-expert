@@ -5,8 +5,24 @@ import pandas as pd
 import pytest
 
 from backtest.replay_v0628_qmt import Broker, Clock, Selector
+from backtest.fiber_lastlot import attribution
+from Stragety.MiniQMT_Stragety.DayT.DayT_v0680_LastLot import protected_size
 from Stragety.MiniQMT_Stragety.core.dayt_seed_position import SeedPolicy
 from types import SimpleNamespace
+
+
+def test_last_lot_only_reduces_planned_reverse_sale():
+    assert protected_size(100,100,100)==0
+    assert protected_size(200,200,100)==100
+    assert protected_size(100,400,100)==100
+    assert protected_size(200,250,100)==100
+
+
+def test_excess_split_counts_only_overnight_inventory_for_dividend():
+    close = pd.Series([10.,12.,11.],index=['20250102','20250103','20250106'])
+    fills = pd.DataFrame(dict(time=['2025-01-02','2025-01-03'],shares=[-200,100],price=[11.,11.]))
+    assert attribution(fills,close,[0.,.5,0.])==dict(to_close=300.,carry=-400.,flat_days=1)
+    assert attribution(fills.iloc[:0],close,[0.,.5,0.])==dict(to_close=0.,carry=0.,flat_days=0)
 
 
 def broker():

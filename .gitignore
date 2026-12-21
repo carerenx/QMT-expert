@@ -62,6 +62,7 @@ backtest/*
 !backtest/fiber_flat.py
 !backtest/fiber_secondary.py
 !backtest/fiber_choice.py
+!backtest/fiber_lastlot.py
 !tests/test_fiber_cycle.py
 !tests/test_fiber_staged.py
 !tests/test_fiber_reentry.py
