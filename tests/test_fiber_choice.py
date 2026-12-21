@@ -1,6 +1,6 @@
 import numpy as np
 import pandas as pd
-from backtest.fiber_choice import EarlyRelease, inventory
+from backtest.fiber_choice import EarlyRelease, inventory, rankings
 from backtest.fiber_choice import BankChoice, ReservedChoice, Secondary, select, allocation, CODES, cost
 from test_fiber_secondary import bank
 from test_fiber_carry import bars
@@ -10,6 +10,22 @@ def test_reference_inventory_includes_no_trade_days_and_partial_fills():
     trades = pd.DataFrame(dict(day=['02','03','05'],shares=[0,100,300]))
     assert inventory(trades,{'01','02','03','04','05'}).tolist()==[200,0,100,100,300]
     assert inventory(trades.iloc[:0],{'01'}).tolist()==[200]
+
+
+def test_strength_excludes_ineligible_leader_and_does_not_buy_empty_pool():
+    first = bank()
+    second = bank()
+    first.update(momentum=np.array([.10,.10,.10]),risk=np.full(3,.016))
+    second.update(momentum=np.array([.05,.05,.05]),risk=np.full(3,.012))
+    first['eligible'][1:] = False
+    second['eligible'][2] = False
+    choices = rankings({'A':first,'B':second})
+    assert choices['strong'].tolist()==[0,1,0]
+    assert choices['quiet'].tolist()==[1,1,0]
+    legs = [Secondary(first,.5),Secondary(second,.5)]
+    policy = BankChoice(legs,choices['strong'],False)
+    assert policy.session(2,10000.,0,False,0)[0]==10000.
+    assert all(not leg.orders for leg in legs)
 
 
 def test_release_stays_locked_until_main_target_returns():

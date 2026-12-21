@@ -9,8 +9,39 @@ from backtest.fiber_secondary import history, cost, SOURCE, PRIOR, OUT as PREV, 
 from Stragety.MiniQMT_Stragety.DayT.DayT_v0676_BankChoice import CODES, BankChoice, select
 from Stragety.MiniQMT_Stragety.DayT.DayT_v0677_OneLot import allocation
 from Stragety.MiniQMT_Stragety.DayT.DayT_v0678_EarlyRelease import EarlyRelease
+from Stragety.MiniQMT_Stragety.DayT.DayT_v0679_Strength import rankings
 
 OUT = SOURCE/'choice'
+
+
+def universe():
+    audit = pd.read_csv(history.OUT/'audit.csv')
+    pool = sorted(set(audit[audit.status=='valid'].code)&set(pd.read_csv(OUT/'recent.csv').code))
+    assert len(pool)==8 and not set(pool).intersection(CODES)
+    days = pd.read_pickle(PREV/'bank.pkl')['days']
+    for code in pool:
+        old = pd.read_pickle(history.OUT/(code+'.pkl'))
+        folder, = [f for f in cost.recent.OLD+[cost.recent.OUT] if (f/(code+'.pkl')).exists()]
+        dates = pd.Index(pd.read_csv(folder/'dates.csv',header=None,dtype=str)[0])
+        cut = cost.recent.source.CUT if folder==cost.recent.source.OUT else cost.recent.staged.CUT
+        parts = pd.read_pickle(folder/(code+'.pkl'))
+        new = cost.recent.source.prepare(code,*parts[1:],dates,cut)[0]
+        for b in (old,new):
+            h = b['history']
+            assert h.index.min()>='20200101' and np.array_equal(h.index[60:],b['days'][:-1])
+            assert b['volume'].shape==(len(b['days']),240) and (b['volume'].sum(axis=1)>0).all()
+            assert (b['mark']>0).all() and (b['previous']>0).all()
+            risk = h.pct_change().rolling(20).std()
+            b['risk'] = risk.to_numpy()[59:]
+            b['eligible'] = ((risk<=.02)&(h>=h.rolling(20).mean())).to_numpy()[59:]
+            b['momentum'] = h.pct_change(20).to_numpy()[59:]
+        keys = ['days','div','mark','open','volume','previous','risk','eligible','momentum']
+        leg = {k:np.concatenate([old[k],new[k]]) for k in keys}
+        assert np.array_equal(leg['days'],days)
+        assert all(np.isfinite(leg[k]).all() for k in keys if k!='days')
+        print(code,days[0],days[-1],old['eligible'].sum(),new['eligible'].sum())
+        pd.to_pickle(leg,OUT/('leg_'+code+'.pkl'))
+    pd.Series(pool,name='code').to_csv(OUT/'universe.csv',index=False)
 
 
 class ReservedChoice(BankChoice):
@@ -48,6 +79,16 @@ def collect():
 
 
 @lru_cache(None)
+def universe_bars(group):
+    part = {'recent':slice(-473,None),'sample':slice(1152),'fiber':slice(None)}[group]
+    pool = {}
+    for code in pd.read_csv(OUT/'universe.csv').code:
+        b = pd.read_pickle(OUT/('leg_'+code+'.pkl'))
+        pool[code] = {k:v[part] for k,v in b.items()}
+    return pool
+
+
+@lru_cache(None)
 def inputs(group):
     banks = {}
     for code in CODES:
@@ -79,6 +120,10 @@ def replay(job):
         choices = {'reserve':choices[BANK]}
     if mode=='release':
         choices = {'release':choices[BANK]}
+    if mode=='strength':
+        banks = {c:b for c,b in universe_bars(group).items() if c!=code}
+        choices = rankings(banks)
+    fractions = {'reserve':[1.],'strength':[.5]}.get(mode,[.5,1.])
     if group=='sample':
         b = pd.read_pickle(SOURCE/(code+'.pkl'))
         indices = starts(b['days'])[::6]
@@ -112,13 +157,13 @@ def replay(job):
                 base_dd = ref.base_dd
             dates = set(events[events.closed]['last'])
             for name,picks in choices.items():
-                for fraction in ([1.] if mode=='reserve' else [.5,1.]):
+                for fraction in fractions:
                     for delay in [False,True]:
                         positions = np.empty(0,dtype=int)
                         net = base
                         dd = base_dd
                         missed = 0
-                        legs = [Secondary(banks[c],fraction) for c in CODES]
+                        legs = [Secondary(b,fraction) for b in banks.values()]
                         if mode=='reserve':
                             policy = ReservedChoice(legs,picks,delay)
                             policy.quotes = local['mark'][:,0]
@@ -146,7 +191,7 @@ def replay(job):
                             rebuys=len(dates),pending=policy.pending,
                             short=int(short.sum()),partial=int(partial.sum()),
                             deficit=int((instant-positions)[short].sum()),reference=int(instant.sum()),
-                            **{c:sum(r['qty']>0 for r in leg.orders) for c,leg in zip(CODES,legs)}))
+                            **{c:sum(r['qty']>0 for r in leg.orders) for c,leg in zip(banks,legs)}))
     return pd.DataFrame(rows)
 
 
@@ -163,6 +208,32 @@ def study(mode='study'):
             suffix = '' if mode=='study' else '_'+mode
             data.to_csv(OUT/(group+suffix+'.csv'),index=False)
             print(group,len(data),flush=True)
+
+
+def strength_report():
+    pool = pd.read_csv(OUT/'universe.csv').code.tolist()
+    for group,count in [('fiber',1),('recent',219),('sample',654)]:
+        data = pd.read_csv(OUT/(group+'_strength.csv'))
+        keys = ['slip','delay','rule']
+        assert len(data)==8*count and data.groupby(keys).size().eq(count).all()
+        assert not data.duplicated(['code','start']+keys).any()
+        for code in pool:
+            assert data.loc[data.code==code,code].isna().all()
+            assert data.loc[data.code!=code,code].notna().all()
+        data['gain'] = data.net-data.base
+        data['risk'] = data.dd-data.base_dd
+        data['wins'] = data.gain>1e-9
+        data['losses'] = data.gain< -1e-9
+        stats = data.groupby(keys).agg(dict(base='mean',net='mean',gain='mean',risk='mean',
+            wins='sum',losses='sum',missed='sum',rebuys='sum'))
+        stats = stats.join(data.groupby(keys)[pool].sum())
+        if count>3:
+            stats['gain_without_top3'] = data.groupby(keys).gain.apply(lambda s:s.sort_values().iloc[:-3].mean())
+        paired = data.pivot(index=['code','start','slip','delay'],columns='rule',values='net')
+        paired['strong_minus_quiet'] = paired.strong-paired.quiet
+        paired.to_csv(OUT/(group+'_strength_pairs.csv'))
+        stats.to_csv(OUT/(group+'_strength_summary.csv'))
+        print(group,stats.round(5).to_string())
 
 
 def release_report():
@@ -209,7 +280,8 @@ def report():
 
 if __name__=='__main__':
     OUT.mkdir(exist_ok=True)
-    if sys.argv[1] in ('study','exclude','reserve','release'):
+    if sys.argv[1] in ('study','exclude','reserve','release','strength'):
         study(sys.argv[1])
     else:
-        {'collect':collect,'report':report,'release_report':release_report}[sys.argv[1]]()
+        {'collect':collect,'report':report,'release_report':release_report,
+         'universe':universe,'strength_report':strength_report}[sys.argv[1]]()
