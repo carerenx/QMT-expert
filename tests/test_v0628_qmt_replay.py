@@ -5,7 +5,9 @@ import pandas as pd
 import pytest
 
 from backtest.replay_v0628_qmt import Broker, Clock, Selector
-from backtest.fiber_lastlot import attribution
+from backtest.fiber_lastlot import attribution, fill_stamps
+from Stragety.MiniQMT_Stragety.DayT.DayT_v0681_Overnight import Overnight
+from Stragety.MiniQMT_Stragety.DayT.DayT_v0682_CashGate import can_restore
 from Stragety.MiniQMT_Stragety.DayT.DayT_v0680_LastLot import protected_size
 from Stragety.MiniQMT_Stragety.core.dayt_seed_position import SeedPolicy
 from types import SimpleNamespace
@@ -16,6 +18,35 @@ def test_last_lot_only_reduces_planned_reverse_sale():
     assert protected_size(200,200,100)==100
     assert protected_size(100,400,100)==100
     assert protected_size(200,250,100)==100
+
+
+def test_cash_gate_requires_round_trip_costs_and_scales_with_order():
+    assert not can_restore(100.,100,1000.)
+    assert can_restore(100.,100,1016.)
+    assert not can_restore(100.,200,1016.)
+
+
+def test_overnight_waits_for_actual_recovery_and_caps_price():
+    policy = Overnight('dip')
+    policy.prepare(200,[])
+    assert policy.sale is None
+    policy.prepare(100,[dict(label='REV-T sell',price=100.)])
+    assert policy.limit(99.01,20000.) is None
+    assert policy.limit(99.,20000.)==99.
+    assert policy.limit(98.,20000.)==98.29
+    policy.prepare(100,[])
+    assert policy.sale==100. and policy.days==2
+    policy.prepare(200,[])
+    assert policy.sale is None
+    restore = Overnight('restore')
+    restore.prepare(100,[dict(label='REV-T sell',price=100.)])
+    assert restore.limit(101.,10100.) is None
+    assert restore.limit(101.,20000.)==101.3
+
+
+def test_open_times_match_end_stamped_volume_after_lunch_and_at_close():
+    times = pd.Series(['2025-11-25T13:00:00','2025-11-25T14:59:00'])
+    assert fill_stamps(times).tolist()==['20251125130100','20251125150000']
 
 
 def test_excess_split_counts_only_overnight_inventory_for_dividend():
@@ -92,6 +123,20 @@ def test_open_fill_capacity_uses_previously_completed_volume():
     oid = b.submit('600000.SH', 100, 'FIX', 10)
     b.advance()
     assert b.orders[oid].traded_volume == 100
+
+
+@pytest.mark.parametrize('previous,current,expected',[(99,1000,0),(1000,99,0),(100,100,100)])
+def test_strict_capacity_uses_both_minutes(previous,current,expected):
+    b = broker()
+    b.strict_volume = True
+    b.minutes['600000.SH']['volume'] = [previous,current]
+    for _ in range(3):
+        b.advance()
+    oid = b.submit('600000.SH',100,'FIX',10)
+    b.advance()
+    assert b.orders[oid].traded_volume==expected
+    if expected:
+        assert fill_stamps(pd.Series([b.fills[0]['time']])).iat[0]=='20251125093200'
 
 
 def test_affordable_candidate_does_not_remove_expensive_names_from_ranking(monkeypatch):

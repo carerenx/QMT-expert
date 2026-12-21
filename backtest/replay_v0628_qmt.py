@@ -100,6 +100,7 @@ class Broker:
         self.actions = {}
         self.action_cash = 0.0
         self.slip_ticks = 0
+        self.strict_volume = False
         self.day_cache = {}
         self.visible_volume = {}
         self._account_obj = SimpleNamespace(account_id='OFFLINE')
@@ -223,6 +224,8 @@ class Broker:
             row = rows[key]
             price = float(row[field])
             if price <= 0 or row['volume'] <= 0:
+                if self.strict_volume and phase=='CLOSE':
+                    self.visible_volume[code] = 0
                 continue
             action = self.actions.get(code, {}).get(self.day, {})
             if action:
@@ -240,7 +243,10 @@ class Broker:
                 locked = abs(price / previous - 1) >= .095
                 pending = [o for o in ex.orders.values() if o.order_status in (50, 55)]
                 signed_tick = self.slip_ticks * .01 * (1 if pending and pending[0].signed_quantity > 0 else -1)
-                ex.opening(self.day, stamp.isoformat(), round(price + signed_tick, 2), self.visible_volume.get(code, 0) * 100, one_sided_limit=locked)
+                volume = self.visible_volume.get(code, 0)
+                if self.strict_volume:
+                    volume = min(volume,row['volume'])
+                ex.opening(self.day, stamp.isoformat(), round(price + signed_tick, 2), volume * 100, one_sided_limit=locked)
                 for fill in ex.fills[count:]:
                     order = self.orders[fill['order']]
                     expected = FeeEstimate().fee(order.traded_price, order.traded_volume, 'BUY' if order.signed_quantity > 0 else 'SELL')
@@ -368,11 +374,19 @@ def main():
     parser.add_argument('--t-only-symbol', help='Start with one settled holding and disable automatic seed admission')
     parser.add_argument('--initial-shares', type=int, default=0)
     parser.add_argument('--protect-last-lot', action='store_true', help='Offline v0680 reverse sell cap')
+    parser.add_argument('--overnight', choices=['restore','dip','gate'])
+    parser.add_argument('--strict-volume', action='store_true')
     parser.add_argument('--trend-campaign-atr', type=float, help='Research trend exit overlay for one settled holding')
     args = parser.parse_args()
     if not math.isfinite(args.initial_cash) or args.initial_cash <= 0:
         parser.error('--initial-cash must be positive and finite')
     symbol = args.t_only_symbol
+    overnight = None
+    if args.overnight:
+        if not args.protect_last_lot or args.initial_shares!=200:
+            parser.error('--overnight requires --protect-last-lot and 200 initial shares')
+        from Stragety.MiniQMT_Stragety.DayT.DayT_v0681_Overnight import Overnight
+        overnight = Overnight(args.overnight)
     if args.protect_last_lot and (not symbol or args.strategy or args.trend_campaign_atr is not None):
         parser.error('--protect-last-lot requires the default single-stock v0628 replay')
     strategy_path = args.strategy or STRATEGY
@@ -429,6 +443,7 @@ def main():
     broker.actions = {code: {str(index)[:8]: row.to_dict() for index, row in frame.iterrows()}
                       for code, frame in factors.items()}
     broker.slip_ticks = args.slip_ticks
+    broker.strict_volume = args.strict_volume
     initial_equity = args.initial_cash
     hold_cash = args.initial_cash
     hold_shares = args.initial_shares
@@ -491,6 +506,15 @@ def main():
                 planned = original_size(base_can_use,lot_size,fraction)
                 return protected_size(planned,base_can_use,lot_size)
             stack.enter_context(patch.object(mod,'calculate_rev_t_sell_shares',capped))
+        if args.overnight=='gate':
+            from Stragety.MiniQMT_Stragety.DayT.DayT_v0682_CashGate import can_restore
+            sizing = mod.StrategyRunner._new_t_shares
+            def guarded(runner,price,side):
+                qty = sizing(runner,price,side)
+                if side=='SELL' and qty and not can_restore(price,qty,exchange.cash):
+                    return 0
+                return qty
+            stack.enter_context(patch.object(mod.StrategyRunner,'_new_t_shares',guarded))
         def submit(runner, shares, price, label, style='COMPETE'):
             broker.label = label
             return original_submit(runner, shares, price, label, style)
@@ -505,6 +529,11 @@ def main():
         while broker.cursor < len(broker.events):
             phase = broker.advance()
             if symbol and phase == 'PREOPEN':
+                if overnight:
+                    overnight.prepare(exchange.shares,broker.fills)
+                    if overnight.sale is not None:
+                        assert exchange.shares==100
+                        assert not any(o.order_status in (50,55) for o in exchange.orders.values())
                 action = broker.actions[symbol].get(broker.day, {})
                 hold_cash += hold_shares * float(action.get('interest', 0)) * .8
                 hold_shares = int(round(hold_shares * (1 + float(action.get('stockBonus', 0))
@@ -551,7 +580,17 @@ def main():
                             quantity = min(args.initial_shares // 100, lots_affordable) * 100
                             if quantity:
                                 campaign.pending_order = broker.submit(symbol, quantity, 'FIX', limit)
-            if not args.seed_only and (campaign is None or campaign.phase == 'dayt'):
+            if overnight and overnight.sale is not None:
+                if overnight.pending is not None:
+                    broker.cancel_order(overnight.pending)
+                    overnight.pending = None
+                tick = broker.ticks.get(symbol,{})
+                if Clock.current.strftime('%H%M')=='0935' and tick.get('time')==Clock.time()*1000:
+                    limit = overnight.limit(tick['lastPrice'],exchange.cash)
+                    if limit is not None:
+                        broker.label = 'OVERNIGHT'
+                        overnight.pending = broker.submit(symbol,100,'FIX',limit)
+            elif not args.seed_only and (campaign is None or campaign.phase == 'dayt'):
                 portfolio.refresh_holdings(Clock.monotonic())
                 portfolio._run_due_tasks(Clock.monotonic())
             asset = broker.asset()
@@ -590,7 +629,10 @@ def main():
         'strategy_sha256': hashlib.sha256(strategy_path.read_bytes()).hexdigest()}
     if symbol:
         hold = pd.Series([initial_equity] + [row['hold_equity'] for row in broker.equity])
-        result.update(symbol=symbol, protect_last_lot=args.protect_last_lot, hold_final_equity=float(hold.iloc[-1]),
+        if overnight:
+            result.update(overnight=args.overnight, recovery_days=overnight.days)
+        result.update(symbol=symbol, protect_last_lot=args.protect_last_lot, strict_volume=args.strict_volume,
+                      hold_final_equity=float(hold.iloc[-1]),
                       hold_return=float(hold.iloc[-1] / initial_equity - 1),
                       hold_max_drawdown=float((1 - hold / hold.cummax()).max()),
                       incremental_vs_hold=float(equity.iloc[-1] - hold.iloc[-1]))

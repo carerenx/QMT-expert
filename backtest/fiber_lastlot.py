@@ -1,4 +1,4 @@
-"""Offline v0628 paired replay. See DayT_v0680_LastLot.md."""
+"""Offline v0628 paired replays. See DayT_v0680_LastLot.md and DayT_v0681_Overnight.md."""
 from concurrent.futures import ThreadPoolExecutor
 import json
 import subprocess
@@ -37,17 +37,21 @@ def prepare(b, start):
 
 
 def replay(job):
-    window,slip,protect = job
-    dest = window/('core' if protect else 'base')/str(slip)
+    window,slip,mode,strict = job
+    dest = (window/'strict' if strict else window)/mode/str(slip)
     dest.mkdir(parents=True,exist_ok=True)
     cmd = [sys.executable,'-m','backtest.replay_v0628_qmt','--data',str(window),
            '--output',str(dest),'--t-only-symbol',CODE,'--initial-shares','200',
            '--initial-cash',str(CASH),'--slip-ticks',str(slip)]
-    if protect:
+    if mode!='base':
         cmd.append('--protect-last-lot')
+    if mode in ('restore','dip','gate'):
+        cmd.extend(['--overnight',mode])
+    if strict:
+        cmd.append('--strict-volume')
     with (dest/'stdout.txt').open('w') as log:
         subprocess.run(cmd,stdout=log,check=True)
-    print(window.name,slip,protect,'done',flush=True)
+    print(window.name,slip,mode,'done',flush=True)
 
 
 def attribution(fills, close, dividend):
@@ -62,24 +66,37 @@ def attribution(fills, close, dividend):
     return dict(to_close=trading.sum(),carry=carry.sum(),flat_days=int((delta.cumsum()==-200).sum()))
 
 
+def fill_stamps(times):
+    return (pd.to_datetime(times)+pd.Timedelta(minutes=1)).dt.strftime('%Y%m%d%H%M%S')
+
+
 def main():
     b = load(add_new=True)
     starts = [0,len(b['days'])-242]
     assert b['days'][starts].tolist()==['20200403','20251216']
-    if sys.argv[1:] not in ([],['report']):
-        raise SystemExit('python -m backtest.fiber_lastlot [report]')
+    command = sys.argv[1] if len(sys.argv)>1 else ''
+    if command not in ('','report','overnight','overnight_report','strict','strict_report','gate','gate_report'):
+        raise SystemExit('python -m backtest.fiber_lastlot [report|overnight|strict|gate|overnight_report|strict_report|gate_report]')
+    name = command.removesuffix('_report') if command not in ('','report') else 'summary'
+    strict = name in ('strict','gate')
     windows = [OUT/str(b['days'][start]) for start in starts]
-    jobs = [(w,s,p) for w in windows for s in [0,1] for p in [False,True]]
-    if not sys.argv[1:]:
+    modes = {'summary':['base','core'], 'overnight':['restore','dip'],
+             'strict':['base','core','restore','dip'], 'gate':['gate']}[name]
+    jobs = [(w,s,p,strict) for w in windows for s in [0,1] for p in modes]
+    if not command.endswith('report'):
         for start in starts:
             prepare(b,start)
-        with ThreadPoolExecutor(max_workers=4) as workers:
+        with ThreadPoolExecutor(max_workers=8 if strict else 4) as workers:
             list(workers.map(replay,jobs))
     rows = []
     versions = set()
-    for window,slip,protect in jobs:
-        dest = window/('core' if protect else 'base')/str(slip)
+    for window,slip,mode,_ in jobs:
+        protect = mode!='base'
+        dest = (window/'strict' if strict else window)/mode/str(slip)
         r = json.loads((dest/'result.json').read_text(encoding='utf8'))
+        assert r.get('strict_volume',False)==strict
+        if mode in ('restore','dip','gate'):
+            assert r['overnight']==mode
         versions.add(r['strategy_sha256'])
         assert r['start']==window.name and r['end']=='20261215' and r['protect_last_lot']==protect
         assert r['initial_shares']==200 and r['initial_cash']==CASH and r['slip_ticks']==slip
@@ -98,19 +115,20 @@ def main():
         pnl = attribution(fills,close,b['div'][start:])
         assert abs(pnl['to_close']+pnl['carry']-r['fees']-r['incremental_vs_hold'])<.01
         volume = pd.read_csv(window/(CODE+'_1m_full.csv'),dtype={'time':str}).set_index('time').volume
-        stamps = pd.to_datetime(fills.time).dt.strftime('%Y%m%d%H%M%S')
+        stamps = fill_stamps(fills.time)
         used = fills.shares.abs().groupby(stamps).sum()
         assert used.index.isin(volume.index).all()
         # Source is in lots. One percent of a 100-share lot is one share.
         thin = int((used>volume.loc[used.index]).sum())
+        assert not strict or thin==0
         empty = fills.loc[fills.position==0,'time']
-        rows.append(dict(start=window.name,slip=slip,protect=protect,initial=r['initial_equity'],
+        rows.append(dict(start=window.name,slip=slip,protect=protect,mode=mode,days=r.get('recovery_days',0),initial=r['initial_equity'],
             end=r['final_equity'],net=r['return'],dd=r['max_drawdown'],fills=r['fills'],
             fees=r['fees'],thin=thin,flat=empty.iloc[0] if len(empty) else '',hold=r['hold_return'],
             hold_dd=r['hold_max_drawdown'],cycle=cycle.net.iat[0],cycle_dd=cycle.dd.iat[0],**pnl))
     assert len(versions)==1
     result = pd.DataFrame(rows)
-    result.to_csv(OUT/'summary.csv',index=False)
+    result.to_csv(OUT/(name+'.csv'),index=False)
     print(result.round(5).to_string(index=False))
 
 
