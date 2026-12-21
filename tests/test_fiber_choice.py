@@ -1,0 +1,75 @@
+import numpy as np
+import pandas as pd
+from backtest.fiber_choice import inventory
+from backtest.fiber_choice import BankChoice, ReservedChoice, Secondary, select, allocation, CODES, cost
+from test_fiber_secondary import bank
+from test_fiber_carry import bars
+
+
+def test_reference_inventory_includes_no_trade_days_and_partial_fills():
+    trades = pd.DataFrame(dict(day=['02','03','05'],shares=[0,100,300]))
+    assert inventory(trades,{'01','02','03','04','05'}).tolist()==[200,0,100,100,300]
+    assert inventory(trades.iloc[:0],{'01'}).tolist()==[200]
+
+
+def test_selection_filters_before_ranking_and_breaks_ties_by_code_order():
+    banks = {code:bank() for code in CODES}
+    for j,b in enumerate(banks.values()):
+        b['risk'] = np.array([.015,.015,.014-j*.001])
+    banks[CODES[0]]['eligible'][1] = False
+    assert select(banks).tolist()==[0,1,2]
+    for b in banks.values():
+        b['eligible'][2] = False
+    assert select(banks,True).tolist()==[1,1,1]
+
+
+def test_reserve_covers_buffered_lot_and_fee_before_secondary_purchase():
+    assert allocation(4000.,40.)==0.
+    assert np.isclose(allocation(10000.,40.)*10000,10000-4400-5-.044)
+    leg = Secondary(bank(),1.)
+    policy = ReservedChoice([leg],[0]*3,True)
+    policy.quotes = [40.,10.,10.]
+    cash = policy.session(0,10000.,0,False,0)[0]
+    assert cash>=4405.044 and leg.shares==100
+    policy.session(1,cash,0,False,0)
+    assert len(leg.orders)==1
+
+
+def test_no_mid_position_switch_and_deferred_partial_proceeds():
+    legs = [Secondary(bank(),1.) for _ in CODES]
+    policy = BankChoice(legs,[0,1,2],True)
+    cash = policy.session(0,10000.,0,False,0)[0]
+    legs[0].bank['volume'][1,1] = 100
+    legs[0].bank['div'][1] = .25
+    cash1,marks,fee = policy.session(1,cash,0,True,0)
+    assert np.isclose(cash1,cash+50.)
+    assert np.isclose(policy.pending,4000.-fee)
+    assert np.isclose(cash1+marks[0],cash+8050.)
+    assert np.isclose(cash1+marks[1],cash+8050.-fee)
+    cash2 = policy.session(2,cash1,0,True,0)[0]
+    assert np.isclose(cash2,cash1+4000.-fee)
+    assert [leg.shares for leg in legs]==[0,0,0]
+    assert not legs[1].orders and not legs[2].orders
+
+
+def test_delay_changes_purchasing_power_without_erasing_terminal_cash():
+    b = bars()
+    for delayed in [True,False]:
+        policy = BankChoice([Secondary(bank(),1.)],[0]*3,delayed)
+        result,trades,curve = cost.run(b,cost.PARAMS,trace=True,strict_volume=True,
+                                       instructions=np.array([0,0,2]),secondary=policy)
+        assert result.shares.iat[0]==(0 if delayed else 200)
+        assert np.isclose(result.end.iat[0],curve[-1])
+        if delayed:
+            assert len(trades)==1 and policy.pending>7900.
+            assert np.isclose(curve[-1],trades.cash.iat[0]-sum(o['fee'] for o in policy.legs[0].orders))
+
+
+def test_new_choice_only_after_flat():
+    legs = [Secondary(bank(),.5) for _ in CODES]
+    policy = BankChoice(legs,[0,1,2],False)
+    cash = policy.session(0,10000.,0,False,0)[0]
+    cash = policy.session(1,cash,0,False,0)[0]
+    assert [leg.shares for leg in legs]==[100,0,0]
+    policy.session(2,cash,0,True,0)
+    assert legs[0].orders[-1]['qty']==-100

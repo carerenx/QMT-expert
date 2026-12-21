@@ -1,0 +1,127 @@
+"""Offline exchange-adapter checks; never connects to QMT."""
+from datetime import datetime
+
+import pandas as pd
+import pytest
+
+from backtest.replay_v0628_qmt import Broker, Clock, Selector
+from Stragety.MiniQMT_Stragety.core.dayt_seed_position import SeedPolicy
+from types import SimpleNamespace
+
+
+def broker():
+    codes = ['600000.SH', '000001.SZ']
+    daily = {code: pd.DataFrame({'open': [10], 'high': [10], 'low': [10], 'close': [10]}, index=['20251124']) for code in codes}
+    minutes = {code: pd.DataFrame({'open': [10, 10], 'high': [10, 10], 'low': [10, 10],
+        'close': [10, 10], 'volume': [10000, 10000]}, index=['20251125093100', '20251125093200']) for code in codes}
+    b = Broker(None, daily, minutes, {code: {'InstrumentName': code} for code in codes}, ['20251125'])
+    b.raw_daily = daily
+    b.active_by_day = {'20251125': codes}
+    return b
+
+
+def selector_portfolio(minimum_free_cash=0., reserved=0.):
+    return SimpleNamespace(runners={}, reserved_cash=lambda _: reserved, seed=SimpleNamespace(
+        policy=SeedPolicy(minimum_free_cash=minimum_free_cash),
+        state={'baseline_cash': 100000, 'spent': 49500, 'attempts': {}}))
+
+
+def test_close_decision_waits_for_subsequent_open_and_charges_fees():
+    b = broker()
+    assert b.advance() == 'PREOPEN'
+    assert b.advance() == 'OPEN'
+    assert b.advance() == 'CLOSE'
+    oid = b.submit('600000.SH', 100, 'FIX', 10)
+    assert b.orders[oid].traded_volume == 0
+    b.advance()
+    assert b.orders[oid].traded_volume == 100
+    assert b.account['cash'] == 100000 - 1000 - 5.01
+    assert b.fills[0]['cash'] == b.account['cash']
+    assert b.exchanges['600000.SH'].sellable == 0
+
+
+def test_two_symbols_share_cash_have_distinct_ids_and_obey_t1():
+    b = broker()
+    for _ in range(3):
+        b.advance()
+    first = b.submit('600000.SH', 100, 'FIX', 10)
+    second = b.submit('000001.SZ', 100, 'FIX', 10)
+    assert first != second
+    b.advance()
+    assert b.account['cash'] == pytest.approx(100000 - 2 * 1005.01)
+    b.label = 'FWD-T sell'
+    sale = b.submit('600000.SH', -100, 'FIX', 10)
+    b.advance()
+    b.advance()
+    assert b.orders[sale].traded_volume == 0
+    b.cancel_order(sale)
+    assert b.orders[sale].order_status == 54
+
+
+def test_wait_does_not_read_next_close_or_future_minute_price():
+    b = broker()
+    b.minutes['600000.SH'].loc['20251125093200', 'close'] = 99
+    for _ in range(3):
+        b.advance()
+    b.sleep(.5)
+    assert Clock.current == datetime(2025, 11, 25, 9, 31, 0, 500000)
+    assert b.ticks['600000.SH']['lastPrice'] == 10
+
+
+def test_open_fill_capacity_uses_previously_completed_volume():
+    b = broker()
+    b.minutes['600000.SH'].loc['20251125093200', 'volume'] = 1
+    for _ in range(3):
+        b.advance()
+    oid = b.submit('600000.SH', 100, 'FIX', 10)
+    b.advance()
+    assert b.orders[oid].traded_volume == 100
+
+
+def test_affordable_candidate_does_not_remove_expensive_names_from_ranking(monkeypatch):
+    b = broker()
+    for frame in b.raw_daily.values():
+        frame.loc['20251125'] = [10, 10, 10, 10]
+    b.raw_daily['000001.SZ'].loc['20251125', 'low'] = 1
+    for _ in range(3):
+        b.advance()
+    s = Selector(b, {code: ['20251125'] for code in b.minutes}, {'20251125': 2}, 2)
+    b.ticks['000001.SZ']['lastPrice'] = 2
+    b.ticks['000001.SZ']['lastClose'] = 10
+    s.portfolio = selector_portfolio()
+    monkeypatch.setattr('backtest.replay_v0628_qmt.calculate_ma_candidate', lambda *args: {'matched': True, 'gap_pct': -4})
+    assert set(s.snapshot('20251125')['codes']) == set(b.minutes)
+
+
+def test_unknown_expensive_name_still_requires_data_when_it_can_block_entry(monkeypatch):
+    b = broker()
+    for frame in b.raw_daily.values():
+        frame.loc['20251125'] = [10, 10, 10, 10]
+    b.raw_daily['000001.SZ'].loc['20251125', 'low'] = 1
+    for _ in range(3):
+        b.advance()
+    b.ticks['000001.SZ']['lastPrice'] = 2
+    del b.minutes['600000.SH']
+    s = Selector(b, {code: ['20251125'] for code in b.raw_daily}, {'20251125': 2}, 2)
+    s.portfolio = selector_portfolio()
+    monkeypatch.setattr('backtest.replay_v0628_qmt.calculate_ma_candidate', lambda *args: {'matched': True, 'gap_pct': -4})
+    assert s.snapshot('20251125') is None
+    assert b.missing['codes'] == ['600000.SH']
+
+
+def test_proven_unaffordable_unknown_cannot_turn_an_unaffordable_first_choice_into_a_buy(monkeypatch):
+    b = broker()
+    for frame in b.raw_daily.values():
+        frame.loc['20251125'] = [10, 10, 10, 10]
+    b.raw_daily['000001.SZ'].loc['20251125', 'low'] = 1
+    for _ in range(3):
+        b.advance()
+    b.ticks['000001.SZ']['lastPrice'] = 2
+    b.raw_daily['600001.SH'] = b.raw_daily['600000.SH'].copy()
+    b.details['600001.SH'] = {'InstrumentName': 'unknown'}
+    s = Selector(b, {code: ['20251125'] for code in b.raw_daily}, {'20251125': 3}, 3)
+    s.portfolio = selector_portfolio()
+    monkeypatch.setattr('backtest.replay_v0628_qmt.calculate_ma_candidate',
+        lambda history, price: {'matched': True, 'gap_pct': -price})
+    assert s.snapshot('20251125')['codes'][0] == '600000.SH'
+    assert b.missing is None
