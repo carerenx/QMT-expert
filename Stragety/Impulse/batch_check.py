@@ -9,7 +9,7 @@ from order_guard import start,report,free_cash,active
 
 
 
-def replay_batches(m,stress,folder,age):
+def replay_batches(m,stress,folder,age,exit_minutes=20):
     plans = pd.read_csv(ROOT/"v81"/m.pool/"base/targets.csv",index_col=0,dtype=str)
     orders = pd.read_csv(folder/"orders.csv",dtype={"code":str})
     daily = pd.read_csv(folder/"daily.csv",index_col="day")
@@ -32,14 +32,14 @@ def replay_batches(m,stress,folder,age):
         simultaneous = 0
         attempts = 0
         if set(opening)!=set(targets):
-            for minute in range(37,80):
+            for minute in range(37,100 if exit_minutes==60 and not targets else 80):
                 quotes = {}
                 for c in set(opening)|set(targets):
                     j = indices[c]
                     prev = m.bars[i,minute-age,j]
                     quotes[c] = dict(code=c,day=day,minute=minute-age,reference=float(m.reference[i,j]),
                                      close=float(prev[3]),volume=float(prev[4]))
-                account,proposed = propose(account,minute,m.codes,quotes,age)
+                account,proposed = propose(account,minute,m.codes,quotes,age,exit_minutes)
                 minimum = min(minimum,free_cash(account))
                 expected = history.pop((day,minute),[])
                 assert len(expected)==len(proposed),(m.pool,day,minute,expected,proposed)

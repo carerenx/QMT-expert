@@ -4,11 +4,12 @@ from math import ceil,floor
 from order_guard import guard,number,prepare,active,free_cash
 
 
-def propose(account,minute,codes,quotes,age=1):
+def propose(account,minute,codes,quotes,age=1,exit_minutes=20):
     """All orders for a minute use one earlier snapshot and pre-fill balances."""
     guard(not account["halt"] and not active(account),"unresolved account")
     guard(type(age) is int and age in (1,2,3),"quote age")
-    guard(type(minute) is int and 37<=minute<=79,"outside simulation")
+    guard(exit_minutes in (20,60),"invalid exit window")
+    guard(type(minute) is int and 37<=minute<=99,"outside simulation")
     targets = set(account["targets"])
     opening = set(account["opening"])
     guard(len(set(codes))==len(codes) and (targets|opening)<=set(codes),"universe mismatch")
@@ -16,7 +17,8 @@ def propose(account,minute,codes,quotes,age=1):
     delay = 3 if account["stress"] else 0
     sell_start = 37+delay
     buy_start = (57 if selling else 38)+delay
-    if selling and sell_start<=minute<sell_start+20:
+    duration = exit_minutes if not targets else 20
+    if selling and sell_start<=minute<sell_start+duration:
         side = -1
         names = selling & set(account["positions"])
     elif buy_start<=minute<buy_start+20 and not selling.intersection(account["positions"]):

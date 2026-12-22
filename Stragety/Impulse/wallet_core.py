@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 
 
-def replay(m,plan,capital,stress,wait,lag,year=2021,freeze=frozenset(),latency=0,age=1):
+def replay(m,plan,capital,stress,wait,lag,year=2021,freeze=frozenset(),latency=0,age=1,exit_minutes=20):
     start = m.days.searchsorted(str(year))
     cash = float(capital)
     due = np.zeros(len(m.days)+lag)
@@ -14,6 +14,7 @@ def replay(m,plan,capital,stress,wait,lag,year=2021,freeze=frozenset(),latency=0
     rate = .01 if stress else .02
     assert type(latency) is int and 0<=latency<=30
     assert type(age) is int and age in (1,2,3) and (age==1 or latency>=5)
+    assert exit_minutes==20 or (exit_minutes==60 and latency==5)
     delay = latency+(3 if stress else 0)
     for i in range(start,len(m.days)):
         rights = pos@m.div[i]
@@ -41,7 +42,8 @@ def replay(m,plan,capital,stress,wait,lag,year=2021,freeze=frozenset(),latency=0
             slot = cash/max(1,5-np.count_nonzero(pos))
             budget = dict.fromkeys(names,slot)
             ready = dict.fromkeys(names,begin)
-            for t in range(begin,begin+20):
+            duration = exit_minutes if side<0 and not wanted else 20
+            for t in range(begin,begin+duration):
                 for j in names:
                     if t<ready[j] or (side<0 and not pos[j]):
                         continue
