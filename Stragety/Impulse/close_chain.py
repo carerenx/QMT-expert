@@ -25,6 +25,13 @@ def clock_grid():
     return [f"{m//60:02}{m%60:02}" for m in [*range(570,691),*range(781,901)]]
 
 
+def same_daily(a,b):
+    # Tencent pads yesterday's OHLCV to three decimals on the next day.
+    if len(a)!=len(b) or len(a) not in (6,7) or a[0]!=b[0] or a[6:]!=b[6:]:
+        return False
+    return all(Decimal(x).is_finite() and Decimal(x)==Decimal(y) for x,y in zip(a[1:6],b[1:6]))
+
+
 def roll(data,result,previous,morning,folder):
     prior = data["prior"]
     day = data["sessions"][-1]
@@ -39,7 +46,7 @@ def roll(data,result,previous,morning,folder):
         daily = read(folder,c,"daily")
         cross = read(folder,c,"cross")
         require([r[0] for r in daily[-21:]]==[r["day"] for r in cross[-21:]]==data["sessions"],"history mismatch "+c)
-        require(daily[-21:-1]==read(previous,c,"daily")[-20:] and
+        require(all(same_daily(a,b) for a,b in zip(daily[-21:-1],read(previous,c,"daily")[-20:],strict=True)) and
                 cross[-21:-1]==read(previous,c,"cross")[-20:],"history revised "+c)
         require([float(r[2]) for r in daily[-21:-1]]==[r[j] for r in prior["close"]],"prior close "+c)
         row = daily[-1]

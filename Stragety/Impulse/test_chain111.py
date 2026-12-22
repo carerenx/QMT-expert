@@ -7,11 +7,21 @@ import json
 import Impulse_v111_chain as chain
 from quotes94 import RAW
 from verify106 import MORNING
-from close_chain import roll
+from close_chain import roll,same_daily
 from Impulse_v98_forward import build,DAY
 
 
 class Chain(unittest.TestCase):
+    def test_padding(self):
+        original = ["2026-12-21","4.1","4.0","4.2","3.9","123"]
+        padded = [original[0]]+[x+"0" if "." in x else x+".000" for x in original[1:]]
+        self.assertTrue(same_daily(original,padded))
+        for i in range(6):
+            changed = list(padded)
+            changed[i] = "4.000001"
+            self.assertFalse(same_daily(original,changed))
+        self.assertFalse(same_daily(original+[{"cash":1}],padded+[{"cash":2}]))
+
     def test_window(self):
         self.assertIn(("2026-12-28","morning"),chain.STEPS)
         self.assertEqual(chain.DAYS[chain.DAYS.index("2026-12-25")+1],"2026-12-28")

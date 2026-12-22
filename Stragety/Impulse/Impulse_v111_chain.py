@@ -1,4 +1,4 @@
-# 离线核验 python Stragety/Impulse/Impulse_v111_chain.py。当前时窗单次只读采样追加 capture，见 V111.md。
+# 离线核验 python Stragety/Impulse/Impulse_v111_chain.py。当前时窗单次只读采样追加 capture，见 V111.md、V112.md。
 # 原105股10点价3至90元、涨跌绝对值低于9.3%、有量、20日成交额中位至少1亿。
 # 510300十日跌超4%优先高波动五股12天，三日涨超2.5%滞后动量五股3天。四状态一致且收盘复核才跨日。无交易。
 from concurrent.futures import ThreadPoolExecutor
@@ -18,7 +18,9 @@ from verify110 import verify,FOLDER
 DAYS = ["2026-12-"+str(d) for d in (22,23,24,25,28,29,30,31)]
 OUT = CLOSE.parents[1]/"v111"
 ZONE = timezone(timedelta(hours=8))
-PLAN = HERE/"forward111.json"
+PLAN = HERE/"forward112.json"
+FIRST_PARENT = "d9bb6889be8bcd183894d73f3a292a72fb2bb4ff389fe1bdfaf1411977417a15"
+FIRST_MANIFEST = "13e9d081e7f0755c9f1bc96b99bb9b04bc65016b307f5b390e4cae4d9700075e"
 STEPS = [(d,k) for d in DAYS for k in ("morning","close")][1:]
 
 
@@ -95,25 +97,29 @@ def check(step,folder,parent):
     return digest(raw),max(r["end"] for r in records)
 
 
-def run(capture=False):
+def run(capture=False,recover=False):
     require(plan()==json.loads(PLAN.read_bytes()),"plan changed")
     verify()
     data = json.loads((CLOSE/"next.json").read_bytes())
     result = json.loads((FOLDER/"result.json").read_bytes())
     previous = CLOSE
     morning = FOLDER
-    parent = digest(encode(plan()))
+    parent = digest(encode(json.loads((HERE/"forward111.json").read_bytes())))
+    require(parent==FIRST_PARENT,"original plan changed")
     for step in STEPS:
         day,kind = step
         folder = OUT/day/kind
         fresh = not folder.exists()
         if fresh:
             require(not any((OUT/d/k).exists() for d,k in STEPS[STEPS.index(step)+1:]),"skipped stage")
+            require(step!=STEPS[0],"original close missing")
             if not capture:
                 print("next",day,kind,"parent",parent)
                 return
             collect(step,folder,parent)
         manifest,latest = check(step,folder,parent)
+        if step==STEPS[0]:
+            require(manifest==FIRST_MANIFEST,"original close changed")
         if kind=="morning":
             require(data["sessions"][-1]==day,"wrong input date")
             morning = folder
@@ -127,9 +133,12 @@ def run(capture=False):
             if day!=DAYS[-1]:
                 data["sessions"] = data["prior"]["dates"]+[DAYS[DAYS.index(day)+1]]
         saved = folder/"record.json"
-        finished = now().isoformat() if fresh else json.loads(saved.read_bytes())["finished"]
+        recovery = step==STEPS[0] and recover and not saved.exists()
+        finished = now().isoformat() if fresh or recovery else json.loads(saved.read_bytes())["finished"]
         record = dict(day=day,kind=kind,parent=parent,manifest=manifest,finished=finished,payload=payload)
-        if fresh:
+        record["plan"] = digest(encode(plan()))
+        if fresh or recovery:
+            require(allowed(step,datetime.fromisoformat(finished)) and latest<=finished,"outside evaluation window")
             with saved.open("xb") as f:
                 f.write(encode(record))
         require(saved.read_bytes()==encode(record),"record changed")
@@ -143,5 +152,5 @@ def run(capture=False):
 
 
 if __name__=="__main__":
-    require(sys.argv[1:] in ([],["capture"]),"bad command")
-    run(len(sys.argv)>1)
+    require(sys.argv[1:] in ([],["capture"],["recover"]),"bad command")
+    run(sys.argv[1:]==["capture"],sys.argv[1:]==["recover"])

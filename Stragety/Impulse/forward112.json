@@ -1,0 +1,27 @@
+{
+  "days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+  ],
+  "morning": "[10:02,10:05)",
+  "close": "[16:00,23:00)",
+  "zone": "+08:00",
+  "files": {
+    "Impulse_v111_chain.py": "3fc47e37b1ee1a250026fd31716618ceb9a10b877bca8cea80c4f3776cd0af68",
+    "close_chain.py": "ba41687411c28d4e6b246793acb194f075c704fb72122affeafdbb9d2b48b423",
+    "paired_core.py": "335d6554fc301214fe317e04e06eeedb83366c0d67b42b909ef5711ef7c708b3",
+    "rolling_core.py": "1be0347cc1c5b13d054d15ab66f8dbaa5bde263988e956a3280d572270d0b8a0",
+    "observation_core.py": "08e0be036a0e6a2b2e25443f415eb9968b37570335bbe13beb718916c9fc6fad",
+    "quotes94.py": "fb1834cf23e9d4f5ab6ac7ebfe03a6d76935bfcbeed9e50fbe4a81333acf77e1",
+    "original105.csv": "415de8ae65645c5317c9b4397a5600feed28612a985666a34dd3288036463dbe",
+    "verify106.py": "c6a6f4714a9110878a4ac76ebe58bb3bdb375b17340998eb4332ff370f471a4e",
+    "verify110.py": "4b078c9b01d8b5f56ee9523be2cd0e223c0d76c05c5046bd45ab94131b7424a4",
+    "forward107.json": "b942fa2ab006006deba49e94ce56001e7e14bd33a1dc180d7cd2b4c8979412ae"
+  }
+}
