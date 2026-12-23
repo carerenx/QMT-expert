@@ -81,6 +81,8 @@ backtest/*
 !tests/test_fiber_lot_trend.py
 !backtest/fiber_recovery_age.py
 !tests/test_fiber_recovery_age.py
+!backtest/fiber_recovery_steps.py
+!tests/test_fiber_recovery_steps.py
 !tests/test_fiber_onemore.py
 !tests/test_fiber_gapfade.py
 !tests/test_fiber_cycle.py
