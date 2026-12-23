@@ -75,6 +75,8 @@ backtest/*
 !tests/test_fiber_reclaim.py
 !backtest/fiber_reclaim_guard.py
 !tests/test_fiber_reclaim_guard.py
+!backtest/fiber_start_trend.py
+!tests/test_fiber_start_trend.py
 !tests/test_fiber_onemore.py
 !tests/test_fiber_gapfade.py
 !tests/test_fiber_cycle.py
