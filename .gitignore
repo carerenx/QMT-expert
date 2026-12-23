@@ -69,6 +69,10 @@ backtest/*
 !tests/test_fiber_attribution.py
 !backtest/fiber_exit_cash.py
 !tests/test_fiber_exit_cash.py
+!backtest/fiber_exit_break.py
+!tests/test_fiber_exit_break.py
+!backtest/fiber_reclaim.py
+!tests/test_fiber_reclaim.py
 !tests/test_fiber_onemore.py
 !tests/test_fiber_gapfade.py
 !tests/test_fiber_cycle.py
