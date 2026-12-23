@@ -85,6 +85,8 @@ backtest/*
 !tests/test_fiber_recovery_steps.py
 !backtest/fiber_restock_budget.py
 !tests/test_fiber_restock_budget.py
+!backtest/fiber_cycle_t.py
+!tests/test_fiber_cycle_t.py
 !tests/test_fiber_onemore.py
 !tests/test_fiber_gapfade.py
 !tests/test_fiber_cycle.py
