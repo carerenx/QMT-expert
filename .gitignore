@@ -90,6 +90,7 @@ backtest/*
 !tests/test_fiber_onemore.py
 !tests/test_fiber_gapfade.py
 !tests/test_fiber_cycle.py
+!tests/test_fiber_execution.py
 !tests/test_fiber_staged.py
 !tests/test_fiber_reentry.py
 !tests/test_fiber_guard.py
