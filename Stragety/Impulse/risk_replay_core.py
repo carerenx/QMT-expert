@@ -25,14 +25,14 @@ def stats(daily):
                 held=total.mean(),target_exposure=total[daily.targets>0].mean())
 
 
-def compare(m,plans,x,output,arm,first,limits=None):
+def compare(m,plans,x,output,arm,first,limits=None,source=BASE,shortage=None):
     assert plans.index.equals(m.days[m.days.year>=2021]) and len(plans)==1355
     router = Router(x.window,early=True)
     folder = output/arm/x.flat_rule/str(x.window)
     row = run(m,x.stress,"long",plans,folder,separate,lambda names:not names,flat_rule=x.flat_rule,
-              router=router,limits=limits)
+              router=router,limits=limits,shortage=shortage)
     assert not router.audit and row["key"]==x.key
-    original = BASE/x.flat_rule/str(x.window)/x.pool/x.key
+    original = source/x.flat_rule/str(x.window)/x.pool/x.key
     path = folder/m.pool/x.key
     fills = pd.DataFrame(router.trades,columns="date code start minute qty price fee detail".split())
     fills.to_csv(path/"fills.csv",index=False)
@@ -46,10 +46,13 @@ def compare(m,plans,x,output,arm,first,limits=None):
     assert abs(x.final-before.nav.iloc[-1])<1e-5
     row.update(arm=arm,window=x.window,flat_rule=x.flat_rule,relative=row["final"]/x.final-1,
                fees=fills.fee.sum(),base_fees=x.fees,base_attempts=x.attempts,base_cagr=x.cagr)
-    audit = check(m,SimpleNamespace(**row),output/arm,x.window,source=BASE)
+    audit = check(m,SimpleNamespace(**row),output/arm,x.window,source=source)
     row.update(min_cash=audit["low"],executions=audit["executions"])
     for prefix,frame in [("base_",before),("",after)]:
         metrics = stats(frame)
+        row[prefix+"missing_stocks"] = int(frame.missing.sum())
+        row[prefix+"one"] = int(((frame.targets==5)&(frame.missing==4)).sum())
+        row[prefix+"none"] = int(((frame.targets==5)&(frame.missing==5)).sum())
         assert abs(metrics["dd"]-(x.dd if prefix else row["dd"]))<1e-8
         row.update({prefix+k:v for k,v in metrics.items()})
         early = frame.loc[:"2025-12-31"]

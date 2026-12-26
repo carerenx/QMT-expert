@@ -8,7 +8,7 @@ from validation_core import check_lock
 OUT = ROOT/"v92"
 
 
-def verify(m,targets,x,root=OUT,allocate=None,frames=None,entry_cap=None,reprice=None,limits=None):
+def verify(m,targets,x,root=OUT,allocate=None,frames=None,entry_cap=None,reprice=None,limits=None,shortage=None):
     if frames is None:
         folder = root/m.pool/x.key
         orders = pd.read_csv(folder/"orders.csv",dtype={"code":str},parse_dates=["date"])
@@ -73,6 +73,8 @@ def verify(m,targets,x,root=OUT,allocate=None,frames=None,entry_cap=None,reprice
                     if allocate is not None:
                         snapshot = (52 if rejected else 33)+x.latency+3*stress-x.age
                         budgets = allocate(sorted(budgets),slot,m.bars[i,snapshot],m.reference[i],stress)
+                        if shortage is not None and limits[date]<1:
+                            budgets = shortage.validate(date,slot,m.bars[i,snapshot],m.reference[i],stress,budgets)
                         assert sum(budgets.values())<=available+1e-6
                     cap = getattr(x,"carry_cap",entry_cap) if opening & wanted else entry_cap
                     if cap is not None:
