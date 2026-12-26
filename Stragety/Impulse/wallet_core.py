@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 
 
-def replay(m,plan,capital,stress,wait,lag,year=2021,freeze=frozenset(),latency=0,age=1,exit_minutes=20):
+def replay(m,plan,capital,stress,wait,lag,year=2021,freeze=frozenset(),latency=0,age=1,exit_minutes=20,allocate=None):
     start = m.days.searchsorted(str(year))
     cash = float(capital)
     due = np.zeros(len(m.days)+lag)
@@ -41,6 +41,9 @@ def replay(m,plan,capital,stress,wait,lag,year=2021,freeze=frozenset(),latency=0
             costs = .00052+tax+(.001 if stress else 0.)
             slot = cash/max(1,5-np.count_nonzero(pos))
             budget = dict.fromkeys(names,slot)
+            if side>0 and allocate is not None:
+                budget = allocate(names,slot,m.bars[i,begin-age],m.reference[i],stress)
+                assert set(budget)==set(names) and min(budget.values())>=0 and sum(budget.values())<=cash+1e-6
             ready = dict.fromkeys(names,begin)
             duration = exit_minutes if side<0 and not wanted else 20
             for t in range(begin,begin+duration):

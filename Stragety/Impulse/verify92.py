@@ -8,10 +8,15 @@ from validation_core import check_lock
 OUT = ROOT/"v92"
 
 
-def verify(m,targets,x,root=OUT):
-    folder = root/m.pool/x.key
-    orders = pd.read_csv(folder/"orders.csv",dtype={"code":str},parse_dates=["date"])
-    daily = pd.read_csv(folder/"daily.csv",index_col=0,parse_dates=True)
+def verify(m,targets,x,root=OUT,allocate=None,frames=None):
+    if frames is None:
+        folder = root/m.pool/x.key
+        orders = pd.read_csv(folder/"orders.csv",dtype={"code":str},parse_dates=["date"])
+        daily = pd.read_csv(folder/"daily.csv",index_col=0,parse_dates=True)
+    else:
+        orders = frames[0]
+        daily = frames[1].set_index("day")
+    weights = []
     assert orders.date.is_monotonic_increasing
     assert not orders.duplicated(["date","code","minute"]).any()
     assert len(orders)==x.attempts
@@ -52,7 +57,12 @@ def verify(m,targets,x,root=OUT):
             if a.side>0:
                 assert j in wanted-opening and not any(positions[k] for k in rejected)
                 if not budgets:
-                    budgets = dict.fromkeys(wanted-opening,capital/(5-len(opening & wanted)))
+                    slot = capital/(5-len(opening & wanted))
+                    budgets = dict.fromkeys(wanted-opening,slot)
+                    if allocate is not None:
+                        snapshot = (52 if rejected else 33)+x.latency+3*stress-x.age
+                        budgets = allocate(sorted(budgets),slot,m.bars[i,snapshot],m.reference[i],stress)
+                        assert sum(budgets.values())<=capital+1e-6
                 baseline = 52 if rejected else 33
                 limit = np.floor(min(ref*1.095,prev[3]*1.01)*100+1e-8)/100
                 assert a.submit%100==0 and a.qty%100==0
@@ -91,11 +101,13 @@ def verify(m,targets,x,root=OUT):
         assert abs(sum(payments.values())-info.due)<1e-5 and abs(info.cash-capital)<1e-5
         nav = capital+sum(payments.values())+positions@m.close[i]
         assert abs(nav-info.nav)<1e-5
+        weights.append(float(max(positions*m.close[i])/nav))
         peak = max(peak,nav)
         dd = min(dd,nav/peak-1)
     years = (m.days[-1]-m.days[start-1]).days/365.25
     assert abs((nav/x.capital)**(1/years)-1-x.cagr)<1e-9 and abs(dd-x.dd)<1e-9
     assert abs(1-daily.missing.sum()/daily.targets.sum()-x.coverage)<1e-10
+    return np.array(weights)
 
 
 if __name__=="__main__":
