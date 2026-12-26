@@ -2,7 +2,7 @@
 # 原V137账本，V81十日跌超4%优先高波动五股12日，三日涨超2.5%滞后动量五股3日。
 # 10点有量、3至90元、涨跌绝对值低于9.3%，前20日成交额中位至少1亿元。
 # 成交后按实际持仓计盈亏，跨目标续持归首次建仓信号，按峰值到谷底逐股合计损益。
-from math import floor,log,log1p
+from attribution_core import contributions
 import numpy as np
 import pandas as pd
 from breadth_core import market
@@ -28,62 +28,6 @@ def episode(nav):
                 recovered=nav.index[recovery-1] if recovery else "open",
                 underwater=recovery-peak if recovery else len(nav)-peak,
                 start=peak,end=trough)
-
-
-def contributions(m,daily,fills,labels):
-    assert daily.index.tolist()==list(labels)
-    idx = {c:j for j,c in enumerate(m.codes)}
-    trades = {d:list(g.itertuples()) for d,g in fills.groupby("date")}
-    position = {}
-    owner = {}
-    prior = 30000.
-    rows = []
-    for offset,d in enumerate(daily.index):
-        i = m.days.get_loc(d)
-        plan = labels[d]
-        today = trades.pop(d,[])
-        names = set(position)|{a.code for a in today}
-        steps = {}
-        for c in sorted(names):
-            j = idx[c]
-            qty = position.get(c,0)
-            before = qty*m.close[i-1,j]
-            rights = qty*m.div[i,j]
-            position[c] = floor(qty*m.split[i,j]+1e-8)
-            if c not in owner:
-                assert c in plan["targets"] and plan["event"]
-                owner[c] = (plan["event"],plan["mode"])
-            steps[c] = dict(event=owner[c][0],branch=owner[c][1],opening=before,
-                            dividend=rights,flow=0.,fee=0.,exiting=c not in plan["targets"],
-                            residual=bool(offset and qty and c not in labels[daily.index[offset-1]]["targets"]))
-        for a in today:
-            c = a.code
-            position[c] += a.qty
-            assert position[c]>=0
-            steps[c]["flow"] -= a.qty*a.price
-            steps[c]["fee"] += a.fee
-        nav = daily.nav.iloc[offset]
-        delta = nav-prior
-        factor = log1p(delta/prior)/delta if delta else 1/prior
-        pnl = 0.
-        for c,s in steps.items():
-            value = position[c]*m.close[i,idx[c]]
-            gain = value-s["opening"]+s["dividend"]+s["flow"]-s["fee"]
-            pnl += gain
-            rows.append(dict(day=d,code=c,ending=value,pnl=gain,logpart=gain*factor,**s))
-            if not position[c]:
-                del position[c]
-                del owner[c]
-        assert abs(delta-pnl)<1e-5, (d,pnl,delta)
-        assert len(set(position)-set(plan["targets"]))==daily.stranded.iloc[offset]
-        assert abs(sum(n*m.close[i,idx[c]] for c,n in position.items())+
-                   daily.cash.iloc[offset]+daily.due.iloc[offset]-nav)<1e-5
-        prior = nav
-    assert not trades
-    table = pd.DataFrame(rows)
-    assert abs(table.logpart.sum()-log(prior/30000.))<1e-8
-    assert abs(table.pnl.sum()-(prior-30000.))<1e-5
-    return table
 
 
 def inspect(m,x,labels):
