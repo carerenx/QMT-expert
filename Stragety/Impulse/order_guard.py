@@ -43,6 +43,15 @@ def free_cash(state):
                              for o in active(state).values() if o["side"]==1 and o["qty"]>o["filled"])
 
 
+def refill_day(state):
+    """Only V164 may buy an existing target, once on day four without exits."""
+    if not (state.get("stepped") and state.get("mode")=="dip" and state.get("remaining")==8
+            and set(state["opening"])<=set(state["targets"])):
+        return False
+    from recovery_checkpoint import POLICIES,exposure
+    return state.get("budget_policy") in POLICIES and exposure(state)==1.
+
+
 def prepare(state,key,code,side,qty,limit):
     """Record one intent before any external action. False means no new intent."""
     guard(not state["halt"],"reconciliation required")
@@ -59,7 +68,10 @@ def prepare(state,key,code,side,qty,limit):
         available = state["sellable"].get(code,0)
         guard(code not in state["targets"] and qty<=available and (qty%100==0 or qty==available),"not sellable")
     else:
-        guard(code in state["targets"] and code not in state["opening"] and qty%100==0,"not a new target")
+        guard(code in state["targets"] and qty%100==0,"not a new target")
+        if code in state["opening"]:
+            guard(refill_day(state) and "budget_stamp" in state and state["budget"] is not None
+                  and code in state["budget"] and not state["sealed"],"not a new target")
         guard(not set(state["positions"])-set(state["targets"]) and
               not any(o["side"]<0 for o in pending.values()),"sale incomplete")
         budgets = state["budget"]

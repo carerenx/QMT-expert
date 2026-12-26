@@ -1,7 +1,7 @@
 """Offline V108 batch intent construction. No order transport or matching."""
 from copy import deepcopy
 from math import ceil,floor
-from order_guard import guard,number,prepare,active,free_cash
+from order_guard import guard,number,prepare,active,free_cash,refill_day
 
 
 def propose(account,minute,codes,quotes,age=1,exit_minutes=20,independent_sales=False,sell_only=False):
@@ -26,7 +26,7 @@ def propose(account,minute,codes,quotes,age=1,exit_minutes=20,independent_sales=
     elif not sell_only and buy_start<=minute<buy_start+20 and not selling.intersection(account["positions"]):
         guard(not pending,"unresolved sale")
         side = 1
-        names = targets-opening
+        names = targets if refill_day(account) else targets-opening
     else:
         return account,[]
     updated = deepcopy(account)

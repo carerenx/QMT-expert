@@ -1,13 +1,13 @@
 """Transactional simulated minutes. No broker, orders or account access. See V152.md."""
 from copy import deepcopy
 from budget_checkpoint import pin_budget
-from order_guard import active,free_cash,guard,number,report
+from order_guard import active,free_cash,guard,number,report,refill_day
 from paper_core import propose
 
 
 def begin(state):
-    state.update(stepped=True,minute=36+3*state["stress"],waiting=0,skipped=False,
-                 extended=False,finished=set(state["opening"])==set(state["targets"]))
+    state.update(stepped=True,minute=36+3*state["stress"],waiting=0,skipped=False,extended=False)
+    state["finished"] = set(state["opening"])==set(state["targets"]) and not refill_day(state)
 
 
 def advance(previous,codes,stamp,*,minute,reports,quotes):
@@ -33,7 +33,7 @@ def advance(previous,codes,stamp,*,minute,reports,quotes):
     state.update(minute=minute,minute_stamp=stamp)
     pending = active(state)
     selling = opening-targets
-    buying = targets-opening
+    buying = targets if refill_day(state) else targets-opening
     unsold = selling.intersection(state["positions"])
     buy = (57 if selling else 38)+3*state["stress"]
     if minute==buy:

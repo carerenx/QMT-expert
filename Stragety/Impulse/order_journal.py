@@ -26,7 +26,9 @@ def initialize(path,*,calendar=None,universe=None,budget_policy=None,stepped=Fal
         guard((set(state["positions"])|set(state["targets"]))<=set(universe[1:]),"unknown symbol")
         state.update(claims={},sealed=False,schedule=digest(config))
     if budget_policy is not None:
-        guard(config is not None and budget_policy in ("full","half","lots"),"invalid budget policy")
+        from recovery_checkpoint import POLICIES
+        guard(config is not None and budget_policy in ("full","half","lots")+POLICIES,"invalid budget policy")
+        guard(budget_policy not in POLICIES or stepped is True,"recovery requires minute journal")
         guard(not state["positions"] and not state["targets"],"start in cash")
         state.update(budget_policy=budget_policy,mode="cash",remaining=0)
     guard(type(stepped) is bool,"invalid execution mode")
@@ -134,12 +136,19 @@ def apply(path,day,command,**data):
                 error = exc
         elif command in ("snapshot","seal"):
             try:
+                snapshot = data
+                candidate = state
                 if command=="seal" and state.get("stepped"):
+                    from recovery_checkpoint import POLICIES,settle_evidence
                     guard(state["finished"],"unfinished minutes")
-                matched = reconcile(state,**data)
+                    if state["budget_policy"] in POLICIES:
+                        candidate = settle_evidence(state,data,digest(encode(data)))
+                        snapshot = {k:v for k,v in data.items() if k!="benchmark"}
+                matched = reconcile(state,**snapshot)
                 if matched and command=="seal":
+                    state = candidate
                     state["sealed"] = True
-            except (ValueError,TypeError) as exc:
+            except (ValueError,TypeError,KeyError,ArithmeticError) as exc:
                 state["halt"] = str(exc)
                 error = exc
         elif command!="inspect":
