@@ -1,0 +1,24 @@
+{
+  "seed": "eb5f2e302c3993344ac2a7345cc9dfa963644a6541cff50508176b2d5e5b8354",
+  "archive": "a35c55b3b57bf3545e70b2d132c1819c624264a8ecebc39a31bfcadab9d0273c",
+  "days": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+  ],
+  "morning": "[10:02,10:05)",
+  "close": "[16:00,23:00)",
+  "zone": "+08:00",
+  "files": {
+    "Impulse_v116_segment.py": "20629fb75a159e283c11a2ca3b5aa8aa5c44dab4cf9eb1366c0b81851f0a0b63",
+    "close_chain.py": "ba41687411c28d4e6b246793acb194f075c704fb72122affeafdbb9d2b48b423",
+    "paired_core.py": "335d6554fc301214fe317e04e06eeedb83366c0d67b42b909ef5711ef7c708b3",
+    "rolling_core.py": "1be0347cc1c5b13d054d15ab66f8dbaa5bde263988e956a3280d572270d0b8a0",
+    "observation_core.py": "08e0be036a0e6a2b2e25443f415eb9968b37570335bbe13beb718916c9fc6fad",
+    "quotes94.py": "fb1834cf23e9d4f5ab6ac7ebfe03a6d76935bfcbeed9e50fbe4a81333acf77e1",
+    "original105.csv": "415de8ae65645c5317c9b4397a5600feed28612a985666a34dd3288036463dbe",
+    "snapshot115.py": "1cbe9619326748afb8256f7617a2eb0cee76e1bebc11848689ff85a753f9a3ed",
+    "Impulse_v115_gap.py": "ec99463aeb9dc3049127d0bec9042768243ec37275e998dc1f793a9894759f3e"
+  }
+}
