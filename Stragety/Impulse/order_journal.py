@@ -16,7 +16,7 @@ def digest(payload):
     return hashlib.sha256(payload.encode()).hexdigest()
 
 
-def initialize(path,*,calendar=None,universe=None,**configuration):
+def initialize(path,*,calendar=None,universe=None,budget_policy=None,**configuration):
     state = start(**configuration)
     config = None
     if calendar is not None or universe is not None:
@@ -25,6 +25,10 @@ def initialize(path,*,calendar=None,universe=None,**configuration):
         guard(state["day"]==calendar[0],"not first session")
         guard((set(state["positions"])|set(state["targets"]))<=set(universe[1:]),"unknown symbol")
         state.update(claims={},sealed=False,schedule=digest(config))
+    if budget_policy is not None:
+        guard(config is not None and budget_policy in ("full","half","lots"),"invalid budget policy")
+        guard(not state["positions"] and not state["targets"],"start in cash")
+        state.update(budget_policy=budget_policy,mode="cash",remaining=0)
     with Path(path).open("xb"):
         pass
     with closing(sqlite3.connect(path)) as db,db:
@@ -71,13 +75,29 @@ def apply(path,day,command,**data):
             guard(digest(config)==state["schedule"],"calendar damaged")
             try:
                 current = open_next(state,json.loads(config),**data)
+                if "budget_policy" in state:
+                    from budget_checkpoint import roll_policy
+                    roll_policy(state,current,data["signal"])
                 current["schedule"] = state["schedule"]
                 state = current
             except (ValueError,KeyError,TypeError) as exc:
                 state["halt"] = str(exc)
                 error = exc
+        elif command=="budget":
+            from budget_checkpoint import pin_budget
+            guard("budget_policy" in state,"journal has no budget policy")
+            config = db.execute("SELECT data FROM schedule").fetchone()[0]
+            guard(digest(config)==state["schedule"],"calendar damaged")
+            try:
+                stamp = digest(encode(data))
+                state,created = pin_budget(state,json.loads(config)["universe"],stamp,**data)
+            except (ValueError,KeyError,TypeError) as exc:
+                state["halt"] = str(exc) or "invalid budget"
+                error = exc
         elif command=="intent":
             guard(not state.get("sealed"),"session closed")
+            if "budget_policy" in state and data.get("side")==1:
+                guard("budget_stamp" in state and state["budget"] is not None,"need budget snapshot")
             created = prepare(state,**data)
         elif command=="report" and state.get("sealed"):
             state["halt"] = "report after close"

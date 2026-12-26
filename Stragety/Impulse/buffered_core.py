@@ -6,7 +6,7 @@ from paper_core import propose
 from lot_core import independent
 
 
-def batch(account,minute,codes,quotes,carry_cap=None,exposure=1.,shortage=None):
+def allocate_budget(account,minute,codes,quotes,carry_cap=None,exposure=1.,shortage=None):
     guard(not active(account) and not account["halt"],"unresolved account")
     sales = set(account["opening"])-set(account["targets"])
     begin = (57 if sales else 38)+3*account["stress"]
@@ -51,4 +51,9 @@ def batch(account,minute,codes,quotes,carry_cap=None,exposure=1.,shortage=None):
             for c in names:
                 account["budget"][c] = min(account["budget"][c],value*carry_cap)
         guard(sum(account["budget"].values())<=budget+1e-6,"budget exceeded")
+    return account
+
+
+def batch(account,minute,codes,quotes,carry_cap=None,exposure=1.,shortage=None):
+    account = allocate_budget(account,minute,codes,quotes,carry_cap,exposure,shortage)
     return propose(account,minute,codes,quotes,2)
