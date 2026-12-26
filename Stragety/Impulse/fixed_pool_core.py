@@ -70,3 +70,23 @@ def simulate(m,plans,out,stress,rule,window,baseline="original",limits=None,shor
     audit = check(m,SimpleNamespace(**row),out,window,source=out,base_pool=baseline)
     row.update(min_cash=audit["low"],executions=audit["executions"])
     return row
+
+
+def replay_lists(pools,out):
+    from selection_core import market_cache,assemble_pool
+    codes = set().union(*pools.values())
+    cache,days = market_cache(codes,out)
+    assert len(cache)==len(codes)+1
+    print("coverage",len(cache),days[0],days[-1],flush=True)
+    results = []
+    for k,tickers in pools.items():
+        m = assemble_pool(k,tickers,cache,days)
+        plans,signals = decisions(m)
+        plans.to_csv(out/(k+"_targets.csv"))
+        signals.to_csv(out/(k+"_signals.csv"),index=False)
+        for stress in (True,False):
+            for rule in ("strict","sell"):
+                for window in (1,10):
+                    results.append(simulate(m,plans,out,stress,rule,window,baseline="combined"))
+        pd.DataFrame(results).to_csv(out/"results.csv",index=False)
+        del m

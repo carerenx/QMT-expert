@@ -17,7 +17,7 @@ def calendar():
     return dates
 
 
-def score_2020():
+def features_2020():
     dates = calendar()
     days = dates[dates.year==2020]
     assert len(days)==243 and days[-1]==pd.Timestamp("2020-12-31")
@@ -57,7 +57,15 @@ def score_2020():
                             ("rebound",wealth/wealth.shift(5)<.92)]:
         matches = alpha.where(condition)
         q[field] = matches.sum()/(5+matches.count())
-    q = q[q.index.isin(index)].sort_index()
+    q["index300"] = q.index.isin(index)
+    assert q[STRUCT+BEHAV].notna().all().all()
+    return q
+
+
+def score_2020(universe=None):
+    if universe is None:
+        universe = features_2020()
+    q = universe.loc[universe.index300].drop(columns="index300").sort_index()
     assert len(q)==271 and q[STRUCT+BEHAV].notna().all().all()
     q["structure"] = q[STRUCT].rank(pct=True).mean(axis=1)
     q["behavior"] = q[BEHAV].rank(pct=True).mean(axis=1)
