@@ -8,7 +8,7 @@ from validation_core import check_lock
 OUT = ROOT/"v92"
 
 
-def verify(m,targets,x,root=OUT,allocate=None,frames=None,entry_cap=None):
+def verify(m,targets,x,root=OUT,allocate=None,frames=None,entry_cap=None,reprice=None):
     if frames is None:
         folder = root/m.pool/x.key
         orders = pd.read_csv(folder/"orders.csv",dtype={"code":str},parse_dates=["date"])
@@ -53,7 +53,11 @@ def verify(m,targets,x,root=OUT,allocate=None,frames=None,entry_cap=None):
             prev = m.bars[i,t-getattr(x,"age",1),j]
             bar = m.bars[i,t,j]
             ref = m.reference[i,j]
-            assert a.submit<=prev[4]*rate and abs(a.qty)<=bar[4]*rate
+            assert a.submit<=prev[4]*rate
+            if reprice is None:
+                assert abs(a.qty)<=bar[4]*rate
+            else:
+                px = reprice(m,i,j,a,x)
             if a.side>0:
                 assert j in wanted-opening and not any(positions[k] for k in rejected)
                 if not budgets:
@@ -83,7 +87,7 @@ def verify(m,targets,x,root=OUT,allocate=None,frames=None,entry_cap=None):
             baseline += getattr(x,"latency",0)
             duration = getattr(x,"exit_minutes",20) if a.side<0 and (not wanted or getattr(x,"extend_rotation",False)) else 20
             assert baseline+3*stress<=t<baseline+3*stress+duration and abs(limit-a.limit)<1e-6
-            if a.qty:
+            if a.qty and reprice is None:
                 assert bar[5]>0
                 if bar[1]==bar[2] and abs(bar[3]/ref-1)>.045:
                     rule = getattr(x,"flat_rule","strict")
@@ -95,6 +99,7 @@ def verify(m,targets,x,root=OUT,allocate=None,frames=None,entry_cap=None):
                 avg = bar[5]/bar[4]
                 assert bar[2]-.011<=avg<=bar[1]+.011
                 px = bar[1 if a.qty>0 else 2] if stress else min(bar[1],max(bar[2],avg))
+            if a.qty:
                 assert abs(px-a.price)<1e-7 and (a.price-limit)*a.side<=1e-8
                 gross = abs(a.qty)*px
                 tax = (.001 if date<pd.Timestamp("2023-08-28") else .0005) if a.qty<0 else 0.

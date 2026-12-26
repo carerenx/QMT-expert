@@ -54,7 +54,7 @@ def queue(events,t,request,fill,delays):
 
 
 def session(m,i,opening,targets,cash,stress,delays,indices,unsettled_sell=None,extension=None,
-            carry_cap=None,flat_rule="strict",flat_codes=None):
+            carry_cap=None,flat_rule="strict",flat_codes=None,router=None):
     day = str(m.days[i].date())
     account = start(day,float(cash),opening,targets,stress)
     events = defaultdict(list)
@@ -68,9 +68,14 @@ def session(m,i,opening,targets,cash,stress,delays,indices,unsettled_sell=None,e
         return account,orders,waiting,skipped
     extended = False
     stop = 100 if extension is not None else 80
-    for t in range(37,stop+max(delays)):
+    if router is not None:
+        assert delays==DELAYS["long"]
+        router.begin(m,i,stress,indices)
+    for t in range(37,stop+max(delays)+int(router is not None)):
         for args in events.pop(t,[]):
             report(account,*args)
+        if router is not None:
+            router.advance(t,events)
         pending = active(account)
         if t==buy and selling and extension is not None:
             extended = bool((pending or selling.intersection(account["positions"])) and extension(targets))
@@ -111,18 +116,23 @@ def session(m,i,opening,targets,cash,stress,delays,indices,unsettled_sell=None,e
             key,c,side,submit,limit = request
             j = indices[c]
             rule = flat_rule if flat_codes is None or c in flat_codes else "strict"
+            if router is not None:
+                router.place(t,request,rule,events)
+                continue
             fill = match(request,m.bars[i,t,j],m.reference[i,j],m.sell_tax[i],stress,rule)
             queue(events,t,request,fill,delays)
             qty,price,fee = fill
             cash -= side*qty*price+fee
             orders.append((m.days[i],t,c,side,submit,limit,side*qty,price,fee,cash))
+    if router is not None:
+        orders,cash = router.close(cash)
     assert not events and not active(account) and not account["halt"]
     assert abs(cash-account["cash"])<1e-5
     return account,orders,waiting,skipped
 
 
 def run(m,stress,policy,plans,output,unsettled_sell=None,extension=None,carry_cap=None,
-        flat_rule="strict",flat_codes=None):
+        flat_rule="strict",flat_codes=None,router=None):
     indices = {c:j for j,c in enumerate(m.codes)}
     pos = {}
     cash = 30000.
@@ -142,7 +152,7 @@ def run(m,stress,policy,plans,output,unsettled_sell=None,extension=None,carry_ca
         targets = [c for c in row if c!="cash"]
         goals[day] = {indices[c] for c in targets}
         account,book,waiting,skipped = session(m,i,opening,targets,cash,stress,DELAYS[policy],indices,
-                                               unsettled_sell,extension,carry_cap,flat_rule,flat_codes)
+                                               unsettled_sell,extension,carry_cap,flat_rule,flat_codes,router)
         orders.extend(book)
         cash = account["cash"]
         pos = account["positions"]
@@ -173,7 +183,8 @@ def run(m,stress,policy,plans,output,unsettled_sell=None,extension=None,carry_ca
         result.update(flat_rule=flat_rule)
     if flat_codes is not None:
         result.update(flat_codes=sorted(flat_codes))
-    weights = verify(m,goals,SimpleNamespace(**result),output,allocate=partial(reserve,buffer=.02))
+    weights = verify(m,goals,SimpleNamespace(**result),output,allocate=partial(reserve,buffer=.02),
+                     reprice=router.reprice if router is not None else None)
     if carry_cap is not None:
         result.update(single_peak=weights.max(),over30=int((weights>.30).sum()))
     if policy=="base" and extension is None and carry_cap is None and flat_rule=="strict":
