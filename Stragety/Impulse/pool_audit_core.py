@@ -8,11 +8,13 @@ from check_pool142 import labels
 from check_rematch136 import check
 
 
-def verify(out,pools,exceptions=None,baselines=None):
+def verify(out,pools,exceptions=None,baselines=None,primary_only=False):
     exceptions = exceptions or {}
     baselines = baselines or {}
     table = pd.read_csv(out/"results.csv")
     grid = set(product(pools,("1_long","0_long"),("strict","sell"),(1,10)))
+    if primary_only:
+        grid = {(k,"1_long","strict",10) for k in pools}
     assert len(table)==len(grid) and set(zip(table.pool,table.key,table.flat_rule,table.window))==grid
     prior = pd.read_csv(out/"audit.csv",dtype={"code":str})
     codes = sorted(set().union(*pools.values()))
