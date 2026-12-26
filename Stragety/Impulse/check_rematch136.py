@@ -8,8 +8,8 @@ from validation_core import check_lock
 OUT = ROOT/"v136"
 
 
-def check(m,x):
-    folder = OUT/x.flat_rule/str(x.window)/x.pool/x.key
+def check(m,x,root=OUT,baseline=0):
+    folder = root/x.flat_rule/str(x.window)/x.pool/x.key
     ledger = pd.read_csv(folder/"daily.csv",index_col="day")
     fills = pd.read_csv(folder/"fills.csv",dtype={"code":str})
     assert len(ledger)==1355 and ledger.index.equals(m.days[m.days.year>=2021].strftime("%Y-%m-%d"))
@@ -44,7 +44,7 @@ def check(m,x):
         assert abs(cash-row.cash)<1e-5 and abs(sum(due.values())-row.due)<1e-5
         assert abs(sum(n*m.close[i,idx[c]] for c,n in pos.items())+cash+row.due-row.nav)<1e-5
     assert not trades and abs(fills.fee.sum()-x.fees)<1e-5
-    base = pd.read_csv(OUT/x.flat_rule/"0"/x.pool/x.key/"daily.csv",index_col="day")
+    base = pd.read_csv(OUT/x.flat_rule/str(baseline)/x.pool/x.key/"daily.csv",index_col="day")
     ratio = ledger.nav/base.nav
     change = ratio/ratio.shift(fill_value=1.)-1
     assert abs(ratio.iloc[-1]-1-x.relative)<1e-8
