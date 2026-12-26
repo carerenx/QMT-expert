@@ -63,11 +63,12 @@ def verify(m,targets,x,root=OUT,allocate=None,frames=None,entry_cap=None):
                         snapshot = (52 if rejected else 33)+x.latency+3*stress-x.age
                         budgets = allocate(sorted(budgets),slot,m.bars[i,snapshot],m.reference[i],stress)
                         assert sum(budgets.values())<=capital+1e-6
-                    if entry_cap is not None:
+                    cap = getattr(x,"carry_cap",entry_cap) if opening & wanted else entry_cap
+                    if cap is not None:
                         mark_time = (52 if rejected else 33)+x.latency+3*stress-x.age
                         value = capital+sum(positions[k]*m.bars[i,mark_time,k,3] for k in opening & wanted)
                         for k in budgets:
-                            budgets[k] = min(budgets[k],entry_cap*value)
+                            budgets[k] = min(budgets[k],cap*value)
                 baseline = 52 if rejected else 33
                 limit = np.floor(min(ref*1.095,prev[3]*1.01)*100+1e-8)/100
                 assert a.submit%100==0 and a.qty%100==0

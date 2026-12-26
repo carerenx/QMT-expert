@@ -6,7 +6,7 @@ from paper_core import propose
 from lot_core import independent
 
 
-def batch(account,minute,codes,quotes):
+def batch(account,minute,codes,quotes,carry_cap=None):
     guard(not active(account) and not account["halt"],"unresolved account")
     sales = set(account["opening"])-set(account["targets"])
     begin = (57 if sales else 38)+3*account["stress"]
@@ -28,5 +28,15 @@ def batch(account,minute,codes,quotes):
         values = independent(list(range(len(names))),slot,bars,np.asarray(ref),account["stress"],.02)
         account = deepcopy(account)
         account["budget"] = {c:float(values[i]) for i,c in enumerate(names)}
+        if carry_cap is not None and account["positions"]:
+            guard(number(carry_cap) and 0<carry_cap<=1,"bad carry cap")
+            value = account["cash"]
+            for c,n in account["positions"].items():
+                q = quotes[c]
+                guard(q["code"]==c and q["day"]==account["day"] and q["minute"]==minute-2,"stale holding")
+                guard(number(q["close"]) and q["close"]>0,"bad holding price")
+                value += n*q["close"]
+            for c in names:
+                account["budget"][c] = min(account["budget"][c],value*carry_cap)
         guard(sum(account["budget"].values())<=account["cash"]+1e-6,"budget exceeded")
     return propose(account,minute,codes,quotes,2)
