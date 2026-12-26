@@ -8,7 +8,7 @@ from validation_core import check_lock
 OUT = ROOT/"v92"
 
 
-def verify(m,targets,x,root=OUT,allocate=None,frames=None,entry_cap=None,reprice=None):
+def verify(m,targets,x,root=OUT,allocate=None,frames=None,entry_cap=None,reprice=None,limits=None):
     if frames is None:
         folder = root/m.pool/x.key
         orders = pd.read_csv(folder/"orders.csv",dtype={"code":str},parse_dates=["date"])
@@ -61,12 +61,19 @@ def verify(m,targets,x,root=OUT,allocate=None,frames=None,entry_cap=None,reprice
             if a.side>0:
                 assert j in wanted-opening and not any(positions[k] for k in rejected)
                 if not budgets:
-                    slot = capital/(5-len(opening & wanted))
+                    available = capital
+                    if limits is not None:
+                        ratio = limits[date]
+                        assert 0<=ratio<=1
+                        snap = (52 if rejected else 33)+x.latency+3*stress-x.age
+                        held = sum(positions[k]*m.bars[i,snap,k,3] for k in opening & wanted)
+                        available = max(0.,capital*ratio-held*(1-ratio))
+                    slot = available/(5-len(opening & wanted))
                     budgets = dict.fromkeys(wanted-opening,slot)
                     if allocate is not None:
                         snapshot = (52 if rejected else 33)+x.latency+3*stress-x.age
                         budgets = allocate(sorted(budgets),slot,m.bars[i,snapshot],m.reference[i],stress)
-                        assert sum(budgets.values())<=capital+1e-6
+                        assert sum(budgets.values())<=available+1e-6
                     cap = getattr(x,"carry_cap",entry_cap) if opening & wanted else entry_cap
                     if cap is not None:
                         mark_time = (52 if rejected else 33)+x.latency+3*stress-x.age

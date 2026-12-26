@@ -6,7 +6,7 @@ from paper_core import propose
 from lot_core import independent
 
 
-def batch(account,minute,codes,quotes,carry_cap=None):
+def batch(account,minute,codes,quotes,carry_cap=None,exposure=1.):
     guard(not active(account) and not account["halt"],"unresolved account")
     sales = set(account["opening"])-set(account["targets"])
     begin = (57 if sales else 38)+3*account["stress"]
@@ -24,7 +24,17 @@ def batch(account,minute,codes,quotes,carry_cap=None):
             ref.append(q["reference"])
             bars[i,3] = q["close"]
             bars[i,4] = q["volume"]
-        slot = account["cash"]/(5-len(account["positions"]))
+        guard(number(exposure) and 0<=exposure<=1,"bad exposure")
+        budget = account["cash"]
+        if exposure<1:
+            held = 0.
+            for c,n in account["positions"].items():
+                q = quotes[c]
+                guard(q["code"]==c and q["day"]==account["day"] and q["minute"]==minute-2,"stale holding")
+                guard(number(q["close"]) and q["close"]>0,"bad holding price")
+                held += n*q["close"]
+            budget = max(0.,exposure*(budget+held)-held)
+        slot = budget/(5-len(account["positions"]))
         values = independent(list(range(len(names))),slot,bars,np.asarray(ref),account["stress"],.02)
         account = deepcopy(account)
         account["budget"] = {c:float(values[i]) for i,c in enumerate(names)}
@@ -38,5 +48,5 @@ def batch(account,minute,codes,quotes,carry_cap=None):
                 value += n*q["close"]
             for c in names:
                 account["budget"][c] = min(account["budget"][c],value*carry_cap)
-        guard(sum(account["budget"].values())<=account["cash"]+1e-6,"budget exceeded")
+        guard(sum(account["budget"].values())<=budget+1e-6,"budget exceeded")
     return propose(account,minute,codes,quotes,2)
