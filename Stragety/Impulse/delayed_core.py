@@ -48,7 +48,7 @@ def queue(events,t,request,fill,delays):
         events[t+1].append((key,"filled",qty))
 
 
-def session(m,i,opening,targets,cash,stress,delays,indices,unsettled_sell=None):
+def session(m,i,opening,targets,cash,stress,delays,indices,unsettled_sell=None,extension=None):
     day = str(m.days[i].date())
     account = start(day,float(cash),opening,targets,stress)
     events = defaultdict(list)
@@ -60,19 +60,29 @@ def session(m,i,opening,targets,cash,stress,delays,indices,unsettled_sell=None):
     names = set(opening)|set(targets)
     if set(opening)==set(targets):
         return account,orders,waiting,skipped
-    for t in range(37,80+max(delays)):
+    extended = False
+    stop = 100 if extension is not None else 80
+    for t in range(37,stop+max(delays)):
         for args in events.pop(t,[]):
             report(account,*args)
-        if t>=buy+20 or skipped:
-            continue
         pending = active(account)
-        if pending:
+        if t==buy and selling and extension is not None:
+            extended = bool((pending or selling.intersection(account["positions"])) and extension(targets))
+            if extended and set(targets)-set(opening):
+                skipped = True
+        if extended:
+            if t>=buy+40 or not selling.intersection(account["positions"]):
+                continue
+            waiting += int(bool(pending))
+        elif t>=buy+20 or skipped:
+            continue
+        elif pending:
             waiting += 1
             if t==buy and set(targets)-set(opening):
                 skipped = True
             if t>=buy or not selling or unsettled_sell is None:
                 continue
-        if t>=buy and selling.intersection(account["positions"]):
+        if not extended and t>=buy and selling.intersection(account["positions"]):
             continue
         quotes = {}
         for c in names:
@@ -80,7 +90,12 @@ def session(m,i,opening,targets,cash,stress,delays,indices,unsettled_sell=None):
             prev = m.bars[i,t-2,j]
             quotes[c] = dict(code=c,day=day,minute=t-2,close=float(prev[3]),
                              reference=float(m.reference[i,j]),volume=float(prev[4]))
-        if pending:
+        if extended:
+            from paper_core import propose
+            account,requests = propose(account,t,m.codes,quotes,age=2,exit_minutes=60,
+                                       independent_sales=True,sell_only=True)
+            assert all(r[2]==-1 for r in requests)
+        elif pending:
             account,requests = unsettled_sell(account,t,m.codes,quotes)
             assert all(r[2]==-1 for r in requests)
         else:
@@ -99,7 +114,7 @@ def session(m,i,opening,targets,cash,stress,delays,indices,unsettled_sell=None):
     return account,orders,waiting,skipped
 
 
-def run(m,stress,policy,plans,output,unsettled_sell=None):
+def run(m,stress,policy,plans,output,unsettled_sell=None,extension=None):
     indices = {c:j for j,c in enumerate(m.codes)}
     pos = {}
     cash = 30000.
@@ -118,7 +133,7 @@ def run(m,stress,policy,plans,output,unsettled_sell=None):
         opening = {c:floor(n*m.split[i,indices[c]]+1e-8) for c,n in pos.items()}
         targets = [c for c in row if c!="cash"]
         goals[day] = {indices[c] for c in targets}
-        account,book,waiting,skipped = session(m,i,opening,targets,cash,stress,DELAYS[policy],indices,unsettled_sell)
+        account,book,waiting,skipped = session(m,i,opening,targets,cash,stress,DELAYS[policy],indices,unsettled_sell,extension)
         orders.extend(book)
         cash = account["cash"]
         pos = account["positions"]
@@ -141,8 +156,10 @@ def run(m,stress,policy,plans,output,unsettled_sell=None):
                   dd=(path/np.maximum.accumulate(path)-1).min(),coverage=1-ledger.missing.sum()/ledger.targets.sum(),
                   stranded=(ledger.stranded>0).sum(),blocked=ledger.blocked.sum(),skipped=ledger.skipped.sum(),
                   waiting=ledger.waiting.sum(),final=path[-1])
+    if extension is not None:
+        result.update(exit_minutes=60,extend_rotation=extension(["target"]))
     verify(m,goals,SimpleNamespace(**result),output,allocate=partial(reserve,buffer=.02))
-    if policy=="base":
+    if policy=="base" and extension is None:
         source = ROOT/"v128"/m.pool/f"{int(stress)}_buffer"
         for name,df in (("orders",book),("daily",ledger.iloc[:,:8])):
             old = pd.read_csv(source/(name+".csv"),parse_dates=[df.columns[0]],dtype={"code":str})

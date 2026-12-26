@@ -80,7 +80,7 @@ def verify(m,targets,x,root=OUT,allocate=None,frames=None,entry_cap=None):
                 baseline = 32
                 limit = np.ceil(max(ref*.905,prev[3]*.99)*100-1e-8)/100
             baseline += getattr(x,"latency",0)
-            duration = getattr(x,"exit_minutes",20) if a.side<0 and not wanted else 20
+            duration = getattr(x,"exit_minutes",20) if a.side<0 and (not wanted or getattr(x,"extend_rotation",False)) else 20
             assert baseline+3*stress<=t<baseline+3*stress+duration and abs(limit-a.limit)<1e-6
             if a.qty:
                 assert bar[5]>0 and not (bar[1]==bar[2] and abs(bar[3]/ref-1)>.045)

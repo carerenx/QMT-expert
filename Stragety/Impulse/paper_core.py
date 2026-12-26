@@ -4,7 +4,7 @@ from math import ceil,floor
 from order_guard import guard,number,prepare,active,free_cash
 
 
-def propose(account,minute,codes,quotes,age=1,exit_minutes=20,independent_sales=False):
+def propose(account,minute,codes,quotes,age=1,exit_minutes=20,independent_sales=False,sell_only=False):
     """All orders for a minute use one earlier snapshot and pre-fill balances."""
     pending = active(account)
     guard(not account["halt"] and (not pending or
@@ -19,11 +19,11 @@ def propose(account,minute,codes,quotes,age=1,exit_minutes=20,independent_sales=
     delay = 3 if account["stress"] else 0
     sell_start = 37+delay
     buy_start = (57 if selling else 38)+delay
-    duration = exit_minutes if not targets else 20
+    duration = exit_minutes if not targets or sell_only else 20
     if selling and sell_start<=minute<sell_start+duration:
         side = -1
         names = (selling & set(account["positions"]))-{o["code"] for o in pending.values()}
-    elif buy_start<=minute<buy_start+20 and not selling.intersection(account["positions"]):
+    elif not sell_only and buy_start<=minute<buy_start+20 and not selling.intersection(account["positions"]):
         guard(not pending,"unresolved sale")
         side = 1
         names = targets-opening
