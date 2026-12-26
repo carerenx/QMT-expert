@@ -85,7 +85,7 @@ def groups(scores):
                 old_only=sorted(old-new),new_only=sorted(new-old))
 
 
-def market_cache(codes,destination):
+def market_cache(codes,destination,marks=None):
     folders = {}
     for src in SOURCES+[DEST]:
         names = pd.read_csv(src/"data/audit.csv",dtype={"code":str}).code.tolist()[1:]
@@ -100,7 +100,7 @@ def market_cache(codes,destination):
     old = data.RAW
     try:
         for c in ["510300"]+sorted(set(codes)):
-            values,summary = audit_one(c,folders.get(c),full,index)
+            values,summary = audit_one(c,folders.get(c),full,index,marks=marks)
             cache[c] = values
             rows.append(summary)
     finally:

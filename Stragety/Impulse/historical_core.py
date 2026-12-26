@@ -12,7 +12,7 @@ START = "2020-09-01"
 END = "2026-08-06"
 
 
-def audit_one(code, folder, calendar, index):
+def audit_one(code, folder, calendar, index, marks=None):
     start = calendar.searchsorted(START)
     days = calendar[start:]
     if code == "510300":
@@ -82,6 +82,8 @@ def audit_one(code, folder, calendar, index):
         assert n>0, reason
         valid = traded[:n]
         assert abs(np.median(volume[:n][valid]/day_volume[:n][valid])-1)<.001, "volume"
+    if marks is not None:
+        marks[code] = dict(price=a[:n,:,3].copy(),traded=a[:n,:,4]>0)
     bars = a[:n,:115].copy()
     div = cash[:n] if code=="510300" else .8*cash[:n]
     values = dict(bars=bars, close=close[:n].copy(), split=splits[:n], div=div,
