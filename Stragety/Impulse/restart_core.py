@@ -44,15 +44,18 @@ def empty_events(daily,rounds):
     return complete,absent
 
 
-def case(m,experiment,root,start,capital,arm,stress=True,allocate=Shortage):
-    assert arm in ("full","half","lots")
+def case(m,experiment,root,start,capital,arm,stress=True,allocate=Shortage,add_days=None):
+    if arm in ("confirmed","fixed"):
+        assert isinstance(add_days,set) and add_days<=set(experiment[0].index)
+    else:
+        assert arm in ("full","half","lots") and add_days is None
     plans,limits,rounds = experiment
     router = Router(10,early=True)
     allocator = allocate(m.codes,plans) if arm=="lots" else None
     out = Path(root)/start/str(capital)/arm
     span = (plans.index[0],plans.index[-1])
     row = run(m,stress,"long",plans,out,separate,lambda names:not names,flat_rule="strict",router=router,
-              limits=None if arm=="full" else limits,shortage=allocator,capital=capital,span=span)
+              limits=None if arm=="full" else limits,shortage=allocator,capital=capital,span=span,add_days=add_days)
     assert not router.audit
     path = out/m.pool/row["key"]
     daily = pd.read_csv(path/"daily.csv",index_col="day")

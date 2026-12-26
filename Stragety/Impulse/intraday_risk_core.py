@@ -59,17 +59,23 @@ def drawdown(values):
 
 def account(name,cache,marks,days,grid,base,key):
     source = base/"strict/10"/name/key
+    targets = pd.read_csv(base/(name+"_targets.csv"),index_col=0,dtype=str)
+    assert len(targets)==1355 and targets.index.tolist()==days[days.year>=2021].strftime("%Y-%m-%d").tolist()
+    return account_window(name,cache,marks,days,grid,source,targets,CAPITAL)
+
+
+def account_window(name,cache,marks,days,grid,source,targets,capital):
     daily = pd.read_csv(source/"daily.csv",index_col="day")
     trades = pd.read_csv(source/"fills.csv",dtype={"code":str})
     legs = {d:list(g.itertuples()) for d,g in trades.groupby("date")}
-    targets = pd.read_csv(base/(name+"_targets.csv"),index_col=0,dtype=str)
-    assert daily.index.equals(targets.index) and len(daily)==1355
-    assert daily.index.tolist()==days[days.year>=2021].strftime("%Y-%m-%d").tolist()
+    assert capital>0 and daily.index.equals(targets.index)
+    assert daily.index.tolist()==days[(days>=daily.index[0])&(days<=daily.index[-1])].strftime("%Y-%m-%d").tolist()
     assert grid.shape==(len(daily),241)
+    assert pd.DatetimeIndex(grid[:,0]).strftime("%Y-%m-%d").tolist()==daily.index.tolist()
     pos = {}
     due = defaultdict(float)
-    cash = CAPITAL
-    equity = CAPITAL
+    cash = float(capital)
+    equity = float(capital)
     paths = []
     checks = []
     for k,info in enumerate(daily.itertuples()):
