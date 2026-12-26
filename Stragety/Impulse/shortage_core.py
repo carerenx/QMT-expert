@@ -64,6 +64,9 @@ class Shortage:
         self.log = []
         self.budgets = {}
 
+    def order(self,priority,floors):
+        return priority
+
     def assign(self,account,names,slot,bars,ref,values):
         if np.any(bars[:,4]<=0):
             return values
@@ -77,6 +80,7 @@ class Shortage:
             return values
         day = account["day"]
         assert day not in self.budgets
+        priority = self.order(priority,floors)
         chosen = distribute(priority,floors,slot)
         expected = reference(priority,floors,slot)
         assert all(abs(chosen[i]-expected[i])<1e-6 for i in priority)
@@ -96,7 +100,7 @@ class Shortage:
         if sum(floors.values())<=slot*len(indices)+1e-8:
             return budgets
         ranking = [self.codes.index(c) for c in self.plans.loc[date] if c!="cash" and self.codes.index(c) in budgets]
-        expected = reference(ranking,floors,slot)
+        expected = reference(self.order(ranking,floors),floors,slot)
         saved = self.budgets[str(date.date())]
         assert all(abs(saved[self.codes[j]]-expected[j])<1e-6 for j in indices)
         return expected

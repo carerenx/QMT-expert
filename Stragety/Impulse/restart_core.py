@@ -44,11 +44,11 @@ def empty_events(daily,rounds):
     return complete,absent
 
 
-def case(m,experiment,root,start,capital,arm,stress=True):
+def case(m,experiment,root,start,capital,arm,stress=True,allocate=Shortage):
     assert arm in ("full","half","lots")
     plans,limits,rounds = experiment
     router = Router(10,early=True)
-    allocator = Shortage(m.codes,plans) if arm=="lots" else None
+    allocator = allocate(m.codes,plans) if arm=="lots" else None
     out = Path(root)/start/str(capital)/arm
     span = (plans.index[0],plans.index[-1])
     row = run(m,stress,"long",plans,out,separate,lambda names:not names,flat_rule="strict",router=router,
@@ -58,6 +58,9 @@ def case(m,experiment,root,start,capital,arm,stress=True):
     daily = pd.read_csv(path/"daily.csv",index_col="day")
     fills = pd.DataFrame(router.trades,columns="date code start minute qty price fee detail".split())
     fills.to_csv(path/"fills.csv",index=False)
+    if allocator is not None and allocate is not Shortage:
+        fields = "day code held slot required original assigned".split()
+        pd.DataFrame(allocator.log,columns=fields).to_csv(path/"budget.csv",index=False)
     complete,absent = empty_events(daily,rounds)
     if len(fills):
         assert fills.date.min()>=pd.Timestamp(rounds[0][0])
