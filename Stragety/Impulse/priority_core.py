@@ -40,3 +40,18 @@ def feasible(order,reference):
         if ref*1.093>=3-1e-9 and ref*.907<=90+1e-9:
             result.append(c)
     return result
+
+
+def request_order(codes,opening,previous,ranks,mode=None):
+    """Optional direction from ETF alone. Keep every name in the request set."""
+    require(codes[0]=="510300" and len(set(codes))==len(codes),"invalid universe")
+    universe = set(codes[1:])
+    require(set(opening)<=universe and set(previous)<=universe,"outside holdings")
+    require(set(ranks["dip"])==set(ranks["jump"]) and set(ranks["dip"])<=universe,"ranking mismatch")
+    ordered = [codes[0]]+[c for c in codes if c in opening]+list(previous)
+    if mode is not None:
+        require(mode in ("dip","jump"),"unknown direction")
+        ordered.extend(ranks[mode])
+    for a,b in zip(ranks["dip"],ranks["jump"],strict=True):
+        ordered.extend([a,b])
+    return list(dict.fromkeys(ordered+codes))
