@@ -54,9 +54,13 @@ def queue(events,t,request,fill,delays):
 
 
 def session(m,i,opening,targets,cash,stress,delays,indices,unsettled_sell=None,extension=None,
-            carry_cap=None,flat_rule="strict",flat_codes=None,router=None,exposure=1.,shortage=None):
+            carry_cap=None,flat_rule="strict",flat_codes=None,router=None,exposure=1.,shortage=None,
+            refill=None):
     day = str(m.days[i].date())
     account = start(day,float(cash),opening,targets,stress)
+    if refill is not None:
+        assert not opening and set(refill)<=set(targets) and len(targets)==5
+        assert carry_cap is None and shortage is None and exposure==1.
     events = defaultdict(list)
     orders = []
     waiting = 0
@@ -101,6 +105,10 @@ def session(m,i,opening,targets,cash,stress,delays,indices,unsettled_sell=None,e
             prev = m.bars[i,t-2,j]
             quotes[c] = dict(code=c,day=day,minute=t-2,close=float(prev[3]),
                              reference=float(m.reference[i,j]),volume=float(prev[4]))
+        if refill is not None and t==buy:
+            from recovery_core import add_budget
+            assert not pending and account["budget"] is None
+            account["budget"] = add_budget(account["cash"],refill,targets,quotes)
         if extended:
             from paper_core import propose
             account,requests = propose(account,t,m.codes,quotes,age=2,exit_minutes=60,
@@ -134,7 +142,7 @@ def session(m,i,opening,targets,cash,stress,delays,indices,unsettled_sell=None,e
 
 def run(m,stress,policy,plans,output,unsettled_sell=None,extension=None,carry_cap=None,
         flat_rule="strict",flat_codes=None,router=None,limits=None,shortage=None,
-        capital=30000,span=None):
+        capital=30000,span=None,add_days=None):
     indices = {c:j for j,c in enumerate(m.codes)}
     pos = {}
     assert np.isfinite(capital) and capital>0
@@ -158,12 +166,21 @@ def run(m,stress,policy,plans,output,unsettled_sell=None,extension=None,carry_ca
         opening = {c:floor(n*m.split[i,indices[c]]+1e-8) for c,n in pos.items()}
         targets = [c for c in row if c!="cash"]
         goals[day] = {indices[c] for c in targets}
-        account,book,waiting,skipped = session(m,i,opening,targets,cash,stress,DELAYS[policy],indices,
+        # On an explicitly scheduled top-up day only the purchases are simulated
+        # in the session. All overnight shares stay in the parent account.
+        adding = add_days is not None and day in add_days and set(opening)<=set(targets)
+        account,book,waiting,skipped = session(m,i,{} if adding else opening,targets,cash,stress,DELAYS[policy],indices,
                                                unsettled_sell,extension,carry_cap,flat_rule,flat_codes,router,
-                                               1. if limits is None else limits[day],shortage)
+                                               1. if limits is None else limits[day],shortage,
+                                               refill=opening if adding else None)
         orders.extend(book)
         cash = account["cash"]
         pos = account["positions"]
+        if adding:
+            assert all(item[3]==1 for item in book)
+            pos = pos.copy()
+            for c,n in opening.items():
+                pos[c] = pos.get(c,0)+n
         missing = len(set(targets)-set(pos))
         stranded = len(set(pos)-set(targets))
         blocked = bool(missing and stranded)
@@ -194,8 +211,9 @@ def run(m,stress,policy,plans,output,unsettled_sell=None,extension=None,carry_ca
     if flat_codes is not None:
         result.update(flat_codes=sorted(flat_codes))
     weights = verify(m,goals,SimpleNamespace(**result),output,allocate=partial(reserve,buffer=.02),
-                     reprice=router.reprice if router is not None else None,limits=limits,shortage=shortage)
-    if carry_cap is not None or span is not None:
+                     reprice=router.reprice if router is not None else None,limits=limits,shortage=shortage,
+                     add_days=add_days)
+    if carry_cap is not None or span is not None or add_days is not None:
         result.update(single_peak=weights.max(),over30=int((weights>.30).sum()))
     if span is None and capital==30000 and policy=="base" and extension is None and carry_cap is None and flat_rule=="strict" and limits is None:
         source = ROOT/"v128"/m.pool/f"{int(stress)}_buffer"

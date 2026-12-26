@@ -50,11 +50,11 @@ def decisions(m):
     return plans,signals
 
 
-def simulate(m,plans,out,stress,rule,window,baseline="original",limits=None,shortage=None):
+def simulate(m,plans,out,stress,rule,window,baseline="original",limits=None,shortage=None,add_days=None):
     router = Router(window,early=True)
     folder = out/rule/str(window)
     row = run(m,stress,"long",plans,folder,separate,lambda names:not names,flat_rule=rule,
-              router=router,limits=limits,shortage=shortage)
+              router=router,limits=limits,shortage=shortage,add_days=add_days)
     assert not router.audit
     path = folder/m.pool/row["key"]
     fills = pd.DataFrame(router.trades,columns="date code start minute qty price fee detail".split())

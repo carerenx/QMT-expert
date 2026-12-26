@@ -8,7 +8,8 @@ from validation_core import check_lock
 OUT = ROOT/"v92"
 
 
-def verify(m,targets,x,root=OUT,allocate=None,frames=None,entry_cap=None,reprice=None,limits=None,shortage=None):
+def verify(m,targets,x,root=OUT,allocate=None,frames=None,entry_cap=None,reprice=None,limits=None,shortage=None,
+           add_days=None):
     if frames is None:
         folder = root/m.pool/x.key
         orders = pd.read_csv(folder/"orders.csv",dtype={"code":str},parse_dates=["date"])
@@ -47,6 +48,17 @@ def verify(m,targets,x,root=OUT,allocate=None,frames=None,entry_cap=None,reprice
         rejected = opening-wanted
         earliest = {}
         budgets = {}
+        adding = add_days is not None and date in add_days and not rejected
+        if adding:
+            assert len(wanted)==5 and limits[date]==1. and shortage is None
+            snapshot = 33+x.latency+3*stress-x.age
+            names = sorted(wanted)
+            value = positions[names]*m.bars[i,snapshot,names,3]
+            gap = np.maximum((capital+value.sum())/5-value,0.)
+            if gap.sum()>capital:
+                gap *= capital/gap.sum()
+            budgets = dict(zip(names,gap))
+            assert sum(budgets.values())<=capital+1e-6
         previous = -1
         for a in groups.get(date,[]):
             j = indices[a.code]
@@ -64,7 +76,7 @@ def verify(m,targets,x,root=OUT,allocate=None,frames=None,entry_cap=None,reprice
             else:
                 px = reprice(m,i,j,a,x)
             if a.side>0:
-                assert j in wanted-opening and not any(positions[k] for k in rejected)
+                assert j in wanted and (adding or j not in opening) and not any(positions[k] for k in rejected)
                 if not budgets:
                     available = capital
                     if limits is not None:
