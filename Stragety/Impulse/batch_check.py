@@ -9,8 +9,9 @@ from order_guard import start,report,free_cash,active
 
 
 
-def replay_batches(m,stress,folder,age,exit_minutes=20):
-    plans = pd.read_csv(ROOT/"v81"/m.pool/"base/targets.csv",index_col=0,dtype=str)
+def replay_batches(m,stress,folder,age,exit_minutes=20,plan_path=None):
+    source = ROOT/"v81"/m.pool/"base/targets.csv" if plan_path is None else plan_path
+    plans = pd.read_csv(source,index_col=0,dtype=str)
     orders = pd.read_csv(folder/"orders.csv",dtype={"code":str})
     daily = pd.read_csv(folder/"daily.csv",index_col="day")
     assert plans.index.equals(daily.index) and len(daily)==1355
