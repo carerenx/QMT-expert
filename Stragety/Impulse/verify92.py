@@ -84,7 +84,14 @@ def verify(m,targets,x,root=OUT,allocate=None,frames=None,entry_cap=None):
             duration = getattr(x,"exit_minutes",20) if a.side<0 and (not wanted or getattr(x,"extend_rotation",False)) else 20
             assert baseline+3*stress<=t<baseline+3*stress+duration and abs(limit-a.limit)<1e-6
             if a.qty:
-                assert bar[5]>0 and not (bar[1]==bar[2] and abs(bar[3]/ref-1)>.045)
+                assert bar[5]>0
+                if bar[1]==bar[2] and abs(bar[3]/ref-1)>.045:
+                    rule = getattr(x,"flat_rule","strict")
+                    assert not hasattr(x,"flat_codes") or a.code in x.flat_codes
+                    if a.side<0:
+                        assert rule in ("sell","both") and bar[3]>ref
+                    else:
+                        assert rule=="both" and bar[3]<ref
                 avg = bar[5]/bar[4]
                 assert bar[2]-.011<=avg<=bar[1]+.011
                 px = bar[1 if a.qty>0 else 2] if stress else min(bar[1],max(bar[2],avg))

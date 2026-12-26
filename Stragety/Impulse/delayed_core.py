@@ -14,12 +14,17 @@ from verify92 import verify
 DELAYS = dict(base=(1,1),cancel=(1,6),detail=(2,6),long=(2,11))
 
 
-def match(request,bar,reference,tax,stress):
+def match(request,bar,reference,tax,stress,flat_rule="strict"):
     key,code,side,submit,limit = request
     high = bar[1]
     low = bar[2]
-    if bar[4]<=0 or bar[5]<=0 or (high==low and abs(bar[3]/reference-1)>.045):
+    if flat_rule not in ("strict","sell","both"):
+        raise ValueError("invalid flat rule")
+    if bar[4]<=0 or bar[5]<=0:
         return 0,0.,0.
+    if high==low and abs(bar[3]/reference-1)>.045:
+        if flat_rule=="strict" or (side>0 and flat_rule=="sell") or side*(bar[3]-reference)>=0:
+            return 0,0.,0.
     avg = bar[5]/bar[4]
     if not low-.011<=avg<=high+.011:
         return 0,0.,0.
@@ -48,7 +53,8 @@ def queue(events,t,request,fill,delays):
         events[t+1].append((key,"filled",qty))
 
 
-def session(m,i,opening,targets,cash,stress,delays,indices,unsettled_sell=None,extension=None,carry_cap=None):
+def session(m,i,opening,targets,cash,stress,delays,indices,unsettled_sell=None,extension=None,
+            carry_cap=None,flat_rule="strict",flat_codes=None):
     day = str(m.days[i].date())
     account = start(day,float(cash),opening,targets,stress)
     events = defaultdict(list)
@@ -104,7 +110,8 @@ def session(m,i,opening,targets,cash,stress,delays,indices,unsettled_sell=None,e
         for request in requests:
             key,c,side,submit,limit = request
             j = indices[c]
-            fill = match(request,m.bars[i,t,j],m.reference[i,j],m.sell_tax[i],stress)
+            rule = flat_rule if flat_codes is None or c in flat_codes else "strict"
+            fill = match(request,m.bars[i,t,j],m.reference[i,j],m.sell_tax[i],stress,rule)
             queue(events,t,request,fill,delays)
             qty,price,fee = fill
             cash -= side*qty*price+fee
@@ -114,7 +121,8 @@ def session(m,i,opening,targets,cash,stress,delays,indices,unsettled_sell=None,e
     return account,orders,waiting,skipped
 
 
-def run(m,stress,policy,plans,output,unsettled_sell=None,extension=None,carry_cap=None):
+def run(m,stress,policy,plans,output,unsettled_sell=None,extension=None,carry_cap=None,
+        flat_rule="strict",flat_codes=None):
     indices = {c:j for j,c in enumerate(m.codes)}
     pos = {}
     cash = 30000.
@@ -134,7 +142,7 @@ def run(m,stress,policy,plans,output,unsettled_sell=None,extension=None,carry_ca
         targets = [c for c in row if c!="cash"]
         goals[day] = {indices[c] for c in targets}
         account,book,waiting,skipped = session(m,i,opening,targets,cash,stress,DELAYS[policy],indices,
-                                               unsettled_sell,extension,carry_cap)
+                                               unsettled_sell,extension,carry_cap,flat_rule,flat_codes)
         orders.extend(book)
         cash = account["cash"]
         pos = account["positions"]
@@ -161,10 +169,14 @@ def run(m,stress,policy,plans,output,unsettled_sell=None,extension=None,carry_ca
         result.update(exit_minutes=60,extend_rotation=extension(["target"]))
     if carry_cap is not None:
         result.update(carry_cap=carry_cap)
+    if flat_rule!="strict":
+        result.update(flat_rule=flat_rule)
+    if flat_codes is not None:
+        result.update(flat_codes=sorted(flat_codes))
     weights = verify(m,goals,SimpleNamespace(**result),output,allocate=partial(reserve,buffer=.02))
     if carry_cap is not None:
         result.update(single_peak=weights.max(),over30=int((weights>.30).sum()))
-    if policy=="base" and extension is None and carry_cap is None:
+    if policy=="base" and extension is None and carry_cap is None and flat_rule=="strict":
         source = ROOT/"v128"/m.pool/f"{int(stress)}_buffer"
         for name,df in (("orders",book),("daily",ledger.iloc[:,:8])):
             old = pd.read_csv(source/(name+".csv"),parse_dates=[df.columns[0]],dtype={"code":str})
