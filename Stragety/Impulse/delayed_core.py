@@ -133,10 +133,16 @@ def session(m,i,opening,targets,cash,stress,delays,indices,unsettled_sell=None,e
 
 
 def run(m,stress,policy,plans,output,unsettled_sell=None,extension=None,carry_cap=None,
-        flat_rule="strict",flat_codes=None,router=None,limits=None,shortage=None):
+        flat_rule="strict",flat_codes=None,router=None,limits=None,shortage=None,
+        capital=30000,span=None):
     indices = {c:j for j,c in enumerate(m.codes)}
     pos = {}
-    cash = 30000.
+    assert np.isfinite(capital) and capital>0
+    if span is not None:
+        begin = m.days.get_loc(span[0])
+        end = m.days.get_loc(span[1])
+        assert 0<begin<=end and plans.index.equals(m.days[begin:end+1])
+    cash = float(capital)
     claims = defaultdict(float)
     unpaid = 0.
     day_rows = []
@@ -165,18 +171,20 @@ def run(m,stress,policy,plans,output,unsettled_sell=None,extension=None,carry_ca
         day_rows.append((day,cash,unpaid,nav,len(targets),missing,stranded,blocked,waiting,skipped))
     ledger = pd.DataFrame(day_rows,columns="day cash due nav targets missing stranded blocked waiting skipped".split())
     book = pd.DataFrame(orders,columns="date minute code side submit limit qty price fee cash".split())
-    path = np.r_[30000.,ledger.nav]
+    path = np.r_[capital,ledger.nav]
     years = (plans.index[-1]-m.days[m.days.get_loc(plans.index[0])-1]).days/365.25
     key = f"{int(stress)}_{policy}"
     out = output/m.pool/key
     out.mkdir(parents=True,exist_ok=True)
     book.to_csv(out/"orders.csv",index=False)
     ledger.to_csv(out/"daily.csv",index=False)
-    result = dict(key=key,pool=m.pool,policy=policy,stress=stress,capital=30000,year=2021,
-                  lag=5,wait=5,age=2,latency=5,attempts=len(book),cagr=(path[-1]/30000.)**(1/years)-1,
+    result = dict(key=key,pool=m.pool,policy=policy,stress=stress,capital=capital,year=2021 if span is None else plans.index[0].year,
+                  lag=5,wait=5,age=2,latency=5,attempts=len(book),cagr=(path[-1]/capital)**(1/years)-1,
                   dd=(path/np.maximum.accumulate(path)-1).min(),coverage=1-ledger.missing.sum()/ledger.targets.sum(),
                   stranded=(ledger.stranded>0).sum(),blocked=ledger.blocked.sum(),skipped=ledger.skipped.sum(),
                   waiting=ledger.waiting.sum(),final=path[-1])
+    if span is not None:
+        result.update(span=span)
     if extension is not None:
         result.update(exit_minutes=60,extend_rotation=extension(["target"]))
     if carry_cap is not None:
@@ -187,9 +195,9 @@ def run(m,stress,policy,plans,output,unsettled_sell=None,extension=None,carry_ca
         result.update(flat_codes=sorted(flat_codes))
     weights = verify(m,goals,SimpleNamespace(**result),output,allocate=partial(reserve,buffer=.02),
                      reprice=router.reprice if router is not None else None,limits=limits,shortage=shortage)
-    if carry_cap is not None:
+    if carry_cap is not None or span is not None:
         result.update(single_peak=weights.max(),over30=int((weights>.30).sum()))
-    if policy=="base" and extension is None and carry_cap is None and flat_rule=="strict" and limits is None:
+    if span is None and capital==30000 and policy=="base" and extension is None and carry_cap is None and flat_rule=="strict" and limits is None:
         source = ROOT/"v128"/m.pool/f"{int(stress)}_buffer"
         for name,df in (("orders",book),("daily",ledger.iloc[:,:8])):
             old = pd.read_csv(source/(name+".csv"),parse_dates=[df.columns[0]],dtype={"code":str})

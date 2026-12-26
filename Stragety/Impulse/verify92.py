@@ -21,7 +21,12 @@ def verify(m,targets,x,root=OUT,allocate=None,frames=None,entry_cap=None,reprice
     assert not orders.duplicated(["date","code","minute"]).any()
     assert len(orders)==x.attempts
     start = m.days.searchsorted(str(x.year))
-    assert daily.index.equals(m.days[start:]) and orders.date.isin(daily.index).all()
+    stop = len(m.days)
+    if getattr(x,"span",None) is not None:
+        start = m.days.get_loc(x.span[0])
+        stop = m.days.get_loc(x.span[1])+1
+        assert 0<start<stop<=len(m.days)
+    assert daily.index.equals(m.days[start:stop]) and orders.date.isin(daily.index).all()
     groups = {d:list(g.itertuples()) for d,g in orders.groupby("date")}
     capital = float(x.capital)
     positions = np.zeros(len(m.codes),dtype=int)
@@ -131,7 +136,7 @@ def verify(m,targets,x,root=OUT,allocate=None,frames=None,entry_cap=None,reprice
         weights.append(float(max(positions*m.close[i])/nav))
         peak = max(peak,nav)
         dd = min(dd,nav/peak-1)
-    years = (m.days[-1]-m.days[start-1]).days/365.25
+    years = (m.days[stop-1]-m.days[start-1]).days/365.25
     assert abs((nav/x.capital)**(1/years)-1-x.cagr)<1e-9 and abs(dd-x.dd)<1e-9
     assert abs(1-daily.missing.sum()/daily.targets.sum()-x.coverage)<1e-10
     return np.array(weights)
