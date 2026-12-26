@@ -1,0 +1,59 @@
+"""Transactional simulated minutes. No broker, orders or account access. See V152.md."""
+from copy import deepcopy
+from budget_checkpoint import pin_budget
+from order_guard import active,free_cash,guard,number,report
+from paper_core import propose
+
+
+def begin(state):
+    state.update(stepped=True,minute=36+3*state["stress"],waiting=0,skipped=False,
+                 extended=False,finished=set(state["opening"])==set(state["targets"]))
+
+
+def advance(previous,codes,stamp,*,minute,reports,quotes):
+    guard(not previous["sealed"] and not previous["halt"],"session unavailable")
+    guard(type(minute) is int,"invalid minute")
+    if minute==previous["minute"] and "minute_stamp" in previous:
+        guard(stamp==previous["minute_stamp"],"conflicting minute")
+        return previous,[]
+    guard(not previous["finished"] and minute==previous["minute"]+1 and minute<=111,"minute gap or closed")
+    guard(type(reports) is list and type(quotes) is dict,"invalid snapshot")
+    state = deepcopy(previous)
+    for message in reports:
+        guard(message["day"]==state["day"] and isinstance(message["args"],(tuple,list)),"wrong report")
+        report(state,*message["args"])
+    targets = set(state["targets"])
+    opening = set(state["opening"])
+    guard(set(quotes)==targets|opening,"missing quotes")
+    for c,q in quotes.items():
+        guard(q["code"]==c and q["day"]==state["day"] and type(q["minute"]) is int and
+              q["minute"]==minute-2,"quote time or symbol")
+        guard(all(number(q[k]) and q[k]>0 for k in ("reference","close")) and
+              number(q["volume"]) and q["volume"]>=0,"invalid quote")
+    state.update(minute=minute,minute_stamp=stamp)
+    pending = active(state)
+    selling = opening-targets
+    buying = targets-opening
+    unsold = selling.intersection(state["positions"])
+    buy = (57 if selling else 38)+3*state["stress"]
+    if minute==buy:
+        state["extended"] = bool(not targets and selling and (unsold or pending))
+        state["skipped"] = bool(buying and pending)
+    end = buy+(40 if state["extended"] else 20)
+    requests = []
+    if minute<end and (not state["skipped"] or minute==buy):
+        if pending and (not state["extended"] or unsold):
+            state["waiting"] += 1
+        if unsold and (minute<buy or state["extended"]):
+            state,requests = propose(state,minute,codes,quotes,age=2,independent_sales=True,
+                                     sell_only=True,exit_minutes=60 if state["extended"] else 20)
+        elif buying and minute>=buy and not unsold and not state["skipped"] and not pending:
+            if minute==buy:
+                snapshot = {c:quotes[c] for c in targets}
+                state,_ = pin_budget(state,codes,stamp,minute=minute,quotes=snapshot)
+            guard("budget_stamp" in state,"unapproved budget")
+            state,requests = propose(state,minute,codes,quotes,age=2)
+    guard(free_cash(state)>=-1e-5,"overcommitted")
+    state["finished"] = not active(state) and (minute+1>=end or state["skipped"] or
+                         (not buying and not selling.intersection(state["positions"])))
+    return state,requests

@@ -16,7 +16,7 @@ def digest(payload):
     return hashlib.sha256(payload.encode()).hexdigest()
 
 
-def initialize(path,*,calendar=None,universe=None,budget_policy=None,**configuration):
+def initialize(path,*,calendar=None,universe=None,budget_policy=None,stepped=False,**configuration):
     state = start(**configuration)
     config = None
     if calendar is not None or universe is not None:
@@ -29,6 +29,11 @@ def initialize(path,*,calendar=None,universe=None,budget_policy=None,**configura
         guard(config is not None and budget_policy in ("full","half","lots"),"invalid budget policy")
         guard(not state["positions"] and not state["targets"],"start in cash")
         state.update(budget_policy=budget_policy,mode="cash",remaining=0)
+    guard(type(stepped) is bool,"invalid execution mode")
+    if stepped:
+        from minute_checkpoint import begin
+        guard(budget_policy is not None,"steps require budget policy")
+        begin(state)
     with Path(path).open("xb"):
         pass
     with closing(sqlite3.connect(path)) as db,db:
@@ -59,6 +64,7 @@ def apply(path,day,command,**data):
     error = None
     created = False
     matched = None
+    requests = []
     with closing(sqlite3.connect(Path(path).resolve().as_uri()+"?mode=rw",uri=True,timeout=15)) as db,db:
         db.execute("PRAGMA synchronous=FULL")
         db.execute("BEGIN IMMEDIATE")
@@ -68,6 +74,21 @@ def apply(path,day,command,**data):
             error = ValueError(state["halt"])
         elif state["day"]!=day:
             raise ValueError("wrong session")
+        elif state.get("stepped") and command in ("budget","intent","report"):
+            state["halt"] = "minute required"
+            error = ValueError(state["halt"])
+        elif command=="minute":
+            from minute_checkpoint import advance
+            guard(state.get("stepped"),"not a minute journal")
+            config = db.execute("SELECT data FROM schedule").fetchone()[0]
+            guard(digest(config)==state["schedule"],"calendar damaged")
+            try:
+                stamp = digest(encode(data))
+                state,requests = advance(state,json.loads(config)["universe"],stamp,**data)
+                created = bool(requests)
+            except (ValueError,KeyError,TypeError,ArithmeticError) as exc:
+                state["halt"] = str(exc) or "invalid minute"
+                error = exc
         elif command=="roll":
             from session_guard import open_next
             guard("schedule" in state,"single session")
@@ -78,6 +99,9 @@ def apply(path,day,command,**data):
                 if "budget_policy" in state:
                     from budget_checkpoint import roll_policy
                     roll_policy(state,current,data["signal"])
+                if state.get("stepped"):
+                    from minute_checkpoint import begin
+                    begin(current)
                 current["schedule"] = state["schedule"]
                 state = current
             except (ValueError,KeyError,TypeError) as exc:
@@ -110,6 +134,8 @@ def apply(path,day,command,**data):
                 error = exc
         elif command in ("snapshot","seal"):
             try:
+                if command=="seal" and state.get("stepped"):
+                    guard(state["finished"],"unfinished minutes")
                 matched = reconcile(state,**data)
                 if matched and command=="seal":
                     state["sealed"] = True
@@ -128,4 +154,7 @@ def apply(path,day,command,**data):
             append(db,dict(command=command,day=day,args=data),state)
     if error:
         raise error
-    return dict(created=created,matched=matched,unsettled=sorted(active(state)),state=state)
+    result = dict(created=created,matched=matched,unsettled=sorted(active(state)),state=state)
+    if command=="minute":
+        result["requests"] = requests
+    return result
