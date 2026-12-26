@@ -6,8 +6,10 @@ from paper_core import propose
 from lot_core import independent
 
 
-def allocate_budget(account,minute,codes,quotes,carry_cap=None,exposure=1.,shortage=None):
+def allocate_budget(account,minute,codes,quotes,carry_cap=None,exposure=1.,shortage=None,entry_cap=None):
     guard(not active(account) and not account["halt"],"unresolved account")
+    if entry_cap is not None:
+        guard(carry_cap is None and number(entry_cap) and 0<entry_cap<=1,"bad entry cap")
     sales = set(account["opening"])-set(account["targets"])
     begin = (57 if sales else 38)+3*account["stress"]
     names = sorted(set(account["targets"])-set(account["opening"]),key=codes.index)
@@ -40,8 +42,9 @@ def allocate_budget(account,minute,codes,quotes,carry_cap=None,exposure=1.,short
             values = shortage.assign(account,names,slot,bars,ref,values)
         account = deepcopy(account)
         account["budget"] = {c:float(values[i]) for i,c in enumerate(names)}
-        if carry_cap is not None and account["positions"]:
-            guard(number(carry_cap) and 0<carry_cap<=1,"bad carry cap")
+        cap = carry_cap if account["positions"] and carry_cap is not None else entry_cap
+        if cap is not None:
+            guard(number(cap) and 0<cap<=1,"bad carry cap")
             value = account["cash"]
             for c,n in account["positions"].items():
                 q = quotes[c]
@@ -49,11 +52,11 @@ def allocate_budget(account,minute,codes,quotes,carry_cap=None,exposure=1.,short
                 guard(number(q["close"]) and q["close"]>0,"bad holding price")
                 value += n*q["close"]
             for c in names:
-                account["budget"][c] = min(account["budget"][c],value*carry_cap)
+                account["budget"][c] = min(account["budget"][c],value*cap)
         guard(sum(account["budget"].values())<=budget+1e-6,"budget exceeded")
     return account
 
 
-def batch(account,minute,codes,quotes,carry_cap=None,exposure=1.,shortage=None):
-    account = allocate_budget(account,minute,codes,quotes,carry_cap,exposure,shortage)
+def batch(account,minute,codes,quotes,carry_cap=None,exposure=1.,shortage=None,entry_cap=None):
+    account = allocate_budget(account,minute,codes,quotes,carry_cap,exposure,shortage,entry_cap)
     return propose(account,minute,codes,quotes,2)

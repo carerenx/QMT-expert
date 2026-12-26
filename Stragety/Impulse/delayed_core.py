@@ -55,7 +55,7 @@ def queue(events,t,request,fill,delays):
 
 def session(m,i,opening,targets,cash,stress,delays,indices,unsettled_sell=None,extension=None,
             carry_cap=None,flat_rule="strict",flat_codes=None,router=None,exposure=1.,shortage=None,
-            refill=None):
+            refill=None,entry_cap=None):
     day = str(m.days[i].date())
     account = start(day,float(cash),opening,targets,stress)
     if refill is not None:
@@ -119,7 +119,7 @@ def session(m,i,opening,targets,cash,stress,delays,indices,unsettled_sell=None,e
             assert all(r[2]==-1 for r in requests)
         else:
             account,requests = batch(account,t,m.codes,quotes,carry_cap=carry_cap,exposure=exposure,
-                                     shortage=shortage)
+                                     shortage=shortage,entry_cap=entry_cap)
         assert free_cash(account)>=-1e-5
         for request in requests:
             key,c,side,submit,limit = request
@@ -142,7 +142,9 @@ def session(m,i,opening,targets,cash,stress,delays,indices,unsettled_sell=None,e
 
 def run(m,stress,policy,plans,output,unsettled_sell=None,extension=None,carry_cap=None,
         flat_rule="strict",flat_codes=None,router=None,limits=None,shortage=None,
-        capital=30000,span=None,add_days=None):
+        capital=30000,span=None,add_days=None,entry_cap=None):
+    if entry_cap is not None:
+        assert carry_cap is None and .2<=entry_cap<=1.
     indices = {c:j for j,c in enumerate(m.codes)}
     pos = {}
     assert np.isfinite(capital) and capital>0
@@ -170,9 +172,9 @@ def run(m,stress,policy,plans,output,unsettled_sell=None,extension=None,carry_ca
         # in the session. All overnight shares stay in the parent account.
         adding = add_days is not None and day in add_days and set(opening)<=set(targets)
         account,book,waiting,skipped = session(m,i,{} if adding else opening,targets,cash,stress,DELAYS[policy],indices,
-                                               unsettled_sell,extension,carry_cap,flat_rule,flat_codes,router,
+                                               unsettled_sell,extension,None if adding else carry_cap,flat_rule,flat_codes,router,
                                                1. if limits is None else limits[day],shortage,
-                                               refill=opening if adding else None)
+                                               refill=opening if adding else None,entry_cap=entry_cap)
         orders.extend(book)
         cash = account["cash"]
         pos = account["positions"]
@@ -206,16 +208,18 @@ def run(m,stress,policy,plans,output,unsettled_sell=None,extension=None,carry_ca
         result.update(exit_minutes=60,extend_rotation=extension(["target"]))
     if carry_cap is not None:
         result.update(carry_cap=carry_cap)
+    if entry_cap is not None:
+        result.update(entry_cap=entry_cap)
     if flat_rule!="strict":
         result.update(flat_rule=flat_rule)
     if flat_codes is not None:
         result.update(flat_codes=sorted(flat_codes))
     weights = verify(m,goals,SimpleNamespace(**result),output,allocate=partial(reserve,buffer=.02),
                      reprice=router.reprice if router is not None else None,limits=limits,shortage=shortage,
-                     add_days=add_days)
-    if carry_cap is not None or span is not None or add_days is not None:
+                     add_days=add_days,entry_cap=entry_cap)
+    if carry_cap is not None or entry_cap is not None or span is not None or add_days is not None:
         result.update(single_peak=weights.max(),over30=int((weights>.30).sum()))
-    if span is None and capital==30000 and policy=="base" and extension is None and carry_cap is None and flat_rule=="strict" and limits is None:
+    if span is None and capital==30000 and policy=="base" and extension is None and carry_cap is None and entry_cap is None and flat_rule=="strict" and limits is None:
         source = ROOT/"v128"/m.pool/f"{int(stress)}_buffer"
         for name,df in (("orders",book),("daily",ledger.iloc[:,:8])):
             old = pd.read_csv(source/(name+".csv"),parse_dates=[df.columns[0]],dtype={"code":str})
