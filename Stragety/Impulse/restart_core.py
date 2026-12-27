@@ -45,7 +45,10 @@ def empty_events(daily,rounds):
 
 
 def case(m,experiment,root,start,capital,arm,stress=True,allocate=Shortage,add_days=None,
-         carry_cap=None,entry_cap=None):
+         carry_cap=None,entry_cap=None,flat_rule="strict",flat_codes=None):
+    assert flat_rule in ("strict","sell")
+    if flat_codes is not None:
+        assert flat_rule=="sell" and set(flat_codes)<=set(m.codes[1:])
     if arm in ("confirmed","fixed"):
         assert isinstance(add_days,set) and add_days<=set(experiment[0].index)
     else:
@@ -55,9 +58,9 @@ def case(m,experiment,root,start,capital,arm,stress=True,allocate=Shortage,add_d
     allocator = allocate(m.codes,plans) if arm=="lots" else None
     out = Path(root)/start/str(capital)/arm
     span = (plans.index[0],plans.index[-1])
-    row = run(m,stress,"long",plans,out,separate,lambda names:not names,flat_rule="strict",router=router,
+    row = run(m,stress,"long",plans,out,separate,lambda names:not names,flat_rule=flat_rule,router=router,
               limits=None if arm=="full" else limits,shortage=allocator,capital=capital,span=span,add_days=add_days,
-              carry_cap=carry_cap,entry_cap=entry_cap)
+              carry_cap=carry_cap,entry_cap=entry_cap,flat_codes=flat_codes)
     assert not router.audit
     path = out/m.pool/row["key"]
     daily = pd.read_csv(path/"daily.csv",index_col="day")

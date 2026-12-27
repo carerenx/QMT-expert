@@ -94,7 +94,8 @@ class Router:
             if b[4]<=0 or b[5]<=0 or not b[2]-.011<=b[5]/b[4]<=b[1]+.011:
                 continue
             if b[1]==b[2] and abs(b[3]/ref-1)>.045:
-                if getattr(x,"flat_rule","strict")!="sell" or a.side>0 or b[3]<ref:
+                eligible = not hasattr(x,"flat_codes") or a.code in x.flat_codes
+                if not eligible or getattr(x,"flat_rule","strict")!="sell" or a.side>0 or b[3]<ref:
                     continue
             px = b[1 if a.side==1 else 2] if x.stress else max(b[2],min(b[1],b[5]/b[4]))
             if (px-a.limit)*a.side>1e-9:
