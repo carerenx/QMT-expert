@@ -1,4 +1,4 @@
-"""Read-only second calculation for archived V116 inputs. V189.md."""
+"""Read-only second calculation for archived V116 inputs. V189.md and V190.md."""
 from fractions import Fraction
 import json
 import math
@@ -47,6 +47,7 @@ def preview(data):
     start = math.floor(1000*cut[1])+1
     grid = sorted({end,end+1,start-1,start})
     examples = {}
+    exceptions = []
     for tick in grid:
         price = tick/1000
         mode = direction(price,cut)
@@ -54,11 +55,16 @@ def preview(data):
         if abs(change-1)>=.12:
             examples[str(price)] = "outside_review_range"
             continue
+        label = f"{price:.3f}"
+        examples[label] = mode
         for result in bounded(**data,quote=dict(q,close=[price]+prices[1:])):
             actual = "dip" if result["long_move"]<-.04 else "jump" if result["short_move"]>.025 else "cash"
-            guard(actual==mode,"ETF rounding conflict")
-        examples[f"{price:.3f}"] = mode
-    return dict(day=day,assessment="conditional",assumed_reference=prices[0],
+            if actual!=mode:
+                examples[label] = "needs_review"
+                exceptions.append(label)
+                break
+    status = "conditional_with_exceptions" if exceptions else "conditional"
+    return dict(day=day,assessment=status,review_prices=exceptions,assumed_reference=prices[0],
                 dip_below=str(cut[0]),jump_above=str(cut[1]),dip_first=True,examples=examples)
 
 
@@ -145,6 +151,8 @@ def review(data,quotes,counters):
         mode = direction(q["close"][0],cut)
         obs = bounded(**data,quote=q)
         for endpoint,expected in zip(("turnover","upper"),obs,strict=True):
+            actual = "dip" if expected["long_move"]<-.04 else "jump" if expected["short_move"]>.025 else "cash"
+            guard(actual==mode,"observed ETF rounding conflict")
             state,missing,count = independently(data,q,mode,ranks,amounts[endpoint])
             guard(count==expected["eligible"] and state==expected["state"],"ranking or boundary conflict")
             states.append(state)

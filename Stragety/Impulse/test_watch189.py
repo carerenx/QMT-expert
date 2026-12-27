@@ -46,8 +46,12 @@ class Watch(unittest.TestCase):
         self.assertEqual(direction("4.10",(3.84,4.10)),"cash")
 
     def test_original_rounding_stops(self):
-        with self.assertRaisesRegex(ValueError,"ETF rounding conflict"):
-            preview(self.data)
+        guide = preview(self.data)
+        self.assertIn("3.840",guide["review_prices"])
+        self.assertEqual(guide["examples"]["3.840"],"needs_review")
+        q,counters = mock(PLAN[0],4.,3.84,3.84)
+        with self.assertRaisesRegex(ValueError,"observed ETF rounding conflict"):
+            review(self.data,q,counters)
 
     def test_conflict(self):
         self.quotes["five"]["close"][0] = 4.

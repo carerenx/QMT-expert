@@ -1,4 +1,4 @@
-# 离线检查 python Stragety/Impulse/Impulse_v189_watch.py。只读已保存的V116，无采集、实盘入口，见V189.md。
+# 离线检查 python Stragety/Impulse/Impulse_v189_watch.py。只读已保存的V116，无采集、实盘入口，见V189.md、V190.md。
 # 十点宽基十日跌超4%优先20日高波动五股持12日，三日涨超2.5%取滞后动量五股3日。成交额中位1亿、
 # 3至90元、有量、绝对涨跌低于9.3%。关键量额待核、两路目标或急跌第三日确认分歧均停止。
 from datetime import datetime,timedelta,timezone
