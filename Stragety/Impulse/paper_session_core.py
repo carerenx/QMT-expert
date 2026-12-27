@@ -11,10 +11,12 @@ from journal_replay_core import quote
 from rematch_core import Router
 
 
-def session(db,m,i,state,indices,flat_rule="strict"):
+def session(db,m,i,state,indices,flat_rule="strict",*,rest_minutes=10):
     day = state["day"]
     age = quote_age(state)
-    router = Router(10,early=True)
+    if type(rest_minutes) is not int or rest_minutes not in (0,10):
+        raise ValueError("invalid residual window")
+    router = Router(rest_minutes,early=True)
     router.begin(m,i,True,indices)
     cash = state["cash"]
     events = defaultdict(list)
