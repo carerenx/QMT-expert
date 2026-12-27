@@ -7,7 +7,12 @@ from rejection_guard_core import REJECTION,rejected_keys
 
 
 def review(path,day,supplement=None):
-    previous,command,stopped,codes = verified_tail(path,day)
+    return verify(*verified_tail(path,day),supplement=supplement)
+
+
+def verify(previous,command,stopped,codes,supplement=None):
+    """Replay a verified journal tail or an isolated in-memory experiment."""
+    day = stopped["day"]
     guard(stopped["halt"]==REJECTION and rejected_keys(stopped),"not a paired rejection")
     guard("paired" in previous and previous["stepped"] and not previous["halt"]
           and not previous["sealed"] and previous["day"]==day,"invalid prior state")
