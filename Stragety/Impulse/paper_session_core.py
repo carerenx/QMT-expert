@@ -47,7 +47,7 @@ def session(db,m,i,state,indices,flat_rule="strict",*,rest_minutes=10):
     return state,orders,router.trades,counts
 
 
-def generate(db,m,schedule,policy,*,capital=30000,flat_rule="strict",verified_listings=False):
+def generate(db,m,schedule,policy,*,capital=30000,flat_rule="strict",verified_listings=False,formation_window=False):
     if type(verified_listings) is not bool:
         raise ValueError("invalid listing flag")
     if flat_rule not in ("strict","sell"):
@@ -55,7 +55,15 @@ def generate(db,m,schedule,policy,*,capital=30000,flat_rule="strict",verified_li
     if type(capital) not in (int,float) or not isfinite(capital) or capital<=0:
         raise ValueError("invalid starting capital")
     calendar = list(schedule)
-    assert len(calendar)==1355 and calendar[0]=="2021-01-04" and calendar[-1]=="2026-08-06"
+    if type(formation_window) is not bool:
+        raise ValueError("invalid formation window")
+    if formation_window:
+        # V230: V211/V219 common endpoint, including two initial cash days.
+        assert len(calendar)==1006 and calendar[0]=="2021-01-04" and calendar[-1]=="2025-03-03"
+        assert calendar==m.days[m.days.year>=2021].strftime("%Y-%m-%d").tolist()
+        assert verified_listings and policy=="limited"
+    else:
+        assert len(calendar)==1355 and calendar[0]=="2021-01-04" and calendar[-1]=="2026-08-06"
     indices = {c:j for j,c in enumerate(m.codes)}
     cash = float(capital)
     pending = {}
