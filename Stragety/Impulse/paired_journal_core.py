@@ -63,6 +63,19 @@ def derive(db,previous,config,data):
     prior = history_at(db,previous,codes)
     state = dict(codes=codes,date=previous["day"],version=VERSION,targets=previous["targets"],
                  remaining=previous["remaining"],mode=previous["mode"])
+    signal,anchors = agree(prior,state,quotes,day)
+    if previous.get("standby",0)>0:
+        guard(not previous["positions"] and not previous["targets"] and not previous["claims"]
+              and previous["remaining"]==0 and previous["mode"]=="cash","not an empty account")
+        signal = dict(state,date=day)
+    if signal["mode"]=="dip" and signal["remaining"]==11:
+        signal["anchor"] = anchors["minute"]
+    return signal,anchors["five"]
+
+
+def agree(prior,state,quotes,day):
+    guard(type(quotes) is dict and set(quotes)==set(SOURCES),"need both sources")
+    codes = state["codes"]
     states = []
     anchors = {}
     for key in SOURCES:
@@ -76,14 +89,14 @@ def derive(db,previous,config,data):
         check_quote(anchors[key],day,30)
     guard(quotes["minute"]["reference"]==quotes["five"]["reference"],"reference conflict")
     guard(all(s==states[0] for s in states),"signal conflict")
-    signal = states[0].copy()
-    if signal["mode"]=="dip" and signal["remaining"]==11:
-        signal["anchor"] = anchors["minute"]
-    return signal,anchors["five"]
+    return states[0].copy(),anchors
 
 
 def bind(previous,current,data,second):
     current.update(paired=previous["paired"],morning_reference=data["quotes"]["minute"]["reference"])
+    if "standby" in previous:
+        current["standby"] = max(previous["standby"]-1,0)
+        current["clock_record"] = previous["clock_record"]
     if current["mode"]=="dip":
         records = current["recovery"]
         if current["remaining"]==11:

@@ -21,14 +21,28 @@ def quotes_at(m,i):
     return dict(minute=q,five=deepcopy(q))
 
 
-def simulate(path,m,rule,first,capital=50000,*,through=None):
+def clock_evidence(m,start):
+    eligible = m.days.get_loc("2021-01-04")
+    begin = max(start-40,eligible)
+    assert begin>=20 and start>=begin
+    dates = m.days[begin-20:start].strftime("%Y-%m-%d").tolist()
+    warmup = [bar_at(m,i) for i in range(begin-20,begin)]
+    sessions = []
+    for i in range(begin,start):
+        bar = bar_at(m,i)
+        sessions.append(dict(quotes=quotes_at(m,i),bars=dict(minute=bar,five=deepcopy(bar))))
+    return dict(dates=dates,warmup=warmup,sessions=sessions)
+
+
+def simulate(path,m,rule,first,capital=50000,*,through=None,recover=False):
     index = {c:j for j,c in enumerate(m.codes)}
     cash = float(capital)
     start = m.days.get_loc(first)
     assert start>=20 and rule in ("strict","sell")
     calendar = m.days[start-1:].strftime("%Y-%m-%d").tolist()
     seed = [bar_at(m,i) for i in range(start-20,start)]
-    initialize(path,calendar=calendar,universe=m.codes,budget_policy="limited",stepped=True,
+    clock = clock_evidence(m,start) if recover else None
+    initialize(path,calendar=calendar,universe=m.codes,budget_policy="limited",stepped=True,clock_inputs=clock,
                day=calendar[0],cash=cash,positions={},targets=[],stress=True,paired_history=seed)
     pos = {}
     due = {}
@@ -56,6 +70,11 @@ def simulate(path,m,rule,first,capital=50000,*,through=None):
         result = apply(path,last,"roll",account=account,actions=actions,quotes=quotes_at(m,i))
         opened = result["state"]
         targets = set(opened["targets"])
+        if recover:
+            counts_left = opened["clock_record"]["initial"]
+            assert opened["standby"]==max(0,counts_left-(i-start+1))
+            if i-start<counts_left:
+                assert not targets and not pos and not due and cash==capital
         sellable = pos.copy()
         state,orders,fills,counts = session(path,m,i,opened,index,rule)
         batches.extend(orders)
@@ -93,6 +112,8 @@ def simulate(path,m,rule,first,capital=50000,*,through=None):
         ledger.append(dict(day=day,cash=cash,due=sum(due.values()),nav=value+cash+sum(due.values()),
                            targets=len(targets),missing=missing,stranded=stranded,blocked=bool(missing and stranded),
                            waiting=state["waiting"],skipped=state["skipped"]))
+        if recover:
+            counts.update(initial=counts_left,standby=opened["standby"])
         log.append(dict(day=day,pool=m.pool,flat_rule=rule,orders=len(orders),fills=len(fills),
                         mode=state["mode"],left=state["remaining"],picks=" ".join(state["targets"]),
                         fees=sum(v[6] for v in fills),**counts))

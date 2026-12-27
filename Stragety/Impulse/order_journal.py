@@ -16,7 +16,7 @@ def digest(payload):
     return hashlib.sha256(payload.encode()).hexdigest()
 
 
-def initialize(path,*,calendar=None,universe=None,budget_policy=None,stepped=False,paired_history=None,**configuration):
+def initialize(path,*,calendar=None,universe=None,budget_policy=None,stepped=False,paired_history=None,clock_inputs=None,**configuration):
     state = start(**configuration)
     config = None
     if calendar is not None or universe is not None:
@@ -36,6 +36,10 @@ def initialize(path,*,calendar=None,universe=None,budget_policy=None,stepped=Fal
         from minute_checkpoint import begin
         guard(budget_policy is not None,"steps require budget policy")
         begin(state)
+    if clock_inputs is not None:
+        from initial_clock_core import infer
+        guard(stepped and budget_policy=="limited" and paired_history is not None,"need a paired journal")
+        state.update(infer(universe,calendar[1],paired_history,clock_inputs))
     with Path(path).open("xb"):
         pass
     with closing(sqlite3.connect(path)) as db,db:
