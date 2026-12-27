@@ -3,6 +3,7 @@ from halt_review_core import verified_tail,replay
 from minute_checkpoint import advance
 from order_guard import guard
 from order_journal import digest,encode
+from pending_receipt_core import outstanding
 from rejection_guard_core import REJECTION,rejected_keys
 
 
@@ -30,4 +31,4 @@ def verify(previous,command,stopped,codes,supplement=None):
     result = initial if supplement is None else replay(previous,command,token,supplement)
     after = sorted(k for k,v in result["terminal"].items() if v==["rejected",0])
     return dict(**result,read_only=True,orders_allowed=False,rejected_at_stop=rejected_keys(stopped),
-                rejected_after_review=after)
+                rejected_after_review=after,**outstanding(previous,result))

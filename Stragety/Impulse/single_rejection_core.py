@@ -6,6 +6,7 @@ import sqlite3
 from minute_checkpoint import advance
 from order_guard import active
 from order_journal import digest,encode
+from pending_receipt_core import validate_bounds
 from rejection_guard_core import REJECTION
 from rejection_review_core import verify
 
@@ -56,7 +57,7 @@ def check_balance(result,expected):
     assert result["positions"]==expected["positions"] and result["sellable"]==expected["sellable"]
 
 
-def experiment(m,rule,initial,evidence,key,lag):
+def experiment(m,rule,initial,evidence,key,lag,*,bounds=False):
     day = initial["day"]
     first = initial["minute"]
     cut = first+lag
@@ -105,10 +106,11 @@ def experiment(m,rule,initial,evidence,key,lag):
     check_balance(end,expected)
     change = end["cash"]-start["cash"]
     assert abs(change+sum(r.price*r.qty+r.fee for r in later))<1e-6
+    risk = validate_bounds(previous,start,end,later,victim["side"],change) if bounds else {}
     return dict(pool=m.pool,rule=rule,day=day,first=first,lag=lag,side=victim["side"],mode=initial["mode"],
                 rejected=victim["code"],qty=victim["qty"],batch=len(original),extra=len(accepted)+1-len(original),
                 pending=pending,later=len(later),received=len(seen),details=len(legs),change=change,
                 exposure=abs(change),cash_changed=abs(change)>1e-6,position_changed=current["positions"]!=end["positions"],
                 wait=max((t-cut for t,msg in tail),default=0),filled_before=sum(r.minute<cut for r in later),
                 filled_at_or_after=sum(r.minute>=cut for r in later),left=end["positions"].get(victim["code"],0),
-                unlocked=not end["locked"])
+                unlocked=not end["locked"],**risk)
