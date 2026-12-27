@@ -1,0 +1,27 @@
+day,asof,pair,pool,mode,miss
+2021-03-25,2021-03-10,original_turnover,original,dip,002601
+2022-04-22,2022-04-07,original_blend,original,dip,000960
+2022-04-22,2022-04-07,original_combined,original,dip,000960
+2022-04-22,2022-04-07,original_turn7,original,dip,000960
+2022-04-22,2022-04-07,original_turnover,original,dip,000960
+2022-04-22,2022-04-07,original_turnover,turnover,dip,002463
+2022-07-18,2022-07-01,original_combined,original,dip,002074
+2022-09-26,2022-09-08,original_blend,blend,dip,002271
+2022-09-26,2022-09-08,original_combined,combined,dip,002271
+2022-09-26,2022-09-08,original_combined,original,dip,600536
+2022-09-26,2022-09-08,original_turn7,turn7,dip,002271
+2022-09-26,2022-09-08,original_turnover,turnover,dip,601990
+2023-10-20,2023-09-27,original_combined,combined,dip,002607
+2023-10-20,2023-09-27,original_combined,original,dip,002456
+2023-10-20,2023-09-27,original_turn7,original,dip,002456
+2023-10-20,2023-09-27,original_turn7,turn7,dip,002607
+2024-09-13,2024-08-29,original_blend,original,dip,002709
+2024-09-13,2024-08-29,original_combined,original,dip,002466 002709
+2024-09-13,2024-08-29,original_turn7,original,dip,002709
+2024-09-13,2024-08-29,original_turnover,original,dip,002709
+2024-10-21,2024-09-27,original_combined,combined,dip,002600
+2024-10-21,2024-09-27,original_turn7,turn7,dip,002600
+2024-11-21,2024-11-06,original_blend,blend,dip,601698
+2024-11-21,2024-11-06,original_turn7,turn7,dip,601698
+2025-01-06,2024-12-19,original_blend,blend,dip,600745
+2025-01-06,2024-12-19,original_turnover,turnover,dip,600745
