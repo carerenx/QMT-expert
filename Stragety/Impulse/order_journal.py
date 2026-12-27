@@ -16,7 +16,7 @@ def digest(payload):
     return hashlib.sha256(payload.encode()).hexdigest()
 
 
-def initialize(path,*,calendar=None,universe=None,budget_policy=None,stepped=False,**configuration):
+def initialize(path,*,calendar=None,universe=None,budget_policy=None,stepped=False,paired_history=None,**configuration):
     state = start(**configuration)
     config = None
     if calendar is not None or universe is not None:
@@ -44,6 +44,9 @@ def initialize(path,*,calendar=None,universe=None,budget_policy=None,stepped=Fal
         if config is not None:
             db.execute("CREATE TABLE schedule(data TEXT NOT NULL)")
             db.execute("INSERT INTO schedule VALUES(?)",(config,))
+        if paired_history is not None:
+            from paired_journal_core import bootstrap
+            bootstrap(db,state,universe,paired_history)
         append(db,dict(init=configuration),state)
 
 
@@ -97,17 +100,25 @@ def apply(path,day,command,**data):
             config = db.execute("SELECT data FROM schedule").fetchone()[0]
             guard(digest(config)==state["schedule"],"calendar damaged")
             try:
-                current = open_next(state,json.loads(config),**data)
+                settings = json.loads(config)
+                transition = data
+                if "paired" in state:
+                    from paired_journal_core import derive,bind
+                    signal,second = derive(db,state,settings,data)
+                    transition = dict(signal=signal,actions=data["actions"],account=data["account"])
+                current = open_next(state,settings,**transition)
                 if "budget_policy" in state:
                     from budget_checkpoint import roll_policy
-                    roll_policy(state,current,data["signal"])
+                    roll_policy(state,current,transition["signal"])
+                if "paired" in state:
+                    bind(state,current,data,second)
                 if state.get("stepped"):
                     from minute_checkpoint import begin
                     begin(current)
                 current["schedule"] = state["schedule"]
                 state = current
-            except (ValueError,KeyError,TypeError) as exc:
-                state["halt"] = str(exc)
+            except (ValueError,KeyError,TypeError,IndexError,ArithmeticError) as exc:
+                state["halt"] = str(exc) or "invalid roll"
                 error = exc
         elif command=="budget":
             from budget_checkpoint import pin_budget
@@ -141,15 +152,22 @@ def apply(path,day,command,**data):
                 if command=="seal" and state.get("stepped"):
                     from recovery_checkpoint import POLICIES,settle_evidence
                     guard(state["finished"],"unfinished minutes")
-                    if state["budget_policy"] in POLICIES:
+                    if "paired" in state:
+                        from paired_journal_core import closing as paired_close,store
+                        config = db.execute("SELECT data FROM schedule").fetchone()[0]
+                        guard(digest(config)==state["schedule"],"calendar damaged")
+                        candidate,snapshot = paired_close(state,data,digest(encode(data)),json.loads(config)["universe"])
+                    elif state["budget_policy"] in POLICIES:
                         candidate = settle_evidence(state,data,digest(encode(data)))
                         snapshot = {k:v for k,v in data.items() if k!="benchmark"}
                 matched = reconcile(state,**snapshot)
                 if matched and command=="seal":
+                    if "paired" in state and not state["sealed"]:
+                        candidate["paired"] = state["paired"][1:]+[store(db,data["bars"]["minute"])]
                     state = candidate
                     state["sealed"] = True
-            except (ValueError,TypeError,KeyError,ArithmeticError) as exc:
-                state["halt"] = str(exc)
+            except (ValueError,TypeError,KeyError,IndexError,ArithmeticError) as exc:
+                state["halt"] = str(exc) or "invalid close"
                 error = exc
         elif command!="inspect":
             raise ValueError("unknown command")
