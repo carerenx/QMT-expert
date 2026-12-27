@@ -42,8 +42,9 @@ def initialize(path,*,calendar=None,universe=None,budget_policy=None,stepped=Fal
             listing_policy = "verified"
         guard(listing_policy in ("verified","legacy"),"invalid listing policy")
         state.update(listing_policy=listing_policy,locks={})
-    else:
-        guard(listing_policy is None,"listing policy needs paired history")
+    elif listing_policy is not None:
+        guard(listing_policy=="verified" and stepped and config is not None,"invalid listing policy")
+        state.update(listing_policy=listing_policy,locks={})
     if clock_inputs is not None:
         from initial_clock_core import infer
         guard(stepped and budget_policy=="limited" and paired_history is not None,"need a paired journal")

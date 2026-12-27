@@ -1,6 +1,7 @@
 """Offline independent order generation and simulated callbacks. V152.md, V164.md and V174.md."""
 from collections import defaultdict
 from math import floor,isfinite
+from listing_core import release
 import pandas as pd
 from observation_core import VERSION
 from order_journal import initialize,apply
@@ -43,7 +44,9 @@ def session(db,m,i,state,indices,flat_rule="strict"):
     return state,orders,router.trades,counts
 
 
-def generate(db,m,schedule,policy,*,capital=30000,flat_rule="strict"):
+def generate(db,m,schedule,policy,*,capital=30000,flat_rule="strict",verified_listings=False):
+    if type(verified_listings) is not bool:
+        raise ValueError("invalid listing flag")
     if flat_rule not in ("strict","sell"):
         raise ValueError("unknown flat rule")
     if type(capital) not in (int,float) or not isfinite(capital) or capital<=0:
@@ -52,7 +55,9 @@ def generate(db,m,schedule,policy,*,capital=30000,flat_rule="strict"):
     assert len(calendar)==1355 and calendar[0]=="2021-01-04" and calendar[-1]=="2026-08-06"
     indices = {c:j for j,c in enumerate(m.codes)}
     cash = float(capital)
+    pending = {}
     initialize(db,calendar=calendar,universe=m.codes,budget_policy=policy,stepped=True,
+               listing_policy="verified" if verified_listings else None,
                day=calendar[0],cash=cash,positions={},targets=[],stress=True)
     pos = {}
     due = defaultdict(float)
@@ -69,6 +74,7 @@ def generate(db,m,schedule,policy,*,capital=30000,flat_rule="strict"):
         if goals:
             left = (11 if mode=="dip" else 2)-(i-m.days.get_loc(plan["event"]))
         actions = {}
+        pending = {c:item for c,item in pending.items() if day<item[0]}
         for c,n in pos.items():
             j = indices[c]
             net = float(m.div[i,j])
@@ -78,9 +84,20 @@ def generate(db,m,schedule,policy,*,capital=30000,flat_rule="strict"):
                 actions[c] = dict(day=day,net=net,split=split,pay=pay)
                 due[pay] += n*net
                 pos[c] = floor(n*split+1e-8)
+                if split!=1 and verified_listings:
+                    first,qty = release(c,day,split,n,calendar)
+                    assert c not in pending and pos[c]==n+qty
+                    if first>day:
+                        pending[c] = (first,qty)
         cash += due.pop(day,0.)
+        sellable = pos.copy()
+        for c,item in pending.items():
+            sellable[c] -= item[1]
+            assert sellable[c]>=0
+            if not sellable[c]:
+                del sellable[c]
         if last:
-            account = dict(day=day,cash=cash,positions=pos,sellable=pos.copy(),open_keys=[])
+            account = dict(day=day,cash=cash,positions=pos,sellable=sellable.copy(),open_keys=[])
             signal = dict(version=VERSION,codes=m.codes,date=day,targets=goals,mode=mode,remaining=left)
             if policy in POLICIES and mode=="dip" and left==11:
                 signal["anchor"] = quote(m,i,32,"510300")
@@ -88,7 +105,7 @@ def generate(db,m,schedule,policy,*,capital=30000,flat_rule="strict"):
         else:
             opening = apply(db,day,"inspect")
         assert opening["state"]["targets"]==goals and opening["state"]["budget_policy"]==policy
-        sellable = pos.copy()
+        assert opening["state"]["sellable"]==sellable
         state,book,legs,counts = session(db,m,i,opening["state"],indices,flat_rule)
         batches.extend(book)
         trades.extend(legs)
