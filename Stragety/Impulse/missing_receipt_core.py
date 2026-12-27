@@ -72,7 +72,6 @@ def missing_case(m,rule,initial,item,evidence,verify_stop=None):
     earlier = 0
     subsequent = 0
     removed = 0
-    late = 0
     receipts = 0
     for t in range(first,max(99,cut)+1):
         data = ticks[day].get(t)

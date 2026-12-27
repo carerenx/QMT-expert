@@ -4,6 +4,7 @@ from budget_checkpoint import pin_budget
 from order_guard import quote_age,active,free_cash,guard,number,report,refill_day
 from paper_core import propose
 from rejection_guard_core import REJECTION,rejected_keys
+from receipt_deadline_core import OVERDUE,overdue_keys
 
 
 def begin(state):
@@ -14,6 +15,7 @@ def begin(state):
 def advance(previous,codes,stamp,*,minute,reports,quotes):
     guard(not previous["sealed"] and not previous["halt"],"session unavailable")
     guard(not rejected_keys(previous),"previous paired rejection")
+    guard(not overdue_keys(previous),"previous paired timeout")
     guard(type(minute) is int,"invalid minute")
     if minute==previous["minute"] and "minute_stamp" in previous:
         guard(stamp==previous["minute_stamp"],"conflicting minute")
@@ -44,6 +46,10 @@ def advance(previous,codes,stamp,*,minute,reports,quotes):
     if rejected_keys(state):
         # Save all validated callbacks in this minute, then stop before proposing or releasing a new batch.
         state["halt"] = REJECTION
+        return state,[]
+    # A receipt arriving exactly on the last modeled minute must be processed first.
+    if overdue_keys(state):
+        state["halt"] = OVERDUE
         return state,[]
     pending = active(state)
     selling = opening-targets

@@ -7,6 +7,7 @@ import sqlite3
 
 from order_guard import guard,start,prepare,report,reconcile,active
 from rejection_guard_core import REJECTION,rejected_keys
+from receipt_deadline_core import OVERDUE,overdue_keys
 
 
 def encode(obj):
@@ -94,6 +95,7 @@ def apply(path,day,command,**data):
         state = read(db)
         if command!="inspect":
             guard(state["halt"]!=REJECTION and not rejected_keys(state),REJECTION)
+            guard(state["halt"]!=OVERDUE and not overdue_keys(state),OVERDUE)
         if state["day"]!=day and command=="report":
             state["halt"] = "out-of-session report"
             error = ValueError(state["halt"])
@@ -111,10 +113,10 @@ def apply(path,day,command,**data):
                 stamp = digest(encode(data))
                 state,requests = advance(state,json.loads(config)["universe"],stamp,**data)
                 created = bool(requests)
-                if state["halt"]==REJECTION:
-                    guard(not requests,"request after rejection")
+                if state["halt"] in (REJECTION,OVERDUE):
+                    guard(not requests,"request after stop")
                     # Commit valid same-minute receipts and the stop before notifying the caller.
-                    error = ValueError(REJECTION)
+                    error = ValueError(state["halt"])
             except (ValueError,KeyError,TypeError,ArithmeticError) as exc:
                 state["halt"] = str(exc) or "invalid minute"
                 error = exc

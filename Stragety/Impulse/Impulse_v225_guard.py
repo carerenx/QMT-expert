@@ -1,6 +1,6 @@
 # 离线核验 python Stragety/Impulse/Impulse_v225_guard.py。先运行V224当前版。无实盘入口，见V225.md。
 # 独立检查 python Stragety/Impulse/Impulse_v225_guard.py --review 账本路径 YYYY-MM-DD [--evidence 补充材料.json]
-# 双源逐分钟模拟收到拒单后保留已核回报，停止全部新申报。普通撤单仍按原等待期。核对后不解锁。
+# 双源模拟拒单或申报后第12根仍未决则停机。普通撤单仍按原等待期。核对后不解锁，见V229.md。
 import argparse
 import json
 from pathlib import Path

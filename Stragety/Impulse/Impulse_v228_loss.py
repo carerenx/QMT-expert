@@ -1,38 +1,17 @@
-# 离线压力核验 python Stragety/Impulse/Impulse_v228_loss.py。无实盘入口，见V228.md。
+# 离线压力核验 python Stragety/Impulse/Impulse_v228_loss.py。无实盘入口，旧版见V228.md，当前版见V229.md。
 # V193五万元双源压力模拟，两分钟前报价、余单最多后10根成交、明细再延两根。
 # 逐条遗漏终态或成交，核对申报后第12根能否识别，以及在途时是否继续生成新意图。
 from concurrent.futures import ProcessPoolExecutor
-from pathlib import Path
-from tempfile import TemporaryDirectory
 import pandas as pd
 from capital_core import POOLS
 from main_data import ROOT
-from missing_receipt_core import checkpoints,missing_case
-from omission_core import load
-from paired_replay_core import simulate
-from single_rejection_core import history
+from loss_path_core import collect
 
-OUT = ROOT/"v228"
+OUT = ROOT/"v228_current"
 
 
 def run(pool):
-    m = load(pool,OUT).market
-    rows = []
-    for rule in ("strict","sell"):
-        with TemporaryDirectory(dir=OUT) as tmp:
-            path = Path(tmp)/"account.db"
-            frames = simulate(path,m,rule,"2021-01-06")
-            for field,frame in frames.items():
-                name = field+".csv"
-                frame.to_csv(Path(tmp)/name,index=False)
-                assert (Path(tmp)/name).read_bytes()==(ROOT/"v193"/pool/rule/name).read_bytes()
-            evidence = history(path,frames)
-            group = [missing_case(m,rule,initial,item,evidence) for initial,item in checkpoints(path)]
-            assert len(group)==len(frames["orders"])+len(frames["fills"])
-            assert sum(row["kind"]=="trade" for row in group)==len(frames["fills"])
-            rows.extend(group)
-            print(pool,rule,len(group),flush=True)
-    return rows
+    return collect(pool,OUT)
 
 
 if __name__=="__main__":
