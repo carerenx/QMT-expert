@@ -1,4 +1,5 @@
 # 离线核验 python Stragety/Impulse/Impulse_v182_standby.py。无实盘入口，见V182.md。
+# 仅复现原历史对照，旧账本未限制新增股份上市日期。修正路径见V193.md。
 # 仅对已确认空仓的新模拟账户，最多40日双源方向还原等待计时，不唯一即停止。到期后10点宽基十日跌超4%
 # 优先取20日高波动五股持12日，三日涨超2.5%取滞后动量五股持3日。有量、3至90元、绝对涨跌低于9.3%、
 # 20日成交额中位至少1亿。急跌先半预算，两起点第三日均转正才在第四日差额追加，普通新买限25%，纯退出60分钟。
@@ -55,7 +56,7 @@ def run(pool):
             with TemporaryDirectory(dir=dest) as tmp:
                 path = Path(tmp)/"paired.db"
                 try:
-                    tables = simulate(path,m,rule,first,through=end,recover=True)
+                    tables = simulate(path,m,rule,first,through=end,recover=True,listing_policy="legacy")
                 except ValueError as exc:
                     if str(exc)!="unresolved countdown" or path.exists() or reference.loc[first,"resolved"]:
                         raise

@@ -46,6 +46,9 @@ def open_next(previous,config,signal,account,actions):
         balances[code] = floor(balances[code]*item["split"]+1e-8)
     cash = previous["cash"]+claims.pop(today,0.)
     current = start(today,cash,balances,signal["targets"],previous["stress"])
+    if "paired" in previous:
+        from listing_core import restrict
+        restrict(previous,current,actions,calendar)
     guard(reconcile(current,account["cash"],account["positions"],account["sellable"],account["open_keys"]),
           "opening snapshot mismatch")
     current.update(claims=claims,sealed=False)

@@ -1,4 +1,5 @@
 # 离线核验 python Stragety/Impulse/check_launch178.py。无实盘入口，见V178.md。
+# 仅复现原历史对照，旧账本未限制新增股份上市日期。修正路径见V193.md。
 # 以V177双源模拟从各首日逐日重算首月申报、成交和日账，再核对信号与前后期末分解。
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -40,7 +41,7 @@ def run(pool):
             ref = refs.loc[rule]
             with TemporaryDirectory(dir=dest) as temp:
                 tmp = Path(temp)
-                tables = simulate(tmp/"account.db",inputs.market,rule,first,through=jan.index[-1])
+                tables = simulate(tmp/"account.db",inputs.market,rule,first,through=jan.index[-1],listing_policy="legacy")
                 for name,table in tables.items():
                     table.to_csv(tmp/(name+".csv"),index=False)
                 compare(folder(OUT/rule,start,CASH,pool,item.key),tmp,jan.index)

@@ -1,4 +1,5 @@
 # 离线检查 python Stragety/Impulse/Impulse_v177_paired.py。无实盘入口，见V177.md。
+# 仅复现原历史对照，旧账本未限制新增股份上市日期。修正路径见V193.md。
 # 10点510300十日跌超4%优先取20日高波动五股持12日，三日涨超2.5%取滞后动量五股持3日，到期再评。
 # 有量、3至90元、绝对涨跌低于9.3%、20日成交额中位至少1亿。两路及成交额上下界四套状态需一致。
 # 急跌先半预算，两起点至第三日收盘均转正才在第四日差额追加，普通新买限25%，纯退出最多60分钟。
@@ -56,7 +57,7 @@ def run(pool):
         dest = folder/rule
         dest.mkdir(exist_ok=True)
         with TemporaryDirectory(dir=dest) as tmp:
-            result = simulate(Path(tmp)/"account.db",m,rule,"2021-01-06")
+            result = simulate(Path(tmp)/"account.db",m,rule,"2021-01-06",listing_policy="legacy")
         for name,frame in result.items():
             frame.to_csv(dest/(name+".csv"),index=False)
         compare(dest,pool,rule,m)

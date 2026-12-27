@@ -60,7 +60,9 @@ def propose(account,minute,codes,quotes,age=1,exit_minutes=20,independent_sales=
                 continue
         else:
             limit = ceil(max(ref*.905,price*.99)*100-1e-8)/100
-            need = account["sellable"][c]
+            need = account["sellable"].get(c,0)
+            if not need:
+                continue
         capacity = int(volume*(.01 if account["stress"] else .02))
         qty = need if capacity>=need else capacity//100*100
         if qty>0 and c not in account.get("exhausted",[]):

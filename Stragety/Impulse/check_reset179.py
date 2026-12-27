@@ -1,4 +1,5 @@
 # 离线核验 python Stragety/Impulse/check_reset179.py。无实盘入口，见V179.md。
+# 仅复现原历史对照，旧账本未限制新增股份上市日期。修正路径见V193.md。
 # 对比V166等待组，重置目标变化的首月用V177双源账本复核。按实际起点保留所有相同及相反结果。
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -43,7 +44,7 @@ def verify(pool):
             assert reset.first_difference in dates
             with TemporaryDirectory(dir=d) as tmp:
                 dest = Path(tmp)
-                frames = simulate(dest/"account.db",inputs.market,rule,reset["first"],through=dates[-1])
+                frames = simulate(dest/"account.db",inputs.market,rule,reset["first"],through=dates[-1],listing_policy="legacy")
                 for name,frame in frames.items():
                     frame.to_csv(dest/(name+".csv"),index=False)
                 compare(folder(OUT/"reset"/rule,start,CASH,pool,reset.key),dest,dates)

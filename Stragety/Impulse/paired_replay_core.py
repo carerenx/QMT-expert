@@ -1,6 +1,7 @@
 """Historical two-channel fixtures and account feedback. See V177.md. No transport."""
 from copy import deepcopy
 from math import floor
+from listing_core import release
 import pandas as pd
 from order_guard import refill_day
 from order_journal import apply,initialize
@@ -34,7 +35,8 @@ def clock_evidence(m,start):
     return dict(dates=dates,warmup=warmup,sessions=sessions)
 
 
-def simulate(path,m,rule,first,capital=50000,*,through=None,recover=False):
+def simulate(path,m,rule,first,capital=50000,*,through=None,recover=False,listing_policy="verified"):
+    """Use legacy only for reproducing the historical comparison, see V193.md."""
     index = {c:j for j,c in enumerate(m.codes)}
     cash = float(capital)
     start = m.days.get_loc(first)
@@ -43,7 +45,8 @@ def simulate(path,m,rule,first,capital=50000,*,through=None,recover=False):
     seed = [bar_at(m,i) for i in range(start-20,start)]
     clock = clock_evidence(m,start) if recover else None
     initialize(path,calendar=calendar,universe=m.codes,budget_policy="limited",stepped=True,clock_inputs=clock,
-               day=calendar[0],cash=cash,positions={},targets=[],stress=True,paired_history=seed)
+               day=calendar[0],cash=cash,positions={},targets=[],stress=True,paired_history=seed,listing_policy=listing_policy)
+    pending = {}
     pos = {}
     due = {}
     ledger = []
@@ -56,6 +59,7 @@ def simulate(path,m,rule,first,capital=50000,*,through=None,recover=False):
         day = str(m.days[i].date())
         last = str(m.days[i-1].date())
         actions = {}
+        pending = {c:item for c,item in pending.items() if day<item[0]}
         for c,n in pos.items():
             j = index[c]
             net = float(m.div[i,j])
@@ -65,8 +69,16 @@ def simulate(path,m,rule,first,capital=50000,*,through=None,recover=False):
                 actions[c] = dict(day=day,net=net,split=split,pay=pay)
                 due[pay] = due.get(pay,0.)+n*net
                 pos[c] = floor(n*split+1e-8)
+                if split!=1 and listing_policy=="verified":
+                    first_sale,added = release(c,day,split,n,calendar)
+                    assert c not in pending and n+added==pos[c]
+                    if first_sale>day:
+                        pending[c] = (first_sale,added)
         cash += due.pop(day,0.)
-        account = dict(day=day,cash=cash,positions=pos,sellable=pos.copy(),open_keys=[])
+        available = {c:n-pending.get(c,(None,0))[1] for c,n in pos.items()}
+        assert set(pending)<=set(pos) and all(q>=0 for q in available.values())
+        sellable = {c:q for c,q in available.items() if q}
+        account = dict(day=day,cash=cash,positions=pos,sellable=sellable.copy(),open_keys=[])
         result = apply(path,last,"roll",account=account,actions=actions,quotes=quotes_at(m,i))
         opened = result["state"]
         targets = set(opened["targets"])
@@ -75,7 +87,7 @@ def simulate(path,m,rule,first,capital=50000,*,through=None,recover=False):
             assert opened["standby"]==max(0,counts_left-(i-start+1))
             if i-start<counts_left:
                 assert not targets and not pos and not due and cash==capital
-        sellable = pos.copy()
+        assert opened["sellable"]==sellable and opened["listing_policy"]==listing_policy
         state,orders,fills,counts = session(path,m,i,opened,index,rule)
         batches.extend(orders)
         trades.extend(fills)

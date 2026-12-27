@@ -1,4 +1,5 @@
 # 离线诊断 python Stragety/Impulse/Impulse_v188_halt.py。隔离账本只读复核，无实盘入口，见V188.md。
+# 仅复现原历史对照，旧账本未限制新增股份上市日期。修正路径见V193.md。
 # 宽基十日跌超4%优先高波动五股12日，三日涨超2.5%选滞后动量五股3日。急跌先半预算，第三日反弹
 # 双起点确认才第四日追加。执行报价与十点参考价冲突则停，独立重算已有模拟委托的明细与余额，不重启。
 from collections import defaultdict
@@ -115,7 +116,7 @@ def run(pool):
         expected = pd.read_csv(reference/"minutes.csv")
         with TemporaryDirectory(dir=OUT/"checks"/pool) as tmp:
             path = Path(tmp)/"halt.db"
-            account = simulate(path,m,rule,"2021-01-06")
+            account = simulate(path,m,rule,"2021-01-06",listing_policy="legacy")
             for name,frame in account.items():
                 check = pd.read_csv(reference/(name+".csv"),dtype={"code":str},keep_default_na=False)
                 if "date" in frame:

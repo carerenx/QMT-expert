@@ -16,7 +16,8 @@ def digest(payload):
     return hashlib.sha256(payload.encode()).hexdigest()
 
 
-def initialize(path,*,calendar=None,universe=None,budget_policy=None,stepped=False,paired_history=None,clock_inputs=None,**configuration):
+def initialize(path,*,calendar=None,universe=None,budget_policy=None,stepped=False,paired_history=None,clock_inputs=None,
+               listing_policy=None,**configuration):
     state = start(**configuration)
     config = None
     if calendar is not None or universe is not None:
@@ -36,6 +37,13 @@ def initialize(path,*,calendar=None,universe=None,budget_policy=None,stepped=Fal
         from minute_checkpoint import begin
         guard(budget_policy is not None,"steps require budget policy")
         begin(state)
+    if paired_history is not None:
+        if listing_policy is None:
+            listing_policy = "verified"
+        guard(listing_policy in ("verified","legacy"),"invalid listing policy")
+        state.update(listing_policy=listing_policy,locks={})
+    else:
+        guard(listing_policy is None,"listing policy needs paired history")
     if clock_inputs is not None:
         from initial_clock_core import infer
         guard(stepped and budget_policy=="limited" and paired_history is not None,"need a paired journal")
