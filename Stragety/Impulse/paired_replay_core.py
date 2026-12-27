@@ -21,7 +21,7 @@ def quotes_at(m,i):
     return dict(minute=q,five=deepcopy(q))
 
 
-def simulate(path,m,rule,first,capital=50000):
+def simulate(path,m,rule,first,capital=50000,*,through=None):
     index = {c:j for j,c in enumerate(m.codes)}
     cash = float(capital)
     start = m.days.get_loc(first)
@@ -36,7 +36,9 @@ def simulate(path,m,rule,first,capital=50000):
     log = []
     trades = []
     batches = []
-    for i in range(start,len(m.days)):
+    end = len(m.days) if through is None else m.days.get_loc(through)+1
+    assert end>start
+    for i in range(start,end):
         day = str(m.days[i].date())
         last = str(m.days[i-1].date())
         actions = {}
