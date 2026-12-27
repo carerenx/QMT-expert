@@ -1,6 +1,6 @@
-"""Offline independent order generation and simulated callbacks. V152.md and V164.md."""
+"""Offline independent order generation and simulated callbacks. V152.md, V164.md and V174.md."""
 from collections import defaultdict
-from math import floor
+from math import floor,isfinite
 import pandas as pd
 from observation_core import VERSION
 from order_journal import initialize,apply
@@ -10,7 +10,7 @@ from journal_replay_core import quote
 from rematch_core import Router
 
 
-def session(db,m,i,state,indices):
+def session(db,m,i,state,indices,flat_rule="strict"):
     day = state["day"]
     router = Router(10,early=True)
     router.begin(m,i,True,indices)
@@ -35,7 +35,7 @@ def session(db,m,i,state,indices):
         router.advance(t,events)
         counts["batches"] += int(result["created"])
         for request in result["requests"]:
-            router.place(t,request,"strict",events)
+            router.place(t,request,flat_rule,events)
     orders,balance = router.close(cash)
     assert not events and abs(balance-state["cash"])<1e-5
     assert len(orders)==len(state["orders"]) and len(router.trades)==len(state["fills"])
@@ -43,11 +43,15 @@ def session(db,m,i,state,indices):
     return state,orders,router.trades,counts
 
 
-def generate(db,m,schedule,policy):
+def generate(db,m,schedule,policy,*,capital=30000,flat_rule="strict"):
+    if flat_rule not in ("strict","sell"):
+        raise ValueError("unknown flat rule")
+    if type(capital) not in (int,float) or not isfinite(capital) or capital<=0:
+        raise ValueError("invalid starting capital")
     calendar = list(schedule)
     assert len(calendar)==1355 and calendar[0]=="2021-01-04" and calendar[-1]=="2026-08-06"
     indices = {c:j for j,c in enumerate(m.codes)}
-    cash = 30000.
+    cash = float(capital)
     initialize(db,calendar=calendar,universe=m.codes,budget_policy=policy,stepped=True,
                day=calendar[0],cash=cash,positions={},targets=[],stress=True)
     pos = {}
@@ -85,7 +89,7 @@ def generate(db,m,schedule,policy):
             opening = apply(db,day,"inspect")
         assert opening["state"]["targets"]==goals and opening["state"]["budget_policy"]==policy
         sellable = pos.copy()
-        state,book,legs,counts = session(db,m,i,opening["state"],indices)
+        state,book,legs,counts = session(db,m,i,opening["state"],indices,flat_rule)
         batches.extend(book)
         trades.extend(legs)
         for stamp,c,start,t,qty,price,fee,detail in legs:
