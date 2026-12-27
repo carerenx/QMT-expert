@@ -12,13 +12,17 @@ START = "2020-09-01"
 END = "2026-08-06"
 
 
-def audit_one(code, folder, calendar, index, marks=None):
+def audit_one(code, folder, calendar, index, marks=None, *, through=None):
     start = calendar.searchsorted(START)
     days = calendar[start:]
+    if through is not None:
+        assert START<=through<=END and through in days
+        days = days[:days.get_loc(through)+1]
+        assert len(index)==241*len(days) and index[-1].normalize()==days[-1]
     if code == "510300":
         source = ROOT/"v64/data"
         d = pd.read_parquet(source/"510300.pq")
-        d = d.loc[d.timestamp >= days[0]]
+        d = d.loc[(d.timestamp >= days[0]) & (d.timestamp < days[-1]+pd.Timedelta(days=1))]
         fund = pd.read_csv(source/"actions.csv",dtype={"code":str})
         actions = [(x.code,x.date,x.cash,x.split,x.payment) for x in fund[fund.code==code].itertuples()]
     else:
