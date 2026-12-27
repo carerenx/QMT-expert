@@ -1,0 +1,28 @@
+"""Offline, detached review of a rejected paired minute. V225.md."""
+from halt_review_core import verified_tail,replay
+from minute_checkpoint import advance
+from order_guard import guard
+from order_journal import digest,encode
+from rejection_guard_core import REJECTION,rejected_keys
+
+
+def review(path,day,supplement=None):
+    previous,command,stopped,codes = verified_tail(path,day)
+    guard(stopped["halt"]==REJECTION and rejected_keys(stopped),"not a paired rejection")
+    guard("paired" in previous and previous["stepped"] and not previous["halt"]
+          and not previous["sealed"] and previous["day"]==day,"invalid prior state")
+    guard(set(command)=={"command","day","args"} and command["day"]==day and command["command"]=="minute",
+          "wrong rejection record")
+    data = command["args"]
+    guard(set(data)=={"minute","quotes","reports"} and data["minute"]==previous["minute"]+1,"wrong minute")
+    recreated,requests = advance(previous,codes,digest(encode(data)),**data)
+    guard(not requests and encode(recreated)==encode(stopped),"cannot verify stopped minute")
+    guard(set(stopped["orders"])==set(previous["orders"]),"new order on rejection")
+    token = digest(encode([previous,command,stopped]))
+    initial = replay(previous,command,token)
+    for field in ("cash","positions","sellable","fills"):
+        guard(encode(initial[field])==encode(stopped[field]),"invalid receipt replay")
+    result = initial if supplement is None else replay(previous,command,token,supplement)
+    after = sorted(k for k,v in result["terminal"].items() if v==["rejected",0])
+    return dict(**result,read_only=True,orders_allowed=False,rejected_at_stop=rejected_keys(stopped),
+                rejected_after_review=after)

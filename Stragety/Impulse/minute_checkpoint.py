@@ -3,6 +3,7 @@ from copy import deepcopy
 from budget_checkpoint import pin_budget
 from order_guard import quote_age,active,free_cash,guard,number,report,refill_day
 from paper_core import propose
+from rejection_guard_core import REJECTION,rejected_keys
 
 
 def begin(state):
@@ -12,6 +13,7 @@ def begin(state):
 
 def advance(previous,codes,stamp,*,minute,reports,quotes):
     guard(not previous["sealed"] and not previous["halt"],"session unavailable")
+    guard(not rejected_keys(previous),"previous paired rejection")
     guard(type(minute) is int,"invalid minute")
     if minute==previous["minute"] and "minute_stamp" in previous:
         guard(stamp==previous["minute_stamp"],"conflicting minute")
@@ -39,6 +41,10 @@ def advance(previous,codes,stamp,*,minute,reports,quotes):
         if "paired" in previous:
             guard(c in references and q["reference"]==references[c],"minute reference conflict "+c)
     state.update(minute=minute,minute_stamp=stamp)
+    if rejected_keys(state):
+        # Save all validated callbacks in this minute, then stop before proposing or releasing a new batch.
+        state["halt"] = REJECTION
+        return state,[]
     pending = active(state)
     selling = opening-targets
     buying = targets if refill_day(state) else targets-opening

@@ -1,0 +1,9 @@
+terminal,rule,side,batches,codes,again,names,requests,other,most,halt
+canceled,sell,-1,308,1413,308,1413,12029,295,9,0
+canceled,sell,1,360,1715,360,1715,5105,60,3,0
+canceled,strict,-1,325,1430,325,1430,12179,295,9,0
+canceled,strict,1,361,1717,360,1716,5107,58,3,0
+rejected,sell,-1,308,1413,0,0,0,0,0,308
+rejected,sell,1,360,1715,0,0,0,0,0,360
+rejected,strict,-1,325,1430,0,0,0,0,0,325
+rejected,strict,1,361,1717,0,0,0,0,0,361

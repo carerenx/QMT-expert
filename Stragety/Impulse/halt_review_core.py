@@ -1,4 +1,4 @@
-"""Detached review of V187 failed simulation minutes. Never write or unlock. V188.md."""
+"""Detached review of halted simulation minutes. Never write or unlock. V188.md and V225.md."""
 from contextlib import closing
 from copy import deepcopy
 import json
@@ -28,7 +28,7 @@ def failed(previous,codes,command,reason):
 
 
 def replay(previous,command,incident,supplement=None):
-    """Use only after failed(). No order creation and no account state returned for resumption."""
+    """Validate the stop before entry. Only replay receipts for previously existing orders."""
     state = deepcopy(previous)
     day = state["day"]
     todo = command["args"]["reports"].copy()
@@ -56,8 +56,8 @@ def replay(previous,command,incident,supplement=None):
                 fills=state["fills"],terminal={k:v["final"] for k,v in state["orders"].items()})
 
 
-def inspect(path,day,supplement=None):
-    """Only the most recent event may be the failed command. Inspect the database read-only."""
+def verified_tail(path,day):
+    """Verify sequence, checksums, calendar binding and day in one read-only transaction."""
     with closing(sqlite3.connect(Path(path).resolve().as_uri()+"?mode=ro",uri=True)) as db:
         db.execute("BEGIN")
         settings = db.execute("SELECT data FROM schedule").fetchall()
@@ -73,7 +73,13 @@ def inspect(path,day,supplement=None):
     command = json.loads(tail[1][0])
     stopped = json.loads(tail[1][1])
     guard(stopped["day"]==day and digest(config)==previous["schedule"],"wrong day or schedule")
+    return previous,command,stopped,json.loads(config)["universe"]
+
+
+def inspect(path,day,supplement=None):
+    """Only the most recent event may be the failed command."""
+    previous,command,stopped,codes = verified_tail(path,day)
     reason = stopped["halt"]
     guard(encode(dict(previous,halt=reason))==encode(stopped),"account changed")
-    incident = failed(previous,json.loads(config)["universe"],command,reason)
+    incident = failed(previous,codes,command,reason)
     return replay(previous,command,incident,supplement)

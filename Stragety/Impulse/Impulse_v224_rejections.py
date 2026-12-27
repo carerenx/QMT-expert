@@ -1,6 +1,6 @@
 # 离线压力检查 python Stragety/Impulse/Impulse_v224_rejections.py。仅在模拟账本分支注入拒单，见V224.md。
 # V193十点510300十日跌超4%取高波动五股12日，三日涨超2.5%取滞后动量五股3日，急跌先半仓。
-# 五万元、单只25%、压力成交、纯退出60分钟。分买卖首批模拟拒单与零成交撤单，无真实交易。
+# 五万元、单只25%、压力成交、纯退出60分钟。当前版复查拒单与零成交撤单，见V225.md，无真实交易。
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -11,7 +11,8 @@ from omission_core import load
 from paired_replay_core import simulate
 from rejection_experiment_core import first_batches,branch
 
-OUT = ROOT/"v224"
+# Preserve the pre-protection V224 evidence. The current code runs the same experiment separately.
+OUT = ROOT/"v224_current"
 
 
 def run(pool):
