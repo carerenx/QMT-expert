@@ -1,7 +1,7 @@
 """Pin a single simulated buying budget at the execution snapshot. V151.md, no transport."""
 from copy import deepcopy
 from buffered_core import allocate_budget
-from order_guard import guard,active,number,refill_day
+from order_guard import quote_age,guard,active,number,refill_day
 from recovery_checkpoint import POLICIES,exposure,roll_evidence
 from recovery_core import add_budget
 from shortage_core import Shortage
@@ -37,7 +37,7 @@ def pin_budget(state,codes,stamp,*,minute,quotes):
     guard(isinstance(quotes,dict) and set(quotes)==targets,"incomplete quotes")
     for c,q in quotes.items():
         guard(q["code"]==c and q["day"]==state["day"] and type(q["minute"]) is int and
-              q["minute"]==minute-2,"stale quote")
+              q["minute"]==minute-quote_age(state),"stale quote")
         guard(number(q["reference"]) and q["reference"]>0 and number(q["close"]) and
               q["close"]>0 and number(q["volume"]) and q["volume"]>=0,"invalid quote")
     policy = state["budget_policy"]

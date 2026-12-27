@@ -1,7 +1,7 @@
 """Transactional simulated minutes. No broker, orders or account access. See V152.md."""
 from copy import deepcopy
 from budget_checkpoint import pin_budget
-from order_guard import active,free_cash,guard,number,report,refill_day
+from order_guard import quote_age,active,free_cash,guard,number,report,refill_day
 from paper_core import propose
 
 
@@ -25,6 +25,7 @@ def advance(previous,codes,stamp,*,minute,reports,quotes):
     targets = set(state["targets"])
     opening = set(state["opening"])
     guard(set(quotes)==targets|opening,"missing quotes")
+    age = quote_age(state)
     references = {}
     if "paired" in previous:
         morning = previous.get("morning_reference")
@@ -32,7 +33,7 @@ def advance(previous,codes,stamp,*,minute,reports,quotes):
         references = dict(zip(codes,morning,strict=True))
     for c,q in quotes.items():
         guard(q["code"]==c and q["day"]==state["day"] and type(q["minute"]) is int and
-              q["minute"]==minute-2,"quote time or symbol")
+              q["minute"]==minute-age,"quote time or symbol")
         guard(all(number(q[k]) and q[k]>0 for k in ("reference","close")) and
               number(q["volume"]) and q["volume"]>=0,"invalid quote")
         if "paired" in previous:
@@ -52,14 +53,14 @@ def advance(previous,codes,stamp,*,minute,reports,quotes):
         if pending and (not state["extended"] or unsold):
             state["waiting"] += 1
         if unsold and (minute<buy or state["extended"]):
-            state,requests = propose(state,minute,codes,quotes,age=2,independent_sales=True,
+            state,requests = propose(state,minute,codes,quotes,age=age,independent_sales=True,
                                      sell_only=True,exit_minutes=60 if state["extended"] else 20)
         elif buying and minute>=buy and not unsold and not state["skipped"] and not pending:
             if minute==buy:
                 snapshot = {c:quotes[c] for c in targets}
                 state,_ = pin_budget(state,codes,stamp,minute=minute,quotes=snapshot)
             guard("budget_stamp" in state,"unapproved budget")
-            state,requests = propose(state,minute,codes,quotes,age=2)
+            state,requests = propose(state,minute,codes,quotes,age=age)
     guard(free_cash(state)>=-1e-5,"overcommitted")
     state["finished"] = not active(state) and (minute+1>=end or state["skipped"] or
                          (not buying and not selling.intersection(state["positions"])))

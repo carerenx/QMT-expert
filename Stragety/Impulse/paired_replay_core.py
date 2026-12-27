@@ -35,7 +35,7 @@ def clock_evidence(m,start):
     return dict(dates=dates,warmup=warmup,sessions=sessions)
 
 
-def simulate(path,m,rule,first,capital=50000,*,through=None,recover=False,listing_policy="verified"):
+def simulate(path,m,rule,first,capital=50000,*,through=None,recover=False,listing_policy="verified",quote_age=2):
     """Use legacy only for reproducing the historical comparison, see V193.md."""
     index = {c:j for j,c in enumerate(m.codes)}
     cash = float(capital)
@@ -44,7 +44,7 @@ def simulate(path,m,rule,first,capital=50000,*,through=None,recover=False,listin
     calendar = m.days[start-1:].strftime("%Y-%m-%d").tolist()
     seed = [bar_at(m,i) for i in range(start-20,start)]
     clock = clock_evidence(m,start) if recover else None
-    initialize(path,calendar=calendar,universe=m.codes,budget_policy="limited",stepped=True,clock_inputs=clock,
+    initialize(path,calendar=calendar,universe=m.codes,budget_policy="limited",stepped=True,clock_inputs=clock,quote_age=quote_age,
                day=calendar[0],cash=cash,positions={},targets=[],stress=True,paired_history=seed,listing_policy=listing_policy)
     pending = {}
     pos = {}
@@ -88,6 +88,7 @@ def simulate(path,m,rule,first,capital=50000,*,through=None,recover=False,listin
             if i-start<counts_left:
                 assert not targets and not pos and not due and cash==capital
         assert opened["sellable"]==sellable and opened["listing_policy"]==listing_policy
+        assert opened.get("quote_age",2)==quote_age
         state,orders,fills,counts = session(path,m,i,opened,index,rule)
         batches.extend(orders)
         trades.extend(fills)

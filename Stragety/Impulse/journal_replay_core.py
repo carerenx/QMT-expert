@@ -37,10 +37,12 @@ def events(day,orders,fills):
     return starts,reports,totals
 
 
-def quote(m,i,minute,code):
+def quote(m,i,minute,code,*,age=2):
+    if type(age) is not int or age not in (2,3) or minute<age:
+        raise ValueError("bad minute quote age")
     j = m.codes.index(code)
-    return dict(day=str(m.days[i].date()),code=code,minute=minute-2,reference=float(m.reference[i,j]),
-                close=float(m.bars[i,minute-2,j,3]),volume=float(m.bars[i,minute-2,j,4]))
+    return dict(day=str(m.days[i].date()),code=code,minute=minute-age,reference=float(m.reference[i,j]),
+                close=float(m.bars[i,minute-age,j,3]),volume=float(m.bars[i,minute-age,j,4]))
 
 
 def exercise(db,m,i,opening,targets,orders,fills):

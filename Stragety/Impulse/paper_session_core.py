@@ -5,7 +5,7 @@ from listing_core import release
 import pandas as pd
 from observation_core import VERSION
 from order_journal import initialize,apply
-from order_guard import refill_day
+from order_guard import refill_day,quote_age
 from recovery_checkpoint import POLICIES,exposure
 from journal_replay_core import quote
 from rematch_core import Router
@@ -13,6 +13,7 @@ from rematch_core import Router
 
 def session(db,m,i,state,indices,flat_rule="strict"):
     day = state["day"]
+    age = quote_age(state)
     router = Router(10,early=True)
     router.begin(m,i,True,indices)
     cash = state["cash"]
@@ -22,7 +23,7 @@ def session(db,m,i,state,indices,flat_rule="strict"):
     while not state["finished"]:
         t = state["minute"]+1
         reports = [dict(day=day,args=args) for args in events.pop(t,[])]
-        data = dict(minute=t,reports=reports,quotes={c:quote(m,i,t,c) for c in names})
+        data = dict(minute=t,reports=reports,quotes={c:quote(m,i,t,c,age=age) for c in names})
         result = apply(db,day,"minute",**data)
         state = result["state"]
         assert state["minute"]==t and not state["halt"]

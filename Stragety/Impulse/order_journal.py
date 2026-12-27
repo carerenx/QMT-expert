@@ -17,7 +17,7 @@ def digest(payload):
 
 
 def initialize(path,*,calendar=None,universe=None,budget_policy=None,stepped=False,paired_history=None,clock_inputs=None,
-               listing_policy=None,**configuration):
+               listing_policy=None,quote_age=2,**configuration):
     state = start(**configuration)
     config = None
     if calendar is not None or universe is not None:
@@ -33,6 +33,10 @@ def initialize(path,*,calendar=None,universe=None,budget_policy=None,stepped=Fal
         guard(not state["positions"] and not state["targets"],"start in cash")
         state.update(budget_policy=budget_policy,mode="cash",remaining=0)
     guard(type(stepped) is bool,"invalid execution mode")
+    guard(type(quote_age) is int and quote_age in (2,3),"invalid quote age")
+    if quote_age==3:
+        guard(stepped,"quote age requires stepped account")
+        state["quote_age"] = quote_age
     if stepped:
         from minute_checkpoint import begin
         guard(budget_policy is not None,"steps require budget policy")
@@ -127,6 +131,8 @@ def apply(path,day,command,**data):
                     bind(state,current,data,second)
                 if state.get("stepped"):
                     from minute_checkpoint import begin
+                    if "quote_age" in state:
+                        current["quote_age"] = state["quote_age"]
                     begin(current)
                 current["schedule"] = state["schedule"]
                 state = current

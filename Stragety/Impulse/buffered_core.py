@@ -1,7 +1,7 @@
 """Offline batch builder for the V128 buffer allocation. No order transport."""
 from copy import deepcopy
 import numpy as np
-from order_guard import active,guard,number
+from order_guard import quote_age,active,guard,number
 from paper_core import propose
 from lot_core import independent
 
@@ -20,7 +20,7 @@ def allocate_budget(account,minute,codes,quotes,carry_cap=None,exposure=1.,short
         bars = np.zeros((len(names),5))
         for i,c in enumerate(names):
             q = quotes[c]
-            guard(q["code"]==c and q["day"]==account["day"] and q["minute"]==minute-2,"stale")
+            guard(q["code"]==c and q["day"]==account["day"] and q["minute"]==minute-quote_age(account),"stale")
             guard(all(number(q[k]) and q[k]>0 for k in ("reference","close"))
                   and number(q["volume"]) and q["volume"]>=0,"bad quote")
             ref.append(q["reference"])
@@ -32,7 +32,7 @@ def allocate_budget(account,minute,codes,quotes,carry_cap=None,exposure=1.,short
             held = 0.
             for c,n in account["positions"].items():
                 q = quotes[c]
-                guard(q["code"]==c and q["day"]==account["day"] and q["minute"]==minute-2,"stale holding")
+                guard(q["code"]==c and q["day"]==account["day"] and q["minute"]==minute-quote_age(account),"stale holding")
                 guard(number(q["close"]) and q["close"]>0,"bad holding price")
                 held += n*q["close"]
             budget = max(0.,exposure*(budget+held)-held)
@@ -48,7 +48,7 @@ def allocate_budget(account,minute,codes,quotes,carry_cap=None,exposure=1.,short
             value = account["cash"]
             for c,n in account["positions"].items():
                 q = quotes[c]
-                guard(q["code"]==c and q["day"]==account["day"] and q["minute"]==minute-2,"stale holding")
+                guard(q["code"]==c and q["day"]==account["day"] and q["minute"]==minute-quote_age(account),"stale holding")
                 guard(number(q["close"]) and q["close"]>0,"bad holding price")
                 value += n*q["close"]
             for c in names:

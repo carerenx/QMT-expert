@@ -8,6 +8,12 @@ def guard(ok,reason):
         raise ValueError(reason)
 
 
+def quote_age(account):
+    age = account.get("quote_age",2)
+    guard(type(age) is int and age in (2,3),"bad minute quote age")
+    return age
+
+
 def stock(code):
     return isinstance(code,str) and len(code)==6 and code.isascii() and code.isdigit() and code[:3] in (
         "600","601","603","605","000","001","002","003")
