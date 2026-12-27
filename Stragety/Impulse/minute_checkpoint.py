@@ -25,11 +25,18 @@ def advance(previous,codes,stamp,*,minute,reports,quotes):
     targets = set(state["targets"])
     opening = set(state["opening"])
     guard(set(quotes)==targets|opening,"missing quotes")
+    references = {}
+    if "paired" in previous:
+        morning = previous.get("morning_reference")
+        guard(type(morning) is list and len(morning)==len(codes),"missing morning reference")
+        references = dict(zip(codes,morning,strict=True))
     for c,q in quotes.items():
         guard(q["code"]==c and q["day"]==state["day"] and type(q["minute"]) is int and
               q["minute"]==minute-2,"quote time or symbol")
         guard(all(number(q[k]) and q[k]>0 for k in ("reference","close")) and
               number(q["volume"]) and q["volume"]>=0,"invalid quote")
+        if "paired" in previous:
+            guard(c in references and q["reference"]==references[c],"minute reference conflict "+c)
     state.update(minute=minute,minute_stamp=stamp)
     pending = active(state)
     selling = opening-targets
