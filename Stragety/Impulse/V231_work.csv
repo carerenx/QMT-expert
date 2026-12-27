@@ -1,0 +1,13 @@
+stage,pair,pool,n,trigger,added,changed,active,used
+common,original_blend,blend,85,43,509,400,34,3
+common,original_blend,original,76,43,456,356,19,2
+common,original_combined,combined,75,43,467,367,31,3
+common,original_combined,original,91,43,533,377,24,6
+common,original_turn7,original,79,43,496,357,22,3
+common,original_turn7,turn7,76,43,537,417,35,4
+common,original_turnover,original,89,43,414,332,20,3
+common,original_turnover,turnover,94,43,507,385,30,3
+later,original_combined,combined,25,16,92,79,4,0
+later,original_combined,original,38,16,138,118,2,0
+later,original_turn7,original,36,16,143,120,3,0
+later,original_turn7,turn7,24,16,122,100,4,0

@@ -1,0 +1,28 @@
+stage,pair,pool,day,mode,code,first,leads,last
+common,original_blend,blend,2022-09-26,dip,002271,10,10 9 8 7 6 5 4 3 2 1,True
+common,original_blend,blend,2024-11-21,dip,601698,6,6 5 4 3 2 1,True
+common,original_blend,blend,2025-01-06,dip,600745,1,1,True
+common,original_turn7,turn7,2022-09-26,dip,002271,10,10 9 8 7 6 5 4 3 2 1,True
+common,original_turn7,turn7,2023-10-20,dip,002607,6,6 5 4 3 2 1,True
+common,original_turn7,turn7,2024-10-21,dip,002600,6,6 5 4 3 2 1,True
+common,original_turn7,turn7,2024-11-21,dip,601698,8,8 7 6 5 4 3 2 1,True
+common,original_turnover,turnover,2022-04-22,dip,002463,4,4 3 2 1,True
+common,original_turnover,turnover,2022-09-26,dip,601990,10,10 9 8 7 6 5 4 3 2 1,True
+common,original_turnover,turnover,2025-01-06,dip,600745,1,1,True
+common,original_turnover,original,2021-03-25,dip,002601,7,7 6 4 3 2 1,True
+common,original_combined,original,2022-04-22,dip,000960,2,2 1,True
+common,original_turn7,original,2022-04-22,dip,000960,2,2 1,True
+common,original_turnover,original,2022-04-22,dip,000960,2,2 1,True
+common,original_blend,original,2022-04-22,dip,000960,2,2 1,True
+common,original_combined,original,2022-07-18,dip,002074,7,7 6 5 4 3 2 1,True
+common,original_combined,original,2022-09-26,dip,600536,6,6 5 4 3 2 1,True
+common,original_combined,original,2023-10-20,dip,002456,10,10 9 8 7 6 5 4 3 2 1,True
+common,original_turn7,original,2023-10-20,dip,002456,10,10 9 8 7 6 5 4 3 2 1,True
+common,original_combined,original,2024-09-13,dip,002466,8,8 7 6 5 4 3 2 1,True
+common,original_combined,original,2024-09-13,dip,002709,2,2 1,True
+common,original_turn7,original,2024-09-13,dip,002709,2,2 1,True
+common,original_turnover,original,2024-09-13,dip,002709,2,2 1,True
+common,original_blend,original,2024-09-13,dip,002709,2,2 1,True
+common,original_combined,combined,2022-09-26,dip,002271,10,10 9 8 7 6 5 4 3 2 1,True
+common,original_combined,combined,2023-10-20,dip,002607,6,6 5 4 3 2 1,True
+common,original_combined,combined,2024-10-21,dip,002600,7,7 6 5 4 3 2 1,True
