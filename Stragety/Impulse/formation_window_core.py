@@ -21,7 +21,10 @@ def members(pool):
 
 
 def market(pool,output):
-    codes = members(pool)
+    return checked_market(pool,output,members(pool))
+
+
+def checked_market(pool,output,codes):
     assert len(codes)==len(set(codes))==105
     full = calendar()
     dates = full[(full>=START)&(full<=LAST)]
