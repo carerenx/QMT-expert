@@ -1,0 +1,5 @@
+mode,age,first,last,slot,limit,capacity,affordable,qty,submitted
+dip,2,t08,t09,0,0,0,0,0,0
+dip,3,t08,t09,5,4,3,0,0,0
+jump,2,t08,t09,0,0,0,0,0,0
+jump,3,t08,t09,0,3,3,0,1,0
