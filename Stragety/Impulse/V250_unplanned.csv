@@ -1,0 +1,11 @@
+pool,rule,age,rest,day,code,opening,held,orders,initial,peak,bought,gap,unfilled_sum,excess,missed,hidden,refill,mode,attempts
+turn7,sell,2,0,2023-08-30,002230,0,0,0,0,0,0,0,0,0,1,0,0,jump,
+turn7,sell,2,0,2023-08-30,600109,0,0,0,0,0,0,0,0,0,1,0,0,jump,
+turn7,sell,2,0,2023-08-30,601377,0,0,0,0,0,0,0,0,0,1,0,0,jump,
+turn7,sell,2,0,2023-08-30,601688,0,0,0,0,0,0,0,0,0,1,0,0,jump,
+turn7,sell,2,0,2023-08-30,603259,0,0,0,0,0,0,0,0,0,1,0,0,jump,
+turn7,strict,2,0,2023-08-30,002230,0,0,0,0,0,0,0,0,0,1,0,0,jump,
+turn7,strict,2,0,2023-08-30,600109,0,0,0,0,0,0,0,0,0,1,0,0,jump,
+turn7,strict,2,0,2023-08-30,601377,0,0,0,0,0,0,0,0,0,1,0,0,jump,
+turn7,strict,2,0,2023-08-30,601688,0,0,0,0,0,0,0,0,0,1,0,0,jump,
+turn7,strict,2,0,2023-08-30,603259,0,0,0,0,0,0,0,0,0,1,0,0,jump,

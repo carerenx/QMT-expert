@@ -1,0 +1,17 @@
+pool,rule,age,rest,no_volume,below_lot,limited,short,visible,hidden,both,budget_only,order_only,extra,slots
+original,sell,2,0,0,3,7,1,0,1,1,0,1,7,275
+original,sell,2,10,0,3,7,0,0,0,0,0,0,7,275
+original,sell,3,0,0,3,9,3,1,2,2,0,0,10,276
+original,sell,3,10,0,3,9,0,0,0,0,0,0,13,275
+original,strict,2,0,0,3,7,1,0,1,1,0,0,10,275
+original,strict,2,10,0,3,7,0,0,0,0,0,0,9,275
+original,strict,3,0,0,3,9,3,1,2,2,0,0,13,276
+original,strict,3,10,0,3,9,0,0,0,0,0,0,13,275
+turn7,sell,2,0,0,2,18,9,1,8,7,1,0,7,275
+turn7,sell,2,10,0,2,18,1,0,1,1,0,0,11,274
+turn7,sell,3,0,0,2,18,8,1,7,7,0,0,10,275
+turn7,sell,3,10,0,2,18,1,0,1,1,0,0,10,274
+turn7,strict,2,0,0,2,18,9,1,8,7,1,0,7,275
+turn7,strict,2,10,0,2,18,1,0,1,1,0,0,11,274
+turn7,strict,3,0,0,2,18,8,1,7,7,0,0,10,275
+turn7,strict,3,10,0,2,18,1,0,1,1,0,0,10,274
