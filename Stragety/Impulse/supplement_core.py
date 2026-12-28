@@ -55,13 +55,13 @@ def reference(rule, first, frames):
         pd.testing.assert_frame_equal(actual, prior[prior[field] <= CUTOFF], check_exact=True, check_dtype=False)
 
 
-def replay(inputs, rule, block, expected):
+def replay(inputs, rule, block, expected, output=OUT):
     m = inputs.market
     continuous = block is None
     first = FIRST if continuous else block.first
     end = CUTOFF if continuous else block.end
     label = "continuous" if continuous else first
-    dest = OUT / m.pool / rule / label
+    dest = output / m.pool / rule / label
     dest.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=dest) as tmp:
         frames = simulate(Path(tmp) / "day.db", m, rule, first, capital=CAPITAL, through=end)
