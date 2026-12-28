@@ -78,7 +78,7 @@ def check_order(order, legs, m, age, rest, rule):
     equal(abs(order.qty)*order.price, gross)
 
 
-def verify(m, r, *, directory=None, first=START, sessions=1105):
+def verify(m, r, *, directory=None, first=START, sessions=1105, capital=CAPITAL):
     if directory is None:
         directory = folder(r.pool, r.rule, r.age, r.rest)
     trades = get(directory, "fills")
@@ -99,8 +99,8 @@ def verify(m, r, *, directory=None, first=START, sessions=1105):
     for order in orders.itertuples():
         check_order(order, legs.pop((order.date, order.code, order.minute), []), m, r.age, r.rest, r.rule)
     assert not legs
-    meta = SimpleNamespace(first=first, end=CUTOFF, days=len(daily), fills=r.fills, cost=r.cost, pnl=r.cash-CAPITAL)
-    account(m, directory, meta, m.days.strftime("%Y-%m-%d").tolist())
+    meta = SimpleNamespace(first=first, end=CUTOFF, days=len(daily), fills=r.fills, cost=r.cost, pnl=r.cash-capital)
+    account(m, directory, meta, m.days.strftime("%Y-%m-%d").tolist(), capital=capital)
     return daily, trades, orders
 
 

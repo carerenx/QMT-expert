@@ -21,7 +21,7 @@ def group(code,left,right,base,target):
     return "both"
 
 
-def account(m,directory,item,calendar):
+def account(m,directory,item,calendar,*,capital=CAPITAL):
     def read(label):
         return pd.read_csv(directory/(label+".csv"),keep_default_na=False,dtype={"code":str},float_precision="round_trip")
     log = read("minutes").set_index("day")
@@ -33,7 +33,8 @@ def account(m,directory,item,calendar):
     legs = {d:list(g.itertuples()) for d,g in trades.groupby("date")}
     positions = {}
     blocked = {}
-    cash = CAPITAL
+    assert capital > 0
+    cash = capital
     dividends = defaultdict(float)
     records = {}
     for row in daily.itertuples():
@@ -90,7 +91,7 @@ def account(m,directory,item,calendar):
         assert record["bought"]+record["extra"]==record["sold"]
         record["pnl"] = record["sale"]-record["buy"]-record["fees"]+record["income"]
     total = fsum(r["pnl"] for r in records.values())
-    assert abs(total-item.pnl)<1e-6 and abs(cash-CAPITAL-total)<1e-6
+    assert abs(total-item.pnl)<1e-6 and abs(cash-capital-total)<1e-6
     return records
 
 
