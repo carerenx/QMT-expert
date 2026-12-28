@@ -36,7 +36,7 @@ def clock_evidence(m,start):
 
 
 def simulate(path,m,rule,first,capital=50000,*,through=None,recover=False,listing_policy="verified",quote_age=2,
-             rest_minutes=10):
+             rest_minutes=10,router_factory=None):
     """Use legacy only for reproducing the historical comparison, see V193.md."""
     index = {c:j for j,c in enumerate(m.codes)}
     cash = float(capital)
@@ -90,7 +90,8 @@ def simulate(path,m,rule,first,capital=50000,*,through=None,recover=False,listin
                 assert not targets and not pos and not due and cash==capital
         assert opened["sellable"]==sellable and opened["listing_policy"]==listing_policy
         assert opened.get("quote_age",2)==quote_age
-        state,orders,fills,counts = session(path,m,i,opened,index,rule,rest_minutes=rest_minutes)
+        options = {} if router_factory is None else {"router_factory": router_factory}
+        state,orders,fills,counts = session(path,m,i,opened,index,rule,rest_minutes=rest_minutes,**options)
         batches.extend(orders)
         trades.extend(fills)
         for stamp,c,t,when,qty,price,fee,detail in fills:

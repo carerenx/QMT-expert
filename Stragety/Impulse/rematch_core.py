@@ -31,12 +31,19 @@ class Router:
         for item in list(self.live.values()):
             self.step(t,item,events)
 
+    def available(self, t, item, remaining):
+        # Offline hooks may only restrict executable shares, never the submitted order.
+        return remaining
+
     def step(self,t,item,events):
         start = item["start"]
         key,c,side,submit,limit = item["request"]
         j = self.indices[c]
         left = submit-item["qty"]
-        req = (key,c,side,left,limit)
+        allowed = self.available(t, item, left)
+        if not 0 <= allowed <= left or (allowed != left and (type(allowed) is not int or allowed % 100)):
+            raise ValueError("invalid execution cap")
+        req = (key,c,side,allowed,limit)
         n,px,fee = match(req,self.m.bars[self.i,t,j],self.m.reference[self.i,j],
                          self.m.sell_tax[self.i],self.stress,item["rule"])
         if n:
