@@ -3,7 +3,7 @@
 # 国金 QMT 内置 Python，主图 510300.SH 1分钟，运行模型。默认 OBSERVE 只观察。
 # 实盘仅限独立账户。另存副本配置 ACCOUNT、LIVE_CAPITAL 和 MODE="LIVE" 后在交易端运行。
 # 观察 09:35出09:33候选，10:09查退出盘口，10:10和10:11复读10:09报价，换仓日10:29再查买价。
-# 观察页用首读限价和股数核对两次五档。申报前原账本附记同批盘口，不参与决策。
+# 观察页固定首读限价和股数核对两次五档。申报前按本笔股数记录同批五档，不参与决策。
 # 10:00 原105股，20日成交额中位≥1亿，3<价<90，有量且绝对涨跌<9.3%。
 # 510300 十日跌超4%优先取高波动五股持12日，半仓，前三日修复后第4日加仓。
 # 否则三日涨超2.5%取滞后动量五股持3日。到期先卖后买，前两根量的1%，限价±1%。
@@ -1238,6 +1238,18 @@ def note_prices(requests, ticks, quotes, day, minute, started, ended):
             order["price_check"] = row
         except Exception as exc:
             order["price_check"] = dict(status="unknown", error=str(exc))
+            continue
+        if row["status"] != "ok":
+            continue
+        try:
+            # Quantities may differ on resubmission. Preserve odd-lot sales as-is.
+            depth = depth_levels(ticks[symbol(code)], order["side"])
+            snapshot_row = dict(row, depth=depth)
+            check = depth_check(snapshot_row, snapshot_row, order["qty"])
+            check.update(depth=depth, if_lots=depth_label(check, "lots"), if_shares=depth_label(check, "shares"))
+            order["depth_check"] = check
+        except Exception as exc:
+            order["depth_check"] = dict(status="unknown", error=str(exc))
 
 
 def live_step(C, state, minute):
@@ -1394,6 +1406,11 @@ def check():
     detail.update(depth=depth_levels(sample, -1), limit=1791)
     level = depth_check(detail, detail, 300)
     require(level["total"] == 3 and level["lots"] == 2 and not level["shares"], "五档复核错误")
+    sale = dict(code="600570", side=-1, limit=17.91, qty=60)
+    moment = datetime.datetime(2024, 2, 20, 10, 9, 2)
+    note_prices([sale], {"600570.SH": sample}, {"600570": dict(close=18.09, ref=18., volume=6000)},
+                "20240220", 40, moment, moment)
+    require(sale["depth_check"]["qty"] == 60 and sale["depth_check"]["lots"] == 1, "零股五档核对错误")
     require(needs_rotation(dict(exit_watch=["600050"], targets=["601633"]))
             and rotation_terms(dict(close=20.99, ref=21., volume=60000))["lots"] == 6, "换仓观察异常")
     require(compare_reads({"000001": one}, {"000001": dict(one, amount=8001)}) == {"000001": ["amount"]},

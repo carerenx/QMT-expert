@@ -1,0 +1,4 @@
+side,outcome,orders,days,stocks,increase,decrease,same,match_remaining
+buy,full,15,12,11,1,12,2,0
+sell,empty,15,3,1,5,7,3,3
+sell,full,18,11,12,5,11,2,0
