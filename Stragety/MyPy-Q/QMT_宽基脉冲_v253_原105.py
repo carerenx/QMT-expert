@@ -2,7 +2,7 @@
 # 离线自检 python Stragety/MyPy-Q/QMT_宽基脉冲_v253_原105.py --check
 # 国金 QMT 内置 Python，主图 510300.SH 1分钟，运行模型。默认 OBSERVE 只观察。
 # 实盘仅限独立账户。另存副本配置 ACCOUNT、LIVE_CAPITAL 和 MODE="LIVE" 后在交易端运行。
-# 观察 09:35出原序和09:33量价候选，10:10和10:11复读10:09报价。
+# 观察 09:35出原序和09:33量价候选，10:09查退出盘口，10:10和10:11复读10:09报价及买价边界。
 # 10:00 原105股，20日成交额中位≥1亿，3<价<90，有量且绝对涨跌<9.3%。
 # 510300 十日跌超4%优先取高波动五股持12日，半仓，前三日修复后第4日加仓。
 # 否则三日涨超2.5%取滞后动量五股持3日。到期先卖后买，前两根量的1%，限价±1%。
@@ -422,10 +422,13 @@ def quote_from(row, ref):
     return dict(close=close, volume=volume, amount=amount, ref=number(ref, True), outside=outside)
 
 
-def snapshot(C, codes, day, minute):
+def snapshot(C, codes, day, minute, observed_ticks=None):
     label = stamp(day, minute)
     raw = bars(C, codes, "1m", label, label, True)
     ticks = C.get_full_tick([symbol(c) for c in codes])
+    if observed_ticks is not None:
+        require(MODE == "OBSERVE", "仅观察可留盘口")
+        observed_ticks.update(ticks)
     result = {}
     for code in codes:
         df = raw[symbol(code)]
@@ -626,7 +629,7 @@ def result_page(state, plan=None, history_only=False):
     ranked = plan[mode] if fresh and plan else []
     preview = state["preview"]
     orders = {o["code"]: o for o in preview["orders"]} if preview else {}
-    status = {"cash": "未触发 · 空仓", "dip": "急跌", "jump": "急涨"}[mode]
+    status = {"cash": "未触发 · 今日无持仓目标", "dip": "急跌", "jump": "急涨"}[mode]
     if mode != "cash":
         status += " · " + ("新一轮" if fresh else "持有期延续")
         status += " · 预算 {:.0%} · 今日后剩 {} 日".format(state["exposure"], state["left"])
@@ -691,6 +694,7 @@ strong{color:#a04515}li{margin:6px 0}summary{cursor:pointer}</style><body>""",
         elif fresh:
             parts.append("<p>尚无首批试算。仅在 10:10 采集，错过不补。</p>")
     parts.append(read_summary(state))
+    parts.append(book_summary(state))
     parts.append("<small>名称沿用历史名单，以代码为准。仅作核对。</small></body></html>")
     return "\n".join(parts)
 
@@ -759,6 +763,8 @@ def open_day(C, old, day):
         _log("观察中断，空仓从当日新信号开始")
         old = None
     state = new_day(old, day, dates, history, quotes, opening)
+    if MODE == "OBSERVE" and old:
+        state["exit_watch"] = [c for c in old["targets"] if c not in state["targets"]]
     state.update(run=MODE, idle=idle, locks=locks, capital=LIVE_CAPITAL if MODE == "LIVE" else OBSERVE_CAPITAL,
                  snapshot=quotes, dates=dates, prior=history, captured=datetime.datetime.now().isoformat())
     save(state)
@@ -798,6 +804,154 @@ def compare_reads(first, second):
     return changes
 
 
+def book_cents(value):
+    require(not isinstance(value, bool), "价格类型异常")
+    x = number(value) * 100
+    require(abs(x - round(x)) < 1e-6, "价格不是整分")
+    return int(round(x))
+
+
+def best_price(tick, side):
+    prices = tick[side + "Price"]
+    sizes = tick[side + "Vol"]
+    require(isinstance(prices, (list, tuple)) and isinstance(sizes, (list, tuple))
+            and len(prices) == len(sizes) > 0, "盘口字段缺失")
+    price = book_cents(prices[0])
+    size = number(sizes[0])
+    require((price > 0) == (size > 0), "首档量价冲突")
+    if not price:
+        require(not any(number(x) for x in list(prices) + list(sizes)), "首档空但有后档")
+    return price
+
+
+def book_row(tick, quote, end, side):
+    # A missing field must never silently turn into an empty book.
+    require(side in (1, -1), "方向不符")
+    label = tick["timetag"]
+    when = datetime.datetime.strptime(label, "%Y%m%d %H:%M:%S")
+    require(when.strftime("%Y%m%d %H:%M:%S") == label, "盘口时间格式不符")
+    ask = best_price(tick, "ask")
+    bid = best_price(tick, "bid")
+    require(not (bid and ask) or bid < ask, "盘口交叉或锁定")
+    last = book_cents(tick["lastPrice"])
+    ref = number(tick["lastClose"], True)
+    require(ref == quote["ref"], "前收不符")
+    subcent = abs(ref * 100 - round(ref * 100)) >= 1e-6
+    volume = number(tick["volume"])
+    require((not volume or last > 0) and (volume or not quote["volume"]), "当日成交冲突")
+    sources = [("ask", ask), ("bid", bid)]
+    if side < 0:
+        sources.reverse()
+    selected = next((x for x in sources if x[1]), None)
+    if selected is None:
+        selected = ("last", last) if volume else ("ref", book_cents(ref))
+    base = selected[1]
+    limit = book_cents(limit_price(quote, side))
+    if side > 0:
+        edge = max(base + 10, (base * 102 + 50) // 100)
+    else:
+        edge = max(1, min(base - 10, (base * 98 + 50) // 100))
+    item = dict(timetag=label, lag=(end - when).total_seconds(), ask=ask, bid=bid, last=last,
+                reference_yuan=ref, subcent_reference=subcent,
+                volume=volume, source=selected[0], base=base, limit=limit, minute_volume=quote["volume"])
+    if when > end or when.strftime("%Y%m%d%H%M") != end.strftime("%Y%m%d%H%M"):
+        item["status"] = "time"
+    else:
+        item.update(status="ok", edge=edge, margin=(edge - limit) * side)
+    return item
+
+
+def book_rows(ticks, quotes, end, side):
+    result = {}
+    for code in quotes:
+        if code == ETF:
+            continue
+        try:
+            result[code] = book_row(ticks[symbol(code)], quotes[code], end, side)
+        except Exception as exc:
+            result[code] = dict(status="unknown", error=str(exc))
+    return result
+
+
+def observe_exits(C, state):
+    require(MODE == "OBSERVE", "仅观察退出名单")
+    codes = state.get("exit_watch")
+    if not codes or "exit_read" in state:
+        return
+    day = state["day"]
+    started = observed_at()
+    if started.strftime("%Y%m%d%H%M") != day + "1009":
+        return
+    item = dict(start=started.isoformat(), label=stamp(day, 38), codes=codes)
+    state["exit_read"] = item
+    try:
+        ticks = {}
+        quotes = snapshot(C, codes, day, 38, ticks)
+        end = observed_at()
+        item.update(end=end.isoformat(), quotes=quotes)
+        if end < started or end.strftime("%Y%m%d%H%M") != day + "1009":
+            item["status"] = "late"
+        else:
+            item.update(status="ok", book=book_rows(ticks, quotes, end, -1))
+    except Exception as exc:
+        item["status"] = "failed"
+        item["error"] = str(exc)
+        item.setdefault("end", observed_at().isoformat())
+    save(state)
+
+
+def book_panel(title, item):
+    if not item:
+        return ""
+    if item["status"] != "ok":
+        return "<p>{}　未按时取得完整报价。</p>".format(title)
+    if not item.get("book"):
+        return ""
+    data = item["book"]
+    rows = []
+    missing = 0
+    outside = 0
+    for code, r in sorted(data.items()):
+        if r["status"] != "ok":
+            missing += 1
+            issue = "盘口异时 " + r["timetag"][9:] if r["status"] == "time" else "字段缺失或冲突"
+            rows.append("<tr><td>{}</td><td colspan='6'>{}</td></tr>".format(code, issue))
+            continue
+        margin = r["margin"]
+        outside += int(margin < 0)
+        label = "{:+d}".format(margin)
+        if margin <= 0:
+            label = "<strong>" + label + (" 越界" if margin < 0 else " 压线") + "</strong>"
+        source = {"ask": "卖一", "bid": "买一", "last": "最近", "ref": "前收"}[r["source"]]
+        if r["subcent_reference"]:
+            source += "（参考价非整分）"
+        rows.append("<tr><td>{}</td><td>{}</td><td>{:.2f}</td><td>{} {:.2f}</td>"
+                    "<td>{:.2f}</td><td>{}</td><td>{:.2f}</td></tr>".format(
+                        code, r["timetag"][9:], r["limit"]/100, source, r["base"]/100,
+                        r["edge"]/100, label, r["lag"]))
+    return ("<details open><summary>{}　{} 只 · 越界 {} · 未核实 {}</summary>"
+            "<div><table><tr><th>代码</th><th>盘口时间</th><th>假设限价</th><th>基准</th>"
+            "<th>边界</th><th>余量（分）</th><th>时差（秒）</th></tr>{}</table></div></details>").format(
+                title, len(data), outside, missing, "".join(rows))
+
+
+def book_summary(state):
+    parts = []
+    if state.get("exit_watch"):
+        if "exit_read" in state:
+            parts.append(book_panel("10:09 退出观察 · 卖价下界", state["exit_read"]))
+        else:
+            parts.append("<p>尚无 10:09 退出观察，过时不补。</p>")
+    for key, title in (("1010", "10:10 买价上界"), ("1011", "10:11 复读对照 · 买价上界")):
+        row = state.get("reads", {}).get(key)
+        if row and "book" in row:
+            parts.append(book_panel(title, row))
+    if not parts:
+        return ""
+    return ("<h2>盘口与连续竞价范围</h2><p>按分钟价试算，含未申报的观察股。"
+            "只核一项价格范围，时差为请求结束与盘口之差，不能据此确认可交易或已成交。</p>" + "".join(parts))
+
+
 def read_minute(C, state, minute):
     require(MODE == "OBSERVE", "仅观察模式可复读")
     if minute not in (41, 42):
@@ -814,7 +968,8 @@ def read_minute(C, state, minute):
     item = dict(start=started.isoformat(), label=stamp(day, 39), codes=codes)
     reads[key] = item
     try:
-        quotes = snapshot(C, codes, day, 39)
+        ticks = {}
+        quotes = snapshot(C, codes, day, 39, ticks)
         end = observed_at()
         item.update(end=end.isoformat(), quotes=quotes)
         if end < started or end.strftime("%Y%m%d%H%M") != expected:
@@ -822,6 +977,7 @@ def read_minute(C, state, minute):
             _log("10:09 报价跨分钟，未用于试算")
             return
         item["status"] = "ok"
+        item["book"] = book_rows(ticks, quotes, end, 1)
         fresh = (state["mode"] == "dip" and state["left"] == 11) or (
             state["mode"] == "jump" and state["left"] == 2)
         if minute == 41 and fresh:
@@ -953,8 +1109,10 @@ def cycle(C, now):
         require(minute <= 35, "错过10:02至10:05采集窗口，未开新计划")
         state = open_day(C, state, day)
     if MODE == "OBSERVE":
+        if minute == 40:
+            observe_exits(C, state)
         read_minute(C, state, minute)
-        stage = (day, bool(state["preview"]), len(state.get("reads", {})))
+        stage = (day, bool(state["preview"]), len(state.get("reads", {})), "exit_read" in state)
         if _RUNTIME.get("result") != stage:
             publish_result(state)
             _RUNTIME["result"] = stage
@@ -1014,6 +1172,10 @@ def check():
     require(stamp("20260203", 39) == "20260203100900", "分钟换算错误")
     one = quote_from(dict(volume=8, amount=8000, low=10, high=10, close=10), 10)
     require(one["volume"] == 800, "量单位换算错误")
+    sample = dict(timetag="20240220 10:09:01", askPrice=[17.93], bidPrice=[17.92],
+                  askVol=[1], bidVol=[1], lastClose=18., volume=100, lastPrice=17.92)
+    detail = book_row(sample, dict(close=17.71, ref=18., volume=100), datetime.datetime(2024, 2, 20, 10, 9, 2), -1)
+    require(detail["limit"] == 1754 and detail["margin"] == -2, "盘口复核错误")
     require(compare_reads({"000001": one}, {"000001": dict(one, amount=8001)}) == {"000001": ["amount"]},
             "复读检查错误")
     dates = ["202601%02d" % i for i in range(1, 21)]
