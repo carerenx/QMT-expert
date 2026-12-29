@@ -3,7 +3,7 @@
 # 国金 QMT 内置 Python，主图 510300.SH 1分钟，运行模型。默认 OBSERVE 只观察。
 # 实盘仅限独立账户。另存副本配置 ACCOUNT、LIVE_CAPITAL 和 MODE="LIVE" 后在交易端运行。
 # 观察 09:35出09:33候选，10:09查退出盘口，10:10和10:11复读10:09报价，换仓日10:29再查买价。
-# 申报前在原账本附记同批盘口，只用于复核，不参与决策。
+# 观察页用首读限价和股数核对两次五档。申报前原账本附记同批盘口，不参与决策。
 # 10:00 原105股，20日成交额中位≥1亿，3<价<90，有量且绝对涨跌<9.3%。
 # 510300 十日跌超4%优先取高波动五股持12日，半仓，前三日修复后第4日加仓。
 # 否则三日涨超2.5%取滞后动量五股持3日。到期先卖后买，前两根量的1%，限价±1%。
@@ -862,15 +862,120 @@ def book_row(tick, quote, end, side):
     return item
 
 
+def depth_levels(tick, side):
+    name = "ask" if side > 0 else "bid"
+    prices = tick[name + "Price"]
+    sizes = tick[name + "Vol"]
+    require(len(prices) == len(sizes) >= 5, "不足五档")
+    levels = []
+    for i in range(5):
+        price = book_cents(prices[i])
+        size = number(sizes[i])
+        require(not isinstance(sizes[i], bool) and size.is_integer() and size < 2**53, "档位数量未核实")
+        require((price > 0) == (size > 0), "档位量价冲突")
+        if i and price:
+            previous = levels[-1][0]
+            require(previous and side * (price - previous) > 0, "档位缺失或乱序")
+        levels.append([price, int(size)])
+    return dict(side=side, levels=levels)
+
+
+def depth_check(row, first, qty):
+    # Keep the original limit and size even when the minute bar is revised.
+    if row.get("status") != "ok" or first.get("status") != "ok":
+        return None
+    depth = row.get("depth")
+    if not depth or not first.get("depth") or first["depth"]["side"] != depth["side"]:
+        return None
+    if row["reference_yuan"] != first["reference_yuan"] or row["timetag"][:8] != first["timetag"][:8]:
+        return None
+    side = depth["side"]
+    limit = first["limit"]
+    margin = (row["edge"] - limit) * side
+    levels = depth["levels"]
+    total = 0
+    as_lots = 0
+    as_shares = 0
+    for i, pair in enumerate(levels):
+        if not pair[0] or (pair[0] - limit) * side > 0:
+            break
+        total += pair[1]
+        if not as_lots and 0 < qty <= total * 100:
+            as_lots = i + 1
+        if not as_shares and 0 < qty <= total:
+            as_shares = i + 1
+    status = "ok"
+    if not qty:
+        status = "zero"
+    elif margin < 0:
+        status = "outside"
+    elif not levels[0][0]:
+        status = "empty"
+    elif not total:
+        status = "unreachable"
+    return dict(limit=limit, qty=qty, margin=margin, status=status, top=levels[0][1], total=total,
+                lots=as_lots if status == "ok" else 0, shares=as_shares if status == "ok" else 0)
+
+
+def depth_label(result, unit):
+    if result["status"] != "ok":
+        return {"zero": "零股", "outside": "越界", "empty": "无对手盘",
+                "unreachable": "未触价"}[result["status"]]
+    level = result[unit]
+    if not level:
+        return "五档不足"
+    return "首档够量" if level == 1 else "需第{}档".format(level)
+
+
+def depth_panel(item, original=None, preview=None):
+    source = original if original is not None else item
+    base = source.get("book", {}) if source.get("status") == "ok" else {}
+    quantities = {o["code"]: o["qty"] for o in preview["orders"]} if preview is not None else {}
+    label = "空仓试算" if preview is not None else "分钟量 1% 整手容量"
+    if original is not None:
+        label = "固定首读限价和股数 · " + label
+    rows = []
+    missing = 0
+    different = 0
+    for code, row in sorted(item["book"].items()):
+        first = base.get(code, {})
+        qty = quantities.get(code, 0) if preview is not None else int(first.get("minute_volume", 0)*.01)//100*100
+        result = depth_check(row, first, qty)
+        if result is None:
+            missing += 1
+            rows.append("<tr><td>{}</td><td colspan='7'>五档或对照条件未核实</td></tr>".format(code))
+            continue
+        lot = depth_label(result, "lots")
+        share = depth_label(result, "shares")
+        if lot != share:
+            different += 1
+            share = "<strong>" + share + "</strong>"
+        rows.append("<tr><td>{}</td><td>{:.2f}</td><td>{}</td><td>{:+d}</td>"
+                    "<td>{:,}</td><td>{:,}</td><td>{}</td><td>{}</td></tr>".format(
+                        code, result["limit"]/100, qty, result["margin"], result["top"], result["total"], lot, share))
+    return ("<details{}><summary>五档 · {}　按手与按股结果不同 {} · 未核实 {}</summary>"
+            "<div><small>首档与合计均为原始量，合计仅含限价内的对手盘。数量单位待核实，显示量不保证成交。</small>"
+            "<table><tr><th>代码</th><th>限价</th><th>股数</th><th>余量（分）</th>"
+            "<th>首档</th><th>五档合计</th><th>若为手</th><th>若为股</th></tr>{}</table></div></details>").format(
+                " open" if preview is not None else "", label, different, missing, "".join(rows))
+
+
 def book_rows(ticks, quotes, end, side):
     result = {}
     for code in quotes:
         if code == ETF:
             continue
         try:
-            result[code] = book_row(ticks[symbol(code)], quotes[code], end, side)
+            tick = ticks[symbol(code)]
+            result[code] = book_row(tick, quotes[code], end, side)
         except Exception as exc:
             result[code] = dict(status="unknown", error=str(exc))
+            continue
+        if result[code]["status"] == "ok":
+            try:
+                result[code]["depth"] = depth_levels(tick, side)
+            except Exception as exc:
+                result[code]["depth_error"] = str(exc)
     return result
 
 
@@ -981,7 +1086,7 @@ def rotation_panel(state):
             "".join(rows) + "</table></div>" + book_panel("10:29 换仓候选 · 买价上界", item))
 
 
-def book_panel(title, item):
+def book_panel(title, item, original=None, preview=None):
     if not item:
         return ""
     if item["status"] != "ok":
@@ -1013,7 +1118,7 @@ def book_panel(title, item):
     return ("<details open><summary>{}　{} 只 · 越界 {} · 未核实 {}</summary>"
             "<div><table><tr><th>代码</th><th>盘口时间</th><th>假设限价</th><th>基准</th>"
             "<th>边界</th><th>余量（分）</th><th>时差（秒）</th></tr>{}</table></div></details>").format(
-                title, len(data), outside, missing, "".join(rows))
+                title, len(data), outside, missing, "".join(rows)) + depth_panel(item, original, preview)
 
 
 def book_summary(state):
@@ -1026,11 +1131,12 @@ def book_summary(state):
     for key, title in (("1010", "10:10 买价上界"), ("1011", "10:11 复读对照 · 买价上界")):
         row = state.get("reads", {}).get(key)
         if row and "book" in row:
-            parts.append(book_panel(title, row))
+            original = (state["reads"].get("1010") or {}) if key == "1011" else None
+            parts.append(book_panel(title, row, original, state.get("preview")))
     if not parts:
         return ""
     return ("<h2>盘口与连续竞价范围</h2><p>按分钟价试算，含未申报的观察股。"
-            "只核一项价格范围，时差为请求结束与盘口之差，不能据此确认可交易或已成交。</p>" + "".join(parts))
+            "价格表按各次报价，五档复读沿用首读条件。时差为请求结束与盘口之差，不能据此确认可交易或已成交。</p>" + "".join(parts))
 
 
 def read_minute(C, state, minute):
@@ -1284,6 +1390,10 @@ def check():
                   askVol=[1], bidVol=[1], lastClose=18., volume=100, lastPrice=17.92)
     detail = book_row(sample, dict(close=17.71, ref=18., volume=100), datetime.datetime(2024, 2, 20, 10, 9, 2), -1)
     require(detail["limit"] == 1754 and detail["margin"] == -2, "盘口复核错误")
+    sample.update(bidPrice=[17.92, 17.91, 17.90, 0, 0], bidVol=[1, 2, 3, 0, 0])
+    detail.update(depth=depth_levels(sample, -1), limit=1791)
+    level = depth_check(detail, detail, 300)
+    require(level["total"] == 3 and level["lots"] == 2 and not level["shares"], "五档复核错误")
     require(needs_rotation(dict(exit_watch=["600050"], targets=["601633"]))
             and rotation_terms(dict(close=20.99, ref=21., volume=60000))["lots"] == 6, "换仓观察异常")
     require(compare_reads({"000001": one}, {"000001": dict(one, amount=8001)}) == {"000001": ["amount"]},
