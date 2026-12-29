@@ -1,0 +1,9 @@
+group,orders,origin_known,origin_outside,origin_filled,before_known,before_outside,before_filled,one_tick_known,one_tick_outside,one_tick_filled,open_known,open_outside,open_filled,adverse_known,adverse_outside,adverse_filled
+all,554,554,0,0,554,0,0,554,0,0,554,0,0,554,1,1
+buy,287,287,0,0,287,0,0,287,0,0,287,0,0,287,0,0
+sell,267,267,0,0,267,0,0,267,0,0,267,0,0,267,1,1
+2022,122,122,0,0,122,0,0,122,0,0,122,0,0,122,0,0
+2023,96,96,0,0,96,0,0,96,0,0,96,0,0,96,0,0
+2024,109,109,0,0,109,0,0,109,0,0,109,0,0,109,1,1
+2025,127,127,0,0,127,0,0,127,0,0,127,0,0,127,0,0
+2026,100,100,0,0,100,0,0,100,0,0,100,0,0,100,0,0
