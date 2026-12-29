@@ -71,7 +71,9 @@ class TestNative(unittest.TestCase):
         self.c = Feed()
 
     def tick(self, h, m):
-        self.q.cycle(self.c, datetime.datetime(2026, 12, 29, h, m, 2))
+        sample = datetime.datetime(2026, 12, 29, h, m, 2)
+        self.q.observed_at = lambda: sample
+        self.q.cycle(self.c, sample)
 
     def test_preopen_plan_limits_and_restart(self):
         self.tick(9, 35)
@@ -140,6 +142,127 @@ class TestNative(unittest.TestCase):
         self.assertEqual(q.load_last(self.c.day), before)
         for transport in [q.get_trade_detail_data, q.passorder, q.cancel]:
             transport.assert_not_called()
+
+    def test_same_bar_changes_capacity_preserves_first_decision(self):
+        self.tick(10, 2)
+        self.tick(10, 10)
+        q = self.q
+        first = q.load_last(self.c.day)
+        self.assertEqual(first["reads"]["1010"]["quotes"], first["preview"]["quotes"])
+        self.assertEqual(len(first["reads"]["1010"]["quotes"]), 5)
+        code = first["targets"][0]
+        original = self.c.get_market_data_ex
+
+        def changed(*args, **kwargs):
+            data = original(*args, **kwargs)
+            df = data[q.symbol(code)]
+            df["volume"] = 100
+            df["amount"] = 100000.
+            return data
+
+        self.c.get_market_data_ex = changed
+        self.tick(10, 11)
+        last = q.load_last(self.c.day)
+        second = last["reads"]["1011"]
+        self.assertEqual(second["changed"], {code: ["volume", "amount", "capacity"]})
+        self.assertEqual(second["qty_changes"], {code: [400, 100]})
+        for key in ("preview", "orders", "budget", "positions", "last", "exhausted"):
+            self.assertEqual(last[key], first[key])
+        self.assertFalse(last["orders"])
+        page = Path(self.tmp.name) / "Impulse253/OBSERVE/20261229_result.html"
+        self.assertIn(code + " 从 400 到 100 股", page.read_text(encoding="utf-8"))
+        n = len(self.c.reads)
+        q.init(self.c)
+        self.tick(10, 11)
+        self.assertEqual(n, len(self.c.reads))
+        self.assertEqual(q.load_last(self.c.day), last)
+        for spy in (q.get_trade_detail_data, q.passorder, q.cancel):
+            spy.assert_not_called()
+
+    def test_cash_rereads_both_lists_and_etf_without_orders(self):
+        original = self.c.get_market_data_ex
+
+        def flat(*args, **kwargs):
+            data = original(*args, **kwargs)
+            if "510300.SH" in data and "low" in data["510300.SH"]:
+                df = data["510300.SH"]
+                for key in ("close", "low", "high"):
+                    df[key] = 10.
+                df["amount"] = 1e6
+            return data
+
+        self.c.get_market_data_ex = flat
+        for m in (2, 10, 11):
+            self.tick(10, m)
+        state = self.q.load_last(self.c.day)
+        self.assertEqual(state["mode"], "cash")
+        self.assertIsNone(state["preview"])
+        self.assertFalse(state["orders"])
+        for record in state["reads"].values():
+            self.assertEqual(record["codes"], [self.q.ETF] + self.q.STOCKS[:10])
+            self.assertEqual(record["status"], "ok")
+            self.assertNotIn("qty_changes", record)
+        self.assertEqual(state["reads"]["1011"]["changed"], {})
+        for spy in (self.q.get_trade_detail_data, self.q.passorder, self.q.cancel):
+            spy.assert_not_called()
+
+    def test_held_names_no_new_preview(self):
+        self.tick(10, 2)
+        state = self.q.load_last(self.c.day)
+        state["left"] = 2
+        self.q.save(state)
+        self.tick(10, 10)
+        self.tick(10, 11)
+        final = self.q.load_last(self.c.day)
+        self.assertEqual(final["reads"]["1011"]["codes"], state["targets"])
+        self.assertIsNone(final["preview"])
+        self.assertNotIn("qty_changes", final["reads"]["1011"])
+
+    def test_missing_first_read_is_not_reconstructed(self):
+        self.tick(10, 2)
+        self.tick(10, 11)
+        last = self.q.load_last(self.c.day)
+        self.assertIsNone(last["preview"])
+        self.assertEqual(list(last["reads"]), ["1011"])
+        self.assertNotIn("changed", last["reads"]["1011"])
+        self.assertIn("10:10 缺失", self.q.read_summary(last))
+
+    def test_cross_minute_or_stale_input_excluded(self):
+        self.tick(10, 2)
+        now = datetime.datetime(2026, 12, 29, 10, 10, 59)
+        self.q.observed_at = Mock(side_effect=[now, now + datetime.timedelta(seconds=1)])
+        self.q.cycle(self.c, now)
+        self.tick(10, 10)
+        self.c.stale = True
+        self.tick(10, 11)
+        last = self.q.load_last(self.c.day)
+        self.assertIsNone(last["preview"])
+        self.assertEqual(last["reads"]["1010"]["status"], "late")
+        self.assertEqual(last["reads"]["1011"]["status"], "failed")
+        self.assertNotIn("changed", last["reads"]["1011"])
+        self.assertIn("跨分钟", self.q.read_summary(last))
+
+    def test_changed_reference_excludes_quantity_comparison(self):
+        self.tick(10, 2)
+        self.tick(10, 10)
+        self.c.get_full_tick = lambda names: {c: dict(lastClose=9.99) for c in names}
+        self.tick(10, 11)
+        last = self.q.load_last(self.c.day)
+        item = last["reads"]["1011"]
+        self.assertEqual(item["changed"], {c: ["ref"] for c in last["targets"]})
+        self.assertNotIn("qty_changes", item)
+        self.assertIn("未比较股数", self.q.read_summary(last))
+
+    def test_read_deltas_price_amount_and_live_boundary(self):
+        a = dict(close=10., ref=10., volume=100000, amount=1e6)
+        b = dict(a, close=10.1)
+        c = dict(a, amount=1e6+1)
+        changes = self.q.compare_reads({"000001": a, "000002": a}, {"000001": b, "000002": c})
+        self.assertEqual(changes, {"000001": ["close", "buy", "sell"], "000002": ["amount"]})
+        self.q.MODE = "LIVE"
+        with self.assertRaisesRegex(ValueError, "仅观察模式"):
+            self.q.read_minute(self.c, {}, 41)
+        self.assertFalse(self.c.reads)
 
     def test_backtest_old_bar_and_missed_window(self):
         self.c.do_back_test = True

@@ -2,7 +2,8 @@
 # 离线自检 python Stragety/MyPy-Q/QMT_宽基脉冲_v253_原105.py --check
 # 国金 QMT 内置 Python，主图 510300.SH 1分钟，运行模型。默认 OBSERVE 只观察。
 # 实盘仅限独立账户。另存副本配置 ACCOUNT、LIVE_CAPITAL 和 MODE="LIVE" 后在交易端运行。
-# OBSERVE 09:35起输出两列条件顺序与510300触发边界。10:00 原105股，20日成交额中位≥1亿，3<价<90，有量且绝对涨跌<9.3%。
+# 观察 09:35出两列顺序，10:10和10:11复读10:09报价。10:00 原105股，20日成交额中位≥1亿，
+# 3<价<90，有量且绝对涨跌<9.3%。
 # 510300 十日跌超4%优先取高波动五股持12日，半仓，前三日修复后第4日加仓。
 # 否则三日涨超2.5%取滞后动量五股持3日。到期先卖后买，前两根量的1%，限价±1%。
 # 部署、具体时间和验证见 QMT_宽基脉冲_v253_原105.md
@@ -418,7 +419,7 @@ def quote_from(row, ref):
         outside = not low - .011 <= amount / volume <= high + .011
     else:
         require(amount == 0, "零量非零成交额")
-    return dict(close=close, volume=volume, ref=number(ref, True), outside=outside)
+    return dict(close=close, volume=volume, amount=amount, ref=number(ref, True), outside=outside)
 
 
 def snapshot(C, codes, day, minute):
@@ -607,6 +608,7 @@ strong{color:#a04515}li{margin:6px 0}summary{cursor:pointer}</style><body>""",
             parts.append("<p>按空仓 {:,.0f} 元和 10:09 报价试算首批，未报单、未计成交。</p>".format(state["capital"]))
         elif fresh:
             parts.append("<p>尚无首批试算。仅在 10:10 采集，错过不补。</p>")
+    parts.append(read_summary(state))
     parts.append("<small>名称沿用历史名单，以代码为准。仅作核对。</small></body></html>")
     return "\n".join(parts)
 
@@ -681,16 +683,115 @@ def open_day(C, old, day):
     return state
 
 
-def preview(C, state, minute):
-    if state["mode"] == "cash" or state["left"] not in (11, 2) or state["preview"] is not None:
+def observed_at():
+    return datetime.datetime.now()
+
+
+def check_names(state):
+    if state["targets"]:
+        return list(state["targets"])
+    plan = watch_plan(state["day"], state["dates"], state["prior"], state["snapshot"][ETF]["ref"], None)
+    return [ETF] + sorted(set(plan["dip"][:10]) | set(plan["jump"][:10]))
+
+
+def compare_reads(first, second):
+    require(set(first) == set(second) and first, "两次复读名单不一致")
+    changes = {}
+    for code in sorted(first):
+        a = first[code]
+        b = second[code]
+        fields = [key for key in ("ref", "close", "volume", "amount") if a[key] != b[key]]
+        if code != ETF:
+            if int(a["volume"] * .01) // 100 != int(b["volume"] * .01) // 100:
+                fields.append("capacity")
+            if limit_price(a, 1) != limit_price(b, 1):
+                fields.append("buy")
+            if limit_price(a, -1) != limit_price(b, -1):
+                fields.append("sell")
+        if fields:
+            changes[code] = fields
+    return changes
+
+
+def read_minute(C, state, minute):
+    require(MODE == "OBSERVE", "仅观察模式可复读")
+    if minute not in (41, 42):
         return
-    if (state["mode"] == "dip" and state["left"] != 11) or minute != 41:
+    reads = state.setdefault("reads", {})
+    key = "1010" if minute == 41 else "1011"
+    if key in reads or (minute == 41 and state["preview"] is not None):
         return
-    quotes = snapshot(C, state["targets"], state["day"], 39)
-    orders = propose(state, 41, quotes, OBSERVE_CAPITAL, {})
-    state["preview"] = dict(quotes=quotes, orders=orders, at=datetime.datetime.now().isoformat())
-    save(state)
-    _log("观察，按独立空仓试算，未下单 " + str([(o["code"], o["qty"], o["limit"]) for o in orders]))
+    codes = check_names(state)
+    day = state["day"]
+    started = observed_at()
+    expected = day + key
+    require(started.strftime("%Y%m%d%H%M") == expected, "已过复读分钟")
+    item = dict(start=started.isoformat(), label=stamp(day, 39), codes=codes)
+    reads[key] = item
+    try:
+        quotes = snapshot(C, codes, day, 39)
+        end = observed_at()
+        item.update(end=end.isoformat(), quotes=quotes)
+        if end < started or end.strftime("%Y%m%d%H%M") != expected:
+            item["status"] = "late"
+            _log("10:09 报价跨分钟，未用于试算")
+            return
+        item["status"] = "ok"
+        fresh = (state["mode"] == "dip" and state["left"] == 11) or (
+            state["mode"] == "jump" and state["left"] == 2)
+        if minute == 41 and fresh:
+            orders = propose(state, 41, quotes, state["capital"], {})
+            state["preview"] = dict(quotes=quotes, orders=orders, at=end.isoformat())
+            _log("观察，按独立空仓试算，未下单 " + str([(o["code"], o["qty"], o["limit"]) for o in orders]))
+        if minute == 42 and reads.get("1010", {}).get("status") == "ok":
+            changed = compare_reads(reads["1010"]["quotes"], quotes)
+            item["changed"] = changed
+            if state["preview"] and not any("ref" in fields for fields in changed.values()):
+                # Replay the same budget from scratch without altering the earlier decision or balance.
+                copy_state = dict(state, last=39, budget=None, exhausted=[], orders={})
+                check = propose(copy_state, 41, quotes, state["capital"], {})
+                before = {o["code"]: o["qty"] for o in state["preview"]["orders"]}
+                after = {o["code"]: o["qty"] for o in check}
+                item["qty_changes"] = {c: [before.get(c, 0), after.get(c, 0)] for c in codes
+                                       if before.get(c, 0) != after.get(c, 0)}
+            _log("10:09 同标签复核，有变化 {} / {}，原试算保留".format(len(changed), len(codes)))
+    except Exception as exc:
+        item.setdefault("end", observed_at().isoformat())
+        item["error"] = str(exc)
+        item["status"] = "failed"
+        _log("复读或试算未完成 " + str(exc))
+    finally:
+        save(state)
+
+
+def read_summary(state):
+    reads = state.get("reads", {})
+    if not reads:
+        return ""
+    parts = ["<h2>10:09 分钟线复核</h2>"]
+    labels = dict(ok="取得", late="跨分钟", failed="读取或试算失败")
+    for key in ("1010", "1011"):
+        row = reads.get(key)
+        if row:
+            parts.append("<p>{} 至 {}　{} 个标的　{}</p>".format(
+                row["start"][11:], row["end"][11:], len(row["codes"]), labels[row["status"]]))
+        elif key == "1010":
+            parts.append("<p>10:10 缺失，不能用第二次读数代替首次试算。</p>")
+    second = reads.get("1011", {})
+    if "changed" in second:
+        changes = second["changed"]
+        parts.append("<p>量价、参考价、容量或限价有变化的标的共 {} 个。</p>".format(len(changes)))
+        names = dict(close="价格", ref="参考价", volume="成交量", amount="成交额",
+                     buy="买限价", sell="卖限价", capacity="整手容量")
+        for code, fields in sorted(changes.items()):
+            parts.append("<p>{}　{}</p>".format(code, "、".join(names[k] for k in fields)))
+        if "qty_changes" in second:
+            changed = second["qty_changes"]
+            detail = "，".join("{} 从 {} 到 {} 股".format(c, x[0], x[1]) for c, x in sorted(changed.items()))
+            parts.append("<p>按第二份报价重算，{}。首次试算保留。</p>".format(detail or "股数不变"))
+        elif state["preview"]:
+            parts.append("<p>两次输入未通过复算条件，未比较股数。</p>")
+    return "".join(parts)
 
 
 def live_step(C, state, minute):
@@ -767,12 +868,12 @@ def cycle(C, now):
         require(minute <= 35, "错过10:02至10:05采集窗口，未开新计划")
         state = open_day(C, state, day)
     if MODE == "OBSERVE":
-        preview(C, state, minute)
-        stage = (day, bool(state["preview"]))
+        read_minute(C, state, minute)
+        stage = (day, bool(state["preview"]), len(state.get("reads", {})))
         if _RUNTIME.get("result") != stage:
             publish_result(state)
             _RUNTIME["result"] = stage
-        if minute >= 42 or state["mode"] == "cash" or state["preview"] is not None:
+        if minute >= 42:
             _RUNTIME["done"] = day
     elif minute >= 40:
         if outstanding(state) or (not state["halt"] and minute <= 99 and state["last"] < minute
@@ -826,8 +927,10 @@ def check():
     require(MODE == "OBSERVE" and not ACCOUNT and not LIVE_CAPITAL, "自检只用于未配置账户的观察副本")
     require(len(STOCKS) == 105 and STOCKS == sorted(set(STOCKS)), "股票池错误")
     require(stamp("20260203", 39) == "20260203100900", "分钟换算错误")
-    require(quote_from(dict(volume=8, amount=8000, low=10, high=10, close=10), 10)["volume"] == 800,
-            "量单位换算错误")
+    one = quote_from(dict(volume=8, amount=8000, low=10, high=10, close=10), 10)
+    require(one["volume"] == 800, "量单位换算错误")
+    require(compare_reads({"000001": one}, {"000001": dict(one, amount=8001)}) == {"000001": ["amount"]},
+            "复读检查错误")
     dates = ["202601%02d" % i for i in range(1, 21)]
     prior = {c: [(10., 10., 1e8)] * 20 for c in CODES}
     quotes = {c: dict(close=10., ref=10., volume=100000) for c in CODES}
