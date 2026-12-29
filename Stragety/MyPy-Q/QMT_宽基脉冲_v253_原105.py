@@ -3,6 +3,7 @@
 # 国金 QMT 内置 Python，主图 510300.SH 1分钟，运行模型。默认 OBSERVE 只观察。
 # 实盘仅限独立账户。另存副本配置 ACCOUNT、LIVE_CAPITAL 和 MODE="LIVE" 后在交易端运行。
 # 观察 09:35出09:33候选，10:09查退出盘口，10:10和10:11复读10:09报价，换仓日10:29再查买价。
+# 未触发日只读演练十点合格的两列前五，按各自预算独立核对，不产生信号或委托。
 # 观察页固定首读限价和股数核对两次五档。申报前按本笔股数记录同批五档，不参与决策。
 # 10:00 原105股，20日成交额中位≥1亿，3<价<90，有量且绝对涨跌<9.3%。
 # 510300 十日跌超4%优先取高波动五股持12日，半仓，前三日修复后第4日加仓。
@@ -694,6 +695,7 @@ strong{color:#a04515}li{margin:6px 0}summary{cursor:pointer}</style><body>""",
         elif fresh:
             parts.append("<p>尚无首批试算。仅在 10:10 采集，错过不补。</p>")
     parts.append(read_summary(state))
+    parts.append(drill_panel(state))
     parts.append(book_summary(state))
     parts.append(rotation_panel(state))
     parts.append("<small>名称沿用历史名单，以代码为准。仅作核对。</small></body></html>")
@@ -779,11 +781,119 @@ def observed_at():
     return datetime.datetime.now()
 
 
-def check_names(state):
+def check_names(state, groups=None):
     if state["targets"]:
         return list(state["targets"])
-    plan = watch_plan(state["day"], state["dates"], state["prior"], state["snapshot"][ETF]["ref"], None)
-    return [ETF] + sorted(set(plan["dip"][:10]) | set(plan["jump"][:10]))
+    quotes = state["snapshot"]
+    plan = watch_plan(state["day"], state["dates"], state["prior"], quotes[ETF]["ref"], None)
+    names = set(plan["dip"][:10]) | set(plan["jump"][:10])
+    if MODE == "OBSERVE" and state["mode"] == "cash":
+        # Use the full ten o'clock screen. Keep the original panel even if an alternate ranks below ten.
+        eligible = {c for c in STOCKS if 3 < quotes[c]["close"] < 90 and quotes[c]["volume"] > 0
+                    and abs(quotes[c]["close"]/quotes[c]["ref"] - 1) < .093}
+        for side in ("dip", "jump"):
+            selected = [c for c in plan[side] if c in eligible][:5]
+            names.update(selected)
+            if groups is not None:
+                groups[side] = selected
+    return [ETF] + sorted(names)
+
+
+def cash_drill(state, mode, names, quotes):
+    require(MODE == "OBSERVE" and state["mode"] == "cash" and not state["targets"], "仅未触发日演练")
+    require(mode in ("dip", "jump"), "演练方向无效")
+    result = dict(names=list(names), status="short")
+    if len(names) != 5 or len(set(names)) != 5:
+        return result
+    missing = [c for c in [ETF] + names if c not in quotes]
+    if missing:
+        return dict(result, status="missing", codes=missing)
+    changed = [c for c in [ETF] + names if quotes[c]["ref"] != state["snapshot"][c]["ref"]]
+    if changed:
+        return dict(result, status="reference", codes=changed)
+    # Never give the proposal function a live state, a shallow copy or any live order identifiers.
+    sandbox = dict(day=state["day"], mode=mode, targets=list(names), opening={}, positions={}, orders={},
+                   exposure=.5 if mode == "dip" else 1., last=39, budget=None, exhausted=[], refill=False,
+                   refs={c: quotes[c]["ref"] for c in names}, halt="")
+    try:
+        trial = propose(sandbox, 41, quotes, state["capital"], {})
+        sizes = {o["code"]: o["qty"] for o in trial}
+        rows = {}
+        for code in names:
+            point = quotes[code]
+            limit = book_cents(limit_price(point, 1))
+            capacity = int(point["volume"]*.01)//100*100
+            budget = sandbox["budget"][code]
+            reasons = []
+            if not sizes.get(code, 0):
+                if capacity == 0:
+                    reasons.append("容量")
+                # A one-lot gross in yuan equals the price of a share in cents.
+                if reserve(limit) > budget:
+                    reasons.append("预算")
+            rows[code] = dict(qty=sizes.get(code, 0), limit=limit, capacity=capacity,
+                              budget=budget, shortfall="、".join(reasons))
+        return dict(result, status="ok", rows=rows)
+    except Exception as exc:
+        flagged = [c for c in names if quotes[c].get("outside")]
+        return dict(result, status="outside" if flagged else "failed", codes=flagged, error=str(exc))
+
+
+def drill_label(first, current, code, terms):
+    if not terms["qty"]:
+        return "零股"
+    if not current:
+        return "未取得"
+    if current.get("status") != "ok":
+        return "未核实"
+    if current["quotes"][ETF]["ref"] != first["quotes"][ETF]["ref"]:
+        return "基金前收变化"
+    base = first.get("book", {}).get(code, {})
+    row = current.get("book", {}).get(code, {})
+    if base.get("limit") != terms["limit"]:
+        return "未核实"
+    check = depth_check(row, base, terms["qty"])
+    if check is None:
+        return "未核实"
+    lots = depth_label(check, "lots")
+    shares = depth_label(check, "shares")
+    if lots == shares:
+        return lots
+    return lots + " / <strong>" + shares + "</strong>"
+
+
+def drill_panel(state):
+    reads = state.get("reads", {})
+    first = reads.get("1010", {})
+    if state["mode"] != "cash" or first.get("status") != "ok" or not first.get("drills"):
+        return ""
+    parts = ["<h2>未触发日演练 · 无交易信号</h2>",
+             "<p>两列各按空仓 {:,.0f} 元独立试算，不合并、不下单。以十点全池资格选前五。"
+             "两次五档都用首读量价，分别假设原始量为手 / 股。相同只写一次，显示量不保证成交。</p>".format(
+                 state["capital"])]
+    failures = dict(short="合格股不足五只", missing="缺首读报价", reference="首读前收变化",
+                    outside="首读量额超界", failed="试算未完成")
+    for mode, title in (("dip", "假设急跌 · 半仓"), ("jump", "假设急涨 · 全仓")):
+        case = first["drills"][mode]
+        if case["status"] != "ok":
+            parts.append("<p>{}　{}　{}</p>".format(title, failures[case["status"]], " ".join(case.get("codes", []))))
+            continue
+        rows = case["rows"]
+        positive = sum(r["qty"] > 0 for r in rows.values())
+        parts.append("<details open><summary>{}　试算量非零 {} / 5</summary><div><table>"
+                     "<tr><th>代码</th><th>预算（元）</th><th>限价</th><th>容量（股）</th><th>试算（股）</th>"
+                     "<th>10:10 手 / 股</th><th>10:11 手 / 股</th></tr>".format(title, positive))
+        for code in case["names"]:
+            terms = rows[code]
+            size = "{:,}".format(terms["qty"])
+            if terms.get("shortfall"):
+                size = "<strong>0 · " + terms["shortfall"] + "不足</strong>"
+            parts.append("<tr><td>{}</td><td>{:,.2f}</td><td>{:.2f}</td><td>{:,}</td><td>{}</td>"
+                         "<td>{}</td><td>{}</td></tr>".format(
+                             code, terms["budget"], terms["limit"]/100, terms["capacity"], size,
+                             drill_label(first, first, code, terms), drill_label(first, reads.get("1011"), code, terms)))
+        parts.append("</table></div></details>")
+    return "".join(parts)
 
 
 def compare_reads(first, second):
@@ -1147,7 +1257,8 @@ def read_minute(C, state, minute):
     key = "1010" if minute == 41 else "1011"
     if key in reads or (minute == 41 and state["preview"] is not None):
         return
-    codes = check_names(state)
+    groups = {}
+    codes = check_names(state, groups)
     day = state["day"]
     started = observed_at()
     expected = day + key
@@ -1165,6 +1276,8 @@ def read_minute(C, state, minute):
             return
         item["status"] = "ok"
         item["book"] = book_rows(ticks, quotes, end, 1)
+        if minute == 41 and groups:
+            item["drills"] = {k: cash_drill(state, k, names, quotes) for k, names in groups.items()}
         fresh = (state["mode"] == "dip" and state["left"] == 11) or (
             state["mode"] == "jump" and state["left"] == 2)
         if minute == 41 and fresh:
@@ -1411,6 +1524,10 @@ def check():
     note_prices([sale], {"600570.SH": sample}, {"600570": dict(close=18.09, ref=18., volume=6000)},
                 "20240220", 40, moment, moment)
     require(sale["depth_check"]["qty"] == 60 and sale["depth_check"]["lots"] == 1, "零股五档核对错误")
+    quotes = {c: dict(ref=10., close=10., volume=100000) for c in STOCKS[:5]+[ETF]}
+    empty = dict(day="20240220", mode="cash", targets=[], capital=50000., snapshot=quotes)
+    trial = cash_drill(empty, "dip", STOCKS[:5], quotes)
+    require(trial["rows"][STOCKS[0]]["qty"] == 400 and not empty["targets"], "未触发日演练错误")
     require(needs_rotation(dict(exit_watch=["600050"], targets=["601633"]))
             and rotation_terms(dict(close=20.99, ref=21., volume=60000))["lots"] == 6, "换仓观察异常")
     require(compare_reads({"000001": one}, {"000001": dict(one, amount=8001)}) == {"000001": ["amount"]},
