@@ -264,6 +264,87 @@ class TestNative(unittest.TestCase):
             self.q.read_minute(self.c, {}, 41)
         self.assertFalse(self.c.reads)
 
+    def early_plan(self):
+        path = Path(self.tmp.name) / "Impulse253/OBSERVE/20261229_watch.json"
+        return json.loads(path.read_text(encoding="utf-8"))
+
+    def test_early_names_do_not_replace_actual_targets(self):
+        q = self.q
+        original = self.c.get_market_data_ex
+
+        def morning(*args, **kwargs):
+            data = original(*args, **kwargs)
+            if kwargs.get("start_time") == self.c.day + "093300":
+                df = data[q.symbol("000001")]
+                df["volume"] = 0
+                df["amount"] = 0.
+            return data
+
+        self.c.get_market_data_ex = morning
+        self.tick(9, 35)
+        plan = self.early_plan()
+        self.assertEqual(plan["early"]["status"], "ok")
+        self.assertEqual(plan["early"]["label"], "20261229093300")
+        self.assertEqual(plan["early"]["groups"]["dip"], q.STOCKS[1:11])
+        self.assertEqual(plan["dip"], q.STOCKS)
+        self.assertIn("09:33 量价优先", q.watch_page(plan))
+        self.assertEqual(len(plan["early"]["quotes"]), 105)
+        q.init(self.c)
+        self.tick(9, 35)
+        self.assertEqual(plan, self.early_plan())
+        self.assertEqual(sum(start == "20261229093300" for period, start, end, n in self.c.reads), 1)
+        self.tick(10, 2)
+        state = q.load_last(self.c.day)
+        self.assertEqual(state["targets"], q.STOCKS[:5])
+        page = q.result_page(state, plan)
+        self.assertIn("前五命中 4 / 5", page)
+        self.assertIn("退出前五　" + q.STOCKS[5], page)
+        self.assertIn("十点递补　000001", page)
+        state["snapshot"]["000001"]["ref"] = 10.01
+        self.assertIn("两次参考价有变化", q.early_changes(plan, state))
+        for spy in (q.get_trade_detail_data, q.passorder, q.cancel):
+            spy.assert_not_called()
+
+    def test_missing_early_window_preserves_ranking(self):
+        self.tick(9, 36)
+        plan = self.early_plan()
+        self.assertEqual(plan["early"]["status"], "missed")
+        self.assertNotIn("groups", plan["early"])
+        self.assertFalse(any(start == "20261229093300" for period, start, end, n in self.c.reads))
+        self.assertIn("错过09:35", self.q.watch_page(plan))
+        self.assertEqual(plan["jump"], self.q.STOCKS)
+        self.tick(10, 2)
+        self.assertEqual(self.q.load_last(self.c.day)["targets"], self.q.STOCKS[:5])
+
+    def test_bad_early_input_keeps_original_page(self):
+        self.c.stale = True
+        self.tick(9, 35)
+        plan = self.early_plan()
+        self.assertEqual(plan["early"]["status"], "failed")
+        self.assertNotIn("groups", plan["early"])
+        self.assertIn("平安银行", self.q.watch_page(plan))
+        self.c.stale = False
+        self.tick(9, 35)
+        self.assertEqual(plan, self.early_plan())
+        self.tick(10, 2)
+        self.assertEqual(self.q.load_last(self.c.day)["mode"], "dip")
+
+    def test_crossed_early_window_is_not_on_time(self):
+        now = datetime.datetime(2026, 12, 29, 9, 35, 59)
+        self.q.observed_at = Mock(side_effect=[now, now + datetime.timedelta(seconds=1)])
+        self.q.cycle(self.c, now)
+        plan = self.early_plan()
+        self.assertEqual(plan["early"]["status"], "late")
+        self.assertNotIn("groups", plan["early"])
+        self.assertIn("读取跨分钟", self.q.watch_page(plan))
+
+    def test_early_hold_and_live_skip(self):
+        self.assertEqual(self.q.early_read(self.c, {"carry": ["000001"]}), {"status": "carry"})
+        self.q.MODE = "LIVE"
+        with self.assertRaisesRegex(ValueError, "仅观察"):
+            self.q.early_read(self.c, {})
+        self.assertFalse(self.c.reads)
+
     def test_backtest_old_bar_and_missed_window(self):
         self.c.do_back_test = True
         self.tick(10, 2)
