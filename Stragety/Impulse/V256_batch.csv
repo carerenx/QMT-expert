@@ -1,0 +1,7 @@
+mode,age,label,received,slot,limit,capacity,affordable,qty,submitted
+dip,2,1009,1009,5,1,2,0,0,0
+dip,3,1008,1008,5,4,3,0,0,0
+dip,3,1008,1009,0,0,0,0,0,0
+jump,2,1009,1009,0,1,1,0,0,0
+jump,3,1008,1008,0,3,3,0,1,0
+jump,3,1008,1009,0,0,0,0,0,0
