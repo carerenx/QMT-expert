@@ -1,0 +1,5 @@
+mode,days,min_eligible,max_depth,hits,outside,missed_days
+carry,265,101,0,0,0,0
+cash,793,101,0,0,0,0
+dip,19,102,17,91,4,2
+jump,28,101,11,138,2,2
