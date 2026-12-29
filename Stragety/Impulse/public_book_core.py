@@ -51,7 +51,8 @@ def point(session, day, label):
     amount = Decimal(lines[1][3]) - Decimal(lines[0][3])
     require(price.is_finite() and price > 0 and volume >= 0 and amount.is_finite() and amount >= 0,
             "bad afternoon fields")
-    return dict(close=price, reference=Decimal(session["prec"]), volume=volume*100, cumulative_volume=total*100)
+    return dict(close=price, reference=Decimal(session["prec"]), volume=volume*100,
+                turnover=amount, cumulative_volume=total*100)
 
 
 def decode(raw, code, day, label):

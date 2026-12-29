@@ -1,0 +1,5 @@
+label,n,positive,untimed,reference_changed,revised,zero,buy_start,buy_outside,buy_empty,buy_unreachable,buy_short,buy_ok,buy_depth_change,buy_margin_change,buy_first_change,buy_level1_lost,buy_level1_gain,sell_start,sell_outside,sell_empty,sell_unreachable,sell_short,sell_ok,sell_depth_change,sell_margin_change,sell_first_change,sell_level1_lost,sell_level1_gain
+1007,9,9,0,0,0,0,9,0,0,0,0,9,9,8,3,1,2,9,0,0,0,0,9,9,8,3,2,1
+1334,19,13,5,0,0,1,13,0,0,0,0,13,13,12,2,0,2,13,0,0,0,0,13,12,12,1,0,1
+1335,19,13,4,0,0,2,13,0,0,0,0,13,13,11,3,2,1,13,0,0,0,0,13,13,11,4,2,2
+all,47,35,9,0,0,3,35,0,0,0,0,35,35,31,8,3,5,35,0,0,0,0,35,34,31,8,4,4
