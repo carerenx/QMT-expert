@@ -2,7 +2,7 @@
 # 离线自检 python Stragety/MyPy-Q/QMT_宽基脉冲_v253_原105.py --check
 # 国金 QMT 内置 Python，主图 510300.SH 1分钟，运行模型。默认 OBSERVE 只观察。
 # 实盘仅限独立账户。另存副本配置 ACCOUNT、LIVE_CAPITAL 和 MODE="LIVE" 后在交易端运行。
-# 观察 09:35出原序和09:33量价候选，10:09查退出盘口，10:10和10:11复读10:09报价及买价边界。
+# 观察 09:35出09:33候选，10:09查退出盘口，10:10和10:11复读10:09报价，换仓日10:29再查买价。
 # 申报前在原账本附记同批盘口，只用于复核，不参与决策。
 # 10:00 原105股，20日成交额中位≥1亿，3<价<90，有量且绝对涨跌<9.3%。
 # 510300 十日跌超4%优先取高波动五股持12日，半仓，前三日修复后第4日加仓。
@@ -695,6 +695,7 @@ strong{color:#a04515}li{margin:6px 0}summary{cursor:pointer}</style><body>""",
             parts.append("<p>尚无首批试算。仅在 10:10 采集，错过不补。</p>")
     parts.append(read_summary(state))
     parts.append(book_summary(state))
+    parts.append(rotation_panel(state))
     parts.append("<small>名称沿用历史名单，以代码为准。仅作核对。</small></body></html>")
     return "\n".join(parts)
 
@@ -898,6 +899,86 @@ def observe_exits(C, state):
         item["error"] = str(exc)
         item.setdefault("end", observed_at().isoformat())
     save(state)
+
+
+def needs_rotation(state):
+    return bool(state.get("exit_watch") and state["targets"])
+
+
+def rotation_terms(quote):
+    return dict(limit=book_cents(limit_price(quote, 1)), lots=int(quote["volume"] * .01) // 100,
+                outside=bool(quote.get("outside")))
+
+
+def observe_rotation(C, state):
+    require(MODE == "OBSERVE", "仅观察换仓")
+    if not needs_rotation(state) or "rotation_read" in state:
+        return
+    day = state["day"]
+    expected = day + "1029"
+    started = observed_at()
+    if started.strftime("%Y%m%d%H%M") != expected:
+        return
+    codes = list(state["targets"])
+    item = dict(start=started.isoformat(), label=stamp(day, 58), codes=codes)
+    state["rotation_read"] = item
+    try:
+        ticks = {}
+        quotes = snapshot(C, codes, day, 58, ticks)
+        end = observed_at()
+        item.update(end=end.isoformat(), quotes=quotes)
+        if end < started or end.strftime("%Y%m%d%H%M") != expected:
+            item["status"] = "late"
+        else:
+            prior = state.get("reads", {}).get("1010", {})
+            first = prior.get("quotes", {}) if prior.get("status") == "ok" else {}
+            terms = {}
+            for code in codes:
+                value = quotes[code]
+                check = rotation_terms(value)
+                check["changed_ref"] = value["ref"] != state["refs"][code]
+                if code in first and not check["changed_ref"] and value["ref"] == first[code]["ref"]:
+                    check["before"] = rotation_terms(first[code])
+                terms[code] = check
+            item.update(status="ok", book=book_rows(ticks, quotes, end, 1), terms=terms)
+    except Exception as exc:
+        item["status"] = "failed"
+        item["error"] = str(exc)
+        if "end" not in item:
+            item["end"] = observed_at().isoformat()
+    save(state)
+
+
+def rotation_panel(state):
+    if not needs_rotation(state):
+        return ""
+    text = ("<h2>10:29 换仓观察</h2><p>今日有旧目标退出。10:10 的空仓试算不含换仓资金。"
+            "下表含可能续持的股票，不代表已卖出旧股或可以买入。</p>")
+    item = state.get("rotation_read")
+    if not item:
+        return text + "<p>尚无 10:29 读数，错过不补。</p>"
+    if item["status"] != "ok":
+        return text + "<p>10:28 分钟线未按时取得或核对失败。</p>"
+    rows = []
+    for code in item["codes"]:
+        row = item["terms"][code]
+        first = row.get("before")
+        note = []
+        if row["changed_ref"]:
+            note.append("参考价变化")
+        if row["outside"]:
+            note.append("量额超界")
+        if not first:
+            note.append("无可比首读")
+        elif first["outside"]:
+            note.append("首读量额超界")
+        rows.append("<tr><td>{}</td><td>{}</td><td>{:.2f}</td><td>{}</td><td>{}</td><td>{}</td></tr>".format(
+            code, "{:.2f}".format(first["limit"]/100) if first else "—", row["limit"]/100,
+            first["lots"] if first else "—", row["lots"], "、".join(note) or "—"))
+    return (text + "<p>按两次报价计算假设限价（元）和分钟量 1% 的整手容量（手）。</p>"
+            "<div><table><tr><th>代码</th><th>10:10 限价</th><th>10:29 限价</th>"
+            "<th>10:10 容量</th><th>10:29 容量</th><th>复核</th></tr>" +
+            "".join(rows) + "</table></div>" + book_panel("10:29 换仓候选 · 买价上界", item))
 
 
 def book_panel(title, item):
@@ -1136,11 +1217,14 @@ def cycle(C, now):
         if minute == 40:
             observe_exits(C, state)
         read_minute(C, state, minute)
-        stage = (day, bool(state["preview"]), len(state.get("reads", {})), "exit_read" in state)
+        if minute == 60:
+            observe_rotation(C, state)
+        stage = (day, bool(state["preview"]), len(state.get("reads", {})),
+                 "exit_read" in state, "rotation_read" in state)
         if _RUNTIME.get("result") != stage:
             publish_result(state)
             _RUNTIME["result"] = stage
-        if minute >= 42:
+        if minute >= (60 if needs_rotation(state) else 42):
             _RUNTIME["done"] = day
     elif minute >= 40:
         if outstanding(state) or (not state["halt"] and minute <= 99 and state["last"] < minute
@@ -1200,6 +1284,8 @@ def check():
                   askVol=[1], bidVol=[1], lastClose=18., volume=100, lastPrice=17.92)
     detail = book_row(sample, dict(close=17.71, ref=18., volume=100), datetime.datetime(2024, 2, 20, 10, 9, 2), -1)
     require(detail["limit"] == 1754 and detail["margin"] == -2, "盘口复核错误")
+    require(needs_rotation(dict(exit_watch=["600050"], targets=["601633"]))
+            and rotation_terms(dict(close=20.99, ref=21., volume=60000))["lots"] == 6, "换仓观察异常")
     require(compare_reads({"000001": one}, {"000001": dict(one, amount=8001)}) == {"000001": ["amount"]},
             "复读检查错误")
     dates = ["202601%02d" % i for i in range(1, 21)]
