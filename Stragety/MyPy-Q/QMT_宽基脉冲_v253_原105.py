@@ -3,6 +3,7 @@
 # 国金 QMT 内置 Python，主图 510300.SH 1分钟，运行模型。默认 OBSERVE 只观察。
 # 实盘仅限独立账户。另存副本配置 ACCOUNT、LIVE_CAPITAL 和 MODE="LIVE" 后在交易端运行。
 # 观察 09:35出原序和09:33量价候选，10:09查退出盘口，10:10和10:11复读10:09报价及买价边界。
+# 申报前在原账本附记同批盘口，只用于复核，不参与决策。
 # 10:00 原105股，20日成交额中位≥1亿，3<价<90，有量且绝对涨跌<9.3%。
 # 510300 十日跌超4%优先取高波动五股持12日，半仓，前三日修复后第4日加仓。
 # 否则三日涨超2.5%取滞后动量五股持3日。到期先卖后买，前两根量的1%，限价±1%。
@@ -427,7 +428,6 @@ def snapshot(C, codes, day, minute, observed_ticks=None):
     raw = bars(C, codes, "1m", label, label, True)
     ticks = C.get_full_tick([symbol(c) for c in codes])
     if observed_ticks is not None:
-        require(MODE == "OBSERVE", "仅观察可留盘口")
         observed_ticks.update(ticks)
     result = {}
     for code in codes:
@@ -1035,6 +1035,24 @@ def read_summary(state):
     return "".join(parts)
 
 
+def note_prices(requests, ticks, quotes, day, minute, started, ended):
+    # Diagnostics only. Never change the intention or query a second quote.
+    expected = stamp(day, minute - 1)[:12]
+    timely = (started <= ended and started.strftime("%Y%m%d%H%M") == expected
+              and ended.strftime("%Y%m%d%H%M") == expected)
+    for order in requests:
+        code = order["code"]
+        if not timely:
+            order["price_check"] = dict(status="late")
+            continue
+        try:
+            row = book_row(ticks[symbol(code)], quotes[code], ended, order["side"])
+            require(row["limit"] == book_cents(order["limit"]), "限价不符")
+            order["price_check"] = row
+        except Exception as exc:
+            order["price_check"] = dict(status="unknown", error=str(exc))
+
+
 def live_step(C, state, minute):
     live_enabled()
     try:
@@ -1070,11 +1088,17 @@ def live_step(C, state, minute):
         codes = sorted(state["refs"])
         if not codes:
             return
-        quotes = snapshot(C, codes, state["day"], minute - 2)
+        ticks = {}
+        started = observed_at()
+        quotes = snapshot(C, codes, state["day"], minute - 2, ticks)
+        ended = observed_at()
         requests = propose(state, minute, quotes, max(0., cash - state["idle"]), free)
         if requests or minute == start_buy(state):
+            note_prices(requests, ticks, quotes, state["day"], minute, started, ended)
             state.setdefault("evidence", {})[str(minute)] = dict(
-                quotes=quotes, available=cash, sellable=free, at=datetime.datetime.now().isoformat())
+                quotes=quotes, available=cash, sellable=free, at=datetime.datetime.now().isoformat(),
+                quote_start=started.isoformat(), quote_end=ended.isoformat(),
+                quote_label=stamp(state["day"], minute - 2))
         save(state)
         dispatch(C, state, requests)
     except Exception as exc:

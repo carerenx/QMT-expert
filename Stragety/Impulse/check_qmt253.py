@@ -87,7 +87,7 @@ class Counter:
         self.events = defaultdict(list)
         self.saved = None
 
-    def snapshot(self, context, names, day, t):
+    def snapshot(self, context, names, day, t, observed_ticks=None):
         assert context is self and day == self.day.replace("-", "")
         assert t == 30 or t == self.t - 2
         quotes = {}
