@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """python -m unittest discover -s Stragety/Impulse -p test_qmt253.py. No real account or data."""
 import datetime
+import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from types import SimpleNamespace
@@ -72,6 +73,46 @@ class TestNative(unittest.TestCase):
     def tick(self, h, m):
         self.q.cycle(self.c, datetime.datetime(2026, 12, 29, h, m, 2))
 
+    def test_preopen_plan_limits_and_restart(self):
+        self.tick(9, 35)
+        directory = Path(self.tmp.name) / "Impulse253" / "OBSERVE"
+        page = directory / "20261229_watch.html"
+        path = page.with_suffix(".json")
+        original = path.read_bytes()
+        plan = json.loads(original)
+        self.assertAlmostEqual(plan["below"], 9.6)
+        self.assertAlmostEqual(plan["above"], 10.25)
+        self.assertEqual(plan["dip"], self.q.STOCKS)
+        self.assertEqual(plan["jump"], self.q.STOCKS)
+        self.assertIn("平安银行", page.read_text(encoding="utf-8"))
+        self.assertIsNone(self.q.load_last(self.c.day))
+        self.q.init(self.c)
+        self.tick(9, 50)
+        self.assertEqual(original, path.read_bytes())
+        self.assertTrue(all(end < self.c.day + "100000" for period, start, end, n in self.c.reads))
+        self.q.get_trade_detail_data.assert_not_called()
+
+    def test_watch_excludes_illiquid_and_preserves_hold(self):
+        dates = self.c.dates[:-1]
+        prior = {c: [(10., 10., 1e8)] * 20 for c in self.q.CODES}
+        prior["000001"] = [(10., 10., 1e8 - 1)] * 20
+        old = dict(day=dates[-1], left=4, targets=self.q.STOCKS[:5])
+        plan = self.q.watch_plan(self.c.day, dates, prior, 4., old)
+        self.assertEqual(plan["excluded"], ["000001"])
+        self.assertEqual(plan["carry"], old["targets"])
+        self.assertIn("持有期延续", self.q.watch_page(plan))
+        self.assertNotIn("000001", plan["dip"])
+        with self.assertRaises(ValueError):
+            self.q.watch_plan(self.c.day, self.c.dates[1:], prior, 4., old)
+
+    def test_live_no_early_observation_files(self):
+        self.q.MODE = "LIVE"
+        self.q.ACCOUNT = "mock"
+        self.q.LIVE_CAPITAL = 50000.
+        self.tick(9, 35)
+        self.assertFalse(list(Path(self.tmp.name).rglob("*watch*")))
+        self.q.get_trade_detail_data.assert_not_called()
+
     def test_default_observation_timing_and_restart(self):
         q = self.q
         q.check()
@@ -83,11 +124,15 @@ class TestNative(unittest.TestCase):
         self.assertIsNone(q.load_last(self.c.day))
         self.tick(10, 2)
         self.assertEqual(q.load_last(self.c.day)["targets"], q.STOCKS[:5])
+        review = Path(self.tmp.name) / "Impulse253" / "OBSERVE" / "20261229_result.html"
+        self.assertIn("尚无首批试算", review.read_text(encoding="utf-8"))
         self.tick(10, 9)
         self.assertIsNone(q.load_last(self.c.day)["preview"])
         self.tick(10, 10)
         before = q.load_last(self.c.day)
         self.assertEqual(len(before["preview"]["orders"]), 5)
+        self.assertIn("10:09 报价试算", review.read_text(encoding="utf-8"))
+        self.assertIn("核对到第 5 名", review.read_text(encoding="utf-8"))
         self.assertFalse(before["orders"])
         self.assertEqual(self.c.reads[-1], ("1m", "20261229100900", "20261229100900", 5))
         q.init(self.c)

@@ -2,7 +2,7 @@
 # 离线自检 python Stragety/MyPy-Q/QMT_宽基脉冲_v253_原105.py --check
 # 国金 QMT 内置 Python，主图 510300.SH 1分钟，运行模型。默认 OBSERVE 只观察。
 # 实盘仅限独立账户。另存副本配置 ACCOUNT、LIVE_CAPITAL 和 MODE="LIVE" 后在交易端运行。
-# 10:00 原105股，20日成交额中位≥1亿，3<价<90，有量且绝对涨跌<9.3%。
+# OBSERVE 09:35起输出两列条件顺序与510300触发边界。10:00 原105股，20日成交额中位≥1亿，3<价<90，有量且绝对涨跌<9.3%。
 # 510300 十日跌超4%优先取高波动五股持12日，半仓，前三日修复后第4日加仓。
 # 否则三日涨超2.5%取滞后动量五股持3日。到期先卖后买，前两根量的1%，限价±1%。
 # 部署、具体时间和验证见 QMT_宽基脉冲_v253_原105.md
@@ -32,6 +32,15 @@ STOCKS = """
 600660 600690 600703 600760 600809 600887 600900 601012 601088 601100 601138 601166 601288 601318 601398
 601600 601601 601633 601668 601688 601766 601857 601899 603019 603259 603288 603501 603799 603986 603993
 """.split()
+ORIGINAL_NAMES = dict(zip(STOCKS, """
+平安银行 中兴通讯 中联重科 美的集团 云南白药 泸州老窖 长安汽车 铜陵有色 格力电器 长春高新 京东方A 中航飞机 五粮液 双汇发展 紫光股份
+锡业股份 华东医药 新和成 华兰生物 大族激光 美年健康 紫光国微 三花智控 国轩高科 中环股份 中航光电 科大讯飞 大华股份 歌尔股份 北方华创
+海康威视 科伦药业 欧菲光 赣锋锂业 天齐锂业 立讯精密 比亚迪 龙蟒佰利 天赐材料 牧原股份 恩捷股份 深南电路 浦发银行 民生银行 宝钢股份
+华能水电 中国石化 中信证券 三一重工 招商银行 中国联通 同仁堂 上汽集团 北方稀土 中国船舶 生益科技 复星医药 恒瑞医药 万华化学 江西铜业
+盛和资源 国电南瑞 片仔癀 通威股份 亨通光电 中金黄金 贵州茅台 中天科技 中国软件 山东黄金 恒生电子 长电科技 海螺水泥 用友网络 青岛啤酒
+福耀玻璃 海尔智家 三安光电 中航沈飞 山西汾酒 伊利股份 长江电力 隆基股份 中国神华 恒立液压 工业富联 兴业银行 农业银行 中国平安 工商银行
+中国铝业 中国太保 长城汽车 中国建筑 华泰证券 中国中车 中国石油 紫金矿业 中科曙光 药明康德 海天味业 韦尔股份 华友钴业 兆易创新 洛阳钼业
+""".split()))
 CODES = [ETF] + STOCKS
 _LOCK = threading.Lock()
 _RUNTIME = {}
@@ -443,6 +452,207 @@ def carry_shares(old, day, opening):
     return locks
 
 
+def watch_plan(day, dates, history, ref, old):
+    """No intraday stock prices or volumes. ETF reference is known only on the trading day."""
+    require(len(dates) == 20 and sorted(set(dates)) == dates and "20200101" <= dates[0]
+            and dates[-1] < day and set(history) == set(CODES), "盘前历史日期或名单不符")
+    if old:
+        require(old["day"] == dates[-1] or (old["day"] < dates[-1] and not old["left"]),
+                "持有期有缺日，请先核对")
+    ratios = {}
+    liquid = []
+    amounts = {}
+    for code in CODES:
+        data = history[code]
+        require(len(data) == 20, "历史不足 " + code)
+        ratios[code] = [number(x[0], True) / number(x[1], True) for x in data]
+        require(all(abs(r - 1) < .12 for r in ratios[code]), "复核历史参考价 " + code)
+        amounts[code] = statistics.median(number(x[2]) for x in data)
+        if code != ETF and amounts[code] >= 1e8:
+            liquid.append(code)
+    base = number(ref, True)
+    dip = {c: statistics.stdev(math.log(x) for x in ratios[c]) for c in liquid}
+    jump = {c: product(ratios[c][:10]) - 1 for c in liquid}
+    carry = old["targets"] if old and old["left"] else []
+    return dict(day=day, dates=dates, reference=base, carry=carry, amounts=amounts,
+                below=base * .96 / product(ratios[ETF][-9:]), above=base * 1.025 / product(ratios[ETF][-2:]),
+                dip=sorted(liquid, key=lambda c: (-dip[c], c)), dip_score=dip,
+                jump=sorted(liquid, key=lambda c: (-jump[c], c)), jump_score=jump,
+                excluded=sorted(set(STOCKS) - set(liquid)))
+
+
+def watch_page(plan, history_only=False):
+    """Local, self-contained read-only page. Never interpreted as orders."""
+    label = "历史回放" if history_only else "早盘观察"
+    carry = plan["carry"]
+    status = "持有期延续，今天不重新选股 · " + "  ".join(carry) if carry else "等待 10:00 量价确认"
+    parts = ['<!doctype html><html lang="zh-CN"><meta charset="utf-8">',
+             '<meta name="viewport" content="width=device-width,initial-scale=1">',
+             '<title>原105股 · ' + plan["day"] + ' · ' + label + '</title>',
+             """<style>
+body{background:#f3f5f6;color:#172d38;font:16px/1.55 'Microsoft YaHei',sans-serif;
+margin:0 auto;padding:24px;max-width:1060px;font-variant-numeric:tabular-nums}
+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+h1{font-size:27px;margin:4px 0}h2{margin:0 0 6px;font-size:21px;color:#116759}
+article{background:white;border-top:4px solid #117e6c;padding:18px}
+article+article{border-color:#335da3}article+article h2{color:#335da3}
+small,footer{color:#435767}p{margin:8px 0 16px}table{width:100%;border-collapse:collapse;font-size:14px}
+td,th{border-bottom:1px solid #e6edef;padding:7px 2px;text-align:right}
+th{color:#526671;font-weight:400}td:nth-child(2),th:nth-child(2){text-align:left;padding-left:12px}
+tr:nth-child(-n+5) td{background:#f5f8fa}summary{padding-top:12px;cursor:pointer}
+footer{margin-top:16px;font-size:14px}@media(max-width:800px){section{grid-template-columns:1fr}
+body{padding:12px}article{padding:10px}h1{font-size:22px}}
+</style><body>""",
+             '<small>原105股　/　{}　/　{}　/　仅供核对</small>'.format(label, plan["day"]),
+             '<h1>' + status + '</h1>',
+             '<p>510300 参考价 {:.3f} 元　·　历史截至 {}　·　成交额合格 {} / 105</p><section>'.format(
+                 plan["reference"], plan["dates"][-1], len(plan["dip"]))]
+    for side in ("dip", "jump"):
+        if side == "dip":
+            title = "急跌优先 · 低于 {:.6f} 元".format(plan["below"])
+            score = "波动"
+        else:
+            title = "急涨 · 高于 {:.6f} 元".format(plan["above"])
+            score = "滞后涨幅"
+        parts.append("<article><h2>" + title + "</h2>")
+        for start, end in [(0, 10), (10, len(plan[side]))]:
+            if start and end <= start:
+                break
+            if start:
+                parts.append("<details><summary>其余 {} 只递补顺序</summary>".format(end - start))
+            parts.append("<table><thead><tr><th>序</th><th>代码 · 原名</th><th>" + score +
+                         "</th><th>额 / 亿</th></tr></thead><tbody>")
+            for i, c in enumerate(plan[side][start:end], start + 1):
+                parts.append("<tr><td>{}</td><td>{} {}</td><td>{:.2%}</td><td>{:.2f}</td></tr>".format(
+                    i, c, ORIGINAL_NAMES[c], plan[side + "_score"][c], plan["amounts"][c] / 1e8))
+            parts.append("</tbody></table>")
+            if start:
+                parts.append("</details>")
+        parts.append("</article>")
+    parts.append("</section><footer>边界为近似显示值，按未舍入收益判定。股票名称沿用原名单，以代码为准。"
+                 "额为前20日成交额中位数。两列均为条件顺序，实际按十点有量、价格在3元至90元之间且"
+                 "绝对涨跌低于9.3%逐只筛选，取前五只。<br>未过成交额门槛 · " +
+                 (" ".join(plan["excluded"]) or "无") + "</footer></body></html>")
+    return "\n".join(parts)
+
+
+def result_page(state, plan=None, history_only=False):
+    """Write confirmation separately, keeping the earlier watchlist unchanged."""
+    mode = state["mode"]
+    fresh = (mode == "dip" and state["left"] == 11) or (mode == "jump" and state["left"] == 2)
+    label = "历史回放" if history_only else "只读观察"
+    ranked = plan[mode] if fresh and plan else []
+    preview = state["preview"]
+    orders = {o["code"]: o for o in preview["orders"]} if preview else {}
+    status = {"cash": "未触发 · 空仓", "dip": "急跌", "jump": "急涨"}[mode]
+    if mode != "cash":
+        status += " · " + ("新一轮" if fresh else "持有期延续")
+        status += " · 预算 {:.0%} · 今日后剩 {} 日".format(state["exposure"], state["left"])
+    parts = ['<!doctype html><html lang="zh-CN"><meta charset="utf-8">',
+             '<meta name="viewport" content="width=device-width,initial-scale=1"><title>十点核查</title>',
+             """<style>
+body{max-width:940px;padding:22px;margin:auto;font:16px/1.65 'Microsoft YaHei',sans-serif;
+color:#172d38;background:#f3f5f6;font-variant-numeric:tabular-nums}
+h1{font-size:25px;margin:8px 0}h2{font-size:18px;color:#116759}
+div{background:white;border-top:4px solid #117e6c;padding:12px;overflow:auto}
+table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:15px}
+td,th{padding:10px 8px;text-align:right;border-bottom:1px solid #e6edef}
+td:first-child,th:first-child{text-align:left}th,small{color:#435767;font-weight:400}
+strong{color:#a04515}li{margin:6px 0}summary{cursor:pointer}</style><body>""",
+             "<small>原105股　/　{}　/　{}　/　10:00</small>".format(label, state["day"]),
+             "<h1>{}</h1>".format(status),
+             "<p>510300　{:.3f} 元　·　十日 {:+.2%}　·　三日 {:+.2%}　·　合格 {} / 105</p>".format(
+                 state["snapshot"][ETF]["close"], state["long_move"], state["short_move"], state["eligible"])]
+    if state["targets"]:
+        parts.append("<div><table><tr><th>代码 · 原名</th><th>早盘名次</th><th>十点价</th>"
+                     "<th>涨跌</th><th>试算限价</th><th>试算股数</th></tr>")
+        depths = []
+        for c in state["targets"]:
+            row = state["snapshot"][c]
+            rank = ranked.index(c) + 1 if c in ranked else None
+            if rank:
+                depths.append(rank)
+            cell = str(rank) if rank else "—"
+            if rank and rank > 10:
+                cell = "<strong>递补 " + cell + "</strong>"
+            price = "{:.2f}".format(orders[c]["limit"]) if c in orders else "—"
+            qty = str(orders[c]["qty"]) if c in orders else ("0" if preview else "—")
+            parts.append("<tr><td>{} {}</td><td>{}</td><td>{:.2f}</td><td>{:+.2%}</td>"
+                         "<td>{}</td><td>{}</td></tr>".format(
+                             c, ORIGINAL_NAMES[c], cell, row["close"], row["close"]/row["ref"]-1, price, qty))
+        parts.append("</table></div>")
+        if fresh and plan:
+            parts.append("<h2>早盘递补核查</h2>")
+            if len(depths) != 5 or plan["reference"] != state["snapshot"][ETF]["ref"]:
+                parts.append("<strong>参考价或名单有变化，请核对早盘记录。</strong>")
+            depth = max(depths) if depths else 0
+            parts.append("<p>核对到第 {} 名，前十之外 {} 只。</p>".format(depth, sum(i > 10 for i in depths)))
+            if depth > 5:
+                parts.append("<details><summary>查看跳过的股票及十点条件</summary><ol>")
+                for c in ranked[:depth]:
+                    if c in state["targets"]:
+                        continue
+                    q = state["snapshot"][c]
+                    reasons = []
+                    if not 3 < q["close"] < 90:
+                        reasons.append("价格不在范围内")
+                    if q["volume"] <= 0:
+                        reasons.append("无量")
+                    if abs(q["close"]/q["ref"]-1) >= .093:
+                        reasons.append("绝对涨跌达到9.3%")
+                    parts.append('<li value="{}">{} {}　{}</li>'.format(
+                        ranked.index(c)+1, c, ORIGINAL_NAMES[c], "、".join(reasons) or "需核对历史数据修订"))
+                parts.append("</ol></details>")
+        if preview:
+            parts.append("<p>按空仓 {:,.0f} 元和 10:09 报价试算首批，未报单、未计成交。</p>".format(state["capital"]))
+        elif fresh:
+            parts.append("<p>尚无首批试算。仅在 10:10 采集，错过不补。</p>")
+    parts.append("<small>名称沿用历史名单，以代码为准。仅作核对。</small></body></html>")
+    return "\n".join(parts)
+
+
+def publish_result(state):
+    prefix = path_for(state["day"])[:-5]
+    plan = None
+    if os.path.exists(prefix + "_watch.json"):
+        with open(prefix + "_watch.json", "r", encoding="utf-8") as f:
+            plan = json.load(f)
+        require(plan["day"] == state["day"], "早盘表日期错误")
+    with open(prefix + "_result.html.tmp", "w", encoding="utf-8") as f:
+        f.write(result_page(state, plan))
+    os.replace(prefix + "_result.html.tmp", prefix + "_result.html")
+    _log("十点核查页 " + prefix + "_result.html")
+
+
+def publish_watch(C, day, now):
+    old = load_last(day)
+    if old and old["day"] == day:
+        return
+    path = path_for(day)[:-5] + "_watch"
+    if os.path.exists(path + ".json"):
+        with open(path + ".json", "r", encoding="utf-8") as f:
+            plan = json.load(f)
+        require(plan["day"] == day, "观察日期不符")
+    else:
+        prior = history_at(C, day)
+        ref = C.get_full_tick([symbol(ETF)])[symbol(ETF)]["lastClose"]
+        plan = watch_plan(day, prior[0], prior[1], ref, old)
+        plan["captured"] = now.isoformat()
+        with open(path + ".json.tmp", "w", encoding="utf-8") as f:
+            json.dump(plan, f, allow_nan=False, ensure_ascii=False, indent=2)
+        os.replace(path + ".json.tmp", path + ".json")
+    with open(path + ".html.tmp", "w", encoding="utf-8") as f:
+        f.write(watch_page(plan))
+    os.replace(path + ".html.tmp", path + ".html")
+    _log("早盘条件表 " + path + ".html")
+    if plan["carry"]:
+        _log("持有期延续 " + " ".join(plan["carry"]))
+    else:
+        _log("510300 急跌低于 {:.6f}  急涨高于 {:.6f}".format(plan["below"], plan["above"]))
+        for side in ("dip", "jump"):
+            _log(side + " 条件前十 " + " ".join(plan[side][:10]))
+
+
 def open_day(C, old, day):
     history_data = history_at(C, day)
     dates = history_data[0]
@@ -545,6 +755,10 @@ def cycle(C, now):
         bars(C, CODES, "1m", day + "093000", stamp(day, minute - 1), True)
         _RUNTIME["warm"] = day
     if minute < 33:
+        if MODE == "OBSERVE" and _RUNTIME.get("watch") != day and _RUNTIME.get("tried") != (day, minute):
+            _RUNTIME["tried"] = (day, minute)
+            publish_watch(C, day, now)
+            _RUNTIME["watch"] = day
         return
     state = load_last(day)
     if state and state["day"] != day:
@@ -554,6 +768,10 @@ def cycle(C, now):
         state = open_day(C, state, day)
     if MODE == "OBSERVE":
         preview(C, state, minute)
+        stage = (day, bool(state["preview"]))
+        if _RUNTIME.get("result") != stage:
+            publish_result(state)
+            _RUNTIME["result"] = stage
         if minute >= 42 or state["mode"] == "cash" or state["preview"] is not None:
             _RUNTIME["done"] = day
     elif minute >= 40:
@@ -615,6 +833,8 @@ def check():
     quotes = {c: dict(close=10., ref=10., volume=100000) for c in CODES}
     quotes[ETF]["close"] = 9.5
     state = new_day(None, "20260121", dates, prior, quotes, {})
+    plan = watch_plan("20260121", dates, prior, 10., None)
+    require(plan["below"] == 9.6 and "000001" in watch_page(plan), "观察页异常")
     require(state["targets"] == STOCKS[:5] and state["exposure"] == .5, "急跌信号异常")
     require(len(propose(state, 41, quotes, OBSERVE_CAPITAL, {})) == 5, "预算异常")
     _log("自检通过，原105股 + 510300，默认只观察，未调用行情或交易接口")
