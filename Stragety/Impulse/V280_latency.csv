@@ -1,0 +1,6 @@
+case,captured,on_time,sent,after_minute,flagged,recorded,first,last,error
+control,2026-03-30T10:04:59,True,5,0,0,5,10:10:59,10:10:59,
+decision,2026-03-30T10:05:00,False,5,0,0,5,10:10:59,10:10:59,
+snapshot,2026-03-30T10:04:59,True,5,5,5,5,10:11:00,10:11:00,
+journal,2026-03-30T10:04:59,True,5,5,0,5,10:11:00,10:11:00,
+return,2026-03-30T10:04:59,True,5,4,0,5,10:10:59,10:11:00,
