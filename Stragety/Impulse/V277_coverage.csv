@@ -1,0 +1,3 @@
+side,pairs,first_top,second_top,lost_top,gained_top,first_full,second_full,depth_changed,margin_changed
+buy,12,10,8,4,2,12,12,12,11
+sell,12,8,8,2,2,12,12,12,9
