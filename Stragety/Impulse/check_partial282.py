@@ -86,6 +86,9 @@ class BranchCounter(Counter):
             if len(self.sent) == self.cut:
                 self.delay()
 
+    def verify_omissions(self, orders, missing):
+        require(not any(o.code in missing and o.side == 1 for o in orders), "unexpected same-day resend")
+
     def step(self, i, prior, cut=None):
         self.cut = cut
         self.delayed = False
@@ -129,7 +132,7 @@ class BranchCounter(Counter):
         require(abs(self.cash-result[1]) < 1e-6 and self.cash >= -1e-6, "cash mismatch")
         first = [o for o in orders if o.minute == self.start and o.side == 1]
         missing = misses[0]["unsent"] if misses else []
-        require(not any(o.code in missing and o.side == 1 for o in orders), "unexpected same-day resend")
+        self.verify_omissions(orders, missing)
         value = sum(self.m.close[i, self.indices[k]]*v for k, v in self.pos.items())
         targets = state["targets"]
         stage = "entry" if targets and not (prior and prior["left"]) else "hold"
