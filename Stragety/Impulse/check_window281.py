@@ -34,7 +34,7 @@ class WindowCounter(TimerCounter):
     load_script = staticmethod(model)
 
     def submit(self, op, kind, account, symbol, price_type, price, qty, name, quick, key, context):
-        require(context is self and (kind, account, price_type, name, quick) == (1101, "mock", 11, "Impulse281", 1),
+        require(context is self and (kind, account, price_type, name, quick) == (1101, "mock", 11, self.model.NAME, 1),
                 "unexpected interface")
         require(op in (23, 24) and key not in self.orders, "order repeated")
         state = self.read_state()

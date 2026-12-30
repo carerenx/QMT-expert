@@ -1,0 +1,6 @@
+case,captured,on_time,sent,after_minute,flagged,recorded,first,last,error
+control,2026-03-30T10:04:59,True,5,0,0,5,10:10:59,10:10:59,
+decision,,False,0,0,0,0,,,十点决策越过时窗，未开新计划
+snapshot,2026-03-30T10:04:59,True,0,0,0,0,,,
+journal,2026-03-30T10:04:59,True,0,0,0,0,,,
+return,2026-03-30T10:04:59,True,1,0,0,1,10:10:59,10:10:59,

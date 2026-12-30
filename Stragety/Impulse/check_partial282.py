@@ -47,8 +47,10 @@ def audit_orders(m, orders, trades):
 
 class BranchCounter(Counter):
     """Adapt the V253 in-memory market tables to the V281 timer and simulated submission interface."""
+    load_script = staticmethod(model)
+
     def __init__(self, market):
-        super().__init__(model(), market)
+        super().__init__(self.load_script(), market)
         self.calendar = market.days.strftime("%Y%m%d").tolist()
         self.history = {c: list(zip(market.close[:, j].tolist(), market.reference[:, j].tolist(),
                                     market.amount.iloc[:, j].tolist())) for j, c in enumerate(market.codes)}
@@ -89,6 +91,12 @@ class BranchCounter(Counter):
     def verify_omissions(self, orders, missing):
         require(not any(o.code in missing and o.side == 1 for o in orders), "unexpected same-day resend")
 
+    def second(self, minute):
+        return 59 if minute == self.start and self.cut is not None else 3
+
+    def verify_crossings(self, misses):
+        require(len(misses) == 1, "unexpected number of interruptions")
+
     def step(self, i, prior, cut=None):
         self.cut = cut
         self.delayed = False
@@ -109,8 +117,7 @@ class BranchCounter(Counter):
         if set(state["targets"]) != set(self.pos) or state["refill"]:
             for t in range(40, 113):
                 self.notify(t)
-                second = 59 if t == self.start and cut is not None else 3
-                self.now = clock(self.calendar[i], t, second)
+                self.now = clock(self.calendar[i], t, self.second(t))
                 q.live_step(self, state, t)
                 state = self.read_state()
                 require(not state["halt"] and state["positions"] == self.pos, "unbalanced "+self.day)
@@ -121,7 +128,8 @@ class BranchCounter(Counter):
         require(set(state["orders"]) == set(self.orders), "unresolved local order")
         misses = state.get("window_misses", [])
         if cut is not None:
-            require(self.delayed and len(misses) == 1 and len(self.sent) == cut, "cut not applied")
+            require(self.delayed and misses and len(self.sent) == cut, "cut not applied")
+            self.verify_crossings(misses)
             require(misses[0]["entered"] == self.sent and misses[0]["unsent"], "incorrect interruption")
         else:
             require(not self.delayed and not misses, "unexpected interruption")

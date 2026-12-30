@@ -188,19 +188,19 @@ def stats(frame):
                                 last_shift=(part.exit_shift != 0).sum()))
     return pd.DataFrame(results)
 
-def run():
+def run(output=OUT, counter_type=Resume):
     require(__debug__, "assertions required")
-    OUT.mkdir(exist_ok=True, parents=True)
+    output.mkdir(exist_ok=True, parents=True)
     codes = pd.read_csv(BASE/"members.csv", dtype=str).original.dropna().tolist()
     require(codes == model().STOCKS, "pool")
-    cached = market_cache(codes, OUT)
+    cached = market_cache(codes, output)
     require(len(cached[0]) == 106 and len(cached[1]) == 1437, "coverage")
     print("audited", len(cached[0]), cached[1][0], cached[1][-1], flush=True)
     market = assemble_pool("original", codes, cached[0], cached[1])
     control = BranchCounter(market)
     reference = baseline(control)
     base = reference[0]
-    experiment = Resume(market)
+    experiment = counter_type(market)
     records = []
     observed = []
     scenarios = {}
@@ -235,10 +235,10 @@ def run():
             "missing cases")
     require((cases[cases.sent>0]["size"]-cases[cases.sent>0].sent).sum() == len(names), "missing details")
     result = stats(cases)
-    pd.DataFrame(examples).to_csv(OUT/"qty.csv", index=False, float_format="%.6f")
-    cases.to_csv(OUT/"cases.csv", index=False, float_format="%.6f")
-    names.to_csv(OUT/"names.csv", index=False, float_format="%.6f")
-    result.to_csv(OUT/"summary.csv", index=False, float_format="%.6f")
+    pd.DataFrame(examples).to_csv(output/"qty.csv", index=False, float_format="%.6f")
+    cases.to_csv(output/"cases.csv", index=False, float_format="%.6f")
+    names.to_csv(output/"names.csv", index=False, float_format="%.6f")
+    result.to_csv(output/"summary.csv", index=False, float_format="%.6f")
     print(result.to_string(index=False))
     print("names", len(names), "first late submissions", names.new_minute.notna().sum(),
           "bought", names.bought.gt(0).sum(), "waiting", (names.ready-names.initial).value_counts().to_dict())
