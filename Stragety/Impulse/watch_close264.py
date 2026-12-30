@@ -41,6 +41,13 @@ def render(plan, data):
     require(plan["day"] == NEXT and plan["seal"] == SEAL and plan["status"] == "conditional_only"
             and not plan["orders_allowed"] and not plan["archive_passed"] and plan["hold_state"] == "unknown",
             "incorrect plan")
+    notice = "002594 新浪五分钟响应为空，整批未通过。排序所用 106 个标的的分时及两路日线单独核验通过。没有补记早盘或推定仓位。"
+    return render_page(plan, data, "12月30日", notice)
+
+
+def render_page(plan, data, title, notice):
+    require(plan["status"] == "conditional_only" and not plan["orders_allowed"] and
+            plan["hold_state"] == "unknown", "observation only")
     require(len(data) == 105 and data.index.is_unique, "incorrect stocks")
     ratios = [Fraction(plan[k]) for k in ("dip_ratio", "jump_ratio")]
     expected = threshold([r*Fraction(str(plan["previous_close"])) for r in ratios], Fraction(str(plan["previous_close"])))
@@ -52,7 +59,7 @@ def render(plan, data):
     band = data.loc["000568"]
     page = """<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>原105股 · 12月30日条件观察</title>
+<title>原105股 · @title条件观察</title>
 <style>
 *{box-sizing:border-box}body{background:#f2f6f6;color:#172e3c;margin:0;font:16px/1.6 "Microsoft YaHei",sans-serif}
 main{max-width:1120px;margin:24px auto;padding:0 20px}h1,h2,p{margin:0}
@@ -70,15 +77,15 @@ td:nth-child(2),th:nth-child(2){text-align:left;padding-left:10px}summary{cursor
 aside{font-size:15px}aside p+p{margin-top:6px}.caution{color:#854617}footer{margin-top:14px;font-size:14px}
 @media(max-width:860px){section{grid-template-columns:1fr}main{margin:14px auto;padding:0 10px}
 article{padding:10px}h1{font-size:22px}table{font-size:13px}}@media print{details{display:none}}
-</style></head><body><main><header><div><small>原105股　/　历史截至 2026-12-29　/　仅作核查</small>
-<h1>12月30日 · 两列条件候选</h1></div>
+</style></head><body><main><header><div><small>原105股　/　历史截至 @asof　/　仅作核查</small>
+<h1>@title · 两列条件候选</h1></div>
 <label>510300 参考价（元） <input id="ref" inputmode="decimal" maxlength="6" value="@ref"></label>
 </header><p>仅适用于可新开一轮的情形。持有状态未知，09:35 没有提示也须在十点核查全池。</p>
 <small id="help">暂按昨收计算。修改框内的参考价，仅更新两列十点边界。</small>
 <section>@body</section>
-<aside><p><strong>当心昨收过滤漏选</strong>　000568 泸州老窖在急涨原序排第 2，昨收 @close 元。若当日参考价不变，十点仍可能在 @min–@max 元内合格。</p>
+<aside><p><strong>当心昨收过滤漏选</strong>　000568 泸州老窖在急涨原序排第 @rank，昨收 @close 元。若当日参考价不变，十点仍可能在 @min–@max 元内合格。</p>
 <p><strong>怎样核对</strong>　上表按昨收严格在 3 至 90 元内的股票优先。区间假设个股参考价不变。十点按实际参考价、股价、有量及绝对涨跌低于 9.3% 重新核对，依历史评分顺序取五只。若两方向同时达标，急跌优先。</p>
-<p class="caution"><strong>独立资料</strong>　002594 新浪五分钟响应为空，整批未通过。排序所用 106 个标的的分时及两路日线单独核验通过。没有补记早盘或推定仓位。</p>
+<p class="caution"><strong>独立资料</strong>　@notice</p>
 </aside><footer>名称沿用研究名单，以代码为准。09:33 条件候选由原生观察脚本另行读取。此页离线使用，无交易接口。</footer>
 </main><script>
 const input=document.getElementById("ref");
@@ -97,6 +104,8 @@ function update() {
 input.addEventListener("input",update);
 </script></body></html>"""
     return (page.replace("@body", body).replace("@ref", f'{plan["previous_close"]:.3f}')
+            .replace("@title", escape(title)).replace("@asof", escape(plan["asof"]))
+            .replace("@rank", str(int(band.jump))).replace("@notice", escape(notice))
             .replace("@close", f"{band.previous_close:.2f}").replace("@min", f"{band.min_if_unchanged:.2f}")
             .replace("@max", f"{band.max_if_unchanged:.2f}")
             .replace("@ratios", json.dumps([[r.numerator, r.denominator] for r in ratios])))

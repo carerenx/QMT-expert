@@ -81,18 +81,22 @@ def day_values(core, row, other):
 
 
 def roll_close(prior):
-    require(prior["codes"] == CODES and prior["dates"][-1] == "2026-12-28", "prior alignment")
-    dates = prior["dates"] + [DAY]
+    return checked_history(prior, DAY, SOURCE, PREVIOUS, "2026-12-28", {"002594"})
+
+
+def checked_history(prior, day, source, previous, asof, missing_five):
+    require(prior["codes"] == CODES and prior["dates"][-1] == asof, "prior alignment")
+    dates = prior["dates"] + [day]
     fields = {k: [] for k in ("reference", "close", "turnover", "upper")}
     coverage = []
     for j, c in enumerate(CODES):
-        daily = read(SOURCE, c, "daily")[-21:]
-        cross = read(SOURCE, c, "cross")[-21:]
+        daily = read(source, c, "daily")[-21:]
+        cross = read(source, c, "cross")[-21:]
         require([v[0] for v in daily] == [v["day"] for v in cross] == dates, "bad calendar " + c)
-        require(all(same_daily(a, b) for a, b in zip(daily[:-1], read(PREVIOUS, c, "daily")[-20:], strict=True))
-                and cross[:-1] == read(PREVIOUS, c, "cross")[-20:], "history revised " + c)
+        require(all(same_daily(a, b) for a, b in zip(daily[:-1], read(previous, c, "daily")[-20:], strict=True))
+                and cross[:-1] == read(previous, c, "cross")[-20:], "history revised " + c)
         require([float(v[2]) for v in daily[:-1]] == [v[j] for v in prior["close"]], "prior prices " + c)
-        tape = ticks(SOURCE, c, DAY)
+        tape = ticks(source, c, day)
         ref = Decimal(tape["prec"])
         require(ref == Decimal(daily[-2][2]) > 0, "reference " + c)
         core = [v.split() for v in tape["data"] if v[:4] <= "1500" and v[:4] != "1300"]
@@ -101,13 +105,13 @@ def roll_close(prior):
         fields["close"].append(values[0])
         for k in ("turnover", "upper"):
             fields[k].append(values[1])
-        paired = c != "002594"
+        paired = c not in missing_five
         if paired:
-            parse_pair(c, DAY, json.loads((SOURCE/(c+"_minute.json")).read_bytes()),
-                       json.loads((SOURCE/(c+"_five.json")).read_bytes()))
+            parse_pair(c, day, json.loads((source/(c+"_minute.json")).read_bytes()),
+                       json.loads((source/(c+"_five.json")).read_bytes()))
         coverage.append(dict(code=c, grid=len(core), daily_overlap=len(daily)-1,
                              volume_gap=values[2], daily_checked=True, five_pair_checked=paired))
-    rolled = advance(prior, DAY, dates, dict(codes=CODES, day=DAY, **fields))
+    rolled = advance(prior, day, dates, dict(codes=CODES, day=day, **fields))
     for k in fields:
         rolled[k] = rolled[k].tolist()
     return rolled, pd.DataFrame(coverage)
@@ -140,8 +144,12 @@ def threshold(cut, ref):
 
 
 def plan_next(q, prior, old):
-    require(prior["dates"][-1] == DAY and prior["dates"][0] == "2026-12-02" and
-            q.STOCKS == sorted(CODES[1:]) and old["day"] == DAY, "day or universe mismatch")
+    return conditional_plan(q, prior, old, DAY, NEXT, "2026-12-02")
+
+
+def conditional_plan(q, prior, old, day, following, first_date):
+    require(prior["dates"][-1] == day and prior["dates"][0] == first_date and
+            q.STOCKS == sorted(CODES[1:]) and old["day"] == day, "day or universe mismatch")
     prices = dict(zip(CODES, prior["close"][-1], strict=True))
     ref = prices[q.ETF]
     cut = limits(prior)
@@ -151,7 +159,7 @@ def plan_next(q, prior, old):
     for k in ("turnover", "upper"):
         history = {c: [(prior["close"][i][j], prior["reference"][i][j], prior[k][i][j]) for i in range(20)]
                    for j, c in enumerate(CODES)}
-        native = q.watch_plan(NEXT.replace("-", ""), dates, history, ref, None)
+        native = q.watch_plan(following.replace("-", ""), dates, history, ref, None)
         other = rankings(dict(prior, upper=prior[k]))
         for side in SIDES:
             require(native[side] == other[side] == [c for c in historical[side] if native["amounts"][c] >= 1e8],
@@ -173,7 +181,7 @@ def plan_next(q, prior, old):
             for key, line in [(s, low[s]), (s+"_previous", ordered[s]), (s+"_old", old[s])]:
                 row[key] = line.index(c)+1 if c in line else ""
         rows.append(row)
-    plan = dict(day=NEXT, asof=DAY, hold_state="unknown", status="conditional_only", previous_close=ref,
+    plan = dict(day=following, asof=day, hold_state="unknown", status="conditional_only", previous_close=ref,
                 **threshold(cut, Fraction(str(ref))), **{s: low[s] for s in SIDES},
                 **{s+"_previous": ordered[s] for s in SIDES}, prior_digest=digest(encode(prior)))
     return plan, pd.DataFrame(rows)
