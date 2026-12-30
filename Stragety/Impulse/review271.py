@@ -14,8 +14,9 @@ from public_book_core import decode, depth, read_one
 SLOTS = {"first": 1010, "second": 1011}
 
 
-def batch(q, plan, stage, values):
-    folder = c.OUT/stage
+def batch(q, plan, stage, values, *, root=None, day=c.DAY):
+    require(plan["day"] == day, "book date mismatch")
+    folder = (c.OUT if root is None else root)/stage
     manifest = prior.read_json(folder/"requests.json")
     require([r["code"] for r in manifest] == c.names(stage, plan), "scope changed")
     rows = {}
@@ -24,12 +25,12 @@ def batch(q, plan, stage, values):
         code = item["code"]
         if code == "510300":
             continue
-        row = read_one(q, folder, item, code, c.DAY, SLOTS[stage], 1009, ".json")
+        row = read_one(q, folder, item, code, day, SLOTS[stage], 1009, ".json")
         rows[code] = row
         if row["status"] == "ok":
             body = (folder/(code+".json")).read_bytes()
             require(sha256(body).hexdigest() == item["sha256"], "changed quote")
-            decoded = decode(json.loads(body), code, c.DAY, 1009)
+            decoded = decode(json.loads(body), code, day, 1009)
             require(decoded[0] == values[code], "minute differs from verified batch")
             ticks[code] = decoded[1]
     require(len(rows) == 19, "wrong sample size")
@@ -62,7 +63,7 @@ def compare(first, second):
     return output
 
 
-def scenario(q, mode, morning, first, comparisons):
+def scenario(q, mode, morning, first, comparisons, *, day=c.DAY, details=False):
     require(mode in c.SIDES, "unknown conditional direction")
     names = morning[1]["groups"][mode][:5]
     result = dict(hypothetical=True, slots=len(names), evidence={}, status="unavailable")
@@ -79,7 +80,7 @@ def scenario(q, mode, morning, first, comparisons):
         return result
     quotes = {code: dict(ref=float(values[code]["reference"]), close=float(values[code]["close"]),
                          volume=values[code]["volume"]) for code in names}
-    state = dict(day=c.DAY.replace("-", ""), mode=mode, targets=names, opening={}, positions={},
+    state = dict(day=day.replace("-", ""), mode=mode, targets=names, opening={}, positions={},
                  last=39, halt="", budget=None, exhausted=[], orders={}, refill=False,
                  exposure=.5 if mode == "dip" else 1., refs={code: v["ref"] for code, v in quotes.items()})
     trial = q.propose(state, 41, quotes, 50000., {})
@@ -88,6 +89,9 @@ def scenario(q, mode, morning, first, comparisons):
         data = first["rows"][code]
         check = dict(status="no_quantity")
         result["evidence"][code] = check
+        if details:
+            check["shares"] = orders[code]["qty"] if code in orders else 0
+            check["book_status"] = data["status"]
         if code not in orders:
             continue
         check.update(status="unverified")

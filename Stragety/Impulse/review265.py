@@ -50,15 +50,16 @@ def sampled(stage, plan):
     return "ok", result
 
 
-def morning(plan, folder):
+def morning(plan, folder, *, day=c.DAY, both=False):
+    require(plan["day"] == day, "morning date mismatch")
     primary = {}
     cross = {}
     for code in c.CODES:
         raw = read_json(folder/(code+"_minute.json"))
         five = read_json(folder/(code+"_five.json"))
-        pair = parse_pair(code, c.DAY, raw, five)
-        value = snap(select(raw, code, c.DAY), c.DAY, 30)
-        match = [r for r in five if r["day"] == c.DAY+" 10:00:00"]
+        pair = parse_pair(code, day, raw, five)
+        value = snap(select(raw, code, day), day, 30)
+        match = [r for r in five if r["day"] == day+" 10:00:00"]
         require(len(match) == 1 and float(value["close"]) == pair[2] and value["volume"] == pair[1],
                 "minute fields differ")
         primary[code] = value
@@ -68,6 +69,9 @@ def morning(plan, folder):
     require(estimates[0]["conditional"] == estimates[1]["conditional"], "direction disagreement")
     for s in c.SIDES:
         require(estimates[0]["groups"][s][:5] == estimates[1]["groups"][s][:5], "candidate disagreement "+s)
+    if both:
+        different = sum(primary[k]["close"] != cross[k]["close"] for k in primary)
+        return primary, dict(estimates[0], five=estimates[1], different_prices=different)
     return primary, estimates[0]
 
 
