@@ -55,15 +55,15 @@ class Repeated(NativeBranches):
         return result
 
 
-def run():
-    root = OUT/"repeated"
+def run(output=OUT, counter_type=Repeated):
+    root = output/"repeated"
     root.mkdir(exist_ok=True, parents=True)
     codes = model().STOCKS
     cache = market_cache(codes, root)
     require(len(cache[0]) == 106 and len(cache[1]) == 1437, "coverage")
     print("audited", len(cache[0]), cache[1][0], cache[1][-1], flush=True)
     market = assemble_pool("original", codes, cache[0], cache[1])
-    counter = Repeated(market)
+    counter = counter_type(market)
     paths = baseline(counter)
     base = paths[0]
     single = pd.read_csv(Path(__file__).with_name("V283_cases.csv")).query("sent==1").set_index("day")
@@ -88,9 +88,9 @@ def run():
                          single_cash=old.after_cash, cash_delta=result["cash_at_exit_diff"],
                          stranded=result["stranded_diff"], shift=result["last_held_shift"], end=result["end"],
                          settled=result["settled"], common=str(result["end"]) == str(old.end)))
-    pd.DataFrame(details).to_csv(OUT/"calls.csv", index=False, float_format="%.6f")
+    pd.DataFrame(details).to_csv(output/"calls.csv", index=False, float_format="%.6f")
     frame = pd.DataFrame(rows)
-    frame.to_csv(OUT/"repeated.csv", index=False, float_format="%.6f")
+    frame.to_csv(output/"repeated.csv", index=False, float_format="%.6f")
     require(len(frame) == 56 and frame.settled.all() and frame.common.all(), "check common settlement")
     print(frame.groupby("phase")[["delayed", "attempted", "lost", "cuts"]].sum())
     print(frame.loc[frame.error.ne(0)].to_string(index=False))
