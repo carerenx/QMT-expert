@@ -46,8 +46,10 @@ def clock(day, minute, second):
 
 class TimerCounter(Counter):
     """Reuse matching and event notifications. All native reads and writes go through the timer."""
+    load_script = staticmethod(load_model)
+
     def __init__(self, market, root):
-        super().__init__(load_model(), market)
+        super().__init__(self.load_script(), market)
         self.fs = filesystem(root)
         self.calendar = market.days.strftime("%Y%m%d").tolist()
         self.activations = 0
@@ -58,7 +60,7 @@ class TimerCounter(Counter):
         self.attach()
 
     def attach(self):
-        q = load_model()
+        q = self.load_script()
         q.get_trade_detail_data = self.query
         q.passorder = self.submit
         q.cancel = self.cancel
@@ -218,7 +220,7 @@ def check_rows(rows, baseline, fields):
     return data
 
 
-def replay(market, output):
+def replay(market, output, counter_type=TimerCounter):
     dates = market.days
     start = dates.get_loc("2022-01-04")
     stop = dates.get_loc("2026-07-28")+1
@@ -226,7 +228,7 @@ def replay(market, output):
     orders = []
     fills = []
     with TemporaryDirectory(prefix="timer280_", dir=output) as work:
-        counter = TimerCounter(market, work)
+        counter = counter_type(market, work)
         for i in range(start, stop):
             try:
                 result = counter.run_day(i)
@@ -245,19 +247,19 @@ def replay(market, output):
     return pd.DataFrame(sessions), orders, fills
 
 
-def run():
+def run(output=OUT, counter_type=TimerCounter):
     require(__debug__, "assertions required")
-    OUT.mkdir(parents=True, exist_ok=True)
+    output.mkdir(parents=True, exist_ok=True)
     codes = pd.read_csv(BASE/"members.csv", dtype=str).original.dropna().tolist()
-    require(load_model().STOCKS == codes == sorted(pd.read_csv(HERE/"original105.csv", dtype=str).code),
+    require(counter_type.load_script().STOCKS == codes == sorted(pd.read_csv(HERE/"original105.csv", dtype=str).code),
             "universe mismatch")
-    cached = market_cache(codes, OUT)
+    cached = market_cache(codes, output)
     require(len(cached[0]) == 106 and len(cached[1]) == 1437, "cache mismatch")
     print("audited", len(cached[0]), cached[1][0], cached[1][-1], flush=True)
     market = assemble_pool("original", codes, cached[0], cached[1])
-    actual = replay(market, OUT)
+    actual = replay(market, output, counter_type)
     daily = actual[0]
-    daily.to_csv(OUT/"sessions.csv", index=False)
+    daily.to_csv(output/"sessions.csv", index=False)
     # Reference transactions are first accessed after the simulation and settlement.
     rules = get(ROOT/"v244", "risk").query("pool == 'original' and rule == 'strict' and age == 2 and rest == 10")
     require(len(rules) == 1, "ambiguous baseline")
@@ -274,7 +276,7 @@ def run():
     require(len(daily) == 1105 and daily.orders.sum() == 554 and daily.fills.sum() == 560
             and daily.cancels.sum() == 44 and daily.unknown.sum() == 554, "unexpected totals")
     totals = summary_for(daily)
-    totals.to_csv(OUT/"timer.csv", float_format="%.6f")
+    totals.to_csv(output/"timer.csv", float_format="%.6f")
     print(totals.to_string(), flush=True)
     print("matched", daily.iloc[-1].cash, daily.reloads.sum(), daily.pulses.sum(), daily.reads.sum())
 
