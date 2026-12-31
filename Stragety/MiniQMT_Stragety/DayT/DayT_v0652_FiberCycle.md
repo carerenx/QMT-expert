@@ -30,7 +30,13 @@ python run_bigqmt.py --bridge pipe --strategy Stragety/MiniQMT_Stragety/DayT/Day
 - 实盘用 `output/v0652/live.json` 加独占锁，发单前保存意图。当天同一工作区只尝试一次。委托备注为 `FC652` 加八位交易日。提交超时按备注核查，已有合同号时同时校验。日志在 `Stragety/MiniQMT_Stragety/DayT/logs/`。锁不能覆盖不同机器、仓库副本或其他策略。
 - **断电、断网、强制退出时委托可能仍在柜台。** 立即到 QMT 查当日委托、成交和剩余可撤数量，必要时人工撤单。未确认终态会阻止跨日下单。当天勿删除状态重试。跨日仍被阻止时，先核对券商终态、现金和实际库存，确认无未决委托且进程已退出，再将旧状态文件移出运行目录留档。
 
-离线验证用 `python -m pytest -q tests/test_fiber_execution.py tests/test_fiber_cycle.py`。已验证模拟柜台，尚未在真实 Pipe 会话验证成交和撤单回报。以下收益均为历史模拟。
+离线验证用 `python -m pytest -q tests/test_fiber_execution.py tests/test_fiber_cycle.py tests/test_fiber_state.py`。已验证模拟柜台，尚未在真实 Pipe 会话验证成交和撤单回报。以下收益均为历史模拟。
+
+### 状态可读性与断点（2026-12-31）
+
+- `infra/fiber_state.py` 可把周期状态导出为 JSON（`dump`/`save`/`restore`），也可从已完成收盘推进（`advance`）。每次 `replay()` 后日志会打印一行 `STATE armed=... exit_line=... arm_level=...`：`armed=False` 时明确写"未激活：无止损线"，把 v0652 唯一的结构性风险放到操作者眼前，而不是只留在回放里。
+- 未激活期的风控假设已在 [v0719](DayT_v0719_PreArmCap.md) 验证：**未通过**（回撤降 7.6–14.4 个百分点，但收益降 5.1–12.8 个百分点）。因此 `live_cycle()` 的断点不改、实盘参数不改；`fiber_state.py` 只做读数与续算，不参与下单。
+- 实盘启动前仍须按上面"行情、委托与恢复"第一条把 `live_cycle()` 断点校准到真实账户状态（股数、现金、复权链）；状态文件 `output/v0652/live.json` 与状态读数共同作为对账凭据，**不要把 `fiber_state` 的 JSON 当成交确认**。
 
 ## 原研究结论
 

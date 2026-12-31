@@ -6,6 +6,7 @@ from pathlib import Path
 import time
 
 from .execution_journal import ExecutionJournal
+from .fiber_state import state_view
 from .logger import FileLogger, _log, set_logger
 
 CODE = '601869.SH'
@@ -68,6 +69,12 @@ def replay(data, cycle, today):
     if not 0 <= dividend < cycle.previous:
         raise ValueError('invalid current dividend')
     _log(f'{cycle.day} index={cycle.closes[-1]:.4f} peak={cycle.peak:.4f} invested={cycle.invested}')
+    view = state_view(cycle)
+    _log('STATE armed={armed} exit_line={exit_line} arm_level={arm_level} note={note}'.format(
+        armed=view.get('armed'),
+        exit_line=view.get('exit_line'),
+        arm_level=view.get('arm_level'),
+        note=view.get('note')))
     return cycle.previous - dividend
 
 
