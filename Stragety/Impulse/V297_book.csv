@@ -1,0 +1,11 @@
+side,hypothetical,code,shares,first,second,first_top,first_five,repeat_five
+dip,1,002456,700,ok,ok,True,True,True
+dip,1,600392,200,ok,ok,True,True,True
+dip,1,603501,100,prior,ok,,,
+dip,1,600183,100,ok,ok,True,True,True
+dip,1,600588,300,prior,ok,,,
+jump,1,600570,300,prior,prior,,,
+jump,1,002456,1500,ok,ok,True,True,True
+jump,1,600489,500,ok,ok,True,True,True
+jump,1,600690,400,ok,prior,True,True,
+jump,1,600085,400,prior,ok,,,
