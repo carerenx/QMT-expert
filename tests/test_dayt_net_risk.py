@@ -167,6 +167,7 @@ def test_execution_uses_confirmed_fill_and_only_records_it_once(strategy, runner
 
 
 def test_new_order_cost_check_cannot_be_bypassed_by_planned_quantity(strategy, runner, monkeypatch):
+    monkeypatch.setattr(strategy, 'ENABLE_NET_COST_ADMISSION', True)
     runner.ctx = SimpleNamespace(get_full_tick=lambda codes: {runner.stock_qmt: {
         'time': strategy._time.time()*1000, 'lastPrice': 1.75}})
     runner._new_t_shares = lambda *args: 10000
@@ -289,14 +290,20 @@ def test_no_new_stop_loss_timeout_or_cross_day_management(strategy):
     assert strategy.cfg.ENABLE_FORCE_CLOSE is False
 
 
-def test_tightening_uses_seconds_instead_of_number_of_checks(runner):
+def test_buyback_plan_and_execution_use_the_same_wait(strategy, runner, monkeypatch):
+    wait = 90.5
+    monkeypatch.setattr(strategy, 'BUYBACK_TIGHTEN_TRADING_SECONDS', wait)
+    messages = []
+    runner._log = messages.append
     runner.st.update(fstate='SOLD',sell_fill_price=223.01,buyback_target=215.77,
         buyback_target_pct=(1-215.77/223.01)*100,sell_elapsed_bars=999,
         short_legs=[(223.01,100)],buyback_trigger_mult=0.30)
-    runner._elapsed_cycle_seconds = lambda: 5
+    runner._log_rev_t_next_plan(100, 223.01, 1 - 215.77 / 223.01)
+    assert 'continuous-session seconds > 90.5,' in messages[-1]
+    runner._elapsed_cycle_seconds = lambda: wait
     runner._handle_sold(222)
     assert runner.st['buyback_target'] == 215.77
-    runner._elapsed_cycle_seconds = lambda: 31
+    runner._elapsed_cycle_seconds = lambda: wait + 1
     runner.st['sell_elapsed_bars'] = 0
     runner._handle_sold(222)
     assert runner.st['buyback_target'] == 218.67
@@ -448,6 +455,42 @@ def test_accounting_failure_cannot_commit_only_one_book(runner, monkeypatch):
     assert not runner.execution_book.orders
     assert not runner.execution_book.legs
     assert runner.portfolio.order_uncertain
+
+
+def test_seed_premarket_scan_requests_repair_without_admitting_orders(strategy):
+    portfolio = strategy.PortfolioRunner(dry_run=True)
+    requested = []
+    portfolio.seed = SimpleNamespace(pending=None, reconcile=lambda *args: None)
+    portfolio.conn.trader = SimpleNamespace(query_stock_orders=lambda *args, **kwargs: [])
+    portfolio.conn._account_obj = object()
+    portfolio._seed_selector = SimpleNamespace(request=requested.append)
+    for minute in (25, 26, 30):
+        wall = datetime(2026, 12, 15, 9, minute)
+        portfolio._scan_seed(wall.timestamp(), wall, True)
+    assert requested == ['20261215', '20261215']
+
+
+def test_seed_order_switch_keeps_background_scan_and_reconciliation(strategy, monkeypatch):
+    portfolio = strategy.PortfolioRunner(dry_run=False)
+    requested = []
+    reconciled = []
+    snapshots = []
+    portfolio.seed = SimpleNamespace(pending=None, reconcile=lambda *args: reconciled.append(args))
+    portfolio.conn.trader = SimpleNamespace(query_stock_orders=lambda *args, **kwargs: [])
+    portfolio.conn._account_obj = object()
+    portfolio._seed_selector = SimpleNamespace(request=requested.append, snapshot=snapshots.append)
+
+    assert strategy.SEED_AUTO_ORDER_ENABLED is False
+    wall = datetime(2026, 12, 15, 10)
+    portfolio._scan_seed(wall.timestamp(), wall, True)
+    assert requested == ['20261215']
+    assert len(reconciled) == 1
+    assert snapshots == []
+
+    monkeypatch.setattr(strategy, 'SEED_AUTO_ORDER_ENABLED', True)
+    wall += timedelta(minutes=1)
+    portfolio._scan_seed(wall.timestamp(), wall, True)
+    assert snapshots == ['20261215']
 
 
 def test_seed_candidate_log_shows_one_read_only_buy_plan_per_symbol(strategy, monkeypatch):
@@ -742,3 +785,90 @@ def test_adverse_bound_is_anchored_to_the_fill_not_the_live_signal(strategy_v064
     assert stop == pytest.approx(409.64, abs=0.01)
     monkeypatch.setattr(strategy_v0640, 'SELL_LEG_ADVERSE_ATR_MULT', 0.0)
     assert subject._sell_leg_stop_price() == 0.0
+
+
+@pytest.mark.parametrize('refresh_age, refresh_close, expected_ready', [
+    (0, 250.88, True),
+    (11, 250.88, False),
+    (0, 251.01, False),
+])
+def test_v0628_initializes_with_verified_close_after_stale_reference(
+        strategy, runner, monkeypatch, refresh_age, refresh_close, expected_ready):
+    now = datetime(2026, 12, 17, 10, 14, 48)
+
+    class FixedDateTime(datetime):
+        @classmethod
+        def now(cls):
+            return now
+
+    monkeypatch.setattr(strategy, 'datetime', FixedDateTime)
+    monkeypatch.setattr(strategy._time, 'time', lambda: now.timestamp())
+    monkeypatch.setitem(strategy.MiniQMTConnector.load_daily_snapshot.__globals__, 'datetime', FixedDateTime)
+    dates = pd.bdate_range(end='2026-12-17', periods=281).strftime('%Y%m%d').tolist()
+    closes = [245.0 + i * 0.02 for i in range(276)] + [250.88, 248.98, 250.00, 254.50, 262.63]
+    frame = pd.DataFrame({
+        'open': closes, 'high': [p + 1 for p in closes],
+        'low': [p - 1 for p in closes], 'close': closes,
+        'volume': 1000.0, 'amount': 250000.0,
+    }, index=dates)
+    runner.conn.shared.xtdata = SimpleNamespace(
+        download_history_data=lambda *args, **kwargs: None,
+        get_local_data=lambda **kwargs: {runner.stock_qmt: frame.copy()},
+        get_trading_dates=lambda *args, **kwargs: dates[-kwargs['count']:],
+    )
+    tick = dict(time=now.timestamp() * 1000, lastPrice=262.63,
+                lastClose=250.88, open=258.19)
+    refreshed_tick = dict(tick, time=(now.timestamp() - refresh_age) * 1000,
+                          lastClose=refresh_close)
+    ticks = iter([tick, tick, refreshed_tick])
+    runner.ctx = SimpleNamespace(get_full_tick=lambda codes: {runner.stock_qmt: next(ticks)})
+    runner._refresh_position = lambda: runner.st.update(base_shares=100, base_can_use=100)
+    monkeypatch.setattr(strategy, 'get_trade_detail_data', lambda *args: [
+        SimpleNamespace(m_dAvailable=50000, m_dBalance=80000)])
+    real_compute = strategy.compute_signal
+    used_closes = []
+
+    def compute(*args, **kwargs):
+        used_closes.append(kwargs['yesterday_close'])
+        return real_compute(*args, **kwargs)
+
+    monkeypatch.setattr(strategy, 'compute_signal', compute)
+    monkeypatch.setattr(strategy, 'order_shares', lambda *args: pytest.fail('unexpected order'))
+    assert runner._try_daily_init(now.timestamp(), '20261217') is expected_ready
+    assert runner.st['initialized'] is expected_ready
+    assert runner.st['locked'] is not expected_ready
+    assert used_closes == ([254.50] if expected_ready else [])
+    if expected_ready:
+        assert runner.st['risk_asof'] == '20261216'
+
+
+def test_three_session_stale_reference_from_december_17_log(monkeypatch):
+    monkeypatch.syspath_prepend('Stragety/MiniQMT_Stragety')
+    from Stragety.MiniQMT_Stragety.DayT.infra.connector import MiniQMTConnector
+
+    dates = ['20261211', '20261214', '20261215', '20261216', '20261217']
+    closes = [250.88, 248.98, 250.00, 254.50, 262.63]
+    frame = pd.DataFrame({
+        'open': closes, 'high': closes, 'low': closes, 'close': closes,
+        'volume': 1000.0, 'amount': 250000.0,
+    }, index=dates)
+    connector = MiniQMTConnector()
+    connector.xtdata = SimpleNamespace(
+        download_history_data=lambda *args, **kwargs: None,
+        get_local_data=lambda **kwargs: {'601869.SH': frame.copy()},
+        get_trading_dates=lambda *args, **kwargs: dates,
+    )
+    query = dict(today='20261217', tick_time='20261217101448',
+                 now_hms='10:14:48', retries=1, stock_code='601869.SH',
+                 allow_stale_tick_last_close=True, tick_close_tolerance=0.005)
+    snapshot = connector.load_daily_snapshot(5, tick_last_close=250.88, **query)
+    assert snapshot is not None
+    assert snapshot['last_complete_date'] == '20261216'
+    assert snapshot['verified_last_close'] == 254.50
+    assert snapshot['tick_last_close_stale_date'] == '20261211'
+    assert connector.load_daily_snapshot(5, tick_last_close=251.01, **query) is None
+    query['now_hms'] = '15:10:00'
+    snapshot = connector.load_daily_snapshot(5, tick_last_close=250.88, **query)
+    assert snapshot['last_complete_date'] == '20261217'
+    frame = frame.drop('20261215')
+    assert connector.load_daily_snapshot(5, tick_last_close=250.88, **query) is None

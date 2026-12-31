@@ -13,6 +13,7 @@ completed ATR14/close >=7%; 09:45-14:00 excluding lunch, >=95% valid
 input coverage. Free cash after T reserves must be >= CNY 20,000 before
 submission. Cash campaign cap 50%, per-symbol 20%; seed fills join T+1.
 The background seed scan can refresh missing completed daily bars from 09:26 via BigQMT Pipe.
+SEED_AUTO_ORDER_ENABLED controls new automatic seed orders and defaults to False.
 REV-T: final confirmation = ceil_tick(base ATR line*1.0015), then peak
 pullback >=0.20% and >=2 subsequent distinct quote timestamps. First sale 60%, later
 100%, subject to sellable holdings; actual sell fills lock buyback targets.
@@ -26,7 +27,8 @@ Size follows position, cash and lot limits; fees still enter cash and PnL.
 No new stop-loss/timeout exit.
 Own-fill marked attribution includes ESTIMATED fees, not broker net PnL.
 Quotes: age <=10s, future skew <=2s; final recheck, bounded FIX orders.
-Daily init: a fresh quote's one-session-old lastClose can use verified daily data.
+Daily init: a fresh quote's stale lastClose matching a recent verified daily bar
+can use the latest complete daily close (up to 20 trading sessions checked).
 Entry cutoffs rechecked immediately before submit; failed position queries
 retain the last snapshot and freeze account entries until a valid refresh.
 Confirmed fills commit once; inconsistent reports freeze new submissions.
@@ -39,6 +41,7 @@ live DayT process, including v0624. Data repair is a separate tool.
 # 个股日线趋势分类；震荡/未知保持基准 0.15，不修改共享 config。
 # Reuse the existing HS main-board v11 MA5/MA20 + ATR selection rules.
 SEED_SELECTION_ENABLED = True
+SEED_AUTO_ORDER_ENABLED = False
 # Optional universe restriction; empty means all HS main-board A shares.
 SEED_STOCK_POOL = ()
 SEED_TOTAL_CASH_FRACTION = 0.50
@@ -123,7 +126,7 @@ from Stragety.MiniQMT_Stragety.DayT.infra.logger import (
 from Stragety.MiniQMT_Stragety.DayT.infra.connector import (
     MiniQMTConnector, MockContextInfo, MockPosition,
     get_trade_detail_data, order_shares, set_global_conn,
-    _normalize_trade_date,
+    _normalize_trade_date, STALE_TICK_CLOSE_LOOKBACK,
 )
 
 ACCOUNT = cfg.ACCOUNT
@@ -695,7 +698,8 @@ class StrategyRunner:
         snapshot = self.conn.load_daily_snapshot(
             snapshot_length, today=today, tick_last_close=last_close,
             tick_time=tick_data.get('timetag') or tick_data.get('time'),
-            retries=1, retry_delay=0.0, allow_stale_tick_last_close=True)
+            retries=1, retry_delay=0.0, allow_stale_tick_last_close=True,
+            tick_close_tolerance=self.price_tick / 2)
         if snapshot is None:
             self.st.update({
                 'risk_ready': False,
@@ -704,11 +708,19 @@ class StrategyRunner:
             self._refresh_position()
             self._lock_all_trading('daily data unavailable or stale')
             return
-        if snapshot.get('tick_last_close_one_day_stale'):
+        if snapshot.get('tick_last_close_stale_date'):
+            tick_data, curr_price_now = self._get_tick_price()
             now_ts = _time.time()
-            if not self._tick_is_current(tick_data, today, now_ts):
+            if curr_price_now <= 0 or not self._tick_is_current(tick_data, today, now_ts):
                 self._lock_all_trading('quote expired during daily data validation')
                 return
+            refreshed_close = float(tick_data.get('lastClose', 0) or 0)
+            tolerance = self.price_tick / 2
+            if not (abs(refreshed_close - last_close) <= tolerance or
+                    abs(refreshed_close - snapshot['verified_last_close']) <= tolerance):
+                self._lock_all_trading('quote reference changed during daily data validation')
+                return
+            today_open = float(tick_data.get('open', 0) or 0)
             last_close = snapshot['verified_last_close']
         self._update_risk_switch(
             today, tick_data, last_close, snapshot=snapshot)
@@ -2169,11 +2181,12 @@ class StrategyRunner:
         self._last_close_attempt = now_ts
         self.conn.refresh_daily_cache()
         snapshot = self.conn.load_daily_snapshot(
-            5, today=today,
+            STALE_TICK_CLOSE_LOOKBACK + 1, today=today,
             tick_last_close=float((tick_data or {}).get('lastClose', 0) or 0),
             tick_time=((tick_data or {}).get('timetag') or
                        (tick_data or {}).get('time')),
-            retries=1, retry_delay=0.0, now_hms=now_hms)
+            retries=1, retry_delay=0.0, now_hms=now_hms,
+            allow_stale_tick_last_close=True, tick_close_tolerance=self.price_tick / 2)
         if snapshot is None or snapshot.get('last_complete_date') != today:
             actual = snapshot.get('last_complete_date') if snapshot else 'unavailable'
             self._log('[CLOSE-WAIT] expected={} actual={}; retry in {}s'.format(
@@ -2610,6 +2623,8 @@ class PortfolioRunner:
                 pending['code'], pending['shares'], pending['limit_price'])
         elif not SEED_SELECTION_ENABLED:
             status = '建仓已关闭；仅管理现有持仓'
+        elif not SEED_AUTO_ORDER_ENABLED:
+            status = '主动建仓报单已关闭；后台选股与日线补齐继续运行'
         elif not trading_day:
             status = '非交易日，等待下一个交易日'
         elif not '09:45:00' <= hms <= '14:00:00' or '11:30:00' <= hms < '13:00:00':
@@ -2751,7 +2766,7 @@ class PortfolioRunner:
                     or '11:30:00' <= hms < '13:00:00'):
                 return
             self._seed_selector.request(today)
-            if hms < '09:45:00':
+            if not SEED_AUTO_ORDER_ENABLED or hms < '09:45:00':
                 return
             selection = self._seed_selector.snapshot(today)
             if selection is None:
@@ -3026,12 +3041,12 @@ def main():
             datetime.fromtimestamp(os.path.getmtime(source_path)).isoformat(),
             source_fingerprint(source_path)))
         if args.mode == 'live':
-            print('LIVE: v0628 may BUY automatically selected main-board stocks and applies DayT to '
-                  'account holdings. Account: {}'.format(ACCOUNT))
+            print('LIVE: v0628 applies DayT to account holdings. Account: {}'.format(ACCOUNT))
             print('Seed pool: {} | campaign cash cap: {:.0%} | per symbol: {:.0%}'.format(
                 SEED_STOCK_POOL, SEED_TOTAL_CASH_FRACTION, SEED_SYMBOL_CASH_FRACTION))
-            print('Empty pool = automatic HS main-board universe; selector enabled={}'.format(
-                SEED_SELECTION_ENABLED))
+            print('Empty pool = automatic HS main-board universe; selector enabled={} | '
+                  'automatic seed orders enabled={}'.format(
+                      SEED_SELECTION_ENABLED, SEED_SELECTION_ENABLED and SEED_AUTO_ORDER_ENABLED))
             if input('Type yes to continue: ').strip().lower() != 'yes':
                 return
         PortfolioRunner(dry_run=args.mode == 'signal').run()

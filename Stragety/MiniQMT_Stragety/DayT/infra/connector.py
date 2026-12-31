@@ -60,6 +60,7 @@ def _pick(obj, *names, default=None):
 # Keep the current daily bar only after the exchange-close data has had a
 # 10-minute settlement buffer.  Before this, it is still an intraday bar.
 DAILY_BAR_FINALIZE_TIME = '15:10:00'
+STALE_TICK_CLOSE_LOOKBACK = 20
 
 
 def exclude_incomplete_daily_bar(dataframe, today=None, keep_current_day=False):
@@ -438,7 +439,8 @@ class MiniQMTConnector:
     def load_daily_snapshot(self, length, today=None, tick_last_close=0.0,
                             tick_time=None, retries=3, retry_delay=1.0,
                             now_hms=None, stock_code=None,
-                            align_leading_window=False):
+                            align_leading_window=False, allow_stale_tick_last_close=False,
+                            tick_close_tolerance=0.02):
         """Load aligned, fresh complete daily bars from MiniQMT's active data source.
 
         Returns a dict with ``adjusted`` (front-adjusted indicator data), ``raw``
@@ -486,6 +488,7 @@ class MiniQMTConnector:
             raw = raw_data.get(code) if raw_data else None
             reason = ''
             tick_last_close_one_day_stale = False
+            tick_last_close_stale_date = ''
             tick_last_close_adjusted_match = False
             if adjusted is None or raw is None or len(adjusted) == 0 or len(raw) == 0:
                 reason = 'daily data missing'
@@ -535,14 +538,15 @@ class MiniQMTConnector:
                     try:
                         trade_dates = self.xtdata.get_trading_dates(
                             code.split('.')[-1], start_time='',
-                            end_time=today_key, count=5)
+                            end_time=today_key,
+                            count=STALE_TICK_CLOSE_LOOKBACK + 1 if allow_stale_tick_last_close else 5)
                         normalized_dates = sorted(set(
                             _normalize_trade_date(v) for v in trade_dates
                             if _normalize_trade_date(v)))
+                        prior_dates = [d for d in normalized_dates if d < today_key]
                         if keep_current_day and today_key in normalized_dates:
                             expected_date = today_key
                         else:
-                            prior_dates = [d for d in normalized_dates if d < today_key]
                             expected_date = prior_dates[-1] if prior_dates else ''
                     except Exception as e:
                         expected_date = ''
@@ -569,7 +573,7 @@ class MiniQMTConnector:
                                           'for tick lastClose'.format(tick_date))
                             else:
                                 expected_tick_close = float(tick_prior.iloc[-1]['close'])
-                                if abs(expected_tick_close - float(tick_last_close)) > 0.02:
+                                if abs(expected_tick_close - float(tick_last_close)) > tick_close_tolerance:
                                     adjusted_prior = adjusted.loc[
                                         [str(index) < tick_date for index in adjusted.index]]
                                     adjusted_tick_close = (
@@ -577,7 +581,7 @@ class MiniQMTConnector:
                                         if len(adjusted_prior) else 0.0)
                                     if (adjusted_tick_close > 0 and
                                             abs(adjusted_tick_close -
-                                                float(tick_last_close)) <= 0.02):
+                                                float(tick_last_close)) <= tick_close_tolerance):
                                         tick_last_close_adjusted_match = True
                                         _log(
                                             '[DailyData ADJUSTED-MATCH] raw close {:.2f} '
@@ -588,12 +592,28 @@ class MiniQMTConnector:
                                                 float(tick_last_close),
                                                 adjusted_tick_close))
                                     else:
-                                        reason = ('raw close {:.2f} before tick date {} '
-                                                  '!= tick lastClose {:.2f}; adjusted close '
-                                                  '{:.2f} also differs'.format(
-                                                      expected_tick_close, tick_date,
-                                                      float(tick_last_close),
-                                                      adjusted_tick_close))
+                                        if allow_stale_tick_last_close and tick_date == today_key:
+                                            recent_dates = prior_dates[-STALE_TICK_CLOSE_LOOKBACK:]
+                                            for offset in range(2, min(len(recent_dates), len(tick_prior)) + 1):
+                                                if list(tick_prior.index[-offset:]) != recent_dates[-offset:]:
+                                                    break
+                                                if abs(float(tick_prior.iloc[-offset]['close']) -
+                                                       float(tick_last_close)) <= tick_close_tolerance:
+                                                    tick_last_close_stale_date = recent_dates[-offset]
+                                                    tick_last_close_one_day_stale = offset == 2
+                                                    break
+                                        if tick_last_close_stale_date:
+                                            _log('[DailyData WARN] {} tick lastClose {:.3f} matches {} '
+                                                 'before expected {}; using verified raw close {:.3f}'
+                                                 .format(code, float(tick_last_close), tick_last_close_stale_date,
+                                                         prior_dates[-1], expected_tick_close))
+                                        else:
+                                            reason = ('raw close {:.2f} before tick date {} '
+                                                      '!= tick lastClose {:.2f}; adjusted close '
+                                                      '{:.2f} also differs'.format(
+                                                          expected_tick_close, tick_date,
+                                                          float(tick_last_close),
+                                                          adjusted_tick_close))
                         elif abs(raw_close - float(tick_last_close)) > 0.02:
                             previous_raw_close = (
                                 float(raw.iloc[-2]['close'])
@@ -639,6 +659,7 @@ class MiniQMTConnector:
                     'last_complete_date': actual_date,
                     'verified_last_close': float(raw.iloc[-1]['close']),
                     'tick_last_close_one_day_stale': tick_last_close_one_day_stale,
+                    'tick_last_close_stale_date': tick_last_close_stale_date,
                     'tick_last_close_adjusted_match': tick_last_close_adjusted_match,
                 }
 

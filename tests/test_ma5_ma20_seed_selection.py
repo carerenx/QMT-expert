@@ -82,6 +82,37 @@ def test_source_calendar_not_ready_cannot_select():
         shared.screen_main_board(data, '20261116', lambda text: None)
 
 
+def test_seed_scan_repairs_only_missing_history_and_rechecks_returned_bars():
+    data = FakeData()
+    original_read = data.get_market_data_ex
+    downloads = []
+    coverage = {}
+    attempted = set()
+
+    def read(**kwargs):
+        frames = original_read(**kwargs)
+        if downloads:
+            frames['600003.SH'] = data.frame
+        return {code: frames[code] for code in kwargs['stock_list'] if code in frames}
+
+    def download(codes, **kwargs):
+        assert kwargs['period'] == '1d'
+        assert kwargs['end_time'] == '20261113'
+        assert kwargs['dividend_type'] == 'front'
+        downloads.append(codes)
+        return {'finished': len(codes)}
+
+    data.get_market_data_ex = read
+    data.download_history_data2 = download
+    for _ in range(2):
+        codes = shared.screen_main_board(data, '20261116', lambda text: None,
+                                        report_callback=coverage.update, repair_attempted=attempted)
+        assert codes == ['600000.SH', '600003.SH']
+        assert coverage['counts']['valid'] == 3
+        assert coverage['counts']['gapped_or_short_history'] == 1
+    assert downloads == [['600002.SH', '600003.SH']]
+
+
 def test_scan_distinguishes_data_coverage_from_technical_rejections():
     data = FakeData()
     data.names.update({'600004.SH': '空数据', '600005.SH': '无报价', '600006.SH': '坏K线'})

@@ -2,7 +2,7 @@
 
 Rule source: MA5MA20/HS_MainBoard_MA5_MA20_Screener_v11_NoST_ATR_bigqmt_redis.py.
 Only the pure rules are reused; this module never imports a versioned strategy
-or chooses Redis. Background scanning uses a caller-supplied read-only API.
+or chooses Redis. Background scanning uses a caller-supplied market data API.
 """
 import math
 from datetime import datetime
@@ -118,11 +118,12 @@ def _completed_rows(frame, today):
     return [rows[date] for date in sorted(rows)]
 
 
-def screen_main_board(data, today, log, stopped=lambda: False, universe=(), report_callback=None):
+def screen_main_board(data, today, log, stopped=lambda: False, universe=(),
+                      report_callback=None, repair_attempted=None):
     """Reuse v11 ranking; reject stale/gapped completed windows per symbol.
 
-    Never download, heal missing history, subscribe, place orders or fall back
-    to another data source. Missing historical rows reduce valid coverage.
+    When given a daily repair set, request missing bars and verify coverage
+    again from the same source. The default scan only reads market data.
     """
     if universe:
         codes = sorted({str(code).upper() for code in universe if is_main_board(code)})
@@ -132,7 +133,8 @@ def screen_main_board(data, today, log, stopped=lambda: False, universe=(), repo
     if not codes:
         raise RuntimeError('HS main-board universe empty; no automatic fallback')
     dates = [_date_key(value) for value in
-             data.get_trading_dates('SH', start_time='', end_time=today, count=30)]
+             data.get_trading_dates('SH', start_time='', end_time=today,
+                                    count=90 if repair_attempted is not None else 30)]
     if not dates or dates[-1] != today:
         raise RuntimeError('source calendar has not confirmed the current trading day')
     completed_dates = sorted({date for date in dates if date and date < today})
@@ -144,6 +146,23 @@ def screen_main_board(data, today, log, stopped=lambda: False, universe=(), repo
     counts = dict(empty_history=0, stale_history=0, gapped_or_short_history=0,
                   invalid_price=0, invalid_ohlc=0, valid=0)
     examples = {}
+    repair_failed = False
+    repair_requested = 0
+    repair_dates_verified = 0
+    repair_start = completed_dates[max(0, len(completed_dates) - 80)]
+
+    def read_history(batch):
+        return data.get_market_data_ex(
+            field_list=['high', 'low', 'close'], stock_list=batch, period='1d',
+            end_time=today, count=40, dividend_type='front', fill_data=False,
+            chunk_size=0, timeout_seconds=8, use_formula=False,
+            heal=False, subscribe=False) or {}
+
+    def complete_dates(frame):
+        if frame is None:
+            return []
+        dates = {_date_key(value) for value in frame.index}
+        return sorted(date for date in dates if date and date < today)
 
     def reject(reason, code, dates):
         counts[reason] += 1
@@ -156,11 +175,33 @@ def screen_main_board(data, today, log, stopped=lambda: False, universe=(), repo
         if stopped():
             return []
         batch = codes[offset:offset + 50]
-        history = data.get_market_data_ex(
-            field_list=['high', 'low', 'close'], stock_list=batch, period='1d',
-            end_time=today, count=40, dividend_type='front', fill_data=False,
-            chunk_size=0, timeout_seconds=8, use_formula=False,
-            heal=False, subscribe=False) or {}
+        history = read_history(batch)
+        history_dates = {code: complete_dates(history.get(code)) for code in batch}
+        if repair_attempted is not None and not repair_failed:
+            missing = [code for code in batch if code not in repair_attempted
+                       and history_dates[code][-19:] != expected_dates]
+            for start in range(0, len(missing), 20):
+                if stopped():
+                    return []
+                repair_batch = missing[start:start + 20]
+                repair_attempted.update(repair_batch)
+                repair_requested += len(repair_batch)
+                try:
+                    data.download_history_data2(
+                        repair_batch, period='1d', start_time=repair_start,
+                        end_time=expected_dates[-1], dividend_type='front',
+                        download_timeout_seconds=30, data_wait_seconds=0)
+                    refreshed = read_history(repair_batch)
+                except Exception as error:
+                    log('[SEED-REPAIR-ERROR] first={} count={}: {}'.format(
+                        repair_batch[0], len(repair_batch), error))
+                    repair_failed = True
+                    break
+                for code in repair_batch:
+                    history[code] = refreshed.get(code)
+                    history_dates[code] = complete_dates(history[code])
+                    if history_dates[code][-19:] == expected_dates:
+                        repair_dates_verified += 1
         ticks = data.get_full_tick(batch) or {}
         for code in batch:
             tick = ticks.get(code) or {}
@@ -168,8 +209,7 @@ def screen_main_board(data, today, log, stopped=lambda: False, universe=(), repo
             if frame is None or frame.empty:
                 reject('empty_history', code, [])
                 continue
-            row_dates = sorted({_date_key(value) for value in frame.index
-                                if _date_key(value) and _date_key(value) < today})
+            row_dates = history_dates[code]
             if row_dates[-19:] != expected_dates:
                 reason = ('stale_history' if not row_dates or row_dates[-1] < expected_dates[-1]
                           else 'gapped_or_short_history')
@@ -191,6 +231,11 @@ def screen_main_board(data, today, log, stopped=lambda: False, universe=(), repo
         if checked % 500 == 0 or checked == len(codes):
             log('[SEED-SCREEN] history {}/{} checked; valid={} technical={}'.format(
                 checked, len(codes), valid, len(selected)))
+            if repair_requested:
+                log('[SEED-REPAIR] source=BigQMT-Pipe date={} window={}..{} '
+                    'requested={} dates_verified={}'.format(
+                        today, repair_start, expected_dates[-1],
+                        repair_requested, repair_dates_verified))
     selected.sort(key=lambda item: (item[0], item[1]))
     result_codes = []
     candidates = []
@@ -240,9 +285,9 @@ def screen_main_board(data, today, log, stopped=lambda: False, universe=(), repo
 
 
 class SeedSelectionWorker:
-    """Read-only scanning on its own client/thread; caller never waits for it."""
+    """Scanning and optional history repair run on the worker's own client."""
     def __init__(self, data_factory, log, universe=(), refresh_seconds=300, minimum_coverage=0.0,
-                 log_candidates=True):
+                 log_candidates=True, repair_history=False):
         self.data_factory = data_factory
         self.log = log
         self.universe = universe
@@ -251,6 +296,7 @@ class SeedSelectionWorker:
             raise ValueError('minimum coverage must be in [0, 1]')
         self.minimum_coverage = minimum_coverage
         self.log_candidates = log_candidates
+        self._repair_attempted = set() if repair_history else None
         self._guard = threading.Lock()
         self._wake = threading.Event()
         self._stop = threading.Event()
@@ -267,6 +313,8 @@ class SeedSelectionWorker:
                 return
             if self._day == today and self._started is not None and now - self._started < self.refresh_seconds:
                 return
+            if self._day != today and self._repair_attempted is not None:
+                self._repair_attempted.clear()
             self._day = today
             self._started = now
             self._busy = True
@@ -295,15 +343,19 @@ class SeedSelectionWorker:
             try:
                 data = self.data_factory()
                 coverage = {}
-                if self.minimum_coverage:
+                if self._repair_attempted is not None:
+                    codes = screen_main_board(data, today, self.log, self._stop.is_set,
+                                              self.universe, coverage.update, self._repair_attempted)
+                elif self.minimum_coverage:
                     codes = screen_main_board(data, today, self.log, self._stop.is_set,
                                               self.universe, coverage.update)
+                else:
+                    codes = screen_main_board(data, today, self.log, self._stop.is_set, self.universe)
+                if self.minimum_coverage:
                     ratio = coverage.get('counts', {}).get('valid', 0) / max(1, coverage.get('universe', 0))
                     if ratio < self.minimum_coverage:
                         raise RuntimeError('verified input coverage {:.2%} < {:.2%}; seed admission blocked'.format(
                             ratio, self.minimum_coverage))
-                else:
-                    codes = screen_main_board(data, today, self.log, self._stop.is_set, self.universe)
                 if codes and self.log_candidates:
                     self.log('[SEED-CANDIDATES] 候选 {} 只（按与 MA5 的偏离率升序） | {}'.format(
                         len(codes), '、'.join(codes)))
