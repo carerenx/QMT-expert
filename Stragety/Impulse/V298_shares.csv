@@ -1,0 +1,11 @@
+side,code,first,repriced,same_targets,same_direction,same_ref
+dip,002456,700,700,True,True,True
+dip,600392,200,200,True,True,True
+dip,603501,100,100,True,True,True
+dip,600183,100,100,True,True,True
+dip,600588,300,300,True,True,True
+jump,600570,300,300,True,True,True
+jump,002456,1500,1500,True,True,True
+jump,600489,500,500,True,True,True
+jump,600690,400,400,True,True,True
+jump,600085,400,400,True,True,True

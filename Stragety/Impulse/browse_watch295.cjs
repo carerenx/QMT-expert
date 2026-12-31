@@ -1,11 +1,13 @@
-// node Stragety/Impulse/browse_watch295.cjs. See V295.md. Playwright, local file only.
+// node Stragety/Impulse/browse_watch295.cjs [--jan4]. See V295.md and V298.md. Playwright, local file only.
 const assert = require("node:assert/strict");
 const {chromium} = require("playwright");
 const path = require("node:path");
 const {pathToFileURL} = require("node:url");
 const fs = require("node:fs");
-const pageUrl = pathToFileURL(path.join(__dirname,"V295_watch.html")).href;
-const out = path.resolve(__dirname,"../../output/impulse/v295");
+const jan4 = process.argv[2] === "--jan4";
+assert.ok(jan4 || process.argv.length === 2);
+const pageUrl = pathToFileURL(path.join(__dirname,jan4?"V298_watch.html":"V295_watch.html")).href;
+const out = path.resolve(__dirname,"../../output/impulse",jan4?"v298":"v295");
 fs.mkdirSync(out,{recursive:true});
 
 async function main(){
@@ -27,8 +29,15 @@ async function main(){
       assert.equal(await total(),19);
       assert.match(await body("#dip"),/600588/);
       assert.match(await body("#jump"),/600085/);
-      assert.match(await body("#dip"),/4\.50.*5\.44/);
-      assert.match(await body("#fundResult"),/39 档/);
+      assert.match(await body("#dip"),jan4?/4\.58.*5\.54/:/4\.50.*5\.44/);
+      assert.match(await body("#fundResult"),jan4?/21 档/:/39 档/);
+      assert.match(await page.title(),jan4?/2027-01-04/:/2026-12-31/);
+      if(jan4){
+        assert.deepEqual(await page.locator("#dip .five").first().locator("small").allTextContents(),
+                         ["002456","600588","603501","600183","600392"]);
+        assert.deepEqual(await page.locator("#jump .five").first().locator("small").allTextContents(),
+                         ["600570","600489","002456","600690","600085"]);
+      }
       if(width===1250)await page.screenshot({path:path.join(out,"base.png")});
       await page.click("#fundDemo");
       assert.match(await body("#notice"),/方向分歧/);
@@ -48,11 +57,11 @@ async function main(){
       await page.click("#reset");
       await page.uncheck("#v002456");
       assert.equal(await page.locator(".item small").filter({hasText:"002456"}).count(),0);
-      assert.match(await body("#dip"),/002008/);
+      assert.match(await body("#dip"),jan4?/000938/:/002008/);
       assert.match(await body("#jump"),/002415/);
       await page.check("#v002456");
-      await page.fill("#A002456","4.50");
-      await page.fill("#B002456","5.44");
+      await page.fill("#A002456",jan4?"4.58":"4.50");
+      await page.fill("#B002456",jan4?"5.54":"5.44");
       assert.match(await body("#dip"),/端点相同，中间可变/);
       assert.match(await body("#jump"),/端点相同，中间可变/);
       await page.selectOption("#filter","all");
@@ -68,7 +77,7 @@ async function main(){
       assert.match(await body("#notice"),/请复核 510300/);
       assert.equal(await page.locator(".item").count(),0);
       await page.reload();
-      assert.equal(await page.inputValue("#fa"),"4.032");
+      assert.equal(await page.inputValue("#fa"),jan4?"4.067":"4.032");
       assert.equal(await total(),19);
       await fits();
       logs.push({width,checks:"ok"});
