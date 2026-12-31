@@ -116,7 +116,7 @@ def roll(plan, data, q):
             and coverage.grid.eq(241).all() and coverage.daily_overlap.eq(20).all(), "coverage")
     prepared = history.conditional_plan(q, updated[0], plan, c.DAY, NEXT, "2026-12-04")
     require(len(prepared[1]) == 105 and all(len(set(prepared[0][s])) == 105 for s in SIDES), "incomplete ranking")
-    return prepared[0], prepared[1], coverage
+    return prepared[0], prepared[1], coverage, updated[0]
 
 
 def run():
