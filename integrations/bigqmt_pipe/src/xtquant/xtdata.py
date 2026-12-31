@@ -44,8 +44,8 @@ def get_stock_list_in_sector(sector_name, real_timetag=-1):
     return _compat.xtdata.get_stock_list_in_sector(sector_name, real_timetag=real_timetag)
 
 
-def get_sector_list(allow_fallback=False):
-    return _compat.xtdata.get_sector_list(allow_fallback=allow_fallback)
+def get_sector_list(allow_fallback=False, allow_local=False):
+    return _compat.xtdata.get_sector_list(allow_fallback=allow_fallback, allow_local=allow_local)
 
 
 def create_sector(sector_name, stock_list):
@@ -68,8 +68,8 @@ def remove_stock_from_sector(sector, stock_code):
     return _compat.xtdata.remove_stock_from_sector(sector, stock_code)
 
 
-def get_sector_info(sector_name=""):
-    return _compat.xtdata.get_sector_info(sector_name)
+def get_sector_info(sector_name="", allow_local=False):
+    return _compat.xtdata.get_sector_info(sector_name, allow_local=allow_local)
 
 
 def subscribe_quote(stock_code, period="1d", start_time="", end_time="", count=0, callback=None):
@@ -129,11 +129,8 @@ def get_trading_dates(market, start_time="", end_time="", count=-1):
     return _compat.xtdata.get_trading_dates(market, start_time, end_time, count)
 
 
-def get_stock_type(stock):
-    # 走包装而不是 call_method：包装里写了为什么这个方法在大 QMT 上答不了
-    # （ContextInfo stub 对任何代码都返回 0）。两条路径必须一致，否则
-    # 顶层 xtdata 还会把那个 0 递给调用方。
-    return _compat.xtdata.get_stock_type(stock)
+def get_stock_type(stock, variety_list=None):
+    return _compat.xtdata.get_stock_type(stock, variety_list)
 
 
 def get_holidays():

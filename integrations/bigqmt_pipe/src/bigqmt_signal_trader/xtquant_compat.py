@@ -2369,29 +2369,27 @@ class BigQmtXtData:
         return self.get_instrument_detail(stock_code)
 
     def get_instrument_type(self, stock_code, variety_list=None):
-        return self._call("get_instrument_type", code=stock_code, variety_list=variety_list)
+        flags = self._call("get_instrument_type", code=stock_code, variety_list=variety_list)
+        # The terminal's prefix fallback misclassifies 000xxx.SZ as indexes
+        # and 000xxx.SH as shares. Never infer a listing from its prefix alone.
+        code = stock_code.upper()
+        if isinstance(flags, dict) and code.startswith("000") and len(code) == 9:
+            flags = dict(flags)
+            if code.endswith(".SZ") and "index" in flags:
+                flags["index"] = False
+            if code.endswith(".SH") and "stock" in flags:
+                flags["stock"] = False
+        return flags
 
     def get_stock_type(self, stock_code, variety_list=None):
-        """xtdata.get_stock_type 的同名封装 —— 大 QMT 上答不了，直接报错。
-
-        服务端走的是 ContextInfo.get_stock_type(stock)。这个 stub 在大 QMT 上
-        存在（缺失会抛 NotImplementedError），但**对任何代码都返回 0**：实测
-        股票 600000.SH、ETF 589820.SH、沪市债券 186511.SH、期权
-        10011096.SHO 全部是 0，换代码格式（600000 / SH600000 /
-        600000.SSE）也一样。
-
-        返回一个恒为 0 的"类型"比报 AttributeError 更糟：报错看得见，一个
-        错的分类看不见。所以这里显式拒绝，并指向真正能用的那个：
-        get_instrument_type()，实测能区分 stock / fund / etf / bond / index。
-        """
-        raise NotImplementedError(
-            "get_stock_type is not usable on Big QMT: the server-side "
-            "ContextInfo.get_stock_type stub returns 0 for every code "
-            "(verified live against a stock, an ETF, a bond and an option, and "
-            "against every code format). Use get_instrument_type(stock_code) "
-            "instead -- it returns "
-            "{'stock': ..., 'fund': ..., 'etf': ..., 'bond': ..., 'index': ...}."
-        )
+        """Pipe compatibility result: named flags, not a numeric QMT tag."""
+        detail = self.get_instrument_detail(stock_code)
+        if not detail.get("InstrumentID") or detail["InstrumentID"] != stock_code.split(".")[0]:
+            raise ValueError("Unrecognized instrument: " + stock_code)
+        flags = self.get_instrument_type(stock_code, variety_list)
+        if not flags or not all(isinstance(v, bool) for v in flags.values()):
+            raise ValueError("No usable instrument classification")
+        return flags
 
     def subscribe_l2thousand(self, stock_code, gear_num=None, callback=None):
         """千档盘口订阅。
@@ -3496,7 +3494,12 @@ class BigQmtXtData:
         process); one going silent past the heartbeat timeout is about to be
         reaped by the server (measured live: ~30s after the client dies).
         """
-        return self.client.call("quote_subscription_status", {})
+        try:
+            return self.client.call("quote_subscription_status", {})
+        except RpcServerRepliedError as error:
+            if "whole-quote push subscription is not configured" not in str(error):
+                raise
+            return {"configured": False, "reason": "whole-quote push not configured"}
 
     def quote_unsubscribe_all(self):
         """Kill every whole-quote subscription on the bridge, no seq needed.
@@ -4007,7 +4010,7 @@ class BigQmtXtData:
         return self._call("get_his_option_list_batch", undl_code=undl_code, start_time=start_time, end_time=end_time)
 
     def get_financial_data(self, stock_list, table_list=None, start_time="", end_time="", report_type="report_time"):
-        return self._call(
+        result = self._call(
             "get_financial_data",
             stock_list=list(stock_list or []),
             table_list=list(table_list or []),
@@ -4015,6 +4018,12 @@ class BigQmtXtData:
             end_time=end_time,
             report_type=report_type,
         )
+        if hasattr(result, "columns") and len(result):
+            fields = result.drop(columns=["index", "m_anntime", "m_timetag"], errors="ignore")
+            if len(fields.columns) and not fields.notna().any().any():
+                warnings.warn("QMT returned only dates and empty financial fields", RuntimeWarning)
+                return result.iloc[:0]
+        return result
 
     def download_financial_data(self, stock_list, table_list=None, start_time="", end_time="", incrementally=None):
         return self._call(
@@ -4038,7 +4047,7 @@ class BigQmtXtData:
             callback(result)
         return result
 
-    def get_sector_list(self, allow_fallback=False):
+    def get_sector_list(self, allow_fallback=False, allow_local=False):
         """Sector names, or an error saying the terminal cannot list them.
 
         ``allow_fallback=True`` opts into the 13 curated well-known names,
@@ -4046,9 +4055,16 @@ class BigQmtXtData:
         enumerate real sectors at all, and handing back the curated list
         unasked made a fake answer indistinguishable from a real one (#143).
         """
+        if allow_local:
+            from .pipe_reference import sectors
+            return sorted({name for name, category in sectors(self)})
         return self._call("get_sector_list", allow_fallback=bool(allow_fallback))
 
-    def get_sector_info(self, sector_name=""):
+    def get_sector_info(self, sector_name="", allow_local=False):
+        if allow_local:
+            import pandas as pd
+            from .pipe_reference import sectors
+            return pd.DataFrame(sectors(self, sector_name), columns=["sector", "category"])
         return self._call("get_sector_info", sector_name=sector_name)
 
     def get_markets(self):
@@ -4148,7 +4164,7 @@ class BigQmtXtData:
     def get_turnover_rate(self, stock_code=None, start_time="19720101", end_time="22010101"):
         return self._call(
             "get_turnover_rate",
-            stock_code=list(stock_code or []),
+            stock_code=[stock_code] if isinstance(stock_code, str) else list(stock_code or []),
             start_time=start_time,
             end_time=end_time,
         )
@@ -4430,31 +4446,23 @@ class BigQmtXtData:
         return self._call("get_bvol", stock=stock)
 
     def get_turn_over_rate(self, stockcode):
-        """换手率（单值版）—— 这台终端上答不了，直接报错。
-
-        实测对 600519.SH / 000001.SZ / 510300.SH / 000300.SH / 601398.SH
-        全部返回 None，换代码格式（600519 / SH600519）也一样，收盘后重测
-        仍是 None（不是「非交易时段才空」）。区间版 get_turnover_rate 在同
-        一次运行里返回空 DataFrame —— 而它按官方文档需要先下载财务数据
-        （股本）与日线数据，本终端两样都没下过，所以没能区分「stub 坏了」
-        和「缺基础数据」。
-        """
-        raise NotImplementedError(
-            "get_turn_over_rate is not usable on this Big QMT terminal: the "
-            "server-side ContextInfo.get_turn_over_rate stub returns None for "
-            "every code (verified live against a stock, an ETF, an index and "
-            "several code formats, after the close). The range version "
-            "get_turnover_rate answered an empty DataFrame in the same run, "
-            "and it documents a precondition this terminal has not met: the "
-            "financial data (share capital) and daily bars must be downloaded "
-            "first (download_financial_data / download_history_data). If yours "
-            "has them, call it explicitly with "
-            "xtdata.call_method(\"get_turn_over_rate\", stockcode=...). "
-            "Otherwise derive it: get_ticks()[code]['pvolume'] / "
-            "get_last_volume(code) -- pvolume is in shares like the float "
-            "share count, while ['volume'] is in lots and would come out 100x "
-            "too small."
-        )
+        """Derived A-share turnover as a fraction (0.01 = 1%), not lots / shares."""
+        if not self.get_stock_type(stockcode).get("stock"):
+            raise ValueError("A-share stock required")
+        detail = self.get_instrument_detail(stockcode)
+        tick = self.get_full_tick([stockcode], market_fallback=False)[stockcode]
+        now = _dt.datetime.now()
+        stamp = _dt.datetime.strptime(tick["timetag"], "%Y%m%d %H:%M:%S")
+        if (str(detail.get("TradingDay")) != now.strftime("%Y%m%d")
+                or stamp.date() != now.date() or not -5 <= (now - stamp).total_seconds() <= 60):
+            raise ValueError("Stale contract or tick for turnover")
+        shares = int(tick["pvolume"])
+        floating = int(detail["FloatVolume"])
+        if (floating <= 0 or floating != self.get_last_volume(stockcode) or shares <= 0
+                or abs(shares - 100 * tick["volume"]) >= 100
+                or not tick["low"] - .01 <= tick["amount"] / shares <= tick["high"] + .01):
+            raise ValueError("Cannot validate share count or volume units")
+        return shares / float(floating)
 
     # int32 最大值。合约乘数不可能是这个数，它是「没有值」的哨兵。
     CONTRACT_MULTIPLIER_SENTINEL = 2147483647
@@ -4544,7 +4552,11 @@ class BigQmtXtData:
     # 指数权重 / 交易日历 / 交易时段 / 可转债 / 品种判断
     # ------------------------------------------------------------------
 
-    def get_index_weight(self, index_code):
+    def get_index_weight(self, index_code, allow_local=False):
+        """Explicit local snapshot mode uses percentage points, not fractions."""
+        if allow_local:
+            from .pipe_reference import weights
+            return weights(self, index_code)
         return self._call("get_index_weight", index_code=index_code)
 
     def get_trading_calendar(self, market, start_time="", end_time="", tradetimes=False):
@@ -4552,12 +4564,20 @@ class BigQmtXtData:
                           end_time=end_time, tradetimes=tradetimes)
 
     def get_trade_times(self, stockcode):
-        return self._call("get_trade_times", stockcode=stockcode)
+        try:
+            return self._call("get_trade_times", stockcode=stockcode)
+        except RpcServerRepliedError as error:
+            if "get_trade_times is unavailable" not in str(error):
+                raise
+            from .pipe_reference import trade_times
+            return trade_times(self, stockcode)
 
     def get_cb_info(self, stockcode):
         return self._call("get_cb_info", stockcode=stockcode)
 
     def is_stock_type(self, stock, tag):
+        if isinstance(tag, str) and tag.lower() in ("stock", "fund", "etf", "bond", "index"):
+            return self.get_stock_type(stock)[tag.lower()]
         return self._call("is_stock_type", stock=stock, tag=tag)
 
     # ------------------------------------------------------------------

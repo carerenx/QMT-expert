@@ -29,6 +29,9 @@ tests/*
 !tests/test_ma5_ma20_seed_selection.py
 !tests/test_dayt_connector_callback.py
 !tests/test_pipe_compat_connection.py
+!tests/test_qmt_preopen.py
+!tests/test_qmt_multisource.py
+!tests/test_qmt_quote_reference.py
 
 # Keep offline regime research reproducible without adding generated caches.
 !backtest/
