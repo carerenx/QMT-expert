@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>原105股 · 十点核价演练 · 2026-12-31</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#17313a;--quiet:#516970;--paper:#f3f5f3;--line:#d6e1de;--teal:#006655;--amber:#934400;--blue:#204e8a}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.58 "Microsoft YaHei UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+h1,h2,p{margin:0}h1{font-size:clamp(24px,3vw,34px);letter-spacing:.02em;margin:5px 0}
+h2{font-size:19px}small,.muted{font-size:13px;color:var(--quiet)}strong{font-weight:650}
+main{max-width:1170px;padding:26px 24px 50px;margin:auto}
+header,.bar,.line,.tools,.controls{display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap}
+header,.bar,.line{justify-content:space-between}
+.kicker{font-size:13px;color:var(--teal);letter-spacing:.1em;font-weight:700}
+header{margin-bottom:19px}.date{border-left:3px solid #99b5ae;padding-left:13px}
+.well,.panel{border-radius:12px;background:white;border:1px solid var(--line);padding:18px 20px}
+.well{background:#123843;color:#f7fcfe;border:0}.well small{color:#c2d9d9}
+.well .fields{display:flex;gap:12px}.well label{font-size:13px}
+input,button,select{color:var(--ink);padding:7px 9px;border:1px solid #b8cbca;border-radius:6px;background:white;font:inherit;max-width:100%}
+input[type=text]{width:94px;text-align:right;font-family:Consolas,monospace}
+input:focus,button:focus-visible,select:focus-visible{outline:3px solid #f4af4b;outline-offset:1px}
+input[aria-invalid=true]{background:#ffefe1;border-color:#b74c10}button{cursor:pointer;font-size:14px}button:hover{border-color:var(--teal);color:var(--teal)}
+#reset{background:var(--teal);border-color:var(--teal);color:white}
+.well input{display:block;margin-top:4px;width:104px!important;font-size:19px}
+#fundResult{font-size:17px;line-height:1.6}
+.tools{margin:14px 0;gap:7px}.tools small{margin-left:auto}
+#notice{padding:10px 14px;border-radius:6px;color:var(--teal);background:#e1efea;border-left:4px solid var(--teal);margin:12px 0}
+#notice.warn{color:var(--amber);background:#fff1d9;border-color:#bc621f}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}.cards article{border-top:4px solid var(--teal)}
+.cards article+article{border-color:var(--blue)}.cards h2{color:var(--teal)}.cards article+article h2{color:var(--blue)}
+.five{display:grid;grid-template-columns:24px repeat(5,minmax(0,1fr));gap:4px;align-items:center;margin:9px 0}
+.item{background:#eff4f4;border-radius:6px;text-align:center;font-size:14px;line-height:1.45;padding:6px 1px;overflow-wrap:anywhere}
+.item small{display:block;font:13px/1.4 Consolas,monospace;color:var(--quiet)}
+.item.diff,.diff{background:#fff0d8;color:var(--amber)}.flag{font-size:14px;font-weight:bold}
+.notes{margin-top:9px;font-size:13px;color:var(--quiet)}.notes strong{color:var(--ink)}
+#tablebox{margin-top:16px}#query{width:165px;text-align:left;font:14px "Microsoft YaHei",sans-serif}
+.controls{gap:9px;font-size:14px}.controls select{min-width:115px}
+.trow{display:grid;grid-template-columns:1.35fr .7fr .82fr 1.32fr 1fr 1fr .65fr 1.15fr;align-items:center;gap:8px;border-bottom:1px solid #e4ecea;padding:7px 4px;font-size:14px}
+.trow>div{text-align:center}.trow>div:first-child{text-align:left}.trow input[type=text]{width:100%;max-width:90px}.trow small{font-size:12px}
+.trow input[type=checkbox]{accent-color:var(--teal);width:17px;height:17px;cursor:pointer}
+.labels{background:white;color:var(--quiet);font-size:13px;position:sticky;top:0;margin-top:10px;z-index:1;border-bottom:2px solid var(--line)}
+.onlySmall{display:none}.edited{background:#fffaf1}.warning{color:var(--amber);font-weight:700}
+#count{margin-top:12px;font-size:13px;color:var(--quiet)}
+footer{margin-top:15px;color:var(--quiet);font-size:13px}footer p{margin-bottom:6px}
+@media(max-width:960px){.cards{grid-template-columns:1fr}.trow{gap:4px;font-size:13px}.trow input[type=text]{padding:7px 3px}}
+@media(max-width:770px){
+main{padding:15px 11px}.panel,.well{padding:13px 10px}.cards{gap:10px}.tools small{margin-left:0}
+.date{border:0;padding:0}.item{font-size:13px}.item small{font-size:11px}.five{grid-template-columns:15px repeat(5,minmax(0,1fr));gap:3px}
+.trow{grid-template-columns:repeat(4,minmax(0,1fr));padding:13px 2px;row-gap:7px;font-size:13px;grid-template-areas:"name name rank price" "band band flag flag" "a b vol vol"}
+.trow>div:nth-child(1){grid-area:name}.trow>div:nth-child(2){grid-area:rank}.trow>div:nth-child(3){grid-area:price}
+.trow>div:nth-child(4){grid-area:band;text-align:left}.trow>div:nth-child(5){grid-area:a}.trow>div:nth-child(6){grid-area:b}
+.trow>div:nth-child(7){grid-area:vol}.trow>div:nth-child(8){grid-area:flag}
+.onlySmall{display:block;font-size:11px;color:var(--quiet)}.labels{display:none}#query{max-width:100%;width:138px}
+.trow input[type=text]{font-size:16px}.trow input[type=checkbox]{margin-top:9px}.controls{gap:6px}button{font-size:13px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><div class="kicker">宽基脉冲　/　原 105 股</div><h1>十点核价演练</h1>
+<p class="muted">按 12 月 30 日收盘资料预排。默认 A、B 均用昨收，假设分钟有量。页面不读取实时行情。</p></div>
+<div class="date"><strong>2026 年 12 月 31 日</strong><br><small>盘前假设 · 持有状态未知 · 无交易功能</small></div>
+</header>
+<section class="well bar">
+<div><h2>510300　方向核查</h2><small>参考价 4.032 元，十点有量</small>
+<p>急跌 ≤ 3.906　 ·　 急涨 ≥ 4.071</p></div>
+<div class="fields">
+<label>A 价，元<input type="text" inputmode="decimal" id="fa" value="4.032" autocomplete="off"></label>
+<label>B 价，元<input type="text" inputmode="decimal" id="fb" value="4.032" autocomplete="off"></label>
+</div><div id="fundResult" aria-live="polite"></div>
+</section>
+<div class="tools"><button id="fundDemo">示例一 · 方向分歧</button><button id="stockDemo">示例二 · 第五名变化</button><button id="reset">还原昨收</button><small>示例会重置全部输入。刷新后清空改动。</small></div>
+<div id="notice" role="status">请启用本地脚本查看演练</div>
+<section class="cards"><article class="panel" id="dip"></article><article class="panel" id="jump"></article></section>
+<section class="panel" id="tablebox">
+<div class="line"><h2>逐股核对</h2><div class="controls">
+<input type="search" id="query" placeholder="代码或历史简称" aria-label="代码或历史简称" autocomplete="off">
+<select id="filter" aria-label="范围"><option value="focus">两列前十并集</option><option value="all">全部 105 股</option><option value="edit">有改动</option></select>
+<select id="sort" aria-label="按原始名次排序"><option value="2">急跌排序</option><option value="3">急涨排序</option></select>
+</div></div>
+<p id="count"></p>
+<div class="trow labels"><div>代码 / 历史简称</div><div>跌 / 涨名次</div><div>昨收</div><div>合格范围，含端点</div><div>A 价</div><div>B 价</div><div>有量</div><div>价格与量资格</div></div>
+<div id="rows"></div>
+</section>
+<footer>
+<p><strong>如何阅读</strong>　两个方向分别假设当日可以重评。前五按原始名次取合格股，带底色的名字表示两份报价的入选名单不同。改变一行会用全部 105 股重算，包括筛选框隐藏的股票。</p>
+<p><strong>适用条件</strong>　A、B 共用参考价与有量标记。实际参考价与昨收不同、未核实分钟量或原件有缺失时，不能按本页确认。3 元、90 元和涨跌幅 9.3% 本身均不合格。偏离参考价达到 12% 时提示复核。最近换股价只看一只股票变化，保持其他输入和有量标记不变。</p>
+<p>仅本地计算 · V295　　使用 V278 封存的顺序和昨收。页面不读取账户、保存报价或发出委托。</p>
+</footer>
+</main>
+<script>
+"use strict";
+const plan = {"stocks":[["000001","平安银行",102,71,1232],["000063","中兴通讯",62,76,2700],["000157","中联重科",97,16,633],["000333","美的集团",73,42,9521],["000538","云南白药",94,14,5847],["000568","泸州老窖",32,7,9335],["000625","长安汽车",70,35,621],["000630","铜陵有色",61,55,426],["000651","格力电器",78,58,3963],["000661","长春高新",84,54,6483],["000725","京东方A",44,92,407],["000768","中航飞机",12,87,2083],["000858","五粮液",65,20,7678],["000895","双汇发展",58,40,2746],["000938","紫光股份",16,96,2536],["000960","锡业股份",20,81,1980],["000963","华东医药",81,39,2397],["002001","新和成",83,28,2668],["002007","华兰生物",87,67,1062],["002008","大族激光",7,98,4629],["002044","美年健康",19,19,410],["002049","紫光国微",21,56,5330],["002050","三花智控",13,27,3315],["002074","国轩高科",48,51,2112],["002129","中环股份",31,47,679],["002179","中航光电",50,80,3520],["002230","科大讯飞",35,79,3512],["002236","大华股份",93,52,1477],["002241","歌尔股份",37,22,2116],["002371","北方华创",9,69,50768],["002415","海康威视",86,9,3725],["002422","科伦药业",43,53,4340],["002456","欧菲光",1,3,497],["002460","赣锋锂业",41,60,3272],["002466","天齐锂业",45,68,3111],["002475","立讯精密",24,91,4654],["002594","比亚迪",38,33,7793],["002601","龙蟒佰利",53,77,1402],["002709","天赐材料",15,66,2562],["002714","牧原股份",82,29,4160],["002812","恩捷股份",14,64,4329],["002916","深南电路",4,105,17565],["600000","浦发银行",77,37,1175],["600016","民生银行",105,48,356],["600019","宝钢股份",71,46,616],["600025","华能水电",89,41,1178],["600028","中国石化",46,78,600],["600030","中信证券",104,70,2555],["600031","三一重工",69,86,1870],["600036","招商银行",101,50,4529],["600050","中国联通",91,88,437],["600085","同仁堂",49,8,2418],["600104","上汽集团",90,75,930],["600111","北方稀土",36,94,3608],["600150","中国船舶",59,31,3825],["600183","生益科技",5,104,5563],["600196","复星医药",98,44,2115],["600276","恒瑞医药",60,45,4379],["600309","万华化学",76,34,6926],["600362","江西铜业",52,72,2855],["600392","盛和资源",2,102,1741],["600406","国电南瑞",96,17,2516],["600436","片仔癀",33,6,14230],["600438","通威股份",34,11,1096],["600487","亨通光电",8,100,3469],["600489","中金黄金",25,4,1949],["600519","贵州茅台",88,30,156800],["600522","中天科技",26,95,2058],["600536","中国软件",11,74,3106],["600547","山东黄金",28,24,2384],["600570","恒生电子",27,2,2494],["600584","长电科技",30,101,4950],["600585","海螺水泥",63,23,1790],["600588","用友网络",6,36,978],["600600","青岛啤酒",72,18,5900],["600660","福耀玻璃",51,12,6085],["600690","海尔智家",56,5,2352],["600703","三安光电",29,84,688],["600760","中航沈飞",55,97,4444],["600809","山西汾酒",17,10,15870],["600887","伊利股份",66,13,3469],["600900","长江电力",99,59,3139],["601012","隆基股份",57,61,960],["601088","中国神华",85,38,5283],["601100","恒立液压",18,1,11288],["601138","工业富联",22,103,3519],["601166","兴业银行",100,65,2062],["601288","农业银行",74,90,789],["601318","中国平安",95,85,5622],["601398","工商银行",92,82,904],["601600","中国铝业",64,57,755],["601601","中国太保",47,93,3283],["601633","长城汽车",10,43,1223],["601668","中国建筑",80,15,490],["601688","华泰证券",103,73,1666],["601766","中国中车",75,21,700],["601857","中国石油",42,89,1302],["601899","紫金矿业",67,32,2484],["603019","中科曙光",39,63,8030],["603259","药明康德",54,49,15771],["603288","海天味业",79,25,3485],["603501","韦尔股份",3,83,7489],["603799","华友钴业",40,26,3141],["603986","兆易创新",23,99,19302],["603993","洛阳钼业",68,62,1216]],"ref":4032,"down":3906,"up":4071};
+function tick(raw,digits){
+  const s=String(raw).trim();
+  if(!new RegExp("^\\d{1,6}(?:\\.\\d{1,"+digits+"})?$").test(s))return null;
+  const parts=s.split(".");
+  const v=Number(parts[0])*10**digits+Number((parts[1]||"").padEnd(digits,"0"));
+  return v>0?v:null;
+}
+function span(ref){return [Math.max(301,Math.floor(ref*907/1000)+1),Math.min(8999,Math.ceil(ref*1093/1000)-1)]}
+function ok(v,ref){return v!==null && Math.abs(v-ref)*1000<ref*120}
+function five(rows,field){return rows.filter(r=>r[field]).slice(0,5).map(r=>r.id)}
+function same(a,b){return a.join(" ")===b.join(" ")}
+function assess(rows,key){
+  const order=rows.slice().sort((x,y)=>x.stock[key]-y.stock[key]);
+  const a=five(order,"a");
+  const b=five(order,"b");
+  const movable=!same(five(order,"always"),five(order,"possible"));
+  const near=[];
+  if(a.length===5){
+    for(const r of order){
+      if(r.live && r.lo<=r.hi){
+        const candidates=r.a?[r.lo-1,r.hi+1]:[r.x<r.lo?r.lo:r.hi];
+        for(const price of candidates){
+          if(ok(price,r.stock[4]))near.push({id:r.id,price,steps:Math.abs(r.x-price)});
+        }
+      }
+      if(r.id===a[4])break;
+    }
+  }
+  near.sort((x,y)=>x.steps-y.steps);
+  return {a,b,movable,nearest:near[0]||null,ties:near.filter(x=>x.steps===near[0].steps)};
+}
+function compute(p,values){
+  const rows=p.stocks.map(stock=>{
+    const id=stock[0];
+    const [x,y,live]=values[id];
+    const [lo,hi]=span(stock[4]);
+    const valid=ok(x,stock[4]) && ok(y,stock[4]) && typeof live==="boolean";
+    const a=live && lo<=x && x<=hi;
+    const b=live && lo<=y && y<=hi;
+    const possible=live && Math.max(lo,Math.min(x,y))<=Math.min(hi,Math.max(x,y));
+    return {stock,id,x,y,live,lo,hi,valid,a,b,always:a&&b,possible};
+  });
+  if(rows.some(r=>!r.valid))return {rows,error:true};
+  return {rows,dip:assess(rows,2),jump:assess(rows,3),error:false};
+}
+function mode(p,v){return !ok(v,p.ref)?"invalid":v<=p.down?"dip":v>=p.up?"jump":"cash"}
+function fundGap(p,v){return v<=p.down?p.down+1-v:v>=p.up?v-p.up+1:Math.min(v-p.down,p.up-v)}
+// End of pure calculations
+const $=id=>document.getElementById(id);
+const yuan=x=>(x/100).toFixed(2);
+const names=Object.fromEntries(plan.stocks.map(r=>[r[0],r[1]]));
+const labels={dip:"急跌",jump:"急涨",cash:"未触发",invalid:"待复核"};
+const nodes={};
+const mini=s=>'<span class="onlySmall">'+s+'</span>';
+function entry(stock){
+  const [id,name,dr,jr,ref]=stock;
+  const [lo,hi]=span(ref);
+  const line=document.createElement("div");
+  line.className="trow";
+  line.id="r"+id;
+  const input=side=>'<div>'+mini(side+" 价")+'<input type="text" inputmode="decimal" autocomplete="off" id="'+side+id+'" aria-label="'+id+side+'价" value="'+yuan(ref)+'"></div>';
+  line.innerHTML='<div><strong>'+name+'</strong> <small>'+id+'</small></div><div>'+mini("跌 / 涨名次")+dr+" / "+jr+'</div><div>'+mini("昨收")+yuan(ref)+'</div><div>'+mini("合格范围")+(lo<=hi?yuan(lo)+" – "+yuan(hi):"无合格分价")+'</div>'+input("A")+input("B")+'<div><label>'+mini("有量")+'<input type="checkbox" aria-label="'+id+'有量" id="v'+id+'" checked></label></div><div id="q'+id+'"></div>';
+  $("rows").appendChild(line);
+  nodes[id]={line,a:$("A"+id),b:$("B"+id),v:$("v"+id),status:$("q"+id)};
+}
+function showRows(){
+  const term=$("query").value.trim().toUpperCase();
+  const filter=$("filter").value;
+  const key=Number($("sort").value);
+  let n=0;
+  for(const stock of plan.stocks.slice().sort((a,b)=>a[key]-b[key])){
+    const [id,name,dr,jr]=stock;
+    const line=nodes[id].line;
+    const yes=term?(id+name).toUpperCase().includes(term):filter==="all" || (filter==="focus"?Math.min(dr,jr)<=10:line.classList.contains("edited"));
+    line.style.display=yes?"grid":"none";
+    if(yes)n++;
+    $("rows").appendChild(line);
+  }
+  $("count").textContent="显示 "+n+" / 105 只　"+(term?"搜索覆盖全池":"原始名次从小到大")+"　·　两价均为元，股票最多两位小数";
+}
+function renderSide(key,result,blocked){
+  const title=labels[key]+"条件前五";
+  if(blocked){$(key).innerHTML="<h2>"+title+"</h2><p>请先核对输入。</p>";return}
+  function draw(source,codes,other){
+    return '<div class="five"><b>'+source+"</b>"+codes.map(c=>'<div class="item'+(other.includes(c)?"":" diff")+'">'+names[c]+'<small>'+c+'</small></div>').join("")+"</div>";
+  }
+  const mark=result.a.length<5||result.b.length<5?"不足五只":!same(result.a,result.b)?"名单不同":result.movable?"端点相同，中间可变":"区间内一致";
+  const nearest=result.nearest;
+  const edges=result.ties.map(x=>names[x.id]+" "+x.id+" 至 "+yuan(x.price)).join(" 或 ");
+  const note=nearest?"A 价最近换股　<strong>"+edges+"</strong> 元，差 "+nearest.steps+" 分":"当前条件下无可列出的单股改价";
+  $(key).innerHTML='<div class="line"><h2>'+title+'</h2><span class="flag'+(mark==="区间内一致"?"":" warning")+'">'+mark+"</span></div>"+draw("A",result.a,result.b)+draw("B",result.b,result.a)+'<div class="notes">'+note+"</div>";
+}
+function refresh(){
+  const values={};
+  for(const [id,n] of Object.entries(nodes))values[id]=[tick(n.a.value,2),tick(n.b.value,2),n.v.checked];
+  const result=compute(plan,values);
+  let altered=0;
+  for(const r of result.rows){
+    const n=nodes[r.id];
+    const ref=r.stock[4];
+    const changed=r.x!==ref || r.y!==ref || !r.live;
+    if(changed)altered++;
+    n.line.classList.toggle("edited",changed);
+    n.a.setAttribute("aria-invalid",!ok(r.x,ref));
+    n.b.setAttribute("aria-invalid",!ok(r.y,ref));
+    n.status.className=(!r.valid||r.a!==r.b||(!r.a&&r.possible))?"warning":"";
+    n.status.textContent=!r.valid?"请复核":!r.live?"无量":r.a!==r.b?(r.a?"仅 A 合格":"仅 B 合格"):r.a?"均合格":r.possible?"中间可合格":"均不合格";
+  }
+  const fa=tick($("fa").value,3);
+  const fb=tick($("fb").value,3);
+  const a=mode(plan,fa);
+  const b=mode(plan,fb);
+  const invalid=a==="invalid"||b==="invalid";
+  $("fa").setAttribute("aria-invalid",a==="invalid");
+  $("fb").setAttribute("aria-invalid",b==="invalid");
+  $("fundResult").innerHTML=invalid?"请复核 510300 价格":("<b>A "+labels[a]+"　 B "+labels[b]+"</b><br><small>距改变方向　A "+fundGap(plan,fa)+" 档　B "+fundGap(plan,fb)+" 档</small>");
+  const error=result.error||invalid;
+  renderSide("dip",result.dip,error);
+  renderSide("jump",result.jump,error);
+  const bad=result.rows.filter(r=>!r.valid).map(r=>r.id);
+  const count=result.rows.filter(r=>r.a!==r.b).length;
+  const different=result.rows.filter(r=>r.x!==r.y).length;
+  const conflict=error||a!==b||result.dip.movable||result.jump.movable||result.dip.a.length<5||result.jump.a.length<5;
+  $("notice").className=conflict?"warn":"";
+  $("notice").textContent=error?"请复核 "+(invalid?"510300 ":"")+bad.join(" ")+"。价格须为正，股票最多两位小数，基金最多三位，偏离昨收须低于 12%。":
+    (a!==b?"方向分歧":"方向一致")+"　·　股票改动 "+altered+" 只　·　两价不同 "+different+" 只　·　资格改变 "+count+" 只　·　仅为输入假设";
+}
+function preset(kind){
+  for(const [id,name,d,j,ref] of plan.stocks){
+    const n=nodes[id];
+    n.a.value=yuan(ref);
+    n.b.value=yuan(ref);
+    n.v.checked=true;
+  }
+  $("query").value="";
+  $("filter").value="focus";
+  $("sort").value=kind==="stock"?"3":"2";
+  $("fa").value=kind==="fund"?"3.906":kind==="stock"?"4.071":"4.032";
+  $("fb").value=kind==="fund"?"3.907":$("fa").value;
+  if(kind==="stock"){
+    nodes["000568"].a.value="90.00";
+    nodes["000568"].b.value="89.99";
+  }
+  refresh();
+  showRows();
+}
+plan.stocks.forEach(entry);
+$("query").addEventListener("input",showRows);
+$("filter").addEventListener("change",showRows);
+$("sort").addEventListener("change",showRows);
+$("rows").addEventListener("input",refresh);
+$("rows").addEventListener("change",event=>{
+  refresh();
+  if($("filter").value==="edit"&&!event.target.closest(".trow").classList.contains("edited"))showRows();
+});
+for(const id of ["fa","fb"])$(id).addEventListener("input",refresh);
+$("fundDemo").onclick=()=>preset("fund");
+$("stockDemo").onclick=()=>preset("stock");
+$("reset").onclick=()=>preset("base");
+preset("base");
+</script>
+</body>
+</html>
