@@ -57,3 +57,5 @@
 - [Market state, breadth transitions and cross-sectional style reversal](20270101/dot_regime_style_20270101/report.md)
 
 - [Industry attribution and diversified sector baskets](20270101/dot_regime_industry_20270101/report.md)
+
+- [Market-state transitions, maturity and state-driven exits](20270101/dot_regime_transition_20270101/report.md)

@@ -1,0 +1,11 @@
+{
+  "stocks": 972,
+  "groups": 7,
+  "industry_count": 79,
+  "daily_states": 9506,
+  "daily_candidates": 18802,
+  "previous_state_matches": 1785,
+  "previous_basket_matches": 1505,
+  "first": "2021-01-06",
+  "last": "2026-07-23"
+}
