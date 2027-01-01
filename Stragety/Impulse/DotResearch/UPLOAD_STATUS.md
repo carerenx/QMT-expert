@@ -129,3 +129,15 @@ Study 70: Actual 504-account market-state dynamic exit failure across timing clo
 Study 71: Genuine 15-minute source audit through December; daily matches, exact one-minute endpoint mismatches. [Report and aggregate evidence](20270102/dot_sina_15m_source_20270102/report.md).
 
 Study 72: two fixed trading clocks with separate cash; lower drawdown at explicit return cost. [Report and aggregate evidence](20270102/dot_quarterly_value_staggered_20270102/report.md).
+
+Study 73: Real 15-minute late-period diagnostic for fixed value candidate: absolute loss, bear cash useful. [Report and aggregate evidence](20270102/dot_sina_15m_value_20270102/report.md).
+
+Study 74: Offline V193 exact 50k daily reconstruction and actual 30k/20k capital replays. [Report and aggregate evidence](20270102/dot_pulse_capital_replay_20270102/report.md).
+
+Study 75: Actual two 10k staggered sleeves: round-lot capacity cost. [Report and aggregate evidence](20270102/dot_value_20k_sleeve_20270102/report.md).
+
+Study 76: Official forecast and flash actual announcement date audit: 32924 forecasts and 7882 flashes. [Report and aggregate evidence](20270102/dot_forecast_disclosure_20270102/report.md).
+
+Study 77: Forecast event study: bear turnaround positive reaction candidate and late-period failure. [Report and aggregate evidence](20270102/dot_forecast_event_state_20270102/report.md).
+
+Study 78: Ring-fenced pulse and value portfolio: return-drawdown tradeoff, preserve pulse core. [Report and aggregate evidence](20270102/dot_pulse_value_portfolio_20270102/report.md).

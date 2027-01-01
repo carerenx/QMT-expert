@@ -1,0 +1,144 @@
+{
+  "files": [
+    {
+      "file": "engine_hashes.json",
+      "source_bytes": 1012,
+      "source_sha256": "643289e1884038f809d38b43d64664d50744296b289089a41844602384da58eb",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "native_compare.json",
+      "source_bytes": 237,
+      "source_sha256": "73825330d5979fac151cb35d02842ce792bb99648bf08cca6dc11ea0a7b6802a",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "protocol.md",
+      "source_bytes": 1010,
+      "source_sha256": "fcdcfd36f6bcfc9cbc82b50e7aaec7f3b762ad9bc500183d3d502c209abab5ce",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "report.md",
+      "source_bytes": 1786,
+      "source_sha256": "835bf87f8f9b66b11035bac2e0db6f53f08575cdcc2c3e0ce4c40d90a649891e",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "study.py",
+      "source_bytes": 3463,
+      "source_sha256": "1a508e6e95ccbd421b8d65b7d719f7405d9f03116bc49df99bb862cc6da4a847",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "summary.csv",
+      "source_bytes": 924,
+      "source_sha256": "3bcb250af146b067975469c4ae04816f053ff235e6fc11dd516859b50916f192",
+      "archive": true,
+      "encoding": "raw"
+    }
+  ],
+  "account_files": [
+    {
+      "file": "20000/daily.csv",
+      "source_bytes": 98193,
+      "source_sha256": "cd766acfc29e8316269cf4a14116a65da033d6e043f51866489af4f20193e423",
+      "archive": false,
+      "retained_local": true,
+      "reason": "detailed account/fills; aggregate and replay code provided"
+    },
+    {
+      "file": "20000/fills.csv",
+      "source_bytes": 28561,
+      "source_sha256": "ed7a9769b9e53a3cbcc60dea905f108f70ad9f7f44a95d9c3c822b86309fe419",
+      "archive": false,
+      "retained_local": true,
+      "reason": "detailed account/fills; aggregate and replay code provided"
+    },
+    {
+      "file": "20000/minutes.csv",
+      "source_bytes": 106258,
+      "source_sha256": "5223ec5a8319b336f0ec7eb5a0a74a5a9f15450b79cfc65f4661798b328b99b2",
+      "archive": false,
+      "retained_local": true,
+      "reason": "detailed account/fills; aggregate and replay code provided"
+    },
+    {
+      "file": "20000/orders.csv",
+      "source_bytes": 43828,
+      "source_sha256": "18eb9e136435a1e688484aa36dd98fc975ea2bd1707c333b4d56304a72340b03",
+      "archive": false,
+      "retained_local": true,
+      "reason": "detailed account/fills; aggregate and replay code provided"
+    },
+    {
+      "file": "30000/daily.csv",
+      "source_bytes": 95927,
+      "source_sha256": "f62c52d941bd8a1114059969230aadcd3d608101757e857cf6ac7ece5d4a0ac6",
+      "archive": false,
+      "retained_local": true,
+      "reason": "detailed account/fills; aggregate and replay code provided"
+    },
+    {
+      "file": "30000/fills.csv",
+      "source_bytes": 32939,
+      "source_sha256": "213fd35c9625632fb2af3ec8f5ba38a5a72493e6e4608501d4239362a3010576",
+      "archive": false,
+      "retained_local": true,
+      "reason": "detailed account/fills; aggregate and replay code provided"
+    },
+    {
+      "file": "30000/minutes.csv",
+      "source_bytes": 106182,
+      "source_sha256": "4078c9d139614618f6051973d2a02d6fac83069d2b9e3d0eb301e6ffa073a470",
+      "archive": false,
+      "retained_local": true,
+      "reason": "detailed account/fills; aggregate and replay code provided"
+    },
+    {
+      "file": "30000/orders.csv",
+      "source_bytes": 49625,
+      "source_sha256": "89ce26598410beebc79c91796982838a3e9da50ed2c165d2ff4423c4d1b4d450",
+      "archive": false,
+      "retained_local": true,
+      "reason": "detailed account/fills; aggregate and replay code provided"
+    },
+    {
+      "file": "50000/daily.csv",
+      "source_bytes": 97440,
+      "source_sha256": "79da4247d932d76c6563ca3772de9e724538f5f671ab34b86b4221ce5dc65237",
+      "archive": false,
+      "retained_local": true,
+      "reason": "detailed account/fills; aggregate and replay code provided"
+    },
+    {
+      "file": "50000/fills.csv",
+      "source_bytes": 36669,
+      "source_sha256": "5c8b82564c4a1c51537cf42b167b6d6e28e569b0d7fbf77ba545af8ab9b67d34",
+      "archive": false,
+      "retained_local": true,
+      "reason": "detailed account/fills; aggregate and replay code provided"
+    },
+    {
+      "file": "50000/minutes.csv",
+      "source_bytes": 106117,
+      "source_sha256": "92ccee923d1b394a1104ea89dde4a7c0fc1174cb75b2e165edaf92d42ad43a3c",
+      "archive": false,
+      "retained_local": true,
+      "reason": "detailed account/fills; aggregate and replay code provided"
+    },
+    {
+      "file": "50000/orders.csv",
+      "source_bytes": 53903,
+      "source_sha256": "9a54204c113cf677c0b50ec57cc41cd48dd3c3905c5d47ce2c30adad251aa646",
+      "archive": false,
+      "retained_local": true,
+      "reason": "detailed account/fills; aggregate and replay code provided"
+    }
+  ]
+}

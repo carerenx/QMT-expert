@@ -179,3 +179,15 @@
 - [Genuine 15-minute source audit through December; daily matches, exact one-minute endpoint mismatches](20270102/dot_sina_15m_source_20270102/report.md)
 
 - [Staggered value sleeves with ring-fenced cash: 504 actual trading accounts](20270102/dot_quarterly_value_staggered_20270102/report.md)
+
+- [Real 15-minute late-period diagnostic for fixed value candidate: absolute loss, bear cash useful](20270102/dot_sina_15m_value_20270102/report.md)
+
+- [Offline V193 exact 50k daily reconstruction and actual 30k/20k capital replays](20270102/dot_pulse_capital_replay_20270102/report.md)
+
+- [Actual two 10k staggered sleeves: round-lot capacity cost](20270102/dot_value_20k_sleeve_20270102/report.md)
+
+- [Official forecast and flash actual announcement date audit: 32924 forecasts and 7882 flashes](20270102/dot_forecast_disclosure_20270102/report.md)
+
+- [Forecast event study: bear turnaround positive reaction candidate and late-period failure](20270102/dot_forecast_event_state_20270102/report.md)
+
+- [Ring-fenced pulse and value portfolio: return-drawdown tradeoff, preserve pulse core](20270102/dot_pulse_value_portfolio_20270102/report.md)

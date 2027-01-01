@@ -1,0 +1,11 @@
+{
+  "group_portfolio_cases": 72,
+  "days": 1355,
+  "external_groups": 6,
+  "pulse_dates": 1353,
+  "inputs": {
+    "20000": "cd766acfc29e8316269cf4a14116a65da033d6e043f51866489af4f20193e423",
+    "30000": "f62c52d941bd8a1114059969230aadcd3d608101757e857cf6ac7ece5d4a0ac6",
+    "50000": "79da4247d932d76c6563ca3772de9e724538f5f671ab34b86b4221ce5dc65237"
+  }
+}

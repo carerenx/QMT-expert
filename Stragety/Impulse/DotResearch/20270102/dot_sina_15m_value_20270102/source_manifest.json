@@ -1,0 +1,573 @@
+{
+  "files": [
+    {
+      "code": "sh510300",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "c3c7df49ee21e7b4ad12d85ac5ca9fb5532e6a731ea452f853b11a6d9a4348fa",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh510300&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh600048",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "2aff12728d3dc7edb9311bff04b74e2cab9addf9c178981dd4d4b3dbb2043a08",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600048&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh600072",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "ae2e29aa220fb6fc2e4b5b75113a7e348e07a3bed43b9adb1bf45e32e3214878",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600072&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh600104",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "08d9bda32e1ee5e08a256d9d9201ab65674034c55e6e9e07e12d118a9eb4b861",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600104&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh600132",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "d8f22993fc56c756638d2d7a973fa53ae1c35e983f926841ba95676448f1cfe4",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600132&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh600143",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "4d89b6246e9361b9d949196bed1fa976cb9316b3dcfba86d4cfc5e1528bba999",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600143&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh600152",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "884b4d9aa967fd7ee7aa6d4198fb4e8242cc873491946c82927dbf0569c8b2e0",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600152&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh600508",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "1d91de53a3459350fe12e36af864921b32300a76ce3ddafa52c7b62f53b5389b",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600508&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh600511",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "2acbb0feee3c5dd2fdf11c8483d76b56054f6618a84226889f0c7eb15ad01b7e",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600511&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh600577",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "3f6e4b27fbc8fc2bb0b115416bf0d07e82d58bac2d2051e4e494d061c8360b50",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600577&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh600585",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "7f34f70e2e35f9909ac560fc4695e451bd1571131b83de1b8d7ef11e150bbaa3",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600585&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh600600",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "ee7dc0357000ef35d23f5db81f096192ff2c8242ac415f3d92b93365c8aa77d3",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600600&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh600704",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "a1d12a34c8e5f462adba7862bff63c38a5a58300dc84625f8fb24e5147a568b5",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600704&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh600736",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "d717d31872826bcb6371609b89772325eca720fac13f7cb162cc711596fb857f",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600736&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh600741",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "bea2aa59125e2da3eb03292e6d6f8b7f26d6bfe101ed6b02f46eb2480d45b94f",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600741&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh600746",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "10d3afe427a8e62d32fe04ff8afc87849a7698a88ec5502f74a31f523e1b4232",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600746&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh600795",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "11061790f682c0879f809063f6dc675d95b2e9420cfcebb16914c46f7bcb3c45",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600795&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh600884",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "f922cf34e2854c650c4eb30f13cb66dbfcc4a17c8e13b9174572c6bf8c053200",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600884&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh600887",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "cfd06c5b55ae507b00360d7ca59ce66245997a216db213d72ee273185f3fe21f",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600887&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh600900",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "273762e566534337ab35fbad4914e1bf38a2ad2080268c0e92f25979bd749b26",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600900&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh600933",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "1db22f91108a2f3e7caf249b44973dfafd2c73820053be4a9b1687e6367453b8",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600933&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh600970",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "1257e0669306a8e16e4f2f3c0c6f1c8bfd3b2e9db336636f45690561f68a3790",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh600970&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh601117",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "c9cf66ab9b6d52720338449fbd9bbf2afed228f72b4351b808ccc35824e3c444",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh601117&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh601155",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "b5e50fa3e3333aa5fa14ccf755d3f0292b05e5ae6257c8bd535a038d08fab240",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh601155&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh601216",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "ba1f6be262f63a1feac4631f2a95c66b35f4a4bb338a0848b75a34099983dfbb",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh601216&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh601390",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "523d1db82e6748b490b3726b020ed41051361908362577f7162cb2f7e21c1b09",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh601390&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh601567",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "969ee44a1e1f5e1d8f6f089ab17809da9c6449a8ae606ad6d088361b5ed10eaf",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh601567&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh601668",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "36d591dcc77684d8fd2d27c7f7ec7bcc48bd464bf207264511286c80fd50d602",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh601668&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh601669",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "71970494b3a8cc6bb0e57ef3e2f1ac242db5edc63e1b4f54e861e5adcd4c9d34",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh601669&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh601677",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "04b8419be773d793ebdbb03540145660cc258f48d5e269b57f0ca6481157febd",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh601677&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh601877",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "3b7de7570ee2f35115c1d27c1fda79f6ed0d233f065562e4aa2afe39f7658cd9",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh601877&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh601985",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "0b35161f8d2991e9e71ebe47de3b8366c9cf41052e256398947fc85a3d5a2c21",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh601985&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh603012",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "306b6368c04baf4389ba023a6b99442f5525827a04e6fb418b5fd1465f78c866",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh603012&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh603260",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "bceb14a4f199e0fbebc553d0d1e4edb63dd825ef4caffd49e9916ec1eab023b5",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh603260&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh603305",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "7699af73fd960c8b64d91d64fba789bc3856a7624227ef5593ee5a8ad5f04574",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh603305&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh603383",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "22928d48ab1e5c86319b2d296672b3a62b4cd50455ff9700cbf5d1e258f30e9c",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh603383&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh603396",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "eb08f24589d742b9df6838d5c6d332c46575aa328692cc87b5ef6fb3057b0fc1",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh603396&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh603507",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "84405db439cc1473e3f4629d34f9a89e01bed197ac67657f49485c3002ba0925",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh603507&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh603659",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "caa90771e3c03536674d8edde2b821dc38fc169a0d0a6fc3483ef5d9ec2ca127",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh603659&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh603662",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "a632c35ee08505b65580c66b2947f1ca0978ad11996a7a3d2204328ddc29a4ca",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh603662&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh603686",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "8c3674c7c1f5c7383731175e3e64f999f9017514662cdea57282ec18d7ca9d0a",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh603686&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh603980",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "0392842a95b1e3f8e016b5a776df38318f5656ea27139416bd53bfdb3b113c16",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh603980&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sh603998",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "ae7747a3a86fc12e48e8bc8eb6c1f485c1095c0173c1e55261613fe58254b400",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh603998&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz000039",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "6c12239650140742a5ba3cb8cd703740e9a116f7e591173028099bdf2ce5e9ee",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz000039&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz000050",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "6a6bcd922e3c81f622e098582c19cc1b8401a7ba2549a25b42e8cf35372ed0e7",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz000050&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz000100",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "e8ff26f11b026d91266391f14cd73f6d9131be9449dc4d7d49776171e2289645",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz000100&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz000157",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "25967ad3d374f824623c4e698d14b93b93b09400651970d89314432bc6ea8e43",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz000157&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz000422",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "187f55dc745cb858a4db2a711f13c7c9eba7c59cb1f8f9e5a0703173f4a82fe2",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz000422&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz000538",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "ce8defede5832f82d29d7c3ec00ef8c5e73726ba82dff388589403e95fc7293e",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz000538&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz000623",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "aa4d5da082512b4a7ea481b450d4c20d3b7ebb0a23ee96460bed5dda0d006f6b",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz000623&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz000690",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "ce07cd582a4822496ec89eebdea4add9a187083995d5ca3859d0f89c6dae4db3",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz000690&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz000725",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "69e7f0670b88d9af7f9af2f134de04beae8769da8b4f6165964fdb8791e98e68",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz000725&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz000778",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "b48e1b86825fd2df8be8aacdaec9df5635d205df9a931b6ca0c3fe916ade5498",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz000778&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz000786",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "887041a28247c041a6acea693b0a345687e4366d26fc0524aca6cfcc6eb27a28",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz000786&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz000876",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "581c960c536e71f6e61e39c4f07e92bf3957a93a08ce746a3a46919e14f6b004",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz000876&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz000921",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "1365f7ae5dc42df29b24d7a2164ef6a2582bc894e8233f31b1224fe3e380a605",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz000921&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz002004",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "400084e672d79da1df8c6ef6f846342a48b022dc74130f5f4f7be280fa44be16",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz002004&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz002038",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "f011601c79d657865f55dd6b8c2fc7ba4f3f175ebcf61dd434e36cc3e1ae1088",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz002038&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz002097",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "52c120d526bc1904c1bcf23fdba9f9114c4848f97a2ab91e028cefbe10ccbc6c",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz002097&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz002152",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "98eef9da008400067f99bac37044854d3e2f858e037c3e16666e252e3d88da48",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz002152&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz002236",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "ae6680c08f130f7b29751bb7d0dbf482da29d42b07c4b0dfdbb38455e977e769",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz002236&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz002263",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "33af6f098a2117fd6e8e97545a0ed14c5e6c09d68f474899d6ef79da6850cd4c",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz002263&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz002276",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "f5e844f9abc3d2608ddac17c7a13b93e61187f3128aa3f4fb1947d7d7e821c33",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz002276&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz002304",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "f787a919852b05f414479a0c7de6c9899805026719f1216aa6fec106ee75631b",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz002304&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz002312",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "8191c6e433b886aef1b9944200890b8b1ae51ed453f69f2c02f065ad5e2acc06",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz002312&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz002335",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "1be61dcdad8949a11b4a2c963779083a09d0d850ae7d3ad64890c88e0e4ae254",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz002335&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz002372",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "60ff8c26fb7bdb7dc213615ed7423d094bd7890439a4362ba23ba80800a6b95d",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz002372&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz002440",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "cf9fee1fd3bfd5a714b3a55c93a1568c4b1e846868edfc4891372bc25a672b00",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz002440&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz002597",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "abc298d1033d7869f736396ba6456b7c18bf635ba5a64dc0428199b0a2640bd7",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz002597&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz002637",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "0f676ca3e20d80c8aa2920153ceb50c565c8874fd0e0344b45a153375b3accd7",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz002637&scale=15&ma=no&datalen=1970"
+    },
+    {
+      "code": "sz002788",
+      "rows": 1970,
+      "first": "2026-07-03 14:45:00",
+      "last": "2026-12-31 15:00:00",
+      "sha256": "3b5f5537ece3750302e6863b9fcae86bd8b00258e07fb7dd3e923f46b9e20429",
+      "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sz002788&scale=15&ma=no&datalen=1970"
+    }
+  ],
+  "failures": []
+}

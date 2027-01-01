@@ -1,0 +1,17 @@
+{
+  "signal_rows": 36797,
+  "forecast": 32924,
+  "flash": 7882,
+  "forecast_with_target": 31963,
+  "forecast_before_or_same_actual": 31958,
+  "forecast_equal_actual": 52,
+  "forecast_inside_actual_range": 25480,
+  "forecast_inside_range_pre_actual": 25478,
+  "flash_with_actual": 7881,
+  "flash_before_or_same": 7881,
+  "flash_equal_actual": 1,
+  "flash_median_rel_if_yuan": 0.004033147823065519,
+  "flash_median_rel_if_wanyuan": 9999.0,
+  "flash_within1pct_yuan": 5019,
+  "flash_within1pct_wanyuan": 0
+}
