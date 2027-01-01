@@ -89,3 +89,5 @@
 - [Pulse cash availability and Treasury overlay collision bounds](20270102/dot_cash_overlay_20270102/report.md)
 
 - [Pre-pulse threshold proximity, failure and continuation states](20270102/dot_pre_pulse_20270102/report.md)
+
+- [Actual pulse source decomposition: cumulative, overnight, intraday](20270102/dot_pulse_origin_20270102/report.md)
