@@ -65,3 +65,5 @@ Thirty-eighth study: earnings event date and price confirmation. [Report and agg
 Thirty-ninth study: industry leadership at 12/40 sessions. [Report and aggregate evidence](20270102/dot_industry_leadership_20270102/report.md). No promotion; medium-horizon low-vol diagnostic. Next: peer salience.
 
 Fortieth study: industry deviation salience and reversal. [Report and aggregate evidence](20270102/dot_industry_salience_20270102/report.md). Strong negative chasing diagnostic but no long-only promotion. Next: slow low-vol continuous account.
+
+Forty-first study: 40-session slow low-volatility cash ledger. [Report and aggregate evidence](20270102/dot_slow_lowvol_20270102/report.md). Positive mean candidate; minute settlement needed. Next: state selection and strict minute portfolio.

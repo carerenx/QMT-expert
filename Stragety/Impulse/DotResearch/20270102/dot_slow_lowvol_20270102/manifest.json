@@ -1,0 +1,61 @@
+{
+  "files": [
+    {
+      "file": "aggregate.csv",
+      "source_bytes": 16891,
+      "source_sha256": "0fe7315c25ba4d1b3c470a9c4472600b59912e485c23dd00e54f40fb6b65c5f5",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "curves.csv",
+      "source_bytes": 15000196,
+      "source_sha256": "16640ee635097142f284e2b7eb823236233141ab3f5cc89673d652d6e96e2f84",
+      "archive": false,
+      "retained_local": true,
+      "reason": "research-only detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "protocol.md",
+      "source_bytes": 1670,
+      "source_sha256": "97815994287a68a85556b7b2ce3644d8bfae42ba03e293c4daeef4f41e9ba714",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "report.md",
+      "source_bytes": 3783,
+      "source_sha256": "82562138ac54ddba143c40537593c3aa113e2bca1e67b55b2887f4fffbf2734b",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "result.json",
+      "source_bytes": 170,
+      "source_sha256": "b87e0814b41fff1e9af5a3560a8efb19a14582f5940bdec803a4bb6267e93f8d",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "study.py",
+      "source_bytes": 6917,
+      "source_sha256": "5bade00ddc8d19994d0b7f744ecc57b10529113774c89725c8d07a1a5d6ddaea",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "summary.csv",
+      "source_bytes": 74669,
+      "source_sha256": "be85900bb808e93d95252333ad5508bf944cca91f63d7a64e1e1d6eb53e5821f",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "trades_summary.csv",
+      "source_bytes": 12025,
+      "source_sha256": "c037f6f47605d6ca4ab0b7269f403d78cd4531f08f20be7b1cb4ee87eba61716",
+      "archive": true,
+      "encoding": "raw"
+    }
+  ]
+}

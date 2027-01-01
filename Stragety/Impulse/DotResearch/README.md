@@ -113,3 +113,5 @@
 - [Industry leadership and 12/40-session regime portfolios](20270102/dot_industry_leadership_20270102/report.md)
 
 - [Industry-relative salience and cross-sectional reversal](20270102/dot_industry_salience_20270102/report.md)
+
+- [Slow low-volatility strategy: continuous cash-funded daily proxy](20270102/dot_slow_lowvol_20270102/report.md)
