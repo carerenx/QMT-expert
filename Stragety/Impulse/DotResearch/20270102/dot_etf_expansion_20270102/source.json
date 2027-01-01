@@ -1,0 +1,91 @@
+{
+  "repository": "https://huggingface.co/datasets/neigezhu/china-etf-1min-ohlcv",
+  "revision": "4b7e48c1e8265cc7d25baee55879dd5bbb24f74d",
+  "files": [
+    {
+      "type": "file",
+      "oid": "50d77b2761b69d7d544efc37ab191fcd9332c573",
+      "size": 9556592,
+      "lfs": {
+        "oid": "868fd2c1edf458de22b94e2201dd6cd2f531b826c788859ca2c1ed5ab7ca9c43",
+        "size": 9556592,
+        "pointerSize": 132
+      },
+      "xetHash": "0cf1c3ba3389c7cde108134cb0d3704aa7494ff46281d688cb36d9e3a9f24ced",
+      "path": "data/etf_1m/SH/510050.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "722996b526154c70825a419f5d7086ce7dad5cc9",
+      "size": 5908620,
+      "lfs": {
+        "oid": "c32c34e283a05d5ad1729ab8651640101b487bec2d3ce1ee8e7a2878abe42570",
+        "size": 5908620,
+        "pointerSize": 132
+      },
+      "xetHash": "b9edd92b67e42623642412c9b3a61e58d03e5b324fdf1d6e240972ec4176b96b",
+      "path": "data/etf_1m/SH/510210.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "9fef51875aa38908fe93f13c2f1995961634775c",
+      "size": 10007802,
+      "lfs": {
+        "oid": "a1503d8f91ef6f47524799b7126f30a7e3cbf3f2622cd813429cb7680eb112ec",
+        "size": 10007802,
+        "pointerSize": 133
+      },
+      "xetHash": "efa91a98a34a7e2b9915b1c83c9d5f08eb1f01cb99c3e3eba4ac48bcf7b02dab",
+      "path": "data/etf_1m/SH/510300.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "0060e26ced04eeef5ba9990b96f4c35a0a235d15",
+      "size": 10612554,
+      "lfs": {
+        "oid": "84c9af5007a9be475703bb265abccb6fb738f55eeca057eac215fe7ce203119a",
+        "size": 10612554,
+        "pointerSize": 133
+      },
+      "xetHash": "80cc297ead70f4e2882041bb1c59a89a3925d881375a26195309f30180b62141",
+      "path": "data/etf_1m/SH/510500.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "f3718d38edb7d6050358b66b6c3e932456c5ad4c",
+      "size": 4586824,
+      "lfs": {
+        "oid": "0b561c3bff829cc00de504f936d58134b43d793815b6033979a25abcf3d9c555",
+        "size": 4586824,
+        "pointerSize": 132
+      },
+      "xetHash": "19fd8cb3396b9d31dcbb2213a95f2418f4b15b648b266ed4d11abe2b9c53e506",
+      "path": "data/etf_1m/SH/588000.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "5ec840f8e463aeb96fda30eb5a64cbfbb623de6b",
+      "size": 4275507,
+      "lfs": {
+        "oid": "c45b532f13775eec3815d535c7566b0b0027fda391ee090ca61cfff5b7e0e5cf",
+        "size": 4275507,
+        "pointerSize": 132
+      },
+      "xetHash": "7dc97f52fe03f2dbae7d5419ee83bd3c1285d04bfc69c7ef08e18fa1ad7bd677",
+      "path": "data/etf_1m/SZ/159845.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "8e1a80aa43bf4c85d7162dbb819ff18772e28718",
+      "size": 9881105,
+      "lfs": {
+        "oid": "4906bc8a070c398e5dfb140ea82ce9b4c56927eade3ce4853a94eb691a085fff",
+        "size": 9881105,
+        "pointerSize": 132
+      },
+      "xetHash": "9a94462e628e9b465c30f8b77766c3ee3dc808cb7b362966b295454c2f5377e8",
+      "path": "data/etf_1m/SZ/159915.parquet"
+    }
+  ],
+  "license": "apache-2.0"
+}

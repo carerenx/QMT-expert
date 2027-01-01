@@ -1,0 +1,37 @@
+[
+  {
+    "file": "510050.parquet",
+    "bytes": 9556592,
+    "sha256": "868fd2c1edf458de22b94e2201dd6cd2f531b826c788859ca2c1ed5ab7ca9c43"
+  },
+  {
+    "file": "510210.parquet",
+    "bytes": 5908620,
+    "sha256": "c32c34e283a05d5ad1729ab8651640101b487bec2d3ce1ee8e7a2878abe42570"
+  },
+  {
+    "file": "510300.parquet",
+    "bytes": 10007802,
+    "sha256": "a1503d8f91ef6f47524799b7126f30a7e3cbf3f2622cd813429cb7680eb112ec"
+  },
+  {
+    "file": "510500.parquet",
+    "bytes": 10612554,
+    "sha256": "84c9af5007a9be475703bb265abccb6fb738f55eeca057eac215fe7ce203119a"
+  },
+  {
+    "file": "588000.parquet",
+    "bytes": 4586824,
+    "sha256": "0b561c3bff829cc00de504f936d58134b43d793815b6033979a25abcf3d9c555"
+  },
+  {
+    "file": "159845.parquet",
+    "bytes": 4275507,
+    "sha256": "c45b532f13775eec3815d535c7566b0b0027fda391ee090ca61cfff5b7e0e5cf"
+  },
+  {
+    "file": "159915.parquet",
+    "bytes": 9881105,
+    "sha256": "4906bc8a070c398e5dfb140ea82ce9b4c56927eade3ce4853a94eb691a085fff"
+  }
+]

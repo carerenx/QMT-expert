@@ -73,3 +73,5 @@
 - [Acute-dip shock clustering and existing conditional refill: strict paired evidence](20270102/dot_pulse_cluster_20270102/report.md)
 
 - [Acute-dip held-position recovery divergence and early exit rejection](20270102/dot_pulse_exit_divergence_20270102/report.md)
+
+- [Seven ETF minute archives, split-date validation and cross-index pulse mechanics](20270102/dot_etf_expansion_20270102/report.md)
