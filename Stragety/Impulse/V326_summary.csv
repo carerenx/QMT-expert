@@ -1,0 +1,7 @@
+period,basis,days,seed,ambiguous,dip,jump,definite,possible,outside,first
+full,nominal,99,0 2 4 5 6,0,14,3,4,4,0,2026-09-22_jump
+full,band,99,0 2 4 5 6,1,14,3,4,4,0,2026-09-22_jump
+full,bounds,99,0 2 4 5 6,17,7,2,0,17,1,2026-09-22_jump 2026-10-08_dip 2026-10-09_dip 2026-10-12_dip 2026-10-13_dip
+autumn,nominal,59,0,0,14,2,4,4,1,2026-09-22_jump
+autumn,band,59,0,1,14,2,4,4,1,2026-09-22_jump
+autumn,bounds,59,0,16,7,1,0,16,4,2026-09-22_jump 2026-10-08_dip 2026-10-09_dip 2026-10-12_dip 2026-10-13_dip
