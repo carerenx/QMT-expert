@@ -205,3 +205,9 @@
 - [Frozen new-price rules rerun with verified actual ST and reference, no production promotion](20270102/dot_verified_status_retest_20270102/report.md)
 
 - [Real 5-minute source endpoint limitations and genuine historical industry/index snapshots](20270102/dot_baostock_new_channels_20270102/report.md)
+
+Study 86: Historical industry and index quarterly snapshots: 87 point-in-time-scheduled files, one 499-member CSI500 exception. [Report and aggregate evidence](20270102/dot_dynamic_industry_index_20270102/report.md).
+
+Study 87: 149 bear turnaround events continuous 3/5w cash accounts: only 2–2.6% annualized, no production promotion. [Report and aggregate evidence](20270102/dot_forecast_turnaround_cash_20270102/report.md).
+
+Study 88: Dynamic historical CSI300/500 breadth rotation: continuous net-turnover accounts reject simple momentum and bear cash gate. [Report and aggregate evidence](20270102/dot_dynamic_index_rotation_20270102/report.md).

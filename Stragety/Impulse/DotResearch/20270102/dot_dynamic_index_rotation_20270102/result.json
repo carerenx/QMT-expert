@@ -1,0 +1,8 @@
+{
+  "dates": 1567,
+  "paths": 8136,
+  "same_dynamic_static_breadth": 1344,
+  "dynamic_static_diff": 223,
+  "min_mapped_large": 272,
+  "min_mapped_small": 414
+}

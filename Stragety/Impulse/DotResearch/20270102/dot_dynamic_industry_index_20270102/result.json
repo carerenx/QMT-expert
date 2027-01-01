@@ -1,0 +1,13 @@
+{
+  "dates": 1697,
+  "codes": 4422,
+  "source_snapshots": 87,
+  "complete_hs300": 29,
+  "complete_zz500": 28,
+  "classified_stock_days": 6614610,
+  "source_days_valid_csi500": 1636,
+  "source_days_valid_csi300": 1697,
+  "common_classified_2019_2026": 3534,
+  "changed_2019_2026": 544,
+  "matrix_sha": "4547abbaa5f1fa3d621f9edd822583a8d037c215f2878ae0e18af9761a38d15a"
+}

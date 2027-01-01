@@ -1,0 +1,919 @@
+{
+  "dates": [
+    "2019-12-31",
+    "2020-03-31",
+    "2020-06-30",
+    "2020-09-30",
+    "2020-12-31",
+    "2021-03-31",
+    "2021-06-30",
+    "2021-09-30",
+    "2021-12-31",
+    "2022-03-31",
+    "2022-06-30",
+    "2022-09-30",
+    "2022-12-31",
+    "2023-03-31",
+    "2023-06-30",
+    "2023-09-30",
+    "2023-12-31",
+    "2024-03-31",
+    "2024-06-30",
+    "2024-09-30",
+    "2024-12-31",
+    "2025-03-31",
+    "2025-06-30",
+    "2025-09-30",
+    "2025-12-31",
+    "2026-03-31",
+    "2026-06-30",
+    "2026-09-30",
+    "2026-12-31"
+  ],
+  "files": [
+    {
+      "date": "2019-12-31",
+      "kind": "industry",
+      "rows": 3869,
+      "update_dates": [
+        "2019-12-30"
+      ],
+      "sha256": "745f49ba218985ff70d970dbfa34fd7b498b690f43500040ea7af343f5b23ca9",
+      "bytes": 332237
+    },
+    {
+      "date": "2019-12-31",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2019-12-30"
+      ],
+      "sha256": "e2f66378419a80001203671dfdb0a02db282ff497d7e31bca34da7cf0b7fa2fe",
+      "bytes": 10437
+    },
+    {
+      "date": "2019-12-31",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2019-12-30"
+      ],
+      "sha256": "8f9500185313f468b454aedbd034dd551e2ed88f021c48b48fcee705cbe14414",
+      "bytes": 17298
+    },
+    {
+      "date": "2020-03-31",
+      "kind": "industry",
+      "rows": 3921,
+      "update_dates": [
+        "2020-03-30"
+      ],
+      "sha256": "e134810823fe20718fa6986d7b1ae256001f9c8c775cda8e61f763246ff23073",
+      "bytes": 336880
+    },
+    {
+      "date": "2020-03-31",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2020-03-30"
+      ],
+      "sha256": "88d64803a615ff5cd688c02b34ae7bb3810d29437fc98c2e35a6e8150c68bc73",
+      "bytes": 10437
+    },
+    {
+      "date": "2020-03-31",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2020-03-30"
+      ],
+      "sha256": "1b731293a4030640ff6ebf05c0ace6a6eda80da3704bdd5222ec1a7b863d7b27",
+      "bytes": 17298
+    },
+    {
+      "date": "2020-06-30",
+      "kind": "industry",
+      "rows": 3987,
+      "update_dates": [
+        "2020-06-29"
+      ],
+      "sha256": "36854357ffef01563d304aca37738b5c6ccf3e48fc2cdcb404d07bc577ccf6ca",
+      "bytes": 342498
+    },
+    {
+      "date": "2020-06-30",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2020-06-29"
+      ],
+      "sha256": "06147535a54da6443828594bf7757009518f9e2f79eae7c0d747034f5c015b4e",
+      "bytes": 10452
+    },
+    {
+      "date": "2020-06-30",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2020-06-29"
+      ],
+      "sha256": "95aae06f06ccf1f25816f9cf0ef0824b250a7030f497ae161430ad93c8a4846f",
+      "bytes": 17282
+    },
+    {
+      "date": "2020-09-30",
+      "kind": "industry",
+      "rows": 4160,
+      "update_dates": [
+        "2020-09-28"
+      ],
+      "sha256": "59bb223347f9969a641c82e93445522f7f5c5595cc10b8eab13c0203dad5f86b",
+      "bytes": 357733
+    },
+    {
+      "date": "2020-09-30",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2020-09-28"
+      ],
+      "sha256": "6aabedc72cc2c435582dd095179f28e8afca1c3752dd18204fd537c4c9f5fe78",
+      "bytes": 10452
+    },
+    {
+      "date": "2020-09-30",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2020-09-28"
+      ],
+      "sha256": "7ba97477b234078c2095ab09fb511d06507cd26ffbdbfb4d1997c62db95d5c81",
+      "bytes": 17285
+    },
+    {
+      "date": "2020-12-31",
+      "kind": "industry",
+      "rows": 4259,
+      "update_dates": [
+        "2020-12-28"
+      ],
+      "sha256": "6fa2bb6397e9d1d3fe064bc93cdc85e2a67fd310ced0247d991ef091239154b9",
+      "bytes": 366553
+    },
+    {
+      "date": "2020-12-31",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2020-12-28"
+      ],
+      "sha256": "bf65c608239461a8f16bae7c0282f30198475a349ee5f28d7f659307712e5b25",
+      "bytes": 10458
+    },
+    {
+      "date": "2020-12-31",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2020-12-28"
+      ],
+      "sha256": "666539340bdcb1212cb56e05b5b6dbd441a42d7fd1fb609a531a06e77070e7fa",
+      "bytes": 17290
+    },
+    {
+      "date": "2021-03-31",
+      "kind": "industry",
+      "rows": 4362,
+      "update_dates": [
+        "2021-03-29"
+      ],
+      "sha256": "e3f29549e91c994662caf80ed7a8c0cb79501824bcac74930ba81cae391d73cb",
+      "bytes": 375767
+    },
+    {
+      "date": "2021-03-31",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2021-03-29"
+      ],
+      "sha256": "b448c34be6b4a0c82e0e0996b2556f2836af423a4bac28fdc3dd424a76456a90",
+      "bytes": 10458
+    },
+    {
+      "date": "2021-03-31",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2021-03-29"
+      ],
+      "sha256": "b5dafea7c8c3261def766118cada141a859db98fe1ba8e6f10a3aaad1c7ac769",
+      "bytes": 17293
+    },
+    {
+      "date": "2021-06-30",
+      "kind": "industry",
+      "rows": 4479,
+      "update_dates": [
+        "2021-06-14"
+      ],
+      "sha256": "8201335bb7748b2f1a9c0a8a37f00b09caeeaa7eb04d9a198dfdb48984bafb22",
+      "bytes": 385697
+    },
+    {
+      "date": "2021-06-30",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2021-06-14"
+      ],
+      "sha256": "acc320b1aaf1eaecacff2b237ac6fb50a4412fce5da600820d0131b751c032d8",
+      "bytes": 10458
+    },
+    {
+      "date": "2021-06-30",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2021-06-14"
+      ],
+      "sha256": "81cddb885087827f30d5823fe949b5790dd17b7bc51fc76af6fd1e153c558bb2",
+      "bytes": 17290
+    },
+    {
+      "date": "2021-09-30",
+      "kind": "industry",
+      "rows": 4632,
+      "update_dates": [
+        "2021-09-27"
+      ],
+      "sha256": "75ed7a0c6eb6c7f8dd6b813175e2668fda3da0430932d6941e5953f7311f49a0",
+      "bytes": 399613
+    },
+    {
+      "date": "2021-09-30",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2021-09-27"
+      ],
+      "sha256": "fa766916fb5b0be4b229bb22f52b76ef72b08e9b67ef8645fad0e8eec5d8691a",
+      "bytes": 10458
+    },
+    {
+      "date": "2021-12-31",
+      "kind": "industry",
+      "rows": 4686,
+      "update_dates": [
+        "2021-11-15"
+      ],
+      "sha256": "f4b3e4b0bbc6ced4f4e356e1180b3b2238c5bcdc99fcd750f6fbb1a6f40b6bb0",
+      "bytes": 404100
+    },
+    {
+      "date": "2021-12-31",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2021-11-15"
+      ],
+      "sha256": "43025f9fedd2cb2c72d36bf6fffa93287826c1e5ba391517d862b2a9d6ac98ba",
+      "bytes": 10458
+    },
+    {
+      "date": "2021-12-31",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2021-11-15"
+      ],
+      "sha256": "e7ac8849de4535bc5133793f2437b11b0c62a946fa9dd1e3309f84aa40c7bf2d",
+      "bytes": 17281
+    },
+    {
+      "date": "2022-03-31",
+      "kind": "industry",
+      "rows": 4812,
+      "update_dates": [
+        "2022-03-21"
+      ],
+      "sha256": "31f6c429a36e935fb7889b46ad6fcb74c3457f93df9e22776017b818fc5ecd16",
+      "bytes": 415248
+    },
+    {
+      "date": "2022-03-31",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2022-03-21"
+      ],
+      "sha256": "7f5f250a56d254fa43ddd9f592d42aeaec54c133a21ad3568165300d759aae46",
+      "bytes": 10446
+    },
+    {
+      "date": "2022-03-31",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2022-03-21"
+      ],
+      "sha256": "6a2bb29884ec11eb86a76ab0751a884a85b123beca05b5d769fb99a743f5d902",
+      "bytes": 17319
+    },
+    {
+      "date": "2022-06-30",
+      "kind": "industry",
+      "rows": 4886,
+      "update_dates": [
+        "2022-06-13"
+      ],
+      "sha256": "3767240f07626b85385dbedc0bbeb0652cabe47f884ee27691e78231bc174eda",
+      "bytes": 421741
+    },
+    {
+      "date": "2022-06-30",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2022-06-13"
+      ],
+      "sha256": "f077185a960b334847d568468f69aa1f44dd63391b2f786afe1481a6cc09da49",
+      "bytes": 10437
+    },
+    {
+      "date": "2022-06-30",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2022-06-13"
+      ],
+      "sha256": "9b5380315600dd3f20dd1ea7a1b790cb839a6ea92d02a2a9d88782c7de78d298",
+      "bytes": 17310
+    },
+    {
+      "date": "2022-09-30",
+      "kind": "industry",
+      "rows": 4930,
+      "update_dates": [
+        "2022-08-01"
+      ],
+      "sha256": "8cce8be96e4f0a93b59ef681ac7848183da49854ab7ed08f88981c3ec0267847",
+      "bytes": 425635
+    },
+    {
+      "date": "2022-09-30",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2022-08-01"
+      ],
+      "sha256": "325f147e295c84c79f15cb31d40c75c596b078f0ed4dbd67cf1dd28258f42356",
+      "bytes": 10434
+    },
+    {
+      "date": "2022-09-30",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2022-08-01"
+      ],
+      "sha256": "c74d9548bed5ae621ca790c80a97d267519ac01e71a72d22d4664f73c71e309b",
+      "bytes": 17310
+    },
+    {
+      "date": "2022-12-31",
+      "kind": "industry",
+      "rows": 4930,
+      "update_dates": [
+        "2022-08-01"
+      ],
+      "sha256": "8cce8be96e4f0a93b59ef681ac7848183da49854ab7ed08f88981c3ec0267847",
+      "bytes": 425635
+    },
+    {
+      "date": "2022-12-31",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2022-08-01"
+      ],
+      "sha256": "325f147e295c84c79f15cb31d40c75c596b078f0ed4dbd67cf1dd28258f42356",
+      "bytes": 10434
+    },
+    {
+      "date": "2022-12-31",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2022-08-01"
+      ],
+      "sha256": "c74d9548bed5ae621ca790c80a97d267519ac01e71a72d22d4664f73c71e309b",
+      "bytes": 17310
+    },
+    {
+      "date": "2023-03-31",
+      "kind": "industry",
+      "rows": 5135,
+      "update_dates": [
+        "2023-03-27"
+      ],
+      "sha256": "1b8248053536720c81b33a89e8a4b377b3de9c01860974cf3490c966cce46053",
+      "bytes": 444421
+    },
+    {
+      "date": "2023-03-31",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2023-03-27"
+      ],
+      "sha256": "d4608dce19910e57ddadaa18aa811a2f2239d600ff0de322d974ba9ed8343eec",
+      "bytes": 10431
+    },
+    {
+      "date": "2023-03-31",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2023-03-27"
+      ],
+      "sha256": "d0ad4e868fa0c7df90c6ac6d84097107c39e8c30c11b6048f45f22ce6fea8f2b",
+      "bytes": 17310
+    },
+    {
+      "date": "2023-06-30",
+      "kind": "industry",
+      "rows": 5214,
+      "update_dates": [
+        "2023-06-26"
+      ],
+      "sha256": "ddde60771296f86527ed86fd48278853c8cb469b8c431cff08a808d1245fb08a",
+      "bytes": 451525
+    },
+    {
+      "date": "2023-06-30",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2023-06-26"
+      ],
+      "sha256": "45d2011aad8343f9606e817389cd04cd3652275bf8b43e6efa4bf83350b4d2f5",
+      "bytes": 10434
+    },
+    {
+      "date": "2023-06-30",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2023-06-26"
+      ],
+      "sha256": "755579a379b39288ed910d1ad38810524c7c88e512a104c6ba80fd5d4bb8126c",
+      "bytes": 17310
+    },
+    {
+      "date": "2023-09-30",
+      "kind": "industry",
+      "rows": 5296,
+      "update_dates": [
+        "2023-09-25"
+      ],
+      "sha256": "225b7d57f03517fc67d545a90b486f3dde5f4c0de21020d2214470f33468ddfe",
+      "bytes": 459775
+    },
+    {
+      "date": "2023-09-30",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2023-09-25"
+      ],
+      "sha256": "835077ba77e84a909ed29760c15e471238e35a0f3e78d2898ab386d7da4a69aa",
+      "bytes": 10434
+    },
+    {
+      "date": "2023-09-30",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2023-09-25"
+      ],
+      "sha256": "5b20bf16ef40fa67ee3eb97930131f23f39630260a9f5431ed59b70dbff6d59b",
+      "bytes": 17310
+    },
+    {
+      "date": "2023-12-31",
+      "kind": "industry",
+      "rows": 5326,
+      "update_dates": [
+        "2023-12-25"
+      ],
+      "sha256": "fa92cf69427858032b99087864b7a8624118e556a739f030f49f4930a62d5f5a",
+      "bytes": 462468
+    },
+    {
+      "date": "2023-12-31",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2023-12-25"
+      ],
+      "sha256": "11a303427b1a19120ecfcc5c9f812fd9eb482ced5ff15c1338c4ea5bd772f118",
+      "bytes": 10434
+    },
+    {
+      "date": "2023-12-31",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2023-12-25"
+      ],
+      "sha256": "cda9b9fddf00fadc050bb1f53d4f436ecaf0cb031da69d0da3645202721b667a",
+      "bytes": 17327
+    },
+    {
+      "date": "2024-03-31",
+      "kind": "industry",
+      "rows": 5350,
+      "update_dates": [
+        "2024-03-25"
+      ],
+      "sha256": "617b32d4e74d77ed6ec9d74ff69bf248a6d4b84f4e7b304b16b009f1c36a652f",
+      "bytes": 464828
+    },
+    {
+      "date": "2024-03-31",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2024-03-25"
+      ],
+      "sha256": "1cdc9f960cc494a87f4b6ccdd0e559a13e66d100ebd8c6246d6da24f83845cc6",
+      "bytes": 10434
+    },
+    {
+      "date": "2024-03-31",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2024-03-25"
+      ],
+      "sha256": "d872e03aae875217f8805ea67410e34d723a06fa714c6e21231d17eee186f473",
+      "bytes": 17327
+    },
+    {
+      "date": "2024-06-30",
+      "kind": "industry",
+      "rows": 5362,
+      "update_dates": [
+        "2024-06-24"
+      ],
+      "sha256": "5c95a157450992fba47c6baad20a4602c6aef97dd00916fcfcbd31551cfac901",
+      "bytes": 465775
+    },
+    {
+      "date": "2024-06-30",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2024-06-24"
+      ],
+      "sha256": "86077c789e31168ffb666d46b98e35006050ede5e137532b2038d0569f539dbe",
+      "bytes": 10439
+    },
+    {
+      "date": "2024-06-30",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2024-06-24"
+      ],
+      "sha256": "61350a38d22b343025236de0f6116725e0dc65e4d8d8c3a58900f5ba10f84c7d",
+      "bytes": 17318
+    },
+    {
+      "date": "2024-09-30",
+      "kind": "industry",
+      "rows": 5385,
+      "update_dates": [
+        "2024-09-30"
+      ],
+      "sha256": "2d239fd93219a96b2eabcebe211538c597561b008d27fa8a2f3432bbb368b159",
+      "bytes": 467903
+    },
+    {
+      "date": "2024-09-30",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2024-09-30"
+      ],
+      "sha256": "dbc4421d35edb526ba88d6e2c259479249f570261a7c916dc0fac0fa4f4b1156",
+      "bytes": 10439
+    },
+    {
+      "date": "2024-09-30",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2024-09-30"
+      ],
+      "sha256": "44dd6f852fd66ac28b0dcd28baf545e861979b387823b46253dd2e663a5d1004",
+      "bytes": 17318
+    },
+    {
+      "date": "2024-12-31",
+      "kind": "industry",
+      "rows": 5407,
+      "update_dates": [
+        "2024-12-30"
+      ],
+      "sha256": "95e20ff51010cde1e48571b25de8e62938d3f48394fb1782c00b4d2f21d45304",
+      "bytes": 469894
+    },
+    {
+      "date": "2024-12-31",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2024-12-30"
+      ],
+      "sha256": "506865a0be5e6433e48be1d2027b472bbd6757f31da4d01a70a085e69328aec6",
+      "bytes": 10442
+    },
+    {
+      "date": "2024-12-31",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2024-12-30"
+      ],
+      "sha256": "f8fa50b127bff0abd88d0985f56bf28953e014b378f891ca11d30ba9670a73d6",
+      "bytes": 17318
+    },
+    {
+      "date": "2025-03-31",
+      "kind": "industry",
+      "rows": 5431,
+      "update_dates": [
+        "2025-03-31"
+      ],
+      "sha256": "0d8fbc87562230747cc806fd06b66d616a70ddb470661e02715ffc157be77e08",
+      "bytes": 465257
+    },
+    {
+      "date": "2025-03-31",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2025-03-31"
+      ],
+      "sha256": "560aace27ecae46ef00e1d5f5fa620d4dafaf217a6430fe06915abe2d0e38fe3",
+      "bytes": 10442
+    },
+    {
+      "date": "2025-03-31",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2025-03-31"
+      ],
+      "sha256": "fb96531369772baee38ab1694d4e47cb37383fdb0cdcdac1cf9f7c282bca1b67",
+      "bytes": 17318
+    },
+    {
+      "date": "2025-06-30",
+      "kind": "industry",
+      "rows": 5452,
+      "update_dates": [
+        "2025-06-30"
+      ],
+      "sha256": "82a65fa7e2a4d968b3defb88d6faa9997f670be753960f9c8a4aba72475adb4f",
+      "bytes": 466790
+    },
+    {
+      "date": "2025-06-30",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2025-06-30"
+      ],
+      "sha256": "97ad55c9b2b1daf8fa8126d480b95cb75797c3205b0035552e4d3c3c54d2b7c1",
+      "bytes": 10442
+    },
+    {
+      "date": "2025-06-30",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2025-06-30"
+      ],
+      "sha256": "e2055411bfd634f7c7758df09a37449a6a0a7f2dfe42269122ef96418f44a4f6",
+      "bytes": 17322
+    },
+    {
+      "date": "2025-09-30",
+      "kind": "industry",
+      "rows": 5468,
+      "update_dates": [
+        "2025-09-29"
+      ],
+      "sha256": "52db43613a8a936ed21c39c5578d3599fad7f7d33d97af9c03b5f2690401f1df",
+      "bytes": 467946
+    },
+    {
+      "date": "2025-09-30",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2025-09-29"
+      ],
+      "sha256": "356b23311fd292cf114e314dca2a44e77b9ffe38fb353b46da7d660b353ea5e8",
+      "bytes": 10439
+    },
+    {
+      "date": "2025-09-30",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2025-09-29"
+      ],
+      "sha256": "69955bb5279ed4b9bcd91cf4910768860879067bb97f8a1361978f12b197e886",
+      "bytes": 17325
+    },
+    {
+      "date": "2025-12-31",
+      "kind": "industry",
+      "rows": 5493,
+      "update_dates": [
+        "2025-12-29"
+      ],
+      "sha256": "38ac43512bda473476e49ce3d1e277e64368420afbb1fde8f13cb6e9d34f80e9",
+      "bytes": 470169
+    },
+    {
+      "date": "2025-12-31",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2025-12-29"
+      ],
+      "sha256": "c1a7aee15361d664c95240dec295b8b64a570be21de413449b0e470228e26776",
+      "bytes": 10445
+    },
+    {
+      "date": "2025-12-31",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2025-12-29"
+      ],
+      "sha256": "447c149ac6346dffde4a9a22c07ba2666d744e0aec9afba0f73d135864382413",
+      "bytes": 17318
+    },
+    {
+      "date": "2026-03-31",
+      "kind": "industry",
+      "rows": 5509,
+      "update_dates": [
+        "2026-03-30"
+      ],
+      "sha256": "a1ff066d49261052f28e8df89802153c3e0f43196fe0e16f9f79234c1110f58f",
+      "bytes": 471542
+    },
+    {
+      "date": "2026-03-31",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2026-03-30"
+      ],
+      "sha256": "bcd6698c673787be7127f82cd7c4744f105dbdb023c5f7cb6aa8702f5cb3d06a",
+      "bytes": 10445
+    },
+    {
+      "date": "2026-03-31",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2026-03-30"
+      ],
+      "sha256": "e7074570094c3a2e88e92b887f70304117f87efc082c2de737e0db6e7cba858d",
+      "bytes": 17322
+    },
+    {
+      "date": "2026-06-30",
+      "kind": "industry",
+      "rows": 5532,
+      "update_dates": [
+        "2026-06-29"
+      ],
+      "sha256": "336401b71089af54a1587af67862d7f7c8fe7afd5f27d6a5a731a56494fc13f6",
+      "bytes": 473277
+    },
+    {
+      "date": "2026-06-30",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2026-06-29"
+      ],
+      "sha256": "daae8af83d1cd1d4f40c18b27d0d92b587c35517e1fccc97e41ec77c60039407",
+      "bytes": 10448
+    },
+    {
+      "date": "2026-06-30",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2026-06-29"
+      ],
+      "sha256": "74dd7defc2fd9196430873c228f5e8f75bf349c19e036651b9a78e95b3143a37",
+      "bytes": 17336
+    },
+    {
+      "date": "2026-09-30",
+      "kind": "industry",
+      "rows": 5556,
+      "update_dates": [
+        "2026-09-28"
+      ],
+      "sha256": "0a30325c0c2ea9d88670d5a5105f428753e3cbefc0fe33f5f99c1c1cefaf7c2e",
+      "bytes": 475250
+    },
+    {
+      "date": "2026-09-30",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2026-09-28"
+      ],
+      "sha256": "c80b7a9a756501509139000b59c3320cb12ad9ce036dd707cd5ededf775538a7",
+      "bytes": 10448
+    },
+    {
+      "date": "2026-09-30",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2026-09-28"
+      ],
+      "sha256": "743d088b76b6cf64ad60f57661a2b32612396d0519d4ad56f4e681342c954e6d",
+      "bytes": 17336
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "industry",
+      "rows": 5567,
+      "update_dates": [
+        "2026-12-28"
+      ],
+      "sha256": "c58f43eba43392f5036af32c17b2c608c1ae0ad9f4896184bfd57edf5426a7e0",
+      "bytes": 476069
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "hs300",
+      "rows": 300,
+      "update_dates": [
+        "2026-12-28"
+      ],
+      "sha256": "3ad397ee258f2557a556aefde9feb7542fc89531592b7423db22fc86f4d6d30c",
+      "bytes": 10468
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "zz500",
+      "rows": 500,
+      "update_dates": [
+        "2026-12-28"
+      ],
+      "sha256": "36b0789252207e7e5856bb37d52798d1196b24361d6c3a0d96b7b79ee3f152b6",
+      "bytes": 17330
+    },
+    {
+      "date": "2021-09-30",
+      "kind": "zz500",
+      "rows": 499,
+      "update_dates": [
+        "2021-09-27"
+      ],
+      "sha256": "1fef77df3373ec3c7a2cb382b852ceb5b77a9877a2e3c8550e939ccfd44c4bb4",
+      "bytes": 17246
+    }
+  ],
+  "errors": [
+    {
+      "date": "2021-09-30",
+      "kind": "zz500",
+      "attempt": 1,
+      "error": ""
+    },
+    {
+      "date": "2021-09-30",
+      "kind": "zz500",
+      "attempt": 2,
+      "error": ""
+    }
+  ]
+}

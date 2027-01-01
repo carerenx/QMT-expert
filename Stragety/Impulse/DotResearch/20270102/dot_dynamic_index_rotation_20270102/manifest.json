@@ -1,0 +1,162 @@
+{
+  "files": [
+    {
+      "source": "report.md",
+      "bytes": 1949,
+      "sha256": "7a5b4e6ac605305db05373a4fe72201b02dbac126a830691d239be0493ae95d7",
+      "encoding": "plain",
+      "parts": [
+        {
+          "name": "report.md",
+          "bytes": 1949,
+          "sha256": "7a5b4e6ac605305db05373a4fe72201b02dbac126a830691d239be0493ae95d7"
+        }
+      ]
+    },
+    {
+      "source": "study.py",
+      "bytes": 4543,
+      "sha256": "f7be560aa78070dd445afcae51364d380811dcab09aebd5f67108d77a854e278",
+      "encoding": "plain",
+      "parts": [
+        {
+          "name": "study.py",
+          "bytes": 4543,
+          "sha256": "f7be560aa78070dd445afcae51364d380811dcab09aebd5f67108d77a854e278"
+        }
+      ]
+    },
+    {
+      "source": "continuous.py",
+      "bytes": 3182,
+      "sha256": "907331bd8ec0f7a90e2a3fa7998268383e233fc0589e3fd1b9cedb14f74c9758",
+      "encoding": "plain",
+      "parts": [
+        {
+          "name": "continuous.py",
+          "bytes": 3182,
+          "sha256": "907331bd8ec0f7a90e2a3fa7998268383e233fc0589e3fd1b9cedb14f74c9758"
+        }
+      ]
+    },
+    {
+      "source": "result.json",
+      "bytes": 166,
+      "sha256": "a5e9765ede77d6a8004eea665c361a38136a6c665581385c6c36e245548c496b",
+      "encoding": "plain",
+      "parts": [
+        {
+          "name": "result.json",
+          "bytes": 166,
+          "sha256": "a5e9765ede77d6a8004eea665c361a38136a6c665581385c6c36e245548c496b"
+        }
+      ]
+    },
+    {
+      "source": "summary.csv",
+      "bytes": 31025,
+      "sha256": "fd23d8bd1b348c7dab6afe5438b2d63d013a4a90e6eaca722f673f9feab07625",
+      "encoding": "plain",
+      "parts": [
+        {
+          "name": "summary.csv",
+          "bytes": 31025,
+          "sha256": "fd23d8bd1b348c7dab6afe5438b2d63d013a4a90e6eaca722f673f9feab07625"
+        }
+      ]
+    },
+    {
+      "source": "state_summary.csv",
+      "bytes": 9895,
+      "sha256": "9fc1335c3a53e8a69a98f8fa31f885a0d6f9ca73263ccec7e5f32cc0158cfc87",
+      "encoding": "plain",
+      "parts": [
+        {
+          "name": "state_summary.csv",
+          "bytes": 9895,
+          "sha256": "9fc1335c3a53e8a69a98f8fa31f885a0d6f9ca73263ccec7e5f32cc0158cfc87"
+        }
+      ]
+    },
+    {
+      "source": "continuous_summary.csv",
+      "bytes": 43238,
+      "sha256": "b57cf54aac2d8fa73ff400e1f92979eb24cb9dcfcd4216b5767095658dca351a",
+      "encoding": "plain",
+      "parts": [
+        {
+          "name": "continuous_summary.csv",
+          "bytes": 43238,
+          "sha256": "b57cf54aac2d8fa73ff400e1f92979eb24cb9dcfcd4216b5767095658dca351a"
+        }
+      ]
+    },
+    {
+      "source": "continuous_curves.csv",
+      "bytes": 9643630,
+      "sha256": "f8f958cf916fa6f6494290bcc16bd14bf9ad698883bdd99a4a13c92d2924da79",
+      "encoding": "xz_parts",
+      "parts": [
+        {
+          "name": "continuous_curves.csv.xz.part000",
+          "bytes": 110000,
+          "sha256": "0ef977be6c293ad7fafdec179a9f7f0d583ecff39b91e751a7168a37d1832462"
+        },
+        {
+          "name": "continuous_curves.csv.xz.part001",
+          "bytes": 110000,
+          "sha256": "e3c3469f4f32a6716623ee7fc2632e984463e3659bb3872f8c9f73945f486e6b"
+        },
+        {
+          "name": "continuous_curves.csv.xz.part002",
+          "bytes": 110000,
+          "sha256": "601c1c085dee2931ecad356544b10997282ae68897af8bf1c1c7ff0c6f964346"
+        },
+        {
+          "name": "continuous_curves.csv.xz.part003",
+          "bytes": 110000,
+          "sha256": "aac6beb14f69590551ec17c19cf17d8a8cf89c532a31ff051ee830dddaeeea74"
+        },
+        {
+          "name": "continuous_curves.csv.xz.part004",
+          "bytes": 110000,
+          "sha256": "94fb6f5bf4fbcec702f4cae4092b86b5c299598d123f7429762c4e2992a8852c"
+        },
+        {
+          "name": "continuous_curves.csv.xz.part005",
+          "bytes": 110000,
+          "sha256": "594d61ae3d0c0e5a4141d42cc7368a5b7bd28b8445b051001be3d2d8d2a4b484"
+        },
+        {
+          "name": "continuous_curves.csv.xz.part006",
+          "bytes": 110000,
+          "sha256": "a6c1cc8b4891751535b48cf2043eebee28d10979f3c9b69bd0c2fd0ab223e034"
+        },
+        {
+          "name": "continuous_curves.csv.xz.part007",
+          "bytes": 110000,
+          "sha256": "ce975312c763cd18eaef3901d620328a1dd69f2602ddadfcf09a8313f97dd4d2"
+        },
+        {
+          "name": "continuous_curves.csv.xz.part008",
+          "bytes": 100928,
+          "sha256": "c8ff6d029e78c403a0364f9fa5ba15fd290edb332d38936d3b55a21ceba01552"
+        }
+      ]
+    },
+    {
+      "source": "feature_audit.csv",
+      "bytes": 313536,
+      "sha256": "c749ad597c01ea698f69569cb796ff6bcd71569df08346ca3cb80fe6dbded395",
+      "encoding": "xz_parts",
+      "parts": [
+        {
+          "name": "feature_audit.csv.xz.part000",
+          "bytes": 87816,
+          "sha256": "f151b3c64d085e8a62260d0df504f4d6a3ca85081e5b1d11147853eb82cd8e32"
+        }
+      ]
+    }
+  ],
+  "local_only": "Raw source, individual trade and stock records remain in local research cache."
+}
