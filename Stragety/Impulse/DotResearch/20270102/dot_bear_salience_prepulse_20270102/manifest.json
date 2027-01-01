@@ -1,0 +1,55 @@
+{
+  "files": [
+    {
+      "file": "paths.csv",
+      "source_bytes": 455515,
+      "source_sha256": "6414dcdee0f60462fdc420d9afc35af1db699eac313fa30b9b73f936819fa0ac",
+      "archive": false,
+      "retained_local": true,
+      "reason": "research-only detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "protocol.md",
+      "source_bytes": 1322,
+      "source_sha256": "d46592700bcc880f90914b57d1d0519b865bf72739f2f1bbe441d659f686efc5",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "report.md",
+      "source_bytes": 3266,
+      "source_sha256": "7926b4d782b257cfb53eaa5f48f0000b3f4605c36bda9b0739811f8779107819",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "result.json",
+      "source_bytes": 108,
+      "source_sha256": "12cb423e7e9f403687fd69628240151125cee1b696966df24c232477dfaa43d8",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "states.csv",
+      "source_bytes": 469075,
+      "source_sha256": "0d37e71c134781216cdbde766d546225cd47d454802b8e5d8f8f49ba1ca50ba3",
+      "archive": false,
+      "retained_local": true,
+      "reason": "research-only detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "study.py",
+      "source_bytes": 5171,
+      "source_sha256": "d2db469ce99e51a28af7bcd8c7946d888b88c2c2c7676391425c35c83b9e063d",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "summary.csv",
+      "source_bytes": 83580,
+      "source_sha256": "b529f3147a0050b4fe30268129f4ca186b81c0d188e51880054cb3bab266ac8e",
+      "archive": true,
+      "encoding": "raw"
+    }
+  ]
+}

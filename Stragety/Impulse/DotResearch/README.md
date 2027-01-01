@@ -125,3 +125,5 @@
 - [New December actual opening-price audit and bear rebound diagnostic](20270102/dot_new_december_20270102/report.md)
 
 - [Systematic beta, idiosyncratic volatility and total volatility](20270102/dot_risk_decomposition_20270102/report.md)
+
+- [Bear pre-pulse salience: historical falsification outside rebound episode](20270102/dot_bear_salience_prepulse_20270102/report.md)
