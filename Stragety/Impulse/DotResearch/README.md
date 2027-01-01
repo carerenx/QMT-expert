@@ -107,3 +107,5 @@
 - [Wide-universe daily factor and market regime interaction](20270102/dot_wide_factor_state_20270102/report.md)
 
 - [Financial quality and market regime: announcement-date screening](20270102/dot_fundamental_20270102/report.md)
+
+- [Post-announcement operating improvement and market state](20270102/dot_earnings_event_20270102/report.md)

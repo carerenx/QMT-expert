@@ -59,3 +59,5 @@ Thirty-fifth study: two-minute-clock gap-up fade reversal falsification with all
 Thirty-sixth study: wide-universe dynamic daily stock factor state maps. [Report and aggregate evidence](20270102/dot_wide_factor_state_20270102/report.md). No promotion. Next: point-in-time financial information and state mechanics.
 
 Thirty-seventh study: announcement-date financial quality/regime falsification. [Report and aggregate evidence](20270102/dot_fundamental_20270102/report.md). No promotion. Next: post-announcement earnings improvement.
+
+Thirty-eighth study: earnings event date and price confirmation. [Report and aggregate evidence](20270102/dot_earnings_event_20270102/report.md). No promotion. Next: industry relative leadership.
