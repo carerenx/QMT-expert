@@ -1,0 +1,12 @@
+{
+  "source_rows": 9096,
+  "universe": 5457,
+  "matched": 5457,
+  "valid_ipo": 5457,
+  "new_since_source": 1698,
+  "within3": 1698,
+  "min_diff": 0,
+  "max_diff": 0,
+  "future_mismatch": 0,
+  "sha256": "6d33017c3d6c203e8722a77de5b780438e3378e1e745bc1b723b05cf058d0885"
+}

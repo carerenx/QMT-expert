@@ -1,0 +1,9 @@
+{
+  "events": 37,
+  "source_mapped": 180112,
+  "traded": 179648,
+  "exact": 179648,
+  "accounts": 74,
+  "hypotheses": 12,
+  "method": "prior-day actual membership, ETF and stock horizon; native account stage diagnostic only, not suppressed-order replay"
+}

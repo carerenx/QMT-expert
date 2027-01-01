@@ -1,0 +1,8 @@
+{
+  "ipo_source": "actual 5457 matched, 1698 IPOs after 2020 start exact first raw trade",
+  "rows": 1928,
+  "dates": 70,
+  "states": 405,
+  "matched_groups": 482,
+  "algorithm": "exact historical industry, cap and liquidity within factor2; additional vol within1.5; no replacement; young183-729 calendar days vs mature1095+"
+}

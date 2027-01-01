@@ -126,3 +126,31 @@
 |94|[状态持续期2020额外](dot_regime_duration_2020_extra_20270102/report.md)|唯一长期熊退出相对负|
 
 **下一阶段**：继续独立真实估值同定义对照、真实历史通用回购利率与原脉冲日终闲置现金（1日到期可用假设/延迟压力、最低费用、额度、非真实订单），再检验更短现金工具、市场流动性及新财务机制。任何未通过回测门槛的候选不宣称上线，记录后继续研究。
+
+## 2027-01-02 05:04（北京时间）五小时阶段检查：95–131
+
+**继续研究至12:04。** 当前最强的是原脉冲基线，不宣称已经获得完善的新策略。所有结果只依据历史实际数据和明示模拟假设；不开实盘、不使用用户Codex额度、不新建分支。研究记录及可复核汇总均提交现有研究分支，不夹带用户原文件。
+
+### 本阶段关键结论
+- **宽基急跌前的真实市场广度有信息，但二元仓位阈值仍不能上线。** 19个原急跌及互斥外部股票组2660真实分钟路径，广泛下跌（前5日上涨股≤20%）相比同风险的均匀减仓，资金效率更好。补齐原生全部23次急跌，9广/14窄，原连续1353日5万半窄仓21.18%年化、13.57%回撤，对照19.87%/16.17%；3万降至18.66%而非20.81%，回撤13.15%。早段改善但近期衰减，2025亏损扩大，历史区块配对区间含零；原生目标/时钟/退出完全不变。15%/25%邻近阈值及更严格报价/无剩余撮合复验正在执行，部分初步结果不支持阈值稳定。绝不择优宣称。
+- **实际历史股票池与财务源。** 由4422固定扩到5457真实历史月末股票，增加1053代码/1532240实际有效股日；84月末401310真实交易原OHLC精确匹配。140472带真实公告日财报、26339新增记录；45112预告快报、8325新增记录；5457真实上市日覆盖，1698个2020以后IPO与首次原日成交完全匹配。真正新增池未重复此前价值或扭亏收益，证明固定股票池偏差可能严重。上市年龄/52周结构两时钟不稳定。
+- **真正复权参考的进一步质量裁决。** 117处历史复权冲突实际原始价格全部吻合，旧源105个10bp内、新TDX推算仅11个；已隔离修复108处，全部剩余冲突正在使用实际前收盘逐一核验。不得将扩展池自动视为正确或覆盖原始数据。重点复验前序策略并检查额外股票抽样。
+- **真正最新分钟和现金机制。** 匿名实际Sina一分钟238个权益独立柱，12/22–31共8日，无新ETF10:00原始急脉冲。139股139个实际文件用于冻结12月选股退出，六公司真实红利公告与税费修正后正常路径皆已结算，三候选仍负；不能冒充此前入场分钟。隔夜回购真实1697日利率、后15:00实际5/15分钟，纯现金、多日计息、费用和次交易日储备底线在历史模拟净增5万约868元，但原生账本严格现金收据和未到期本金不可绕过；不是生产代码。
+- **风险解释而非优化收益。** 原5万1353日最优三事件换现金年化降至7.64%，五个降至2.70%；约20%重叠历史252日窗口为负。中期趋势门控在37急涨阶段看似有效，22合格真分钟外部股票池+2020额外真实回放去最佳三日不支持。
+
+|编号|证据|摘要|
+|---:|---|---|
+|95|[同定义估值](dot_monthly_same_definition_value_20270102/report.md)|实际/重建PCF小幅差异，去极值不稳|
+|96–100|[逆回购收益](dot_repo_cash_overlay_20270102/report.md)、[现金保护](dot_repo_cash_fee_guard_20270102/report.md)、[分钟](dot_repo_minute_source_20270102/report.md)、[执行](dot_repo_minute_execution_20270102/report.md)、[原账本](dot_repo_cash_reconciliation_20270102/report.md)|小收益，不能放松账本|
+|101–103|[资金压力](dot_funding_stress_pulse_20270102/report.md)、[脉冲半方差](dot_pulse_semivariance_20270102/report.md)、[状态半方差](dot_semivariance_market_states_20270102/report.md)|未通过稳健性|
+|104–105|[最新真实1m](dot_sina_1m_probe_20270102/report.md)、[额外价值](dot_monthly_value_extra_time_20270102/report.md)|晚数据真实，不是完整历史1m|
+|106–107|[行业分散](dot_sector_dispersion_regime_20270102/report.md)、[原脉冲分散](dot_native_pulse_sector_dispersion_20270102/report.md)|拒绝门控|
+|108–110|[可负担席位](dot_pulse_affordable_seats_20270102/report.md)、[席位变动](dot_pulse_variable_seats_20270102/report.md)、[资金鲁棒](dot_pulse_capital_robustness_20270102/report.md)|小资金非线性，拒绝强制便宜股|
+|111–112|[139真实1m](dot_monthly_late_exit_minute_20270102/report.md)、[实际除息](dot_monthly_late_exit_verified_dividends_20270102/report.md)|三策略晚期亏损|
+|113–117|[5457真实池](dot_all_monthly_universe_20270102/report.md)、[扩展策略](dot_full_universe_regime_20270102/report.md)、[质量](dot_full_universe_quality_sensitivity_20270102/report.md)、[全财报](dot_full_universe_financial_20270102/report.md)、[FCF](dot_full_universe_fcf_regime_20270102/report.md)|重大数据/反证|
+|118–119|[实际广度](dot_pulse_actual_breadth_source_20270102/report.md)、[同风险枚举](dot_actual_breadth_exposure_calibration_20270102/report.md)|急跌风险候选|
+|120–124|[扩展预告](dot_full_universe_forecast_20270102/report.md)、[2660预算](dot_actual_breadth_minute_budget_20270102/report.md)、[2020真实触发](dot_pulse_breadth_2020_extra_20270102/report.md)、[新股票扭亏](dot_full_universe_turnaround_event_20270102/report.md)、[2020真实分钟](dot_actual_breadth_2020_minute_budget_20270102/report.md)|外部新股反证，2020全四急跌广|
+|125–127|[23全急跌](dot_v193_breadth_extra_20270102/report.md)、[连续资金](dot_v193_breadth_continuous_20270102/report.md)、[52周结构](dot_market_structure_52week_20270102/report.md)|5万仓位候选未跨规模|
+|128–131|[37急涨背景](dot_native_jump_breadth_source_20270102/report.md)、[真实IPO日期](dot_historical_listing_age_20270102/report.md)、[年龄状态](dot_listing_age_regime_20270102/report.md)、[参考价裁决](dot_adjustment_reference_audit_20270102/report.md)|真实复权数据质量突破，仍无生产新策略|
+
+**下一阶段：** 完成广度阈值及成交压力验证；避免阈值优化，考虑只用连续风险预算、不改变单日交易信号；逐一实际参考价修复898已知冲突，重新跑冻结策略和真实新增股数据抽样；研究新的市场状态与策略机制。只保存正/负有价值证据，继续12小时。

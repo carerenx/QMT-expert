@@ -1,0 +1,4 @@
+scope,requested,available,actual_traded,raw_exact,usable,direct,new_within10bp,old_within10bp,new_better,old_better,both_over10bp,new_over5pp,old_over5pp,median_new_err,median_old_err,patches
+all,117,117,117,117,117,117,11,105,12,105,1,24,10,0.0016758440535662444,1.1590208481848665e-07,108
+large,33,33,33,33,33,33,9,23,10,23,1,24,10,0.1300985283321805,1.6608301575682383e-07,25
+small_stratified,84,84,84,84,84,84,2,82,2,82,0,0,0,0.0014693009436039794,1.0306305184282216e-07,83

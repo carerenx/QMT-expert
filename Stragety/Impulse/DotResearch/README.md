@@ -289,3 +289,11 @@ Study 125: Complete V193 23 dip start breadth mapping: four previously omitted d
 Study 126: Exact continuous native account: broad versus narrow acute-down-market cash budget. [Report and aggregate evidence](20270102/dot_v193_breadth_continuous_20270102/report.md).
 
 Study 127: 52-week low and high breadth structural regime, out-of-universe tests. [Report and aggregate evidence](20270102/dot_market_structure_52week_20270102/report.md).
+
+Study 128: All 37 native jump prior-market snapshots; 60/120-day trend gate rejected by external true minute tests. [Report and aggregate evidence](20270102/dot_native_jump_breadth_source_20270102/report.md).
+
+Study 129: Actual IPO dates for all 5457 historical securities; 1698 exact first trading dates. [Report and aggregate evidence](20270102/dot_historical_listing_age_20270102/report.md).
+
+Study 130: Listing-age market regime matched by actual historic industry, cap, liquidity and volatility: no robust trade. [Report and aggregate evidence](20270102/dot_listing_age_regime_20270102/report.md).
+
+Study 131: Real prior-close audit of all 33 major and 84 stratified minor adjustment disputes; 108 verified reference patches. [Report and aggregate evidence](20270102/dot_adjustment_reference_audit_20270102/report.md).
