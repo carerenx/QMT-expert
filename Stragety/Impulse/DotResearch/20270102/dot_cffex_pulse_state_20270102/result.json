@@ -1,0 +1,10 @@
+{
+  "dates": 76,
+  "atm_pairs": 71,
+  "median_atm_abs_diff": 4.900172059979502e-05,
+  "max_atm_abs_diff": 0.0040056722146046,
+  "atm_corr": 0.9998412812491965,
+  "rate_sensitivity_median": 0.000784081398790798,
+  "paths": 519,
+  "source_sha": "e16e287748e3b85fd4890d3080786939b17a8a9c91f7f22be04066f641fe619b"
+}

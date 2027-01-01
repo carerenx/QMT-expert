@@ -317,3 +317,9 @@ Study 139: Smooth non-tuned breadth budget across 20/30/50k native accounts: rej
 Study 140: All 22992 frozen value, FCF and listing-age cases replayed on actual 905 reference repairs; negative findings persist. [Report and aggregate evidence](20270102/dot_reference_retest_frozen_20270102/report.md).
 
 Study 141: Actual one-minute ETF holiday liquidity state and regular-weekend controls: no robust tradable return. [Report and aggregate evidence](20270102/dot_holiday_market_state_20270102/report.md).
+
+Study 142: Official SSE option volume and open interest for all 76 prior-event dates: descriptive risk-state, no robust gate. [Report and aggregate evidence](20270102/dot_sse_option_pulse_state_20270102/report.md).
+
+Study 143: Official CFFEX futures and options actual 76 prior dates; reconstructed 30-day basis, settlement and traded-close ATM IV. [Report and aggregate evidence](20270102/dot_cffex_market_features_20270102/report.md).
+
+Study 144: Real CFFEX implied-vs-realized volatility and 30-day basis pulse gates: no robust promotion. [Report and aggregate evidence](20270102/dot_cffex_pulse_state_20270102/report.md).

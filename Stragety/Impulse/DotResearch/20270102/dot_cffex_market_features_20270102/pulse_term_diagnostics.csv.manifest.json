@@ -1,0 +1,12 @@
+{
+  "source": "pulse_term_diagnostics.csv",
+  "bytes": 232461,
+  "sha256": "9fe1b5df88ad7b00987d773fdcb65d80bb24e5d4d0897f7353789cabeb0dc88e",
+  "parts": [
+    {
+      "name": "pulse_term_diagnostics.csv.xz.part000",
+      "bytes": 67532,
+      "sha256": "9a417bd9634c7331c51c79cc0b67e6b903a5509be4777b56e069597092229732"
+    }
+  ]
+}
