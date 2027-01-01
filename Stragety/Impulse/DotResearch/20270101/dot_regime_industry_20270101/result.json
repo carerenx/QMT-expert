@@ -1,0 +1,43 @@
+{
+  "stocks": 972,
+  "industry_count": 79,
+  "paths": 12495,
+  "diagnostic": 1785,
+  "clocks": {
+    "base": 128,
+    "shift5": 127
+  },
+  "gate": {
+    "healthy_repair": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "neutral_diverse": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "neutral_inverse": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "raw_inverse": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "sector_inverse_liquid": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "sector_inverse_resid": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "sector_momentum_liquid": {
+      "groups": [],
+      "pass_gate": false
+    }
+  },
+  "coverage_min": 0.27350427350427353,
+  "coverage_avg": 0.7758472226100827,
+  "peer_missing": 0
+}
