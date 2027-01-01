@@ -1,0 +1,13 @@
+{
+  "source_rows": 106388,
+  "conflicting_code_dates": 3,
+  "mapped": 4420,
+  "profile_pairs": 2220,
+  "profile_within_0_1pct": 1968,
+  "profile_within1pct": 2057,
+  "profile_within10pct": 2150,
+  "median_abs_error": 2.235847185172446e-08,
+  "valid_float_rows": 6511247,
+  "latest_eligible_source_date": "2026-12-31",
+  "lag_days": 120
+}

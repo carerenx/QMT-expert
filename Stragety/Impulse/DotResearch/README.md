@@ -143,3 +143,7 @@
 - [Extreme positive return tail (MAX) and lottery preference controls](20270102/dot_lottery_tail_20270102/report.md)
 
 - [Official TDX full daily archive and rights audit through 2026-12-31](20270102/dot_tdx_daily_20270102/report.md)
+
+- [Frozen rule test on new official December prices](20270102/dot_official_new_december_20270102/report.md)
+
+- [Actual share turnover, size matched and market state research](20270102/dot_share_turnover_size_20270102/report.md)
