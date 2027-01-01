@@ -99,3 +99,5 @@
 - [Market-wide price-limit pressure, hit versus non-hit stocks](20270102/dot_limit_pressure_20270102/report.md)
 
 - [Price-limit pressure first release and duration: reopening mechanism](20270102/dot_limit_release_20270102/report.md)
+
+- [Daily overnight/intraday discovery and gap-up fade reversal](20270102/dot_daily_price_discovery_20270102/report.md)

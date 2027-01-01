@@ -51,3 +51,5 @@ Thirty-first study: 4422-security independent daily data expansion and market br
 Thirty-second study: market-wide price-limit pressure and stock selection. [Report and aggregate evidence](20270102/dot_limit_pressure_20270102/report.md). Detailed derivatives retained local with hashes. Next: first release and pressure persistence.
 
 Thirty-third study: price-limit first release and duration. [Report and aggregate evidence](20270102/dot_limit_release_20270102/report.md). Detailed derivative data retained local with hashes. Next: market overnight/intraday return source, selection and breadth.
+
+Thirty-fourth study: daily gap and intraday states, gap-up fade weak-stock relative reversal. [Report and aggregate evidence](20270102/dot_daily_price_discovery_20270102/report.md). Detailed derivatives retained local. Next: 972-stock minute-clock validation.
