@@ -1,0 +1,5 @@
+{
+  "purpose": "fixed local threshold neighborhood \u00b10.1 percentage point around original 10d -4% acute decline and 3d +2.5% acute rise. Not optimization, no selection of best; sensitivity to threshold placement and event-clock discontinuities.",
+  "profiles": "both strict/loose at 3w and 5w, dip only strict/loose and jump only strict/loose at 5w; same real source native selection/execution and hold mechanics. Document blocked issuer events. 000625 listing previously verified.",
+  "evaluation": "historical annual, max daily drawdown, new/removed trigger clocks, early/recent, exact account and holdings; follow-up minute risk if materially different."
+}

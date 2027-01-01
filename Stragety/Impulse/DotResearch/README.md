@@ -439,3 +439,7 @@ Study 200: 公开发行人证据确认原参考价的配股、特别分红与差
 Study 201: 急跌真实分钟选股：拆分隔夜与日内波动是否优于总波动. [Report and aggregate evidence](20270102/dot_pulse_intraday_overnight_rank_20270102/report.md).
 
 Study 202: 两件发行人上市日及股息保守税费修正、同1596路径重放. [Report and aggregate evidence](20270102/dot_pulse_intraday_overnight_verified_actions_20270102/report.md).
+
+Study 203: 原急跌急涨阈值±0.1百分点的8个真实连续账户稳健性. [Report and aggregate evidence](20270102/dot_native_fixed_threshold_neighborhood_20270102/report.md).
+
+Study 204: 急涨边缘2.5–2.6%真实38日期7股池配对风险诊断. [Report and aggregate evidence](20270102/dot_jump_threshold_external_margin_20270102/report.md).

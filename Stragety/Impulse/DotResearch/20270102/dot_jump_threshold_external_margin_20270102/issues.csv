@@ -1,0 +1,5 @@
+runid,day,code,reason,factor,qty,extra
+30000/C/base/-1/2021-04-20/strict/3,2021-04-22,002911,listing_unverified,1.7,200,140
+30000/C/base/-1/2021-04-20/half/3,2021-04-22,002911,listing_unverified,1.7,200,140
+50000/C/base/-1/2021-04-20/strict/3,2021-04-22,002911,listing_unverified,1.7,500,350
+50000/C/base/-1/2021-04-20/half/3,2021-04-22,002911,listing_unverified,1.7,200,140
