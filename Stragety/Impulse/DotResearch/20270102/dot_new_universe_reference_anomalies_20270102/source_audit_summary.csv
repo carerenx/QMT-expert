@@ -1,0 +1,6 @@
+scope,requested,available,actual_traded,raw_exact,usable,within10bp,over5pp,median_err,actual_outside_normal,patches
+all,238,238,238,238,238,229,6,3.631375417034732e-08,19,31
+inferred_action,70,70,70,70,70,68,0,5.1045841775732015e-08,0,22
+ordinary,70,70,70,70,70,70,0,2.94841778214483e-08,0,0
+outside_normal_limit,28,28,28,28,28,21,6,2.7243667211074296e-08,19,9
+resume_gap,70,70,70,70,70,70,0,3.802487147375189e-08,0,0

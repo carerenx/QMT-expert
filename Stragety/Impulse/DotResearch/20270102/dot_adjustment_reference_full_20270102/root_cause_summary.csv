@@ -1,0 +1,8 @@
+scope,kind,records,same_day,avg_error
+large,accurate,9,2,6.7399140009083425e-06
+large,different_action_amount,5,5,0.28545512085338626
+large,missed_reference,19,0,0.18454333346193494
+small_all,accurate,18,6,7.39244742613571e-05
+small_all,different_action_amount,799,799,0.002476608304236614
+small_all,missed_reference,7,0,0.014521501640857528
+small_all,tick_difference,41,41,0.0013997060286478219

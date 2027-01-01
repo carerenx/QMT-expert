@@ -1,0 +1,12 @@
+{
+  "states": 405,
+  "usable": 345,
+  "clusters": 20,
+  "state_count": {
+    "stable": 282,
+    "unknown": 60,
+    "deterioration": 54,
+    "recovery": 9
+  },
+  "method": "fixed +/-10pp prior-year comparison, clustering contiguous months, all group selections unchanged"
+}

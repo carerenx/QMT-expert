@@ -1,0 +1,4 @@
+scope,pairs,raw_within10bp,round_within10bp,raw_ref_within_half_tick,round_ref_within_half_tick,round_exact_price,raw_median,round_median
+all,1814,1760,1759,1702,1647,1647,3.2637572422444805e-08,0.0
+False,302,295,293,283,272,272,3.2846759590032804e-08,0.0
+True,1512,1465,1466,1419,1375,1375,3.261419700972823e-08,0.0

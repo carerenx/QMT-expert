@@ -1,0 +1,10 @@
+{
+  "source_rows": 140472,
+  "valid_rows": 116770,
+  "codes": 5025,
+  "added": 964,
+  "monthly_features": 344010,
+  "source_sha": "e89ff020bdf3f7e876213b10e8487ec1d0690a36b9c4d255527d19fe8445703b",
+  "matrix_sha": "bd993df3af4fbcbf7287fa3bf3ce2ce0f27bc245f076deddb6cd701c4749a8ee",
+  "definitions": "TDX official FN8 cash, FN54 current liabilities, FN41+FN52 short funding/one-year noncurrent liability, FN295/296 combined payables/receivables, FN17 inventory; FN319 sales TTM, FN314 actual disclosure"
+}

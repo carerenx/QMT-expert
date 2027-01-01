@@ -297,3 +297,17 @@ Study 129: Actual IPO dates for all 5457 historical securities; 1698 exact first
 Study 130: Listing-age market regime matched by actual historic industry, cap, liquidity and volatility: no robust trade. [Report and aggregate evidence](20270102/dot_listing_age_regime_20270102/report.md).
 
 Study 131: Real prior-close audit of all 33 major and 84 stratified minor adjustment disputes; 108 verified reference patches. [Report and aggregate evidence](20270102/dot_adjustment_reference_audit_20270102/report.md).
+
+Study 132: Native breadth 15/25 percent neighboring thresholds and higher execution stress: five-percentage-point threshold sensitivity. [Report and aggregate evidence](20270102/dot_v193_breadth_continuous_sensitivity_20270102/report.md).
+
+Study 133: All 898 cross-source adjustment disputes resolved from exact raw prices; 874 reference corrections isolated. [Report and aggregate evidence](20270102/dot_adjustment_reference_full_20270102/report.md).
+
+Study 134: Actual quarterly balance-sheet and working-capital source: 116770 valid rows and 344010 stock-month features. [Report and aggregate evidence](20270102/dot_working_capital_source_20270102/report.md).
+
+Study 135: One-cent reference rounding improves some disputes but fails independent actual monthly validation. [Report and aggregate evidence](20270102/dot_reference_tick_rounding_20270102/report.md).
+
+Study 136: New historical securities actual quote quality: 238 frozen checks, 31 reference patches and true no-limit days. [Report and aggregate evidence](20270102/dot_new_universe_reference_anomalies_20270102/report.md).
+
+Study 137: Corporate cash deterioration regime and financial-buffer stock selection using corrected prices; one concentrated episode. [Report and aggregate evidence](20270102/dot_corporate_liquidity_regime_20270102/report.md).
+
+Study 138: Corporate cash-pressure clustering and fixed year-over-year transition falsify independent state strategy. [Report and aggregate evidence](20270102/dot_corporate_liquidity_transition_20270102/report.md).
