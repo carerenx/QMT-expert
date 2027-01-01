@@ -28,7 +28,7 @@ def rate(value, day, sell, case):
     return max(commission, value*D("0.0003"))+value*(charge+stamp)
 
 
-def examine(o, case, bars, ref, day, first):
+def examine(o, case, bars, ref, day, first, buy_at=41):
     start = o["start"]
     side = o["side"]
     sell = side < 0
@@ -38,7 +38,7 @@ def examine(o, case, bars, ref, day, first):
     strict = case in ("limit", "joint")
     lost = first and case in ("lost", "joint")
     assert o["lost"] is lost and side in (-1, 1)
-    assert (40 <= start <= 99) if sell else (41 <= start <= 60)
+    assert (40 <= start <= 99) if sell else (buy_at <= start < buy_at+20)
     quote = bars[start-2]
     assert type(qty) is int and 0 < qty <= int(quote[4]/divisor)
     assert sell or qty % 100 == 0
