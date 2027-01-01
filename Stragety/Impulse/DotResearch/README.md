@@ -165,3 +165,17 @@
 - [Announcement-timed quarterly improvement, valuation and market regimes; value candidate needs execution](20270102/dot_quarterly_fundamental_states_20270102/report.md)
 
 - [Announcement-timed shareholder-density and concentration changes; avoid interpreting concentration as guaranteed accumulation](20270102/dot_shareholder_structure_20270102/report.md)
+
+- [Actual 672-account quarterly valuation execution; 40-day nonbear value candidate](20270102/dot_quarterly_value_minute_20270102/report.md)
+
+- [Common-pool valuation ablation: 40-day quarterly timeliness not the source of edge](20270102/dot_quarterly_value_ablation_20270102/report.md)
+
+- [Small-capital actual value execution stress and pooled NAV / outlier sensitivity](20270102/dot_quarterly_value_small_stress_20270102/report.md)
+
+- [Extra 2020 and late 2026 official daily tests: mixed value performance and useful bear cash](20270102/dot_quarterly_value_extra_time_20270102/report.md)
+
+- [Actual 504-account market-state dynamic exit failure across timing clocks](20270102/dot_quarterly_value_state_exit_20270102/report.md)
+
+- [Genuine 15-minute source audit through December; daily matches, exact one-minute endpoint mismatches](20270102/dot_sina_15m_source_20270102/report.md)
+
+- [Staggered value sleeves with ring-fenced cash: 504 actual trading accounts](20270102/dot_quarterly_value_staggered_20270102/report.md)

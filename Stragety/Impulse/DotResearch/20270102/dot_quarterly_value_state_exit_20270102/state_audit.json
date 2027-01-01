@@ -1,0 +1,12 @@
+{
+  "dates": 1598,
+  "plans": 469,
+  "matches": 469,
+  "state_counts": {
+    "mixed": 758,
+    "bear": 412,
+    "bull": 407,
+    "unknown": 21
+  },
+  "sha256": "0bf8111c1b6e445348819252d48a4565758c46f3931a917324fbb91fe87a3e88"
+}

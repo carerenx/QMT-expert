@@ -115,3 +115,17 @@ Study 63: Official 31-quarter financial data with actual report announcement dat
 Study 64: Announcement-timed quarterly improvement, valuation and market regimes; value candidate needs execution. [Report and aggregate evidence](20270102/dot_quarterly_fundamental_states_20270102/report.md).
 
 Study 65: Announcement-timed shareholder-density and concentration changes; avoid interpreting concentration as guaranteed accumulation. [Report and aggregate evidence](20270102/dot_shareholder_structure_20270102/report.md).
+
+Study 66: Actual 672-account quarterly valuation execution; 40-day nonbear value candidate. [Report and aggregate evidence](20270102/dot_quarterly_value_minute_20270102/report.md).
+
+Study 67: Common-pool valuation ablation: 40-day quarterly timeliness not the source of edge. [Report and aggregate evidence](20270102/dot_quarterly_value_ablation_20270102/report.md).
+
+Study 68: Small-capital actual value execution stress and pooled NAV / outlier sensitivity. [Report and aggregate evidence](20270102/dot_quarterly_value_small_stress_20270102/report.md).
+
+Study 69: Extra 2020 and late 2026 official daily tests: mixed value performance and useful bear cash. [Report and aggregate evidence](20270102/dot_quarterly_value_extra_time_20270102/report.md).
+
+Study 70: Actual 504-account market-state dynamic exit failure across timing clocks. [Report and aggregate evidence](20270102/dot_quarterly_value_state_exit_20270102/report.md).
+
+Study 71: Genuine 15-minute source audit through December; daily matches, exact one-minute endpoint mismatches. [Report and aggregate evidence](20270102/dot_sina_15m_source_20270102/report.md).
+
+Study 72: two fixed trading clocks with separate cash; lower drawdown at explicit return cost. [Report and aggregate evidence](20270102/dot_quarterly_value_staggered_20270102/report.md).

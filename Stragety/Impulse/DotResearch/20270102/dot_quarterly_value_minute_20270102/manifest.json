@@ -1,0 +1,123 @@
+{
+  "files": [
+    {
+      "file": "actions.json",
+      "source_bytes": 306092,
+      "source_sha256": "2270b4890b7ef9a7e52307e568a092fccb70911e3f4bbe3387a8b04062dd7842",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "aggregate.csv",
+      "source_bytes": 41001,
+      "source_sha256": "32554e5c393567cf1bd165dda2d17c234bd20e72b7dfd8abb0e8fc24529caf89",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "curves.csv",
+      "source_bytes": 83915910,
+      "source_sha256": "cc9930bbe0f2ec71bc4e3e2680540c88b16d786521237f23fbba07abc2d0a2f4",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "day_status.npz",
+      "source_bytes": 8471,
+      "source_sha256": "eaa34015e0f0112a972150e83e189f7736aba7c1b1cd80d4609aaf6c31d120f8",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "minute_input_manifest.json",
+      "source_bytes": 78874,
+      "source_sha256": "81a5dcb268bc24ac7215aee5db7065010b4a135f5223adae6eabc406739dbc71",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "minute_window.npz",
+      "source_bytes": 193535205,
+      "source_sha256": "81eb73f60d966c336904a61dcdf999281a415e9ea20f098dc915495772bb85b0",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "plan_done.json",
+      "source_bytes": 7705,
+      "source_sha256": "90d086e77115d6e990a26a76cfc2341274f3803bb9b7a6cbb246182397d15d6e",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "plans.csv",
+      "source_bytes": 236129,
+      "source_sha256": "9fb329acdcbd5ecad053eec6d90e20bd3aac62f7e11ded9db441904f83250a94",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "protocol.md",
+      "source_bytes": 1368,
+      "source_sha256": "1dfd703bdb0675da7acde350fcf793ebf4166b0cc9ae8ff69aa1a9ad14a2257d",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "report.md",
+      "source_bytes": 2444,
+      "source_sha256": "8b067425f4c904574144adb67622ee1a5e5a16d8e8c26de4c503cbf000e74567",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "result.json",
+      "source_bytes": 113,
+      "source_sha256": "33c46c2ad28c69aac0861c18be33e9a4ac860bdc6092921c0d4385afd95ff841",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "study.py",
+      "source_bytes": 13831,
+      "source_sha256": "6a887fff5dd954ffbb8267419b383bb2914b6099358694842d34b10f622add6d",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "summary.csv",
+      "source_bytes": 261126,
+      "source_sha256": "d81906f0429fef73b2b37def6f8dff9ad4f983e3ec259c39ea4f70d8f6d059c2",
+      "archive": true,
+      "encoding": "xz_parts",
+      "parts": [
+        {
+          "file": "summary.csv.xz.part000",
+          "sha256": "b3566715b0f258d44e026975654bf5f62474df43b1d149f683b3b413d0722f64",
+          "bytes": 55476
+        }
+      ]
+    },
+    {
+      "file": "trades_summary.csv",
+      "source_bytes": 151418,
+      "source_sha256": "1ee1bb487f2e5bc4c635ea3596d961f7d230f08a1b6e5266f8af0214ee7915b6",
+      "archive": true,
+      "encoding": "xz_parts",
+      "parts": [
+        {
+          "file": "trades_summary.csv.xz.part000",
+          "sha256": "9437f61a0f4da977b2bc3bab0e1b59e0f15009d233d9aef874ca0834745d657c",
+          "bytes": 34496
+        }
+      ]
+    }
+  ]
+}

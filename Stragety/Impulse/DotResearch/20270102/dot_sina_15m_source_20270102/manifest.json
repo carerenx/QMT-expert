@@ -1,0 +1,69 @@
+{
+  "files": [
+    {
+      "file": "audit.py",
+      "source_bytes": 4315,
+      "source_sha256": "cda97d39821d3f663b116ede95669887d9647a954e3481a4184fb871c680f990",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "coverage.csv",
+      "source_bytes": 418,
+      "source_sha256": "29b9f5a3a204a7a71452dcd3b85bac496d59021b026d446e759a5dc6bd1e1df7",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "daily_audit.csv",
+      "source_bytes": 1039,
+      "source_sha256": "b15eeafcb53ca3297a7e4a5ff9320e53ed975a1145c1472c3fda003ef023dbe9",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "daily_comparison.csv",
+      "source_bytes": 123946,
+      "source_sha256": "83242b7b87dc263cf97f697571ef389cce4ebdfbdc30bb00dcc2dbee166b0b8b",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "download_sample.py",
+      "source_bytes": 1510,
+      "source_sha256": "de4a517d37c720162357ed9ce2c06a0a064ca24ada568dadaadd9778f4af7b1b",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "minute_audit.csv",
+      "source_bytes": 364,
+      "source_sha256": "097f89d4e5ad70617235ddc1ff0e43bc28ba64591d8b8205f7c07665811c0317",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "minute_comparison.csv",
+      "source_bytes": 130840,
+      "source_sha256": "71ab998a32b4a20481a00e3d6071f9faa5618d32bcb8141cd8c03b76822c9b43",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "report.md",
+      "source_bytes": 1679,
+      "source_sha256": "b94e235c7610dcc5423ffb0ec03d1b01b293deb6ff7661458345cc2dd2fc557d",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "source_manifest.json",
+      "source_bytes": 2763,
+      "source_sha256": "1d4bbc67a8b67b2bbb241e1b87d1f9f9e38831f9a45b0cd076a0224629034e51",
+      "archive": true,
+      "encoding": "raw"
+    }
+  ]
+}
