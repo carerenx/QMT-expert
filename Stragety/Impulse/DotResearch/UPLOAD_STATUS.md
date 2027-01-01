@@ -79,3 +79,5 @@ Forty-fifth study: 13 new stock close dates and actual Tencent opening crosschec
 Forty-sixth study: risk decomposition across regimes. [Report and aggregate evidence](20270102/dot_risk_decomposition_20270102/report.md). High residual-risk negative diagnostic and no long-only promotion. Next: bear pre-pulse salience and pulse risk decomposition.
 
 Forty-seventh study: pre-pulse bear salience historical falsification. [Report and aggregate evidence](20270102/dot_bear_salience_prepulse_20270102/report.md). Failed 33 dates; no promotion. Next: systemic vs residual pulse risk.
+
+Forty-eighth study: pulse risk component daily analogue. [Report and aggregate evidence](20270102/dot_pulse_risk_split_20270102/report.md). Acute dip relative candidate; real-minute 19 events pending, no promotion.

@@ -127,3 +127,5 @@
 - [Systematic beta, idiosyncratic volatility and total volatility](20270102/dot_risk_decomposition_20270102/report.md)
 
 - [Bear pre-pulse salience: historical falsification outside rebound episode](20270102/dot_bear_salience_prepulse_20270102/report.md)
+
+- [Systematic vs idiosyncratic risk in broad-index pulse daily analogue](20270102/dot_pulse_risk_split_20270102/report.md)
