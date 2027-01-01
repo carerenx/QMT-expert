@@ -1,0 +1,19 @@
+{
+  "rows": {
+    "peer_rounds.csv": 5710,
+    "rolling_rounds.csv": 11748,
+    "directional_rounds.csv": 1704
+  },
+  "rolling_training_month_groups": 340,
+  "rolling_fit_cutoffs": 1020,
+  "directional_fit_cutoffs": 6135,
+  "directional_links": 2045,
+  "breadth_paths": 138,
+  "sample_peer_links_verified": 1690,
+  "no_group_confirmed": 146,
+  "sample_months": [
+    "2021-01",
+    "2024-09",
+    "2026-07"
+  ]
+}

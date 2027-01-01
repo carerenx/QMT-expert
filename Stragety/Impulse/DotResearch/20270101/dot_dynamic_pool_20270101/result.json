@@ -1,0 +1,71 @@
+{
+  "stocks": 972,
+  "groups": {
+    "original": 105,
+    "E": 134,
+    "F": 123,
+    "C": 127,
+    "D": 123,
+    "V84": 257,
+    "peer72": 103,
+    "external": 867,
+    "all": 972
+  },
+  "monthly_periods": 66,
+  "pulse_events": 58,
+  "monthly_paths": 2376,
+  "pulse_paths": 2088,
+  "monthly_gate": {
+    "liq": {
+      "passed": [],
+      "pass_gate": false
+    },
+    "M120": {
+      "passed": [],
+      "pass_gate": false
+    },
+    "M240": {
+      "passed": [],
+      "pass_gate": false
+    },
+    "Q": {
+      "passed": [],
+      "pass_gate": false
+    }
+  },
+  "pulse_gate": {
+    "liq": {
+      "passed": [],
+      "pass_gate": false
+    },
+    "M120": {
+      "passed": [],
+      "pass_gate": false
+    },
+    "M240": {
+      "passed": [],
+      "pass_gate": false
+    },
+    "Q": {
+      "passed": [],
+      "pass_gate": false
+    }
+  },
+  "coverage": {
+    "False": {
+      "n": 1889,
+      "median_turnover": 19330817.146,
+      "index300": 18,
+      "median_cap": 4841384698.39
+    },
+    "True": {
+      "n": 971,
+      "median_turnover": 40349357.049,
+      "index300": 253,
+      "median_cap": 13473600000.0
+    },
+    "included_outside_profile": [
+      "000927"
+    ]
+  }
+}

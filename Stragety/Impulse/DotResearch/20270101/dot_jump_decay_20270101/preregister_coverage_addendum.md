@@ -1,0 +1,1 @@
+First formation check found F 2024-09-25 supplemental only 18 eligible stocks before any execution or results saved. Rank16-20 with fewer than five names is recorded unavailable and not included in that band statistics; all top5 and remaining fully defined bands continue. No outcome-based exclusion.
