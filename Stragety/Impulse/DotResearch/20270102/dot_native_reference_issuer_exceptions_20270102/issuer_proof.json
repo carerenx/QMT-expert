@@ -1,0 +1,36 @@
+[
+  {
+    "code": "600030",
+    "event": "rights offering 1.5 per 10 at 14.43, record 2022-01-18, ex 2022-01-27, new shares listed 2022-02-15",
+    "source": [
+      "https://www.95579.com/ueditor/jsp/upload/file/20220117/1642385015764071251.pdf",
+      "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2023-03-31/600030_20230331_ZC8J.pdf"
+    ],
+    "reference_formula": "(25.7+1.5/10*14.43)/(1+1.5/10)=24.23043, source 24.23"
+  },
+  {
+    "code": "601601",
+    "event": "2020 annual cash dividend 1.20 plus 30th anniversary 0.10, Jun 2021 actual implemented",
+    "source": [
+      "https://www.cpic.com.cn/upload/resources/file/2021/03/28/55683.pdf",
+      "https://www.cpic.com.cn/upload/resources/file/2021/09/27/60892.pdf"
+    ],
+    "reference_formula": "original 28.87 minus omitted 0.10 = 28.77; actual paid gross 1.30, original gross 1.20"
+  },
+  {
+    "code": "000651",
+    "event": "2020 annual distribution 3 per share excluding repurchase; exchange virtual distribution 16,752,531,495/6,015,730,878=2.78479; source reference ~43.32 instead of native 43.10",
+    "source": [
+      "https://static.cninfo.com.cn/finalpage/2021-08-14/1210747699.PDF",
+      "https://disc.static.szse.cn/disc/disk03/finalpage/2022-07-29/f1bcbfd5-1827-4754-813a-4daab09c217f.PDF"
+    ]
+  },
+  {
+    "code": "000333",
+    "event": "2020 actual distribution 1.6005847 per share excluding repurchased shares, exchange virtual price base per all shares 1.57",
+    "source": [
+      "https://static.cninfo.com.cn/finalpage/2024-12-13/1222018328.PDF",
+      "https://epaper.cs.com.cn/zgzqb/html/2021-05/27/nw.D110000zgzqb_20210527_2-B012.htm"
+    ]
+  }
+]

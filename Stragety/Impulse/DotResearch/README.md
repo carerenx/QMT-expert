@@ -433,3 +433,5 @@ Study 197: 原始席位整手可买性保持的剩余风险预算. [Report and a
 Study 198: 一手保留剩余预算9账户真实分钟风险复核. [Report and aggregate evidence](20270102/dot_lot_residual_actual_minute_risk_20270102/report.md).
 
 Study 199: 剩余预算60个原生同钟事件的真正配对鲁棒性. [Report and aggregate evidence](20270102/dot_lot_residual_paired_episode_20270102/report.md).
+
+Study 200: 公开发行人证据确认原参考价的配股、特别分红与差异化除息遗漏. [Report and aggregate evidence](20270102/dot_native_reference_issuer_exceptions_20270102/report.md).
