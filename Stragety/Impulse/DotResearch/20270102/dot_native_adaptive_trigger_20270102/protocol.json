@@ -1,0 +1,9 @@
+{
+  "rule": "frequency-calibrated quantile thresholds fixed 2020 observed raw pulse frequency, prior252 actual raw moves only, min200; magnitude floor half original. Volatility-scale alternative 2020 sigma median, prior 20d daily close vol, same floor. No strategy returns used to calibrate.",
+  "training_dip_frequency": 0.08108108108108109,
+  "training_jump_frequency": 0.12162162162162163,
+  "training_sigma": 0.011592891875657891,
+  "raw_original_dates_matched": 1353,
+  "source_sha": "f4931feede481d66882655a91042218bfc33b1071be5bc2fcb02d94fe42eed29",
+  "note": "2026 Aug21-Oct19 actual minute gap is not filled; old continuous exact training/execution through Aug6 only."
+}

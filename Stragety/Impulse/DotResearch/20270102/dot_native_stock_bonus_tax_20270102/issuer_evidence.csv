@@ -1,0 +1,8 @@
+code,date,gross,actual_reference_cash,split,payment,source,kind
+000725,2026-06-18,0.056,0.0559537,1.0,2026-06-18,https://disc.static.szse.cn/disc/disk03/finalpage/2026-06-12/fcfc3b98-8b35-40a2-ad45-fcc67f21f02b.PDF,cash; different virtual reference
+002241,2021-05-20,0.15,0.1462562,1.0,2021-05-20,https://qxb-pdf-osscache.qixin.com/AnBaseinfo/8fb0d2b7d8420ae781e6b3780405d9e2.PDF,cash; different virtual reference
+600150,2022-08-16,0.03,0.03,1.0,2022-08-16,"verified issuer disclosure local PDF, SHA256 3d9474e8df56ea3dc635bf51ec26314793f5f71ecb7ba5bdc24ad92ec6149c2b",cash
+600392,2026-07-17,0.3,0.3,1.0,2026-07-17,https://static.cninfo.com.cn/finalpage/2026-07-11/1225418600.PDF,cash
+600522,2026-07-15,0.26,0.2597196483694275,1.0,2026-07-15,https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12435878,cash; different virtual reference
+600570,2022-08-18,0.1,0.09999494102358324,1.3,2022-08-18,https://static.cninfo.com.cn/finalpage/2022-08-12/1214275005.PDF,cash and bonus shares from profits; new shares listed 2022-08-19; nominal1 per share
+600584,2026-06-23,0.1,0.1,1.0,2026-06-23,https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12394589&stockid=600584,cash

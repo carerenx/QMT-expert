@@ -349,3 +349,25 @@ Study 180: Historical seven-stock-pool diversified high-volatility basket: 1,064
 Study 181: 61 actual pre-entry daily reference snapshots for the independent diversified basket, 27 newly fetched.. [Report and aggregate evidence](20270102/dot_external_late_60day_reference_20270102/report.md).
 
 Study 182: Independent actual seven-group diversification validation: correlation falls, five-capital returns decline in every changed group.. [Report and aggregate evidence](20270102/dot_dip_diverse_late_20270102/report.md).
+
+Study 183: Exact original closed-clock continuous mode isolation: neither dip-only nor jump-only outperforms both modes.. [Report and aggregate evidence](20270102/dot_native_mode_isolation_20270102/report.md).
+
+Study 184: Removing one mode's original clock lock: dip-only gains no new dip entries; jump-only adds opportunities but weakens return/risk.. [Report and aggregate evidence](20270102/dot_native_mode_unlock_20270102/report.md).
+
+Study 185: Prior-only quantile/volatility adaptive thresholds: exact original continuous quantile variants sharply lower returns; volatility initially blocked by issuer listing guard.. [Report and aggregate evidence](20270102/dot_native_adaptive_trigger_20270102/report.md).
+
+Study 186: Issuer-confirmed 000625 2021-07-01 new share availability resolves actual alternate threshold replay; volatility trigger still fails.. [Report and aggregate evidence](20270102/dot_adaptive_trigger_listing_verified_20270102/report.md).
+
+Study 187: Actual new native cash + genuine post-close repo quotes: safety-and-fee gate no historical collision but very small benefit.. [Report and aggregate evidence](20270102/dot_repo_actual_late_cash_validation_20270102/report.md).
+
+Study 188: Independent original cash ledger confirms existing 20% ordinary dividend netting and conservative archived payment delay.. [Report and aggregate evidence](20270102/dot_native_dividend_tax_audit_20270102/report.md).
+
+Study 189: Independent 40 continuous true-minute equity reconstructions; 25,776 fills, actual peak-to-trough risk differs from end-of-day.. [Report and aggregate evidence](20270102/dot_native_actual_minute_risk_20270102/report.md).
+
+Study 190: Issuer-verified bonus-share tax correction: exact six continuous accounts; final equity lower 6/12/18 yuan, all original fills unchanged.. [Report and aggregate evidence](20270102/dot_native_stock_bonus_tax_20270102/report.md).
+
+Study 191: New broad-dip breadth independently verified at 11%; 56 exact reduced-risk paths show full native budget retains value.. [Report and aggregate evidence](20270102/dot_late_breadth_native_validation_20270102/report.md).
+
+Study 192: Actual 10:00 cross-stock breadth differentiates repair versus continuing shock; no stable incremental budget gate.. [Report and aggregate evidence](20270102/dot_intraday_breadth_transition_pulse_20270102/report.md).
+
+Study 193: Documented normal public quote protocol gap probe fails both ordinary handshakes; no invented historical minute rows.. [Report and aggregate evidence](20270102/dot_tdx_public_minute_probe_20270102/report.md).

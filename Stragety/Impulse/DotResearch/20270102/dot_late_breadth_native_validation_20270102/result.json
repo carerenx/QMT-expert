@@ -1,0 +1,11 @@
+{
+  "groups": 7,
+  "one_independent_time_event": true,
+  "paths": 56,
+  "valid": 56,
+  "invalid": 0,
+  "settled": 56,
+  "audited_fills": 345,
+  "source_sha": "ce814dab77a60de4d34318061464c963b37747d4569a671216e0d52f334b27f6",
+  "frozen_rank_sha": "4042f0d5be0943259faf6a970c758018f10045d47995574041d43c4dbd7e8304"
+}

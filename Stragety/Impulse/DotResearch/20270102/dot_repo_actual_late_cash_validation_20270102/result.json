@@ -1,0 +1,9 @@
+{
+  "accounts": 576,
+  "actual_fill_proxy_rows": 2536,
+  "safe_accounts": 192,
+  "safe_collisions": 0,
+  "all_collisions": 12,
+  "actual_native_dates": 34,
+  "source": "actual tail bars and exact original late native fixed-order cash compatibility; hypothetical not brokerage-confirmed"
+}

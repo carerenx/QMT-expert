@@ -1,0 +1,5 @@
+{
+  "method": "independently reconstruct original 2/3/5w actual simulated fill cash and shares from archived corporate actions; verify native historical_core already applies 0.8 times gross dividend; compare original modeled i+5 to net archived payment-field scenario, do not deduct twice; no actual personal tax status assumed; fixed-order compatibility, not adaptive rerun.",
+  "tax_rule": "China State Tax Administration 2015-101; individual publicly traded shares <=1 month full income at 20%, withholding on transfer; native already conservatively nets 20% of all ordinary stock cash dividend, not a claim of the actual investor status.",
+  "official_source": "https://www.chinatax.gov.cn/chinatax/n810341/n810755/c1797427/content.html"
+}

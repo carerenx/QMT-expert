@@ -1,0 +1,10 @@
+{
+  "scope": "ordinary individual stock bonus nominal 1 yuan, <=1month tax20% stress; no personal user tax conclusion. Native already nets 20% cash dividend, but 600570 actual issuer shares were distributed bonus shares, not capital conversion. Conservative extra tax reserve from ex date for fixed-order compatibility; exact dynamic replay later keeps same model cash receipt delay.",
+  "tax_sources": [
+    "https://www.chinatax.gov.cn/chinatax/n810341/n810755/c1797427/content.html",
+    "https://www.csrc.gov.cn/shenzhen/c105614/c1575308/content.shtml",
+    "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5193235/content.html"
+  ],
+  "issuer_notices_verified": 7,
+  "not_production": "isolated research files only"
+}

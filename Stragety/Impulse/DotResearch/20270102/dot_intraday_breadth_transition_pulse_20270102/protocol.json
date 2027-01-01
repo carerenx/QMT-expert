@@ -1,0 +1,4 @@
+{
+  "mechanism": "actual 10:00 traded-price breadth in other six disjoint historical stock pools, prior public full-market 5d breadth. Dip early repair = prior up5<=20% and 10am peer up>=50%; continuing shock = prior broad and peer up<=35%; otherwise mixed. Jump broad participation >=65%. Fixed no optimization, date-level actual minute outcomes.",
+  "diagnostic": "same original stock target paths; factor tests only ideal return weights vs matched mean exposure; no claim of reallocated actual 100-lot orders unless independent evidence. Missing new stock 10am quotes bounded, not assumed negative."
+}

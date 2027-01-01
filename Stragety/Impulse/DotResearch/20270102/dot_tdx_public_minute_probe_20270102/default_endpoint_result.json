@@ -1,0 +1,7 @@
+[
+  {
+    "name": "normal_connect",
+    "error": "ResponseHeaderRecvFails",
+    "detail": "head_buf is not 0x10 : b''"
+  }
+]

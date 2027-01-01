@@ -1,0 +1,8 @@
+{
+  "accounts": 3,
+  "unique_held_actions": 7,
+  "held_dividends": 21,
+  "unknown_payment_events": 0,
+  "source_sha": "646e5eed93147d0e50bf8a04510b55d821f6567a6125bbf95b9c1e7327bacfdb",
+  "note": "native historical_core uses 0.8 gross stock dividends; no second deduction; archived payment field scenario not issuer verification of every payout"
+}

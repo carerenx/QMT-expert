@@ -1,0 +1,11 @@
+{
+  "rule": "only suppress the fresh disallowed mode after exact original dual-source agreement; do not reserve its holding lock; permitted mode unchanged selection, confirmation, and execution; compare original and preserved-clock isolation. Isolated offline wrapper, no live order.",
+  "source_hashes": {
+    "paired_journal_core.py": "187baad7407e4e33d49b99ee35cd3a0e8340ffd762d50bec63f89d2285657412",
+    "order_journal.py": "49ed2983b41064790394e295c077bb4930bc9130e0d61e6273909c8ad5bb61c8",
+    "budget_checkpoint.py": "553b0038c0206d7695f2d29617980fe53fb2a72e1b6217a20b25de82040d27a0",
+    "paired_replay_core.py": "b25a32cf917ed43daff440e7f65b87b50896980b360c3adc77da2480d7596eed",
+    "rolling_core.py": "836c75db22b365a7cc36074851d50fb2c855341184df2217badd60d9c83d44e3",
+    "observation_core.py": "a3db2076154875cf47c93e270aa60eea13682c71190c3818e3ff814828600617"
+  }
+}

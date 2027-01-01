@@ -1,0 +1,8 @@
+{
+  "historical_stock_paths": 39852,
+  "state_rows": 294,
+  "outcomes": 289,
+  "dates": 42,
+  "new_breadth_uncertain": 0,
+  "source": "real actual minute10 stock prices, prior snapshot breadth, original actual minute outcomes; one new time date only"
+}

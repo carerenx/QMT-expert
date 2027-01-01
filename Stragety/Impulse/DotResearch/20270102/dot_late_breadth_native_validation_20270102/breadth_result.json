@@ -1,0 +1,6 @@
+{
+  "sources": 3,
+  "same_state": true,
+  "source_sha": "89e32891df5af3fa93ea961ace5ab2af8a8e091ec7eb8eb2e2fb5a185c541c0f",
+  "decision": "freeze original threshold up5<=20% from existing continuous budget candidate"
+}

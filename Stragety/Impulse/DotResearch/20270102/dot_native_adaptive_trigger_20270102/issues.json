@@ -1,0 +1,12 @@
+[
+  {
+    "capital": 50000,
+    "policy": "vol_both",
+    "error": "ValueError: unverified listing"
+  },
+  {
+    "capital": 30000,
+    "policy": "vol_both",
+    "error": "ValueError: unverified listing"
+  }
+]

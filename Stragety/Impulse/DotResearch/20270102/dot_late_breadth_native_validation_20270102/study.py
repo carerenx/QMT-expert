@@ -1,0 +1,12 @@
+from pathlib import Path
+import pandas as pd,numpy as np,json,hashlib
+R=Path(r'C:\01MyProject\QMT-expert\output\impulse');O=R/'dot_late_breadth_native_validation_20270102';O.mkdir(exist_ok=True);U=R/'dot_all_monthly_universe_20270102';S=R/'dot_external_late_60day_reference_20270102';A=np.load(U/'raw_daily.npz');Z=np.load(U/'adjusted_daily.npz');Z1=np.load(R/'dot_weekly_actual_market_20270102/weekly_verified_adjusted.npz');C=list(A['codes']);cm={c:k for k,c in enumerate(C)};d=pd.DatetimeIndex(pd.to_datetime(A['dates']));date='2026-11-18';j=d.get_loc(pd.Timestamp(date));Q=pd.read_csv(S/'raw'/(date+'.csv'),dtype={'code':str,'tradestatus':str,'isST':str});Q=Q[Q.code.isin(cm)&Q.code.str.match(r'^(sh\.(600|601|603|605|688|689)|sz\.(000|001|002|003|300|301))\d{3}$')].copy();k=np.array([cm[c] for c in Q.code]);a=Q[['open','high','low','close']].astype(float).to_numpy();x=np.stack([A[f][j,k] for f in ['open','high','low','close']],axis=1);good=(Q.tradestatus=='1').to_numpy()&A['valid'][j,k]&(abs(a-x).max(1)<.005)&(Q.isST=='0').to_numpy();rows=[]
+for label,z in [('original_reference',Z),('verified_reference',Z1)]:
+ v=z['adj_close'];seg=z['segment'];ret=v[j,k]/v[j-5,k]-1;ok=good&np.isfinite(ret)&(seg[j,k]==seg[j-5,k]);rows.append(dict(source=label,date=date,eligible=int(ok.sum()),up5=float((ret[ok]>0).mean()),broad=bool((ret[ok]>0).mean()<=.2)))
+# Independent six actual daily snapshots compute five close/reference returns directly, no inferred corporate actions.
+logs=[]
+for dt in d[j-4:j+1]:
+ T=pd.read_csv(S/'raw'/(str(dt.date())+'.csv'),dtype={'code':str,'tradestatus':str}).set_index('code').reindex(Q.code);p=T.close.astype(float).to_numpy();r=T.preclose.astype(float).to_numpy();t=T.tradestatus.to_numpy();valid=np.isfinite(p)&np.isfinite(r)&(p>0)&(r>0)&((t=='1')|((t=='0')&(abs(p/r-1)<1e-8)));logs.append(np.where(valid,np.log(p/r),np.nan))
+v=np.array(logs);ok=good&np.isfinite(v).all(0);res=np.sum(v[:,ok],axis=0);rows.append(dict(source='actual5_daily_reference',date=date,eligible=int(ok.sum()),up5=float((res>0).mean()),broad=bool((res>0).mean()<=.2)))
+P=pd.DataFrame(rows);P.to_csv(O/'breadth_audit.csv',index=False);(O/'result.json').write_text(json.dumps(dict(sources=len(P),same_state=bool(P.broad.nunique()==1),source_sha=hashlib.sha256((S/'source_manifest.json').read_bytes()).hexdigest(),decision='freeze original threshold up5<=20% from existing continuous budget candidate'),indent=2));print(P.to_string(index=False),flush=True)
+

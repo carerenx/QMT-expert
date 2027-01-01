@@ -1,0 +1,4 @@
+{
+  "rule": "keep all original dip/jump decisions, targets and holding lock. Only cash allocated by mode: dip-only, jump-only, half jump. Exact native continuous ledger, no quota, no release of lock to create new opportunity. Not optimized; independent date sample still limited.",
+  "comparison": "existing exact continuous baseline; same initial capital; 2021-26; actual trade, risk and omissions"
+}
