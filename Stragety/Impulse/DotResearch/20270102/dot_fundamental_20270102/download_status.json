@@ -1,0 +1,16 @@
+[
+  {
+    "file": "balance_sheet.parquet",
+    "size": 11602379,
+    "sha": "4ffa74b1a151130a4618ff530f4c107ebf7d6673ce55895806e0fdacb5eaa2b7"
+  },
+  {
+    "file": "cash_flow.parquet",
+    "error": ""
+  },
+  {
+    "file": "profit_sheet.parquet",
+    "size": 7806058,
+    "sha": "08159d97f9ae175fb1b7d5e1d299f011534db4d9d46a195f0caacb9ccf686c19"
+  }
+]

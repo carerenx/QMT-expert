@@ -57,3 +57,5 @@ Thirty-fourth study: daily gap and intraday states, gap-up fade weak-stock relat
 Thirty-fifth study: two-minute-clock gap-up fade reversal falsification with all 972 minute codes excluded from peer states. [Report and aggregate evidence](20270102/dot_gap_fade_minute_20270102/report.md). Detailed derivatives local. Next: broad dynamic daily stock factors and market state interactions.
 
 Thirty-sixth study: wide-universe dynamic daily stock factor state maps. [Report and aggregate evidence](20270102/dot_wide_factor_state_20270102/report.md). No promotion. Next: point-in-time financial information and state mechanics.
+
+Thirty-seventh study: announcement-date financial quality/regime falsification. [Report and aggregate evidence](20270102/dot_fundamental_20270102/report.md). No promotion. Next: post-announcement earnings improvement.

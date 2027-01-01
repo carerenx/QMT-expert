@@ -1,0 +1,159 @@
+{
+  "files": [
+    {
+      "file": "5min_calendar.txt",
+      "source_bytes": 2085132,
+      "source_sha256": "f447ed3ee71fd70e1786acc4d83c4320c91b61cf5c9dbc7d8303487ba418f1fd",
+      "archive": false,
+      "retained_local": true,
+      "reason": "research-only raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "600000_close.bin",
+      "source_bytes": 397172,
+      "source_sha256": "51138abae1c919b79a2ceb68d30feca27fca41b6702dbd3c0abf7d99ae824344",
+      "archive": false,
+      "retained_local": true,
+      "reason": "research-only raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "600000_open.bin",
+      "source_bytes": 397172,
+      "source_sha256": "9a62d76bf36de88491a26919e91dcf57de2d6bc4874c58013757e3545b6d01a1",
+      "archive": false,
+      "retained_local": true,
+      "reason": "research-only raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "audit.json",
+      "source_bytes": 616,
+      "source_sha256": "50bef09067cf1133895143ef750e8ae0139477dba5c5b6e7c37c5008f9370154",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "balance_sheet.parquet",
+      "source_bytes": 11602379,
+      "source_sha256": "4ffa74b1a151130a4618ff530f4c107ebf7d6673ce55895806e0fdacb5eaa2b7",
+      "archive": false,
+      "retained_local": true,
+      "reason": "research-only raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "cash_flow.parquet",
+      "source_bytes": 7060183,
+      "source_sha256": "42d112c4698c10d2108a484e7992f6166547e670a1d77af7074fa6d0ffee92ed",
+      "archive": false,
+      "retained_local": true,
+      "reason": "research-only raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "cash_flow.partial",
+      "source_bytes": 6699735,
+      "source_sha256": "b7a177799d6954552088381fd56ca63a7089f5c36948d1fe3a6583c5c4b19b27",
+      "archive": false,
+      "retained_local": true,
+      "reason": "research-only raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "coverage.csv",
+      "source_bytes": 221,
+      "source_sha256": "f446a027dd90aae8c91aea0d3382930eb1f97b0f27f5bb984aa6eeeadad405c0",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "download_status.json",
+      "source_bytes": 365,
+      "source_sha256": "3135482c876c7ab73510286ce47d0be4a3b93f8c4a4c076101ead3325ff3b633",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "fetch.py",
+      "source_bytes": 1617,
+      "source_sha256": "66e7840e3a57d4d36b412064f546211d961bef16afc984915ad89e6ad0be876b",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "five_min_probe.py",
+      "source_bytes": 1124,
+      "source_sha256": "29687ef79b93f01aee23e71936509b65fab4f34f115b09e2e044d0e8ea379698",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "paths.csv",
+      "source_bytes": 1784262,
+      "source_sha256": "054d3d6db290541ab2ea9c8b1f0d119c1d548404d680f4bae2330f51868fd06d",
+      "archive": false,
+      "retained_local": true,
+      "reason": "research-only raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "profit_sheet.parquet",
+      "source_bytes": 7806058,
+      "source_sha256": "08159d97f9ae175fb1b7d5e1d299f011534db4d9d46a195f0caacb9ccf686c19",
+      "archive": false,
+      "retained_local": true,
+      "reason": "research-only raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "protocol.md",
+      "source_bytes": 1362,
+      "source_sha256": "539ca429881213b90cd8863d8c9b3d5be0e58581672af601350893a3ac86b6b3",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "report.md",
+      "source_bytes": 4360,
+      "source_sha256": "3b49cf20294e5cf7a1cdf10bce5cb70cf7e64dc99dfd2d5af8fd02fd7f931526",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "result.json",
+      "source_bytes": 665,
+      "source_sha256": "6846c11550f81f8d0b4d5802f4b9d212e2ddd4dbf4c356e18099510a0ac98105",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "source.json",
+      "source_bytes": 1470,
+      "source_sha256": "0332ea07180efe20e5fbb498ccc70517af83cb8da630ef08117d1c9c1fc601a6",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "state_summary.csv",
+      "source_bytes": 6949,
+      "source_sha256": "e32c4a8543fb730d9bd556d9b0f0a97b439a1b49487d11369ab93efd48b8163f",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "study.py",
+      "source_bytes": 6227,
+      "source_sha256": "5dc6f895c2daab240ff9e21cca3577209cec718a21da6b0de119bbb46f44af82",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "summary.csv",
+      "source_bytes": 121712,
+      "source_sha256": "243cd5cfc3e0d37273c8cf540f5c68ea160c97ddf42dd28480ce7194529f68b2",
+      "archive": true,
+      "encoding": "xz-split",
+      "parts": [
+        {
+          "file": "summary.csv.xz.part000",
+          "bytes": 35764,
+          "sha256": "637936b756077a36ceb45e0264521af182d0ca406e812528f006f5b7b074708d"
+        }
+      ]
+    }
+  ]
+}

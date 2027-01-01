@@ -1,0 +1,43 @@
+{
+  "repo": "https://huggingface.co/datasets/yifishbossman/financial-analyst-data-full",
+  "rev": "d16be984b73673c0db594cd33f777af1bff0babb",
+  "files": [
+    {
+      "type": "file",
+      "oid": "4eb778aa50c9a35ea531cd087891c7afe450c946",
+      "size": 11602379,
+      "lfs": {
+        "oid": "4ffa74b1a151130a4618ff530f4c107ebf7d6673ce55895806e0fdacb5eaa2b7",
+        "size": 11602379,
+        "pointerSize": 133
+      },
+      "xetHash": "4efbc7e7e4271db1c829e9bf0a99d2d94fc25ad6ec5995b645538393c6d2956b",
+      "path": "parquet/financial/balance_sheet.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "bc2018c499cd850d8c1ddac62d259d0bceb284c6",
+      "size": 7060183,
+      "lfs": {
+        "oid": "42d112c4698c10d2108a484e7992f6166547e670a1d77af7074fa6d0ffee92ed",
+        "size": 7060183,
+        "pointerSize": 132
+      },
+      "xetHash": "cda6c51acf1e83cc4b41a9e77bda7feab66680d81e390af02d2ee7dd631808ab",
+      "path": "parquet/financial/cash_flow.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "7099c93c800c401662a85dc81bcb292ec4266053",
+      "size": 7806058,
+      "lfs": {
+        "oid": "08159d97f9ae175fb1b7d5e1d299f011534db4d9d46a195f0caacb9ccf686c19",
+        "size": 7806058,
+        "pointerSize": 132
+      },
+      "xetHash": "8bc213fcb119aaa2b205df4e693ca2c3e21ea798b1b6fed62b4ee2b035aeaabe",
+      "path": "parquet/financial/profit_sheet.parquet"
+    }
+  ],
+  "license": "apache-2.0"
+}

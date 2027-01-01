@@ -105,3 +105,5 @@
 - [Gap-up fade reversal: independent breadth and two minute execution-clock tests](20270102/dot_gap_fade_minute_20270102/report.md)
 
 - [Wide-universe daily factor and market regime interaction](20270102/dot_wide_factor_state_20270102/report.md)
+
+- [Financial quality and market regime: announcement-date screening](20270102/dot_fundamental_20270102/report.md)
