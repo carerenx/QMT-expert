@@ -47,3 +47,5 @@ Twenty-ninth study: actual pulse source decomposition, strict 41 qualified event
 Thirtieth study: existing pulse risk-scaled budget compared to same-exposure benchmark. [Report and evidence](20270102/dot_pulse_risk_budget_20270102/report.md). No promotion. Next: independent dates/universe and new mechanism beyond size scaling.
 
 Thirty-first study: 4422-security independent daily data expansion and market breadth shock. [Report and aggregate reproducibility evidence](20270102/dot_wide_daily_20270102/report.md). Research-only source and detailed derivative events retained locally, hash verified. Next: price-limit stress and delayed discovery.
+
+Thirty-second study: market-wide price-limit pressure and stock selection. [Report and aggregate evidence](20270102/dot_limit_pressure_20270102/report.md). Detailed derivatives retained local with hashes. Next: first release and pressure persistence.
