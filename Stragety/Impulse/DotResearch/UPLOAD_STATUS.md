@@ -23,3 +23,5 @@ Seventeenth study: opening liquidity shock and breadth repair. [Report and selec
 Eighteenth study: index participation and breadth divergence. [Report and selected evidence](20270102/dot_participation_20270102/report.md). All output tables are hash-verified lossless archives. Next: pulse frequency and clustered shock exposure.
 
 Nineteenth study: pulse shock clustering and existing conditional refill. [Report and evidence](20270102/dot_pulse_cluster_20270102/report.md). Strict historical pairs and cross-pool proxy archive verified by hashes; no strategy promotion. Next: held-position recovery divergence and exit.
+
+Twentieth study: held-position recovery divergence and early exit. [Report and evidence](20270102/dot_pulse_exit_divergence_20270102/report.md). No promotion. Next: broaden independent tradable asset history, verify data first.

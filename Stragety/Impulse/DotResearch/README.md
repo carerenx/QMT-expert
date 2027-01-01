@@ -71,3 +71,5 @@
 - [Index participation and cross-sectional breadth divergence: fixed catchup and continuation](20270102/dot_participation_20270102/report.md)
 
 - [Acute-dip shock clustering and existing conditional refill: strict paired evidence](20270102/dot_pulse_cluster_20270102/report.md)
+
+- [Acute-dip held-position recovery divergence and early exit rejection](20270102/dot_pulse_exit_divergence_20270102/report.md)

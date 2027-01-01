@@ -1,0 +1,97 @@
+{
+  "files": [
+    {
+      "file": "conditions.csv",
+      "source_bytes": 17399,
+      "source_sha256": "8fc8312c97f854bcc468a8d098c95493d1235017186fa51167d2532ff07341ec",
+      "parts": [
+        {
+          "name": "conditions.csv",
+          "sha256": "8fc8312c97f854bcc468a8d098c95493d1235017186fa51167d2532ff07341ec",
+          "bytes": 17399
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "paths.csv",
+      "source_bytes": 55320,
+      "source_sha256": "fc8994bed1949ed25e582f02d3df46456ac3c1968327e39be7d9a0d12bf66c63",
+      "parts": [
+        {
+          "name": "paths.csv",
+          "sha256": "fc8994bed1949ed25e582f02d3df46456ac3c1968327e39be7d9a0d12bf66c63",
+          "bytes": 55320
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "preregister.md",
+      "source_bytes": 955,
+      "source_sha256": "387d12ea4410355bb7e8c931fe3357cf5cf2a919f16f6bd7b2d75c967b0ebef8",
+      "parts": [
+        {
+          "name": "preregister.md",
+          "sha256": "387d12ea4410355bb7e8c931fe3357cf5cf2a919f16f6bd7b2d75c967b0ebef8",
+          "bytes": 955
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "report.md",
+      "source_bytes": 3673,
+      "source_sha256": "8ed923ee7a1185511c0c2d48e310145a983bfcd6600997af5689e829b6384156",
+      "parts": [
+        {
+          "name": "report.md",
+          "sha256": "8ed923ee7a1185511c0c2d48e310145a983bfcd6600997af5689e829b6384156",
+          "bytes": 3673
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "result.json",
+      "source_bytes": 82,
+      "source_sha256": "0dadaafe79e0e7bdeea178d442c2c1c6aaca4a4a2903c2de82dfb5585263d8f1",
+      "parts": [
+        {
+          "name": "result.json",
+          "sha256": "0dadaafe79e0e7bdeea178d442c2c1c6aaca4a4a2903c2de82dfb5585263d8f1",
+          "bytes": 82
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "study.py",
+      "source_bytes": 4743,
+      "source_sha256": "2d5e5c9d8f809289b417d7a9f3087008da7ef449322ca30983e90dd1a5f33f0a",
+      "parts": [
+        {
+          "name": "study.py",
+          "sha256": "2d5e5c9d8f809289b417d7a9f3087008da7ef449322ca30983e90dd1a5f33f0a",
+          "bytes": 4743
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "summary.csv",
+      "source_bytes": 38593,
+      "source_sha256": "22d373396dc56e04d1381eb809a8a6f204b9d206c91457837c2baf3f45197150",
+      "parts": [
+        {
+          "name": "summary.csv",
+          "sha256": "22d373396dc56e04d1381eb809a8a6f204b9d206c91457837c2baf3f45197150",
+          "bytes": 38593
+        }
+      ],
+      "encoding": "raw"
+    }
+  ],
+  "input_reader_sha256": "cee10759a41a32219f36c3361daa18ccf9cae849b8b6a2b8463134a3012a3f9e",
+  "v308_pairs_sha256": "3342c50afed2a0b5d9c21d33a334686287aa85c72a5bd6e6a5745e9fe705becf"
+}
