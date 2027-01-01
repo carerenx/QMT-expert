@@ -81,3 +81,5 @@ Forty-sixth study: risk decomposition across regimes. [Report and aggregate evid
 Forty-seventh study: pre-pulse bear salience historical falsification. [Report and aggregate evidence](20270102/dot_bear_salience_prepulse_20270102/report.md). Failed 33 dates; no promotion. Next: systemic vs residual pulse risk.
 
 Forty-eighth study: pulse risk component daily analogue. [Report and aggregate evidence](20270102/dot_pulse_risk_split_20270102/report.md). Acute dip relative candidate; real-minute 19 events pending, no promotion.
+
+Forty-ninth study: strict 1064 dip-event minute accounts. [Report and aggregate evidence](20270102/dot_pulse_systemic_minute_20270102/report.md). Systemic-risk variants failed versus original. Next: cross-asset macro state mechanism.

@@ -1,0 +1,116 @@
+{
+  "files": [
+    {
+      "file": "daily.csv",
+      "source_bytes": 2034082,
+      "source_sha256": "12e4d62a015e4cc686d75dd59a07d00555dd0c59157f95f021a06d0f307adf5d",
+      "archive": false,
+      "retained_local": true,
+      "reason": "research-only individual event/order/stock detail; aggregate and code provided"
+    },
+    {
+      "file": "execution_summary.csv",
+      "source_bytes": 576,
+      "source_sha256": "116c0723ea01427dc86b869fb1aa93137202b416ef27f3f1415481ce71745242",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "fills.csv",
+      "source_bytes": 1947429,
+      "source_sha256": "d159f0ece704c451d94147168af61c45d2014a773171a9c99ca0569bef114765",
+      "archive": false,
+      "retained_local": true,
+      "reason": "research-only individual event/order/stock detail; aggregate and code provided"
+    },
+    {
+      "file": "invalid_quotes.csv",
+      "source_bytes": 994,
+      "source_sha256": "21854844b3bf55ac08e57e5eb6dd336b540c94512cfc6b787ee1cf9fe0ea76ce",
+      "archive": false,
+      "retained_local": true,
+      "reason": "research-only individual event/order/stock detail; aggregate and code provided"
+    },
+    {
+      "file": "issues.csv",
+      "source_bytes": 714,
+      "source_sha256": "da6b0686c68b62462b1fe82cd234fd996b7a733d2463f437f27e5a1ca0313dd2",
+      "archive": false,
+      "retained_local": true,
+      "reason": "research-only individual event/order/stock detail; aggregate and code provided"
+    },
+    {
+      "file": "native_compare.json",
+      "source_bytes": 103,
+      "source_sha256": "761f68bb3180d36bb3cb591e74661bb98afe11c8c6a77031805f040fed56ea10",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "orders.csv",
+      "source_bytes": 1522525,
+      "source_sha256": "81e587f1cb705b89d0f8dd2776b77102770945ce5f6ad36a81cc662e52a1ac9b",
+      "archive": false,
+      "retained_local": true,
+      "reason": "research-only individual event/order/stock detail; aggregate and code provided"
+    },
+    {
+      "file": "plans.csv",
+      "source_bytes": 67081,
+      "source_sha256": "4b8fd0fb660210b8e87c57a881d03639ad07db6becfe5d35de35b94d5095c6a2",
+      "archive": false,
+      "retained_local": true,
+      "reason": "research-only individual event/order/stock detail; aggregate and code provided"
+    },
+    {
+      "file": "protocol.md",
+      "source_bytes": 1684,
+      "source_sha256": "6d30d3b23709a670190bc79a25383f1d698aadcb8b2039e761b76cb0f8fd4490",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "report.md",
+      "source_bytes": 4551,
+      "source_sha256": "cd8b6befa445c71af96d6a66d509a540763c3608f1cb2c2e2dc5e6ea2f3ec237",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "result.json",
+      "source_bytes": 818,
+      "source_sha256": "110c38b610ed390c3eb51dd8e23ade2711321c9b11f0b45e99ec3806392095ca",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "rounds.csv",
+      "source_bytes": 325561,
+      "source_sha256": "cb49426ef950bfd423551a8423662d00e9d8706151765f9b5966cbc18ab03938",
+      "archive": false,
+      "retained_local": true,
+      "reason": "research-only individual event/order/stock detail; aggregate and code provided"
+    },
+    {
+      "file": "study.py",
+      "source_bytes": 18709,
+      "source_sha256": "608a5b396bbbb8330bad687d1d974ac84064b8293453a98a188f8f9d1c3b4731",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "summary.csv",
+      "source_bytes": 98591,
+      "source_sha256": "d1e87549948a7e8153de54d15c655c07b3f696a77ecc7c5768031f2cfca41ee9",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "summary.py",
+      "source_bytes": 2625,
+      "source_sha256": "c82d6dd464f2bf96bd22d58d9fd2c2e9890e7e9fcdf600e8bf15f8a649bbc5d6",
+      "archive": true,
+      "encoding": "raw"
+    }
+  ]
+}
