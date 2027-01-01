@@ -1,0 +1,15 @@
+{
+  "stocks": 972,
+  "groups": 7,
+  "daily_states": 9401,
+  "candidates": 18802,
+  "first": "2021-01-06",
+  "last": "2026-07-23",
+  "valid_future": 9401,
+  "state_counts": {
+    "quiet": 2645,
+    "structural": 2372,
+    "sys_down": 2225,
+    "sys_up": 2159
+  }
+}

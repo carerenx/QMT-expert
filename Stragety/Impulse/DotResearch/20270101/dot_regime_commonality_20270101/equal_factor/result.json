@@ -1,0 +1,21 @@
+{
+  "paths": 25080,
+  "gate": {
+    "struct_mom": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "struct_rev": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "hybrid_mom": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "hybrid_rev": {
+      "groups": [],
+      "pass_gate": false
+    }
+  }
+}

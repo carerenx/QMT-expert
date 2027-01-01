@@ -11,3 +11,5 @@ Research index: [README.md](README.md). This completes the scheduled evidence ba
 Subsequent industry attribution and sector-basket study: the twelfth report, evidence, and reproducibility files are archived at [20270101/dot_regime_industry_20270101/report.md](20270101/dot_regime_industry_20270101/report.md). Large compressed result tables can be reconstructed in manifest part order; source SHA-256 is recorded.
 
 Thirteenth study: market-state first transitions, maturity and state-driven exits. [Report and archive](20270101/dot_regime_transition_20270101/report.md). Large tables use lossless XZ parts in manifest order; duplicate identical bytes reference the first archived path.
+
+Fourteenth study: systemic and structural market regimes, three common-factor measurements and strategy complementarity. [Report and selected reproducibility evidence](20270101/dot_regime_commonality_20270101/report.md). Deduplicated deterministic intermediate joins remain local with original SHA-256 in the manifest.
