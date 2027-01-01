@@ -71,3 +71,5 @@ Forty-first study: 40-session slow low-volatility cash ledger. [Report and aggre
 Forty-second study: walk-forward strategy admission. [Report and aggregate evidence](20270102/dot_walkforward_policy_20270102/report.md). Strict gate sparse; no promotion. Next: slow low-volatility minute account.
 
 Forty-third study: slow low-volatility minute account. [Report and aggregate evidence](20270102/dot_slow_lowvol_minute_20270102/report.md). No promotion; cash/size bottleneck verified. Next: risk decomposition and execution mechanism.
+
+Forty-fourth study: slow strategy 10 vs 60 minute execution window. [Report and aggregate evidence](20270102/dot_slow_lowvol_window_20270102/report.md). Material capacity improvement, no investment promotion. Next: independent new daily snapshots.

@@ -119,3 +119,5 @@
 - [Walk-forward market-state policy selection with strict gate](20270102/dot_walkforward_policy_20270102/report.md)
 
 - [Slow low-volatility real-minute shares, capacity and cash ledger](20270102/dot_slow_lowvol_minute_20270102/report.md)
+
+- [Isolated execution-window capacity experiment: 10 versus 60 minutes](20270102/dot_slow_lowvol_window_20270102/report.md)
