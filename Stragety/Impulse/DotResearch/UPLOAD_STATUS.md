@@ -161,3 +161,15 @@ Study 86: Historical industry and index quarterly snapshots: 87 point-in-time-sc
 Study 87: 149 bear turnaround events continuous 3/5w cash accounts: only 2–2.6% annualized, no production promotion. [Report and aggregate evidence](20270102/dot_forecast_turnaround_cash_20270102/report.md).
 
 Study 88: Dynamic historical CSI300/500 breadth rotation: continuous net-turnover accounts reject simple momentum and bear cash gate. [Report and aggregate evidence](20270102/dot_dynamic_index_rotation_20270102/report.md).
+
+Study 89: Same-pool dynamic industry value rank versus static classifications: 40-day candidate survives, no robust upgrade. [Report and aggregate evidence](20270102/dot_dynamic_industry_value_20270102/report.md).
+
+Study 90: Persistent bear-to-nonbear transition: promising recent high-volatility path disappears after episode clustering and early-window checks. [Report and aggregate evidence](20270102/dot_regime_duration_transition_20270102/report.md).
+
+Study 91: Actual reported earnings outside previously disclosed forecast range: 9074 events, clustered exact-industry matching rejects robust surprise strategy. [Report and aggregate evidence](20270102/dot_actual_forecast_surprise_20270102/report.md).
+
+Study 92: 84 real monthly valuation and turnover snapshots, exact raw prices; corrected cash flow field definition. [Report and aggregate evidence](20270102/dot_baostock_monthly_valuation_20270102/report.md).
+
+Study 93: Same-pool monthly actual turnover and differing cash-flow valuation comparison: high turnover adverse, low turnover proxy improvement small. [Report and aggregate evidence](20270102/dot_monthly_verified_value_turn_20270102/report.md).
+
+Study 94: Extra 2020 frozen state-duration test: lone persistent-bear exit underperforms ETF at 12 and 20 days. [Report and aggregate evidence](20270102/dot_regime_duration_2020_extra_20270102/report.md).

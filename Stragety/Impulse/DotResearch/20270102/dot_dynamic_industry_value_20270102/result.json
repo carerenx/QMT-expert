@@ -1,0 +1,7 @@
+{
+  "paths": 4640,
+  "states": 928,
+  "mean_overlap_dynamic_original": 8.762931034482758,
+  "mean_overlap_dynamic_frozen": 8.579741379310345,
+  "min_pool": 100
+}

@@ -1,0 +1,13 @@
+{
+  "all_candidates": 9074,
+  "paths": 27222,
+  "dates": 437,
+  "matched_paths": 22416,
+  "category": {
+    "inside": 7500,
+    "small_outside": 1224,
+    "material_miss": 212,
+    "material_beat": 138
+  },
+  "source_sha": "35b74743291344c28099db4d977b26312786a5a2c95f6f15c1d25df869abc274"
+}
