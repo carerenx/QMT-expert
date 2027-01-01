@@ -1,0 +1,109 @@
+{
+  "files": [
+    {
+      "file": "actions.json",
+      "source_bytes": 436212,
+      "source_sha256": "a36d9b39860eee8c8a7b1f420e609b266e56a2c3b2ebf99dcd144bba123a37a5",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "aggregate.csv",
+      "source_bytes": 16653,
+      "source_sha256": "59197520e370049387533630cb83245d30806325c0f6ac2444b02dc00f74223f",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "curves.csv",
+      "source_bytes": 33327466,
+      "source_sha256": "fba114e82280b52aa98a76fd34cf61102a531780d83a2c09e46cc1a3036fe005",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "day_status.npz",
+      "source_bytes": 12214,
+      "source_sha256": "3bfb3d6f532e842d187d13977af1f10ee5b5b5c5e72acafdd6f747df040292d8",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "minute_input_manifest.json",
+      "source_bytes": 111622,
+      "source_sha256": "69a0edc24e9dae9336995c331857caadb92dbe33d2c86859593fed6020bdd62b",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "minute_window.npz",
+      "source_bytes": 273791228,
+      "source_sha256": "ff5f862d81c72b6068e076c9f9e5d724de0dea299fa1f7351c21086e62f419b9",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "plan_done.json",
+      "source_bytes": 10819,
+      "source_sha256": "83a425bb4085bc2b15a9c8b9aea7a5e31c1bfe664f8cccf99935de8df324d977",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "plans.csv",
+      "source_bytes": 106477,
+      "source_sha256": "88a12cf89d6a31ce14a2135014a5829344bbfa24ff5c8527e3e8c3d675368085",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "protocol.md",
+      "source_bytes": 1415,
+      "source_sha256": "67f8a9a731867826e775373e8abd86431efb0579092ac74f48b47a25a9a653cf",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "report.md",
+      "source_bytes": 2550,
+      "source_sha256": "fb349cff26dcbe97617905840ebb007be0a5c2774417f76b554b535645cac8c1",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "result.json",
+      "source_bytes": 113,
+      "source_sha256": "a3e07c236038c61dd3fa40eb54774a4296b109b55f7c9ea06f2cb2c6238b399d",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "study.py",
+      "source_bytes": 13502,
+      "source_sha256": "1032771c8cc5439734604049e70c94f57e0f6b58e72e744820e67e2abbf0c02b",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "summary.csv",
+      "source_bytes": 105258,
+      "source_sha256": "0bb3bc77709fa683789f93e7e95c3543d959bc275fdce2acf3f89c1d48d0efa9",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "trades_summary.csv",
+      "source_bytes": 62415,
+      "source_sha256": "3a4924386860da48c6bb7779c6f033a9803179f0468b596fbfee58d31b271954",
+      "archive": true,
+      "encoding": "raw"
+    }
+  ]
+}

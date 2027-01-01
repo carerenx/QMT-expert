@@ -1,0 +1,10 @@
+{
+  "dates": 1697,
+  "covered": 1697,
+  "missing": [],
+  "balance_identity_nonzero": 0,
+  "netflow_identity_gt_1m": 167,
+  "netflow_median_abs": 0.0,
+  "source_date_min": "2020-01-02",
+  "source_date_max": "2026-12-31"
+}

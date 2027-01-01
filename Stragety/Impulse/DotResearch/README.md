@@ -147,3 +147,11 @@
 - [Frozen rule test on new official December prices](20270102/dot_official_new_december_20270102/report.md)
 
 - [Actual share turnover, size matched and market state research](20270102/dot_share_turnover_size_20270102/report.md)
+
+- [Actual minute trading and capacity of size-matched low turnover](20270102/dot_real_turnover_minute_20270102/report.md)
+
+- [True financial valuation by historical share capital: high valuation underperforms, low valuation not independently robust](20270102/dot_true_value_size_20270102/report.md)
+
+- [Official SSE margin leverage and price market state: timing rules did not beat matched benchmark consistently](20270102/dot_exchange_margin_20270102/report.md)
+
+- [Original 41-minute pulse events matched to real leverage: no robust production gate](20270102/dot_native_pulse_credit_20270102/report.md)

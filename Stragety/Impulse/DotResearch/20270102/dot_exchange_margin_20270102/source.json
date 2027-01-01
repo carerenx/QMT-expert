@@ -1,0 +1,22 @@
+{
+  "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+  "official_page": "https://www.sse.com.cn/market/othersdata/margin/sum/",
+  "sha256": "d4908a9c1935d0deedb6945d2dd3ceb1b360c55dca692b1bc8a537ac81a4b3a2",
+  "bytes": 952539,
+  "rows": 2000,
+  "total": 4071,
+  "first": "20181009",
+  "last": "20261231",
+  "sample_latest": {
+    "opDate": "20261231",
+    "rzye": 1124974782189,
+    "rzmre": 71187914071,
+    "rzche": 77025081597,
+    "rqylje": 19268699259,
+    "rzrqjyzl": 1144243481448
+  },
+  "publication": "T date disclosed by next market open; lag one date for decision at close",
+  "headers": {
+    "Date": "Fri, 01 Jan 2027 18:36:47 GMT"
+  }
+}

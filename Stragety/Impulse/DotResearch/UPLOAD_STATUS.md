@@ -97,3 +97,11 @@ Fifty-fourth study: official full daily/rights data acquisition and quality audi
 Fifty-fifth study: true new December price test, frozen rules; low-vol defensive evidence only, ST stale. [Report and aggregate evidence](20270102/dot_official_new_december_20270102/report.md).
 
 Fifty-sixth study: physical turnover and size matched; high turnover risk and 40-day low-turnover candidate, minute validation next. [Report and aggregate evidence](20270102/dot_share_turnover_size_20270102/report.md).
+
+Fifty-seventh study: 280 actual minute accounts; high turnover remains risk, low turnover below matched ETF recent. [Report and aggregate evidence](20270102/dot_real_turnover_minute_20270102/report.md).
+
+Study 58: True financial valuation by historical share capital: high valuation underperforms, low valuation not independently robust. [Report and aggregate evidence](20270102/dot_true_value_size_20270102/report.md).
+
+Study 59: Official SSE margin leverage and price market state: timing rules did not beat matched benchmark consistently. [Report and aggregate evidence](20270102/dot_exchange_margin_20270102/report.md).
+
+Study 60: Original 41-minute pulse events matched to real leverage: no robust production gate. [Report and aggregate evidence](20270102/dot_native_pulse_credit_20270102/report.md).

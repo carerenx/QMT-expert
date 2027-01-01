@@ -1,0 +1,83 @@
+{
+  "files": [
+    {
+      "file": "audit.json",
+      "source_bytes": 616,
+      "source_sha256": "50bef09067cf1133895143ef750e8ae0139477dba5c5b6e7c37c5008f9370154",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "coverage.csv",
+      "source_bytes": 107,
+      "source_sha256": "f64d560e9febaeb9ac95856b60fb0d14febb436e5188678b8fc6c59899b6a1f2",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "paths.csv",
+      "source_bytes": 2190692,
+      "source_sha256": "3b88fd511acd8a3de20c156035bb27182ebe5a8feb86eb2fdc7ea997b3750cad",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "protocol.md",
+      "source_bytes": 1293,
+      "source_sha256": "52b89075d4827b4c2939de16103a967a6841f530544fdba57f631a38b7f46657",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "report.md",
+      "source_bytes": 2018,
+      "source_sha256": "8d64354461b61c6e3ad4508a63180f3d6f186051ae8f2bec0a7baae97c5f1b8b",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "result.json",
+      "source_bytes": 78,
+      "source_sha256": "b5fc108a807da690b7e0253c5823f845bf16f02d0fc50dc29332c65207e8bc6b",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "state_summary.csv",
+      "source_bytes": 15459,
+      "source_sha256": "020ec519ec34644c9f6c28c1f6ed044a85dca2bbc86f81dfe1c6aac642444968",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "states.csv",
+      "source_bytes": 34305,
+      "source_sha256": "2c4aa35916191249e9c5103539f88486a877cd001a995b032667542d48a2c1be",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "study.py",
+      "source_bytes": 7485,
+      "source_sha256": "48a5bede775cc25ceb7e3f94195d8f328b8fd386c7c650ac04d1515ccc5ba5d7",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "summary.csv",
+      "source_bytes": 216457,
+      "source_sha256": "d9c7907b555d2244f6be5ffa22e277755696ae1c6ed2314f5562d64d07223b45",
+      "archive": true,
+      "encoding": "xz_parts",
+      "parts": [
+        {
+          "file": "summary.csv.xz.part000",
+          "sha256": "aa88494ef59418d7ee156ad5bcc2ac4465217effcc9dc31958955ef07bb7313f",
+          "bytes": 62736
+        }
+      ]
+    }
+  ]
+}
