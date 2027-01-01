@@ -1,0 +1,185 @@
+{
+  "files": [
+    {
+      "file": "bench_daily_paths.csv",
+      "source_bytes": 20217824,
+      "source_sha256": "f1802e67ad8e76f1ad1aa401de4e320ae23bc63188944cf0357d8df67b2f0b2b",
+      "archive": false,
+      "retained_local": true,
+      "reason": "large deterministic account/weight/order table; archived scripts and input hashes can recreate"
+    },
+    {
+      "file": "bench_orders.csv",
+      "source_bytes": 770423,
+      "source_sha256": "4fd70ff427f74611d2dc1faaffe205f1f0157fa0b2f3f4da24a7d86cc4e806ba",
+      "archive": false,
+      "retained_local": true,
+      "reason": "large deterministic account/weight/order table; archived scripts and input hashes can recreate"
+    },
+    {
+      "file": "bench_result.json",
+      "source_bytes": 143,
+      "source_sha256": "c83682574c1002a0c8e5f51ef1557635e57ebd62cf24dd8c6396bd93841943c0",
+      "archive": true,
+      "parts": [
+        {
+          "name": "bench_result.json",
+          "sha256": "c83682574c1002a0c8e5f51ef1557635e57ebd62cf24dd8c6396bd93841943c0",
+          "bytes": 143
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "bench_summary.csv",
+      "source_bytes": 94333,
+      "source_sha256": "44dba194fe8e1b3a466dd18282eb7141b48a84eaf72fa7160932c84e49802836",
+      "archive": true,
+      "parts": [
+        {
+          "name": "bench_summary.csv",
+          "sha256": "44dba194fe8e1b3a466dd18282eb7141b48a84eaf72fa7160932c84e49802836",
+          "bytes": 94333
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "benchmark.py",
+      "source_bytes": 3763,
+      "source_sha256": "bdf3c3b47aaf2817f21f3c57dfd39f4e867d4b401d8cf379e1a64cada725ccb3",
+      "archive": true,
+      "parts": [
+        {
+          "name": "benchmark.py",
+          "sha256": "bdf3c3b47aaf2817f21f3c57dfd39f4e867d4b401d8cf379e1a64cada725ccb3",
+          "bytes": 3763
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "benchmark_preregister.md",
+      "source_bytes": 455,
+      "source_sha256": "38f77ceccba51e50d4d37e9916e74f395e83c67e1f0444cf432c6470ca69f276",
+      "archive": true,
+      "parts": [
+        {
+          "name": "benchmark_preregister.md",
+          "sha256": "38f77ceccba51e50d4d37e9916e74f395e83c67e1f0444cf432c6470ca69f276",
+          "bytes": 455
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "benchmark_weights.json",
+      "source_bytes": 278,
+      "source_sha256": "081730d8a988f4ba9d3451cc54f05613ce88591a776b5890a736c1d9052d40a4",
+      "archive": true,
+      "parts": [
+        {
+          "name": "benchmark_weights.json",
+          "sha256": "081730d8a988f4ba9d3451cc54f05613ce88591a776b5890a736c1d9052d40a4",
+          "bytes": 278
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "daily_paths.csv",
+      "source_bytes": 28439443,
+      "source_sha256": "3350765123b2a9d615ba564a25a5ff52795740f09cd22661c479a7687efe4298",
+      "archive": false,
+      "retained_local": true,
+      "reason": "large deterministic account/weight/order table; archived scripts and input hashes can recreate"
+    },
+    {
+      "file": "orders.csv",
+      "source_bytes": 1711832,
+      "source_sha256": "405573cf98652fc215f69ef0900c507d0eb876bce5378dee52a28825eeaaa73d",
+      "archive": false,
+      "retained_local": true,
+      "reason": "large deterministic account/weight/order table; archived scripts and input hashes can recreate"
+    },
+    {
+      "file": "preregister.md",
+      "source_bytes": 1276,
+      "source_sha256": "2f8eb628ce2ff6f2b3ddd8f058ce1a61ed6132f4f3a174af398ae70cbb9e2fa1",
+      "archive": true,
+      "parts": [
+        {
+          "name": "preregister.md",
+          "sha256": "2f8eb628ce2ff6f2b3ddd8f058ce1a61ed6132f4f3a174af398ae70cbb9e2fa1",
+          "bytes": 1276
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "report.md",
+      "source_bytes": 4536,
+      "source_sha256": "46d3b3efaa5232f5d7c094780c5109bdb3739555633fbe2b97ec93f94a442e51",
+      "archive": true,
+      "parts": [
+        {
+          "name": "report.md",
+          "sha256": "46d3b3efaa5232f5d7c094780c5109bdb3739555633fbe2b97ec93f94a442e51",
+          "bytes": 4536
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "result.json",
+      "source_bytes": 143,
+      "source_sha256": "f190cc29bed0dba43a8195e50116f52e28ab9e228d054b5c42afedb54a55716c",
+      "archive": true,
+      "parts": [
+        {
+          "name": "result.json",
+          "sha256": "f190cc29bed0dba43a8195e50116f52e28ab9e228d054b5c42afedb54a55716c",
+          "bytes": 143
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "risk_weights.csv",
+      "source_bytes": 2044599,
+      "source_sha256": "07cd108d53dbd91d7a2e3df24941aeb8b47c76a32162f3c584825e74da140310",
+      "archive": false,
+      "retained_local": true,
+      "reason": "large deterministic account/weight/order table; archived scripts and input hashes can recreate"
+    },
+    {
+      "file": "study.py",
+      "source_bytes": 3130,
+      "source_sha256": "900d91b87c8ea343b53d2fbb5f8a1ef7ae296d0edab96df7a2784f0a54ea4485",
+      "archive": true,
+      "parts": [
+        {
+          "name": "study.py",
+          "sha256": "900d91b87c8ea343b53d2fbb5f8a1ef7ae296d0edab96df7a2784f0a54ea4485",
+          "bytes": 3130
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "summary.csv",
+      "source_bytes": 133195,
+      "source_sha256": "6f5e469ab6bbcf2df4c2f52c319f8026dcdc8097cda71fe03c0c177a4d3f0d69",
+      "archive": true,
+      "parts": [
+        {
+          "name": "summary.csv.xz.part000",
+          "sha256": "f5cda088d8c4d980c9e2fb794ebe38b1a0ea7b89215622eaac63c3fddc7a9acd",
+          "bytes": 35900
+        }
+      ],
+      "encoding": "xz"
+    }
+  ],
+  "cross_asset_source_sha256": "bc6f2c708e3c1d125254f37b5b9bad8c83e6d2d647b4d0a5aca0ea9f9b022fd1"
+}

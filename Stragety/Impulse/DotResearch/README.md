@@ -83,3 +83,5 @@
 - [Genuine daily ETF market regime and risk budget allocation](20270102/dot_etf_daily_regime_20270102/report.md)
 
 - [True cross-asset ETF regimes: equity, Treasury bonds and gold, round-lot account](20270102/dot_cross_asset_20270102/report.md)
+
+- [Cross-asset equal risk contribution and target-volatility allocation](20270102/dot_cross_asset_risk_20270102/report.md)
