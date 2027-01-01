@@ -123,3 +123,5 @@
 - [Isolated execution-window capacity experiment: 10 versus 60 minutes](20270102/dot_slow_lowvol_window_20270102/report.md)
 
 - [New December actual opening-price audit and bear rebound diagnostic](20270102/dot_new_december_20270102/report.md)
+
+- [Systematic beta, idiosyncratic volatility and total volatility](20270102/dot_risk_decomposition_20270102/report.md)

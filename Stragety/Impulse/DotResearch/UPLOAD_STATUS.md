@@ -75,3 +75,5 @@ Forty-third study: slow low-volatility minute account. [Report and aggregate evi
 Forty-fourth study: slow strategy 10 vs 60 minute execution window. [Report and aggregate evidence](20270102/dot_slow_lowvol_window_20270102/report.md). Material capacity improvement, no investment promotion. Next: independent new daily snapshots.
 
 Forty-fifth study: 13 new stock close dates and actual Tencent opening crosscheck. [Report and aggregate evidence](20270102/dot_new_december_20270102/report.md). One overlapping bear rebound episode; no promotion. Next: risk decomposition and pre-pulse salience.
+
+Forty-sixth study: risk decomposition across regimes. [Report and aggregate evidence](20270102/dot_risk_decomposition_20270102/report.md). High residual-risk negative diagnostic and no long-only promotion. Next: bear pre-pulse salience and pulse risk decomposition.

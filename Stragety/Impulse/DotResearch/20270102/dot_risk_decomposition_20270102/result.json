@@ -1,0 +1,7 @@
+{
+  "paths": 14140,
+  "stocks": 4422,
+  "dates": 1668,
+  "lookback": 60,
+  "min_pairs": 50
+}
