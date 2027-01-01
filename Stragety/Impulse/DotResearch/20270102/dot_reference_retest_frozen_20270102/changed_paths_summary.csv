@@ -1,0 +1,8 @@
+study,metric,paths,changed,changed_gt1bp,changed_gt1pp,max_abs,mean_abs
+dot_full_universe_regime_20270102,net,8120,551,151,0,0.004222266831224501,6.0898350270195154e-06
+dot_full_universe_regime_20270102,etf,8120,0,0,0,0.0,0.0
+dot_full_universe_fcf_regime_20270102,net,12944,698,310,0,0.004222266831224494,5.917534140749718e-06
+dot_full_universe_fcf_regime_20270102,etf,12944,0,0,0,0.0,0.0
+dot_listing_age_regime_20270102,young,1928,28,26,0,0.0006926100151447984,3.8064385273911e-06
+dot_listing_age_regime_20270102,old,1928,37,26,0,0.0005384506902302993,3.279548220869863e-06
+dot_listing_age_regime_20270102,etf,1928,0,0,0,0.0,0.0

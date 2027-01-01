@@ -1,0 +1,9 @@
+{
+  "calendar_cases": 716,
+  "paths": 8022,
+  "holiday_dates": 40,
+  "weekend_dates": 295,
+  "actual_start": "2020-02-10",
+  "actual_end": "2026-08-20",
+  "method": "true one-minute raw 7 ETF, full-bar conservative limit, round lots, costs, 10-minute residual and delayed exits"
+}

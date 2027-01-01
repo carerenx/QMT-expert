@@ -261,3 +261,9 @@ Study 136: New historical securities actual quote quality: 238 frozen checks, 31
 Study 137: Corporate cash deterioration regime and financial-buffer stock selection using corrected prices; one concentrated episode. [Report and aggregate evidence](20270102/dot_corporate_liquidity_regime_20270102/report.md).
 
 Study 138: Corporate cash-pressure clustering and fixed year-over-year transition falsify independent state strategy. [Report and aggregate evidence](20270102/dot_corporate_liquidity_transition_20270102/report.md).
+
+Study 139: Smooth non-tuned breadth budget across 20/30/50k native accounts: reject promotion. [Report and aggregate evidence](20270102/dot_v193_breadth_smooth_20270102/report.md).
+
+Study 140: All 22992 frozen value, FCF and listing-age cases replayed on actual 905 reference repairs; negative findings persist. [Report and aggregate evidence](20270102/dot_reference_retest_frozen_20270102/report.md).
+
+Study 141: Actual one-minute ETF holiday liquidity state and regular-weekend controls: no robust tradable return. [Report and aggregate evidence](20270102/dot_holiday_market_state_20270102/report.md).
