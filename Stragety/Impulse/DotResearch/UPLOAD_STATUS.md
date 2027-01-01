@@ -1,29 +1,9 @@
 # Archived evidence status
 
-All eight original full reports, their core reproducibility scripts and most summary evidence are available. The newest independent time-sample report is also included. The initial local 170-file archive has 23 larger/intermittently rejected evidence files pending remote transfer; these files remain intact in the locally committed archive and must not be mistaken for deleted or unavailable research. The manifest records original bytes/hashes and the planned selection. Do not treat any incomplete evidence transfer as completed. Pending paths:
+Complete as of 2027-01-01 23:03 Beijing time. The existing branch `codex/impulse-research` now contains the entire intended research archive, including all eleven reports, the selected reproducibility scripts and evidence, the later study archives, and all 23 previously pending larger CSV/JSON files.
 
-- 20270101/dot_dynamic_pool_20270101/members.csv
-- 20270101/dot_dynamic_pool_20270101/monthly_rounds.csv
-- 20270101/dot_dynamic_pool_20270101/pulse_rounds.csv
-- 20270101/dot_jump_decay_20270101/adaptive_rounds.csv
-- 20270101/dot_jump_decay_20270101/decay_summary.csv
-- 20270101/dot_jump_decay_20270101/decisions.csv
-- 20270101/dot_jump_decay_20270101/rounds.csv
-- 20270101/dot_jump_entry_20270101/features_frozen.csv
-- 20270101/dot_jump_entry_20270101/opportunities.csv
-- 20270101/dot_jump_execution_20270101/rounds.csv
-- 20270101/dot_lowfreq_trend_20270101/adaptive_rounds.csv
-- 20270101/dot_lowfreq_trend_20270101/rounds.csv
-- 20270101/dot_lowfreq_trend_20270101/summary.csv
-- 20270101/dot_peer_timing_20270101/directional_rounds.csv
-- 20270101/dot_peer_timing_20270101/peer_rounds.csv
-- 20270101/dot_peer_timing_20270101/rolling_calibration.csv
-- 20270101/dot_peer_timing_20270101/rolling_rounds.csv
-- 20270101/dot_regime_20270101/cross_section.json
-- 20270101/dot_regime_redesign_20270101/consensus_result.json
-- 20270101/dot_regime_redesign_20270101/consensus_rounds.csv
-- 20270101/dot_regime_redesign_20270101/mechanism_matrix_rounds.csv
-- 20270101/dot_regime_redesign_20270101/result.json
-- 20270101/dot_regime_redesign_20270101/rounds.csv
+The prior network errors did not prevent the final ref update: remote branch commit `0a0db70123b844897f1f42a9f663d0095d543428` was verified directly via GitHub. Comparing it with the prior remote tip `119f5555c58ca95ee73b45bd32cbbe94a2b03f7c` confirms that precisely the 23 pending evidence paths were added.
 
-New research: [20270101/dot_jump_new_sample_20270101/report.md](20270101/dot_jump_new_sample_20270101/report.md).
+The initial selected archive manifest and the manifests for the subsequent studies identify original bytes and hashes. Large original data inputs and intermediate artifacts deliberately excluded from the original selection remain local; the repository is not a standalone market-data archive. No live-account data, orders, credentials or unrelated Codex changes were included.
+
+Research index: [README.md](README.md). This completes the scheduled evidence backfill; no further retry is needed.
