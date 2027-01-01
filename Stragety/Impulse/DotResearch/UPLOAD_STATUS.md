@@ -7,3 +7,5 @@ The prior network errors did not prevent the final ref update: remote branch com
 The initial selected archive manifest and the manifests for the subsequent studies identify original bytes and hashes. Large original data inputs and intermediate artifacts deliberately excluded from the original selection remain local; the repository is not a standalone market-data archive. No live-account data, orders, credentials or unrelated Codex changes were included.
 
 Research index: [README.md](README.md). This completes the scheduled evidence backfill; no further retry is needed.
+
+Subsequent industry attribution and sector-basket study: the twelfth report, evidence, and reproducibility files are archived at [20270101/dot_regime_industry_20270101/report.md](20270101/dot_regime_industry_20270101/report.md). Large compressed result tables can be reconstructed in manifest part order; source SHA-256 is recorded.
