@@ -1,0 +1,5 @@
+{
+  "accounts": 270,
+  "fixed_pricing": "daily actual low minus 0.2 percentage point conditional stress proxy, not actual order quote",
+  "fee_gate": "positive expected after fee using assumed rate, known actual calendar; safety derived from only previous close"
+}

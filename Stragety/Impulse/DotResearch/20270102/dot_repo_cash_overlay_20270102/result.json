@@ -1,0 +1,7 @@
+{
+  "accounts": 648,
+  "days": 876744,
+  "base_accounts": 3,
+  "rate_days": 1697,
+  "strict_release_assumption": "one-day maturity principal usable by next session 10:00; must verify broker, two-day delay stress"
+}

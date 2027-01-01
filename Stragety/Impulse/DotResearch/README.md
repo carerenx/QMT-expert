@@ -223,3 +223,13 @@ Study 92: 84 real monthly valuation and turnover snapshots, exact raw prices; co
 Study 93: Same-pool monthly actual turnover and differing cash-flow valuation comparison: high turnover adverse, low turnover proxy improvement small. [Report and aggregate evidence](20270102/dot_monthly_verified_value_turn_20270102/report.md).
 
 Study 94: Extra 2020 frozen state-duration test: lone persistent-bear exit underperforms ETF at 12 and 20 days. [Report and aggregate evidence](20270102/dot_regime_duration_2020_extra_20270102/report.md).
+
+Study 95: Same-definition actual PB+NCF valuation versus financial reconstruction: small paired improvement, recent concentration remains. [Report and aggregate evidence](20270102/dot_monthly_same_definition_value_20270102/report.md).
+
+Study 96: Real 1697-day overnight reverse-repo rate study: positive conditional cash yield, severe one-session delay risks. [Report and aggregate evidence](20270102/dot_repo_cash_overlay_20270102/report.md).
+
+Study 97: Fee-aware safe multi-calendar-day repo guard: modest added yield, no historical one-session-delay gaps across tested capital conditions. [Report and aggregate evidence](20270102/dot_repo_cash_fee_guard_20270102/report.md).
+
+Study 98: True repo post-15:00 5/15-minute quotes: 36/109 dates per instrument, matched daily OHL and intraday endpoints, daily close VWAP differs. [Report and aggregate evidence](20270102/dot_repo_minute_source_20270102/report.md).
+
+Study 99: Actual post-close repo 5/15m sequential limit simulation, independent late guard sample remains positive, limited overlap with core account. [Report and aggregate evidence](20270102/dot_repo_minute_execution_20270102/report.md).

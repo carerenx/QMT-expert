@@ -1,0 +1,5 @@
+{
+  "paths": 5100,
+  "accounts": 84,
+  "price": "actual completed 5/15m post-stock-close bar; conservative next full bar low >= observed quote minus haircut, volume cap 0.001%; not actual fills"
+}

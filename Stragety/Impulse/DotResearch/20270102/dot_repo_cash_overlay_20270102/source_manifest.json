@@ -1,0 +1,81 @@
+{
+  "source": "official TDX hsjday.zip, validated earlier in study54; rate scale 1e4; primary exchange settlement rules linked in report",
+  "files": [
+    {
+      "code": "GC001",
+      "member": "sh/lday/sh204001.day",
+      "bytes": 160000,
+      "sha256": "fd4bb864479e5c422abb1cb200cb6959bb1df6fe60c560e01054c251ada8bdf9",
+      "dates": 1697,
+      "first": "2020-01-02",
+      "last": "2026-12-31",
+      "median_close": 1.86,
+      "min_close": 0.67,
+      "max_close": 7.825,
+      "latest": {
+        "open": 1.49,
+        "high": 1.58,
+        "low": 0.75,
+        "close": 1.215,
+        "amount": 2191470624768.0
+      }
+    },
+    {
+      "code": "R001",
+      "member": "sz/lday/sz131810.day",
+      "bytes": 109408,
+      "sha256": "3d0f44b9fa9992f0775f4732b16881e67ed0191714ae5295e69171b871c9430d",
+      "dates": 1697,
+      "first": "2020-01-02",
+      "last": "2026-12-31",
+      "median_close": 1.74,
+      "min_close": 0.001,
+      "max_close": 7.675,
+      "latest": {
+        "open": 1.5,
+        "high": 1.555,
+        "low": 0.8,
+        "close": 1.18,
+        "amount": 282293633024.0
+      }
+    },
+    {
+      "code": "GC002",
+      "member": "sh/lday/sh204002.day",
+      "bytes": 125600,
+      "sha256": "54018ce71e636051598b46d509f324df98e9b7168e790b882de8f56b404a4726",
+      "dates": 1697,
+      "first": "2020-01-02",
+      "last": "2026-12-31",
+      "median_close": 1.86,
+      "min_close": 0.8,
+      "max_close": 7.39,
+      "latest": {
+        "open": 1.395,
+        "high": 1.54,
+        "low": 0.06,
+        "close": 1.185,
+        "amount": 21644179456.0
+      }
+    },
+    {
+      "code": "R002",
+      "member": "sz/lday/sz131811.day",
+      "bytes": 109280,
+      "sha256": "ee54cff320e1f205f3a5e2f1414220f9fcdf8f9f7d3c521f34f02d3d27c6b0a9",
+      "dates": 1697,
+      "first": "2020-01-02",
+      "last": "2026-12-31",
+      "median_close": 1.702,
+      "min_close": 0.001,
+      "max_close": 7.005,
+      "latest": {
+        "open": 1.35,
+        "high": 1.515,
+        "low": 0.4,
+        "close": 1.1,
+        "amount": 1917554944.0
+      }
+    }
+  ]
+}
