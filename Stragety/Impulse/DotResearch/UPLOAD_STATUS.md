@@ -9,3 +9,5 @@ The initial selected archive manifest and the manifests for the subsequent studi
 Research index: [README.md](README.md). This completes the scheduled evidence backfill; no further retry is needed.
 
 Subsequent industry attribution and sector-basket study: the twelfth report, evidence, and reproducibility files are archived at [20270101/dot_regime_industry_20270101/report.md](20270101/dot_regime_industry_20270101/report.md). Large compressed result tables can be reconstructed in manifest part order; source SHA-256 is recorded.
+
+Thirteenth study: market-state first transitions, maturity and state-driven exits. [Report and archive](20270101/dot_regime_transition_20270101/report.md). Large tables use lossless XZ parts in manifest order; duplicate identical bytes reference the first archived path.

@@ -1,0 +1,32 @@
+{
+  "events": 3914,
+  "blocked": 20510,
+  "paths": 8045,
+  "gates": {
+    "repeat": {
+      "basket": [],
+      "theoretical": [],
+      "pass_gate": false
+    },
+    "mature4_first": {
+      "basket": [],
+      "theoretical": [],
+      "pass_gate": false
+    },
+    "mature4_repeat": {
+      "basket": [],
+      "theoretical": [],
+      "pass_gate": false
+    },
+    "confidence5": {
+      "basket": [],
+      "theoretical": [],
+      "pass_gate": false
+    },
+    "joint": {
+      "basket": [],
+      "theoretical": [],
+      "pass_gate": false
+    }
+  }
+}

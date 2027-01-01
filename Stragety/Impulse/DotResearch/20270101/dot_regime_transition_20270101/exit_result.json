@@ -1,0 +1,13 @@
+{
+  "entries": 1761,
+  "paths": 17610,
+  "previous_fixed10_exact": 1761,
+  "max_delta": 9.974659986866641e-17,
+  "wide_max_delta": 9.974659986866641e-17,
+  "gate": {
+    "confidence5/flip": [],
+    "confidence5/lost": [],
+    "repeat/flip": [],
+    "repeat/lost": []
+  }
+}
