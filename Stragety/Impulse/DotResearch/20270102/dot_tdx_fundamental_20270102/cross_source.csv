@@ -1,0 +1,11 @@
+table,field,pairs,exact_latest,within1day_latest,equal_first,median_abs_days,within_0_1pct,within1pct,within10pct,median_relative
+profit_sheet,announcement,97719,96789.0,96815.0,96709.0,0.0,,,,
+profit_sheet,n_income,97719,,,,,92143.0,93993.0,95918.0,2.2375698860026963e-08
+profit_sheet,revenue,97675,,,,,93613.0,94625.0,96180.0,2.1771257544525367e-08
+profit_sheet,basic_eps,97568,,,,,95796.0,96293.0,96992.0,2.2351741753764052e-08
+balance_sheet,announcement,97830,97805.0,97816.0,97728.0,0.0,,,,
+balance_sheet,total_assets,97829,,,,,95532.0,96760.0,97551.0,2.16171291467203e-08
+balance_sheet,total_liab,97829,,,,,95506.0,96616.0,97467.0,2.133187889474306e-08
+balance_sheet,total_hldr_eqy_exc_min_int,97830,,,,,95749.0,96692.0,97467.0,2.1581394871797725e-08
+cash_flow,announcement,97814,97789.0,97800.0,97714.0,0.0,,,,
+cash_flow,n_cashflow_act,97814,,,,,94080.0,94870.0,96181.0,2.1588447071409217e-08

@@ -1,0 +1,10 @@
+{
+  "months": 84,
+  "all_rows": 132150,
+  "mapped_rows": 95889,
+  "mapped_stocks": 1453,
+  "min_coverage": 0.9913061044297324,
+  "median_coverage": 0.9948340769836101,
+  "max_coverage": 0.9968877095708276,
+  "source_manifest_sha": "ca827fdc193b80dc61361731ebc10a53593fd9bca083e54d2d3df18975693539"
+}

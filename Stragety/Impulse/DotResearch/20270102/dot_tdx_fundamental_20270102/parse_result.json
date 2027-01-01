@@ -1,0 +1,12 @@
+{
+  "rows": 114164,
+  "stocks": 4223,
+  "quarters": 31,
+  "latest_rows": 4222,
+  "latest_announce": "2026-11-13",
+  "latest_quarter": "2026-09-30",
+  "latest_announcement_missing": 0,
+  "selected_sha": "534524f64c44c5eb161362e033597e90da46156db0956dd79ba95b52d051bf6b",
+  "announcement_date": "FN314 YYMMDD, use following trading session; corrections/revisions not fully PIT",
+  "source_manifest_sha": "d8d5934e3d4fa2a9b7d84316fa192c853f2e704c8545c1f29a9199f163f1e64a"
+}

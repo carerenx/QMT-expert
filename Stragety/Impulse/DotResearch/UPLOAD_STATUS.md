@@ -107,3 +107,11 @@ Study 59: Official SSE margin leverage and price market state: timing rules did 
 Study 60: Original 41-minute pulse events matched to real leverage: no robust production gate. [Report and aggregate evidence](20270102/dot_native_pulse_credit_20270102/report.md).
 
 Study 61: 1540 original jump event minute paths; chasing recent participation underperforms old10. [Report and aggregate evidence](20270102/dot_jump_stock_participation_20270102/report.md).
+
+Study 62: Official 84-month stock margin crowding and market state study. [Report and aggregate evidence](20270102/dot_stock_margin_monthly_20270102/report.md).
+
+Study 63: Official 31-quarter financial data with actual report announcement dates; verified 114164 stock-quarter records. [Report and aggregate evidence](20270102/dot_tdx_fundamental_20270102/report.md).
+
+Study 64: Announcement-timed quarterly improvement, valuation and market regimes; value candidate needs execution. [Report and aggregate evidence](20270102/dot_quarterly_fundamental_states_20270102/report.md).
+
+Study 65: Announcement-timed shareholder-density and concentration changes; avoid interpreting concentration as guaranteed accumulation. [Report and aggregate evidence](20270102/dot_shareholder_structure_20270102/report.md).

@@ -1,0 +1,794 @@
+[
+  {
+    "date": "20200123",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20200123&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 402054,
+    "raw_sha256": "4fe3593e1437614ce365b93b930210dbc6369fe1cc2f2199eebb6ea10caf05b1",
+    "page_rows": 937,
+    "reported_total": 937
+  },
+  {
+    "date": "20200228",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20200228&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 409240,
+    "raw_sha256": "76c5a839167fa51b02d80b7cb2bd93a30ea9daf2fcc1ba0649e24cba8244b5c3",
+    "page_rows": 949,
+    "reported_total": 949
+  },
+  {
+    "date": "20200331",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20200331&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 409170,
+    "raw_sha256": "b8e6d52eca9d162c188044f6c65d9536128495de5df227c6d987dd0b577c5f19",
+    "page_rows": 951,
+    "reported_total": 951
+  },
+  {
+    "date": "20200430",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20200430&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 414192,
+    "raw_sha256": "0fbfe804374a95d72f52796cde31132d240b78e7c75b0abbda921bc331e49ee3",
+    "page_rows": 958,
+    "reported_total": 958
+  },
+  {
+    "date": "20200529",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20200529&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 412596,
+    "raw_sha256": "ec0c96c2128410daa22552652f2ed90bf9f1d2a3fb9ada7a1a69cd229ba3486e",
+    "page_rows": 957,
+    "reported_total": 957
+  },
+  {
+    "date": "20200630",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20200630&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 417670,
+    "raw_sha256": "600361ae9d57e853d9047165a52b468f2f358ea9cdb1d0114654d3a021354a59",
+    "page_rows": 965,
+    "reported_total": 965
+  },
+  {
+    "date": "20200731",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20200731&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 438757,
+    "raw_sha256": "ed0cd140651e422ee454f110a0a516cee053379c0297950906d5f78861e398f6",
+    "page_rows": 1009,
+    "reported_total": 1009
+  },
+  {
+    "date": "20200831",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20200831&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 447845,
+    "raw_sha256": "2d1d12cf668c3668f3a9e0a57ba6245c050136695768922184d9d3e309205e61",
+    "page_rows": 1030,
+    "reported_total": 1030
+  },
+  {
+    "date": "20200930",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20200930&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 451517,
+    "raw_sha256": "4fd18c7b9a6cb5d5bd19a31e413ae09e2878b3ac31289548ff63a6500ac62ac8",
+    "page_rows": 1046,
+    "reported_total": 1046
+  },
+  {
+    "date": "20201030",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20201030&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 460413,
+    "raw_sha256": "8d01b75c7ea27f55d8593c9ee3e7ad7323d62fa570b7bd90961659e2f90eec29",
+    "page_rows": 1066,
+    "reported_total": 1066
+  },
+  {
+    "date": "20201130",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20201130&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 464555,
+    "raw_sha256": "7cd2dbcd8fb4be0c18ef77c50b73cd0f07413fa90a22b417a9a010d20cad65a2",
+    "page_rows": 1072,
+    "reported_total": 1072
+  },
+  {
+    "date": "20201231",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20201231&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 472195,
+    "raw_sha256": "f40b20e4e72cadcc45f9317c5d265329a92bbb681df3be88785a45568943d7f3",
+    "page_rows": 1090,
+    "reported_total": 1090
+  },
+  {
+    "date": "20210129",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20210129&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 478493,
+    "raw_sha256": "4dc54aa532325dc8e4f99046bbcbed66af68c3c446f12fd7adb7f688f5fdd9be",
+    "page_rows": 1106,
+    "reported_total": 1106
+  },
+  {
+    "date": "20210226",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20210226&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 481429,
+    "raw_sha256": "172322f2da69d5beb9d9adbfcd38ae45b438489b303c40de2e481d9b0b0088b2",
+    "page_rows": 1113,
+    "reported_total": 1113
+  },
+  {
+    "date": "20210331",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20210331&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 488831,
+    "raw_sha256": "fb4880dcea2c06bd0994634da142dd89e5b55ee355f5cb247e65aab99e186b3a",
+    "page_rows": 1132,
+    "reported_total": 1132
+  },
+  {
+    "date": "20210430",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20210430&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 502683,
+    "raw_sha256": "c53de1b06e85fef201251d1ef140d22feb33ac24483525eec00a1095aefeb4c6",
+    "page_rows": 1166,
+    "reported_total": 1166
+  },
+  {
+    "date": "20210531",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20210531&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 507399,
+    "raw_sha256": "f418def62aed98ecfbe98dabd7402ca52aa19c5ed98194daf0c2769114e0d279",
+    "page_rows": 1175,
+    "reported_total": 1175
+  },
+  {
+    "date": "20210630",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20210630&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 516077,
+    "raw_sha256": "c1c392e3847e3fd6868e463094684592373bd07116858b3ed1126ebe1e2e9c3a",
+    "page_rows": 1194,
+    "reported_total": 1194
+  },
+  {
+    "date": "20210730",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20210730&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 530763,
+    "raw_sha256": "63a617c63cdd59eaa287b61cbc273ce0001dff4048369e8737037a7d9c482c73",
+    "page_rows": 1224,
+    "reported_total": 1224
+  },
+  {
+    "date": "20210831",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20210831&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 535461,
+    "raw_sha256": "3d2ca88f0e021709eaa2403f4f9fa3ee964c021dc3a31a11a31f600eecdbb772",
+    "page_rows": 1234,
+    "reported_total": 1234
+  },
+  {
+    "date": "20210930",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20210930&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 537447,
+    "raw_sha256": "5b346ba17b36b0926dbfb88eb59ba6e08f0bd2febe90c338bc4889f37bbd25dd",
+    "page_rows": 1244,
+    "reported_total": 1244
+  },
+  {
+    "date": "20211029",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20211029&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 547607,
+    "raw_sha256": "a93dab5b4506b28f012c7d3b23de4366242a59f034f97063dc5963dfaf470d3f",
+    "page_rows": 1266,
+    "reported_total": 1266
+  },
+  {
+    "date": "20211130",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20211130&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 553139,
+    "raw_sha256": "1ac6dfbbe9f1d4890c528ecce2382eca71f22e9320dd0315152976070c5ec510",
+    "page_rows": 1276,
+    "reported_total": 1276
+  },
+  {
+    "date": "20211231",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20211231&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 559241,
+    "raw_sha256": "918826a9b95ad47589907aea6a79491d707eb68e67e42a0493b29e17a9c10fdf",
+    "page_rows": 1291,
+    "reported_total": 1291
+  },
+  {
+    "date": "20220128",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20220128&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 566245,
+    "raw_sha256": "9cb189bf17b962e03d0aabdfcbb98516e5412ee346e484eae15672c850d9d940",
+    "page_rows": 1311,
+    "reported_total": 1311
+  },
+  {
+    "date": "20220228",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20220228&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 569499,
+    "raw_sha256": "350390bfd9ef2b4e680f318825dcf2c2f673cb3b715bc587965fa5e9c9afa5fa",
+    "page_rows": 1315,
+    "reported_total": 1315
+  },
+  {
+    "date": "20220331",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20220331&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 575351,
+    "raw_sha256": "d6e3e6f0eeff7485fc28129e40b09b185d808820c0a067db1b6dc434fbb25368",
+    "page_rows": 1328,
+    "reported_total": 1328
+  },
+  {
+    "date": "20220429",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20220429&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 580885,
+    "raw_sha256": "43de147aac0f376d8f6b7c4d5879633c49c6019df50b418bec8bf65789e6a495",
+    "page_rows": 1339,
+    "reported_total": 1339
+  },
+  {
+    "date": "20220531",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20220531&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 581639,
+    "raw_sha256": "32db70df7aab8ae9518a8ebcc1565eda2bb7ba1381a192ad2c9dfe3d6e4ade71",
+    "page_rows": 1339,
+    "reported_total": 1339
+  },
+  {
+    "date": "20220630",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20220630&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 584361,
+    "raw_sha256": "0d7cbc877f54f7a03a640cc14a70a756f0b9355de5d73c7f84f98eda8b0f01c6",
+    "page_rows": 1346,
+    "reported_total": 1346
+  },
+  {
+    "date": "20220729",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20220729&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 592411,
+    "raw_sha256": "421b5b208fe2048e99aa49044750fd78be76a2890a5633d2cbfc8a4d2e20ae5d",
+    "page_rows": 1366,
+    "reported_total": 1366
+  },
+  {
+    "date": "20220831",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20220831&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 601083,
+    "raw_sha256": "8873426a6c1f030cb05bef5738f0c6e2eb226fd18143377d91502ef3608aaf94",
+    "page_rows": 1383,
+    "reported_total": 1383
+  },
+  {
+    "date": "20220930",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20220930&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 604237,
+    "raw_sha256": "292f21c0fd9252821abd9407ad86021045ecad3e7d1091bcd75e8174956532f5",
+    "page_rows": 1397,
+    "reported_total": 1397
+  },
+  {
+    "date": "20221031",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20221031&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 695861,
+    "raw_sha256": "54a0851304b5fb5d0015305c1cbb55f7a00ed584aa9fc00409741471f62af471",
+    "page_rows": 1607,
+    "reported_total": 1607
+  },
+  {
+    "date": "20221130",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20221130&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 698009,
+    "raw_sha256": "901afbcb79e59f6ece5900390e30f2054a4c1d041fb59a36ebcd236464416e8b",
+    "page_rows": 1611,
+    "reported_total": 1611
+  },
+  {
+    "date": "20221230",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20221230&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 700665,
+    "raw_sha256": "e8b2e4d3a4d613832043805326600bb62276e61943b3543c95e671160487f370",
+    "page_rows": 1624,
+    "reported_total": 1624
+  },
+  {
+    "date": "20230131",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20230131&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 708909,
+    "raw_sha256": "731a6cd646ca04c1088bd07e506bf712b6c2b6938f4785743222d09f9c878f42",
+    "page_rows": 1644,
+    "reported_total": 1644
+  },
+  {
+    "date": "20230228",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20230228&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 711157,
+    "raw_sha256": "7260838ea01b104cb724d5806968feb0981567ae09546cd0c00bb082b61ea5e6",
+    "page_rows": 1647,
+    "reported_total": 1647
+  },
+  {
+    "date": "20230331",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20230331&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 711641,
+    "raw_sha256": "93ca7549d1982b12eb4502c01f12d5d4fed5c564500f97eb25e9ab4066beb870",
+    "page_rows": 1650,
+    "reported_total": 1650
+  },
+  {
+    "date": "20230428",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20230428&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 723577,
+    "raw_sha256": "ccfbe6fb3eb427202569e4610d297bc71edaa5269567a7c598406419a1ac4c81",
+    "page_rows": 1675,
+    "reported_total": 1675
+  },
+  {
+    "date": "20230531",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20230531&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 724365,
+    "raw_sha256": "a52e05b19ee3c381323f894086f82dbff2aef629a606aae63a135ca3f171c3ab",
+    "page_rows": 1679,
+    "reported_total": 1679
+  },
+  {
+    "date": "20230630",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20230630&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 731315,
+    "raw_sha256": "6cad3dc3ac00e923f48047f582c14c88fc6358a92ce9ab9b8207e1e54ca81515",
+    "page_rows": 1693,
+    "reported_total": 1693
+  },
+  {
+    "date": "20230731",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20230731&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 744831,
+    "raw_sha256": "97c64da1dee210ae1dedd4aaa4f775c256248972b6255967fe09692eedfb4c50",
+    "page_rows": 1725,
+    "reported_total": 1725
+  },
+  {
+    "date": "20230831",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20230831&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 749749,
+    "raw_sha256": "2086ebc6c5346ee0627b96624067519f53eeb6d72793a6f2a6690fab8604dbf9",
+    "page_rows": 1735,
+    "reported_total": 1735
+  },
+  {
+    "date": "20230928",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20230928&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 752197,
+    "raw_sha256": "506346189d677bd91a1dfce9e32fdf90ef9b64321d73fed3ccec1d4cd3651718",
+    "page_rows": 1742,
+    "reported_total": 1742
+  },
+  {
+    "date": "20231031",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20231031&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 760809,
+    "raw_sha256": "8b6cfa70540baa0c435d3ca714b42dc90126c38fa2e420ed7a1059e01073eb63",
+    "page_rows": 1760,
+    "reported_total": 1760
+  },
+  {
+    "date": "20231130",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20231130&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 762873,
+    "raw_sha256": "21a8e8df706215695adc9f9c12ac690da3db194754c2f5111066003c941cdbc7",
+    "page_rows": 1765,
+    "reported_total": 1765
+  },
+  {
+    "date": "20231229",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20231229&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 768757,
+    "raw_sha256": "b324ab70c85a1ca921ff7e08c45137b93b2a577a5d9dd71bd6e4b4e64db9172b",
+    "page_rows": 1771,
+    "reported_total": 1771
+  },
+  {
+    "date": "20240131",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20240131&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 770405,
+    "raw_sha256": "2b2d7fe16a7ae301eefa66eab51420e56cc83f73dde64a3fc6243dfc1d6f32c2",
+    "page_rows": 1771,
+    "reported_total": 1771
+  },
+  {
+    "date": "20240229",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20240229&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 763275,
+    "raw_sha256": "c086b2c19514540a120cfddfd80b940b2b90d5969f8c88f0985aa89a5a833cb8",
+    "page_rows": 1773,
+    "reported_total": 1773
+  },
+  {
+    "date": "20240329",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20240329&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 764957,
+    "raw_sha256": "2e390f4e62aa0454ee2ff045e7e42e7b114235262b65df90accac4c5b0d4f751",
+    "page_rows": 1776,
+    "reported_total": 1776
+  },
+  {
+    "date": "20240430",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20240430&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 768717,
+    "raw_sha256": "44e1a6eae5fd61b1b7fe8d8110ee2c8378fdaddcfcfad45f64eae75ca1b9e104",
+    "page_rows": 1784,
+    "reported_total": 1784
+  },
+  {
+    "date": "20240531",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20240531&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 762629,
+    "raw_sha256": "968f7a008dc97a8d711903b93e99589ebae1b5c08e6eb27452ce39846d3d068e",
+    "page_rows": 1775,
+    "reported_total": 1775
+  },
+  {
+    "date": "20240628",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20240628&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 763663,
+    "raw_sha256": "eed9fbcb8e396e0d3d0df0e3925de92c510e44a046ab27e407ccf244b49e200c",
+    "page_rows": 1778,
+    "reported_total": 1778
+  },
+  {
+    "date": "20240731",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20240731&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 770899,
+    "raw_sha256": "c3c38067b92934fe8e2a527954cc98c4cdea1260b61aeb2bc228f0194002e234",
+    "page_rows": 1799,
+    "reported_total": 1799
+  },
+  {
+    "date": "20240830",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20240830&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 765807,
+    "raw_sha256": "0688e84763ad5a92f5ff2302df660f265342947ca7667b1d4d748a9ccad63027",
+    "page_rows": 1800,
+    "reported_total": 1800
+  },
+  {
+    "date": "20240930",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20240930&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 775277,
+    "raw_sha256": "2d2e49530a1c90b7ae2e360a63e7f470193f5c39e026a27e713132c896167f1d",
+    "page_rows": 1803,
+    "reported_total": 1803
+  },
+  {
+    "date": "20241031",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20241031&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 773467,
+    "raw_sha256": "edbe972666817014ae70d773a64093e2538362f95eb654e6d3bb8b28a13bc0d8",
+    "page_rows": 1815,
+    "reported_total": 1815
+  },
+  {
+    "date": "20241129",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20241129&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 775647,
+    "raw_sha256": "24f1ae2d28498264533d022bbf8db518fa559481aff17247929f90db92c83a15",
+    "page_rows": 1817,
+    "reported_total": 1817
+  },
+  {
+    "date": "20241231",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20241231&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 773021,
+    "raw_sha256": "f341196e25a8f24e146627a06c230763c27389450605b35b965f14849c498ab4",
+    "page_rows": 1820,
+    "reported_total": 1820
+  },
+  {
+    "date": "20250127",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20250127&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 789521,
+    "raw_sha256": "8b51a86efb168c38da11126c9073d3735e00ae338698d0eb346ae9b17d6ff777",
+    "page_rows": 1861,
+    "reported_total": 1861
+  },
+  {
+    "date": "20250228",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20250228&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 791113,
+    "raw_sha256": "2510cc4bfbea2ccea5e7f4b7b58d78398b03b702abebbe743ae31e35ee464b3a",
+    "page_rows": 1861,
+    "reported_total": 1861
+  },
+  {
+    "date": "20250331",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20250331&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 791447,
+    "raw_sha256": "793018c1a85a313bbc2e2fd9f6720fc3add7af424e9f6be50350c0335f1671f4",
+    "page_rows": 1864,
+    "reported_total": 1864
+  },
+  {
+    "date": "20250430",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20250430&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 803665,
+    "raw_sha256": "d71b4a0024b6e38801c6b754effee1aa14230377df250869d13c5c12cc06fde6",
+    "page_rows": 1895,
+    "reported_total": 1895
+  },
+  {
+    "date": "20250530",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20250530&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 800675,
+    "raw_sha256": "bdb50e1714322cd38b73aba869d118198356eefab4532f19d0205840a02f635e",
+    "page_rows": 1889,
+    "reported_total": 1889
+  },
+  {
+    "date": "20250630",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20250630&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 803549,
+    "raw_sha256": "0a01d45b9b9098f40e54a84d66b5ac459d2bb445542e7a1ac0dec0f0ce202ec1",
+    "page_rows": 1893,
+    "reported_total": 1893
+  },
+  {
+    "date": "20250731",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20250731&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 810851,
+    "raw_sha256": "53415936b70378dac14884a6272e7fa3cc46c06210fc065ffc1164c8264331d2",
+    "page_rows": 1905,
+    "reported_total": 1905
+  },
+  {
+    "date": "20250829",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20250829&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 813167,
+    "raw_sha256": "3a2e22ec90c2087497e859f02ffb88ae2b2afacf5987111369f0abd9cfbab53f",
+    "page_rows": 1905,
+    "reported_total": 1905
+  },
+  {
+    "date": "20250930",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20250930&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 812503,
+    "raw_sha256": "87b05d7d5a53213ae908c907c14d7440da03057ab957aa486526b225b062f1fb",
+    "page_rows": 1904,
+    "reported_total": 1904
+  },
+  {
+    "date": "20251031",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20251031&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 829531,
+    "raw_sha256": "07558ee5d37882f68f9f2935c1d746a2c0c26c341ba19729f58923b67757ac10",
+    "page_rows": 1946,
+    "reported_total": 1946
+  },
+  {
+    "date": "20251128",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20251128&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 828463,
+    "raw_sha256": "b092c8cee272e36dc0280c1ebc89a2d8c70b2bd641528de28d00fa6a93ee6e12",
+    "page_rows": 1950,
+    "reported_total": 1950
+  },
+  {
+    "date": "20251231",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20251231&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 835495,
+    "raw_sha256": "f2789133acf9309a37a4c12c18dab5b210654e621d8acd655953d8790795bb8d",
+    "page_rows": 1957,
+    "reported_total": 1957
+  },
+  {
+    "date": "20260130",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20260130&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 840991,
+    "raw_sha256": "0666f37f14e40dbe9a030b4eac75e5fbd9babc45559d95238e5e2d9a892b025e",
+    "page_rows": 1966,
+    "reported_total": 1966
+  },
+  {
+    "date": "20260227",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20260227&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 841355,
+    "raw_sha256": "b6c2086a799a86b53c30c582cc52fabb6cdd2ff6b8cd0eac6eb79e2bada848c4",
+    "page_rows": 1970,
+    "reported_total": 1970
+  },
+  {
+    "date": "20260331",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20260331&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 841419,
+    "raw_sha256": "45997979eb569b1567425b3932ad621489d1a79929d083213e50b51d920ce0fc",
+    "page_rows": 1969,
+    "reported_total": 1969
+  },
+  {
+    "date": "20260430",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20260430&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 850397,
+    "raw_sha256": "5501348cfcf6deecc4a8d55c5ad94b85da78a21e00ab7393e836fafce30ab4e0",
+    "page_rows": 1989,
+    "reported_total": 1989
+  },
+  {
+    "date": "20260529",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20260529&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 849043,
+    "raw_sha256": "43f0a3977c0312cdda6cecd01404b54713ae41c35c3b2b844b26ed5436577329",
+    "page_rows": 1981,
+    "reported_total": 1981
+  },
+  {
+    "date": "20260630",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20260630&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 849409,
+    "raw_sha256": "b4b1547e418fba29c4118753875a27d6e80d50f32aed93b6f09874f1f78ce42a",
+    "page_rows": 1981,
+    "reported_total": 1981
+  },
+  {
+    "date": "20260731",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20260731&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 853867,
+    "raw_sha256": "ab20cfae9c654dfe889a4591d61befde837b20c378945b7dc2845a977088a6c5",
+    "page_rows": 1993,
+    "reported_total": 1993
+  },
+  {
+    "date": "20260831",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20260831&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 856473,
+    "raw_sha256": "3f41318d99f79bd47b615303fbf17beb9c62b3e062897356fe842f3632e0b79d",
+    "page_rows": 1999,
+    "reported_total": 1999
+  },
+  {
+    "date": "20260930",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20260930&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 854561,
+    "raw_sha256": "8289570aa57b6ba209aec35cfa08f68c9d535458dcde18d02b52de4fdda2b158",
+    "page_rows": 2000,
+    "reported_total": 2001
+  },
+  {
+    "date": "20260930",
+    "page": 2,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20260930&pageHelp.pageSize=2000&pageHelp.pageNo=2&pageHelp.beginPage=2&pageHelp.cacheSize=1&pageHelp.endPage=2",
+    "raw_bytes": 985,
+    "raw_sha256": "d7abcfd0bf1c72dc3e87a749adc510f599b112e8c36756da63f648dfaed34a94",
+    "page_rows": 1,
+    "reported_total": 2001
+  },
+  {
+    "date": "20261030",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20261030&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 855577,
+    "raw_sha256": "0d68dbb91322d4c995a94dfefa32ba78348e11124394b7c40690f8be056d3334",
+    "page_rows": 2000,
+    "reported_total": 2017
+  },
+  {
+    "date": "20261030",
+    "page": 2,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20261030&pageHelp.pageSize=2000&pageHelp.pageNo=2&pageHelp.beginPage=2&pageHelp.cacheSize=1&pageHelp.endPage=2",
+    "raw_bytes": 7697,
+    "raw_sha256": "4e46e08a7aa7fd3dae9e7890250fd33ee4d62253036b3df52fadda6c654e1061",
+    "page_rows": 17,
+    "reported_total": 2017
+  },
+  {
+    "date": "20261130",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20261130&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 857917,
+    "raw_sha256": "c57609954409559ceabfc21ba5e43656b1c7e37a8098d49996748139768f14a0",
+    "page_rows": 2000,
+    "reported_total": 2019
+  },
+  {
+    "date": "20261130",
+    "page": 2,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20261130&pageHelp.pageSize=2000&pageHelp.pageNo=2&pageHelp.beginPage=2&pageHelp.cacheSize=1&pageHelp.endPage=2",
+    "raw_bytes": 8545,
+    "raw_sha256": "1064806a1b383bf843c28cffc00638c12c3ca265e04bda793d11cc055209da9a",
+    "page_rows": 19,
+    "reported_total": 2019
+  },
+  {
+    "date": "20261231",
+    "page": 1,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20261231&pageHelp.pageSize=2000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1",
+    "raw_bytes": 855109,
+    "raw_sha256": "e465c801e9704d191048e9e5204d1f9f8bc92cda0ad1fcf635fc82a7e952ea91",
+    "page_rows": 2000,
+    "reported_total": 2021
+  },
+  {
+    "date": "20261231",
+    "page": 2,
+    "url": "https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&tabType=mxtype&detailsDate=20261231&pageHelp.pageSize=2000&pageHelp.pageNo=2&pageHelp.beginPage=2&pageHelp.cacheSize=1&pageHelp.endPage=2",
+    "raw_bytes": 9327,
+    "raw_sha256": "bbec3cbc3d1768924631c4ba50a2f26fc91af0d46a43385c83f29d3f1bfa64cc",
+    "page_rows": 21,
+    "reported_total": 2021
+  }
+]

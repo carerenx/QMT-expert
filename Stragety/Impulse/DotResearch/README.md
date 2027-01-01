@@ -157,3 +157,11 @@
 - [Original 41-minute pulse events matched to real leverage: no robust production gate](20270102/dot_native_pulse_credit_20270102/report.md)
 
 - [Actual jump event stock participation mechanism and original rank](20270102/dot_jump_stock_participation_20270102/report.md)
+
+- [Official 84-month stock margin crowding and market state study](20270102/dot_stock_margin_monthly_20270102/report.md)
+
+- [Official 31-quarter financial data with actual report announcement dates; verified 114164 stock-quarter records](20270102/dot_tdx_fundamental_20270102/report.md)
+
+- [Announcement-timed quarterly improvement, valuation and market regimes; value candidate needs execution](20270102/dot_quarterly_fundamental_states_20270102/report.md)
+
+- [Announcement-timed shareholder-density and concentration changes; avoid interpreting concentration as guaranteed accumulation](20270102/dot_shareholder_structure_20270102/report.md)

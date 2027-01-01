@@ -1,0 +1,332 @@
+{
+  "files": [
+    {
+      "file": "cross_source.csv",
+      "source_bytes": 911,
+      "source_sha256": "38784772b2af17c1b2d5739a49a3f392fbc209921356d02dbc16af07e00ba08b",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "download_financial.py",
+      "source_bytes": 1193,
+      "source_sha256": "810c9d35eedded2b7d6b75286fd2370c87672234a549074684bad141d3ff76f1",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "financial_selected.parquet",
+      "source_bytes": 28169578,
+      "source_sha256": "534524f64c44c5eb161362e033597e90da46156db0956dd79ba95b52d051bf6b",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "financial_source.json",
+      "source_bytes": 10598,
+      "source_sha256": "d8d5934e3d4fa2a9b7d84316fa192c853f2e704c8545c1f29a9199f163f1e64a",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "gpcw.txt",
+      "source_bytes": 8541,
+      "source_sha256": "2f16e945bb6fc99e92724c009b70b7019a44e3224db5d8e39e17a21e13029d88",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20190331.dat",
+      "source_bytes": 9224090,
+      "source_sha256": "e31e0dbec20eca3642d5ce2b5957f7cda6d2155a7e3588d5453bfeb64b4b5736",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20190630.dat",
+      "source_bytes": 9890126,
+      "source_sha256": "a315648a2e8f5ec2ee4ec4ec80849e647602094b2ad23050fb94e5da43c1ab8a",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20190930.dat",
+      "source_bytes": 9554465,
+      "source_sha256": "f44d5ae733bfb1bf3068824cf004d23ae66ce2b0eda06022ce601d712b4daf93",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20191231.dat",
+      "source_bytes": 14227289,
+      "source_sha256": "db5bd41473676d92296cf287050be4a279304017de21440a11c7dd3ba1449959",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20200331.dat",
+      "source_bytes": 10106852,
+      "source_sha256": "114b1e0eaab485b5944a3ff85ba2c8d92254a7fc8250c08bed66476c3274d7f5",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20200630.dat",
+      "source_bytes": 11896163,
+      "source_sha256": "bceadecc6c2e08d87ebf0d1c8ec8f6a09033b810cc0311ccda9a7271abe1cfef",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20200930.dat",
+      "source_bytes": 10857464,
+      "source_sha256": "5d2dcc844632f98ce0a7771f8da9f6b27aec85b4de4d82a97df290fda26e102e",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20201231.dat",
+      "source_bytes": 14412299,
+      "source_sha256": "00b36cda2992fcbf1399b808181674067d12f9fdc586a20e329d91dbd51cb156",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20210331.dat",
+      "source_bytes": 11499713,
+      "source_sha256": "6e40fd1b69f918d0863f7fb4ed4efb32d450a6933b3d5c9ba8eb3b2d0f4fc7f0",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20210630.dat",
+      "source_bytes": 13154231,
+      "source_sha256": "02644c1871b6f182c51543598c0962fe250bb03910d47ba6afc6349f70f09925",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20210930.dat",
+      "source_bytes": 12152534,
+      "source_sha256": "c9ca81e4834cc0f5a65fba21deaa14447358a7c483fb5e1716a656c708b6ebed",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20211231.dat",
+      "source_bytes": 14510090,
+      "source_sha256": "dbac863c40f8ab370963231ed8c037b2efbd09017e2c394fe5e097db3c983dc9",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20220331.dat",
+      "source_bytes": 12546341,
+      "source_sha256": "d7bd4a0d8ce84eeb8d9390b1770b9269a6543ff14c0012747a6c44de4aa1c998",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20220630.dat",
+      "source_bytes": 13955060,
+      "source_sha256": "56b1c824083cea722a6c7d6507fe22cec918bd981c8082c8c767c12fbbf59503",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20220930.dat",
+      "source_bytes": 13024724,
+      "source_sha256": "2042b6bca9fbd4dbbf54a863f7cab3e636c7c1b712c6cf39263feed74e4a6d07",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20221231.dat",
+      "source_bytes": 14808749,
+      "source_sha256": "5c3b3154d350038ad02e3f6fee9bb27a4be8a78f90f86874f8f97edd9ccfd056",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20230331.dat",
+      "source_bytes": 13600898,
+      "source_sha256": "ed452ec557b52512ed6a5add69417c82ab99fe9acccd272b6f992c3898636efe",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20230630.dat",
+      "source_bytes": 14163857,
+      "source_sha256": "6c83bb8086af6735ba6dbfd189df2885e96482998ae082cfb18e1a28c68d2eb4",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20230930.dat",
+      "source_bytes": 13859912,
+      "source_sha256": "e5a04601f09bcba4f75b0a84f47a3e872f6bcb32b29ee97e912d1606c7b90f0e",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20231231.dat",
+      "source_bytes": 14814035,
+      "source_sha256": "2adc23842ed6e7dbebfd2ca9e6310d9ad2dde7b33fd7b96c9c5b4fee51f4d300",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20240331.dat",
+      "source_bytes": 13999991,
+      "source_sha256": "0577f339a8e5fc81aa3aaf9ff8bd3c7e85e1d9c7c17d5c6a96f8b76fde409087",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20240630.dat",
+      "source_bytes": 14346224,
+      "source_sha256": "f65cc1f49125e283e3b9569b09b346f143aabb056bd2b93883363343ff70a932",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20240930.dat",
+      "source_bytes": 14140070,
+      "source_sha256": "14fa38ed33c3b48b9825c1aa37efa7cf810d4337a951e9f1c2aa64a61b2a71c4",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20241231.dat",
+      "source_bytes": 14808749,
+      "source_sha256": "63cf481469e02bba5bbf58c6280cb34abd4419c04ba49f929a308ea9c61c50dc",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20250331.dat",
+      "source_bytes": 14282792,
+      "source_sha256": "ba47552a1aad5745844ef6f7f1bbfcb40023f9d6d88f004f70a726c527629c83",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20250630.dat",
+      "source_bytes": 14700386,
+      "source_sha256": "d1afa3f5d617887b326dafac51af20addcc51326d32d5d6bde365c5f225c95b5",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20250930.dat",
+      "source_bytes": 14436086,
+      "source_sha256": "bbbe8e2858250ca35de180cd76f3c613f11c3ebde6139f02229bcdc83d95b9c0",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20251231.dat",
+      "source_bytes": 14808749,
+      "source_sha256": "515ef1594707c06136a99e8b2c8144d5ddff711b9777ee845a6dd7a05dd05470",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20260331.dat",
+      "source_bytes": 14613167,
+      "source_sha256": "c226b9605a695ec1e00282e1631197383d70e5baa0df37ea2d8f47dfda08d414",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20260630.dat",
+      "source_bytes": 14758532,
+      "source_sha256": "cd77acab2923ef5612508a0803441decbaadc28bf58e386f76355c9cf554ae92",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpcw20260930.dat",
+      "source_bytes": 14782319,
+      "source_sha256": "9730303cf6212e0af1eb27d0d2335696cc5c7ee166fed8e6925538e5e4a50510",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "gpsh600519.dat",
+      "source_bytes": 348686,
+      "source_sha256": "7a729fc7d4d877610d884bff77fbe50bdde92065afe3fc980703e8622de06f61",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "parse_coverage.csv",
+      "source_bytes": 1953,
+      "source_sha256": "9e59dad4bcf7bf5120d95faf7d86c3f177d5872257be7fe884e7812b4a98dc93",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "parse_financial.py",
+      "source_bytes": 5674,
+      "source_sha256": "fe6d0b8fc46b9a4f9385b1319ab1294849273c637f7314e16f3400a37ad5f5ee",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "parse_result.json",
+      "source_bytes": 481,
+      "source_sha256": "9edfade6487ef1d04c7077b5da9ad0d7fc437f03247445949b222aa5b0ff7407",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "remote_zip.py",
+      "source_bytes": 2369,
+      "source_sha256": "1d6931f7ebd607933386a02ef02310c00ed7cdec0aab17d50ef07fd7f0b90359",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "report.md",
+      "source_bytes": 3140,
+      "source_sha256": "17c23e39b6320dd092bbad8875b69903a73a66b5da409f433309cc6f4052f584",
+      "archive": true,
+      "encoding": "raw"
+    }
+  ]
+}

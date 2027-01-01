@@ -1,0 +1,9 @@
+{
+  "source_rows": 114164,
+  "valid_structure": 113583,
+  "consecutive_quarter_pairs": 109250,
+  "mapped": 4200,
+  "covered_feature_rows": 6026279,
+  "latest_asof_2026q3": 4197,
+  "source_sha": "534524f64c44c5eb161362e033597e90da46156db0956dd79ba95b52d051bf6b"
+}
