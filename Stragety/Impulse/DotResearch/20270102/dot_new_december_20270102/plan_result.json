@@ -1,0 +1,16 @@
+{
+  "revision": "382b312d486153a9ae89aefcbd25e1d3c0204f8e",
+  "snapshot_rows": 49464,
+  "first_members": 2759,
+  "overlap_rows": 13795,
+  "raw_exact": 12999,
+  "adjusted_exact": 12988,
+  "excluded_factor_codes": 11,
+  "stock_universe": 2748,
+  "new_dates": 13,
+  "last": "2026-12-09",
+  "planned": 400,
+  "unique_requests": 192,
+  "industry_sha256": "791cf5af1f789fd8d2576aaf73f893400e47be7f27c8615fbad7347dc160e18c",
+  "shared_sha256": "ce5a39d85ca4f4aaefb93c0a11a900b0f0e5c3603ae5c9769ec906b2207a061c"
+}

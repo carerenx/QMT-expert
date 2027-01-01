@@ -121,3 +121,5 @@
 - [Slow low-volatility real-minute shares, capacity and cash ledger](20270102/dot_slow_lowvol_minute_20270102/report.md)
 
 - [Isolated execution-window capacity experiment: 10 versus 60 minutes](20270102/dot_slow_lowvol_window_20270102/report.md)
+
+- [New December actual opening-price audit and bear rebound diagnostic](20270102/dot_new_december_20270102/report.md)

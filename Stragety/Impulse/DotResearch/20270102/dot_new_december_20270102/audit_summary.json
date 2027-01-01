@@ -1,0 +1,17 @@
+{
+  "requested": 192,
+  "downloaded": 192,
+  "source_approved": 192,
+  "shared_pairs": 3455,
+  "shared_exact": 3455,
+  "formal_pairs": 960,
+  "formal_open_exact": 960,
+  "observed_not_same_local_date": 8022,
+  "observed_before_close": 0,
+  "observed_after_next_open": 0,
+  "planned": 400,
+  "verified": 400,
+  "filled": 396,
+  "settled": 390,
+  "unsettled": 6
+}
