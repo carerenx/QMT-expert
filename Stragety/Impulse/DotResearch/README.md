@@ -53,3 +53,5 @@
 - [Remote evidence transfer status](UPLOAD_STATUS.md)
 
 - [Earlier independent time-window 2015-2019: frozen jump rule rejection](20270101/dot_jump_backward_20270101/report.md)
+
+- [Market state, breadth transitions and cross-sectional style reversal](20270101/dot_regime_style_20270101/report.md)

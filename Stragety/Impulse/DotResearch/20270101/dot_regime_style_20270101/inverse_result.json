@@ -1,0 +1,14 @@
+{
+  "gates": {
+    "base/heldout/inverse": [],
+    "base/heldout/inverse_risk": [],
+    "base/rotated/inverse": [],
+    "base/rotated/inverse_risk": [],
+    "shift5/heldout/inverse": [],
+    "shift5/heldout/inverse_risk": [],
+    "shift5/rotated/inverse": [],
+    "shift5/rotated/inverse_risk": []
+  },
+  "effects": 12,
+  "paths": 1785
+}

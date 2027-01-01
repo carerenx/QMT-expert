@@ -1,0 +1,56 @@
+{
+  "stocks": 972,
+  "windows": 135,
+  "matured_windows": 128,
+  "paths": 945,
+  "evaluation_paths": 640,
+  "gate": {
+    "fixed_m": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "fixed_r": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "market_map": {
+      "groups": [
+        "C"
+      ],
+      "pass_gate": false
+    },
+    "structure": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "payoff": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "structure_risk": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "payoff_risk": {
+      "groups": [],
+      "pass_gate": false
+    }
+  },
+  "states": {
+    "market": {
+      "mixed": 61,
+      "bear": 36,
+      "bull": 31
+    },
+    "struct": {
+      "M": 46,
+      "C": 43,
+      "R": 39
+    },
+    "payoff": {
+      "C": 51,
+      "M": 44,
+      "R": 33
+    }
+  }
+}
