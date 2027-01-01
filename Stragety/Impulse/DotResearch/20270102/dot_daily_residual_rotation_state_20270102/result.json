@@ -1,0 +1,13 @@
+{
+  "source_sha": "2baa0f1d800b9c01a00b729a42231d77df5528adddba1924f59aa8140737f4db",
+  "states": 7835,
+  "paths": 2177,
+  "dates": 392,
+  "state_counts": {
+    "range": 2650,
+    "decline": 2206,
+    "expansion": 1767,
+    "narrow": 737,
+    "repair": 475
+  }
+}

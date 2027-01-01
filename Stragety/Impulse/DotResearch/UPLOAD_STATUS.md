@@ -413,3 +413,29 @@ Study 212: 10个真实急涨边缘日期的严格先前已结清证据门控. [R
 Study 213: 仅前序证据成熟后从2025-09-01启用2.6%的3原生账户. [Report and aggregate evidence](20270102/dot_native_prequential_jump_activation_20270102/report.md).
 
 Study 214: V328历史验收六必要条件与独立分钟数据交叉核对. [Report and aggregate evidence](20270102/dot_v328_historical_acceptance_handoff_20270102/report.md).
+
+Study 215: 2020–2026全1697交易日真实公开点时交易状态日源完整采集. [Report and aggregate evidence](20270102/dot_full_daily_actual_market_source_20270102/report.md).
+
+Study 216: 真实全市场日频数据独立TDX价格与状态质量审计. [Report and aggregate evidence](20270102/dot_full_daily_actual_market_20270102/report.md).
+
+Study 217: 完整实际日源安全日期序列化及数值零变更证明. [Report and aggregate evidence](20270102/dot_actual_daily_safe_serialization_20270102/report.md).
+
+Study 218: 新公开5分钟ETF源补齐2026年末7基金真实历史. [Report and aggregate evidence](20270102/dot_baostock_5m_etf_full_20270102/report.md).
+
+Study 219: 新真实5分钟ETF独立核验及2026年末4个开轮时钟. [Report and aggregate evidence](20270102/dot_baostock_5m_etf_full_audit_20270102/report.md).
+
+Study 220: 全真实日频点时市场六状态和5个选股因子的初步验证. [Report and aggregate evidence](20270102/dot_actual_daily_state_strategy_20270102/report.md).
+
+Study 221: 真实点时日频先前60日β残差动量/反转机制. [Report and aggregate evidence](20270102/dot_daily_residual_rotation_state_20270102/report.md).
+
+Study 222: 各市场状态个股择时公式：波动收缩突破、回踩修复、震荡反弹. [Report and aggregate evidence](20270102/dot_daily_state_stock_setup_20270102/report.md).
+
+Study 223: 全真实市场宽度驱动大盘/中盘ETF动态轮换80账户. [Report and aggregate evidence](20270102/dot_daily_breadth_etf_size_rotation_20270102/report.md).
+
+Study 224: 真实全市场宽度与旧参考估算的误差分解和状态稳定性. [Report and aggregate evidence](20270102/dot_actual_breadth_measurement_stability_20270102/report.md).
+
+Study 225: 完整真实ST与停牌状态核查原生选股/成交/持股. [Report and aggregate evidence](20270102/dot_actual_st_native_signal_audit_20270102/report.md).
+
+Study 226: 105原生股池1437日真实参考价完整复核及4账户重放. [Report and aggregate evidence](20270102/dot_native_actual_reference_repair_20270102/report.md).
+
+Study 227: 真实市场宽度与上午确认解释10个边缘急涨日. [Report and aggregate evidence](20270102/dot_jump_margin_market_confirmation_20270102/report.md).

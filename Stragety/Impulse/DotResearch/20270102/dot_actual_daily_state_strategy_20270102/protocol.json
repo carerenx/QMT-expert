@@ -1,0 +1,7 @@
+{
+  "scope": "full actual daily public stock universe, 2020-2026, historical listing presence and ST actual, real reference returns, no fixed-current survivorship universe. Five deterministic groups, state from other four.",
+  "states": "acute if ETF10<-4% and peer 5d breadth<=20%; repair if previous five peer breadth ever<=20%, current >=50% and ETF5>0; narrow bull if ETF20>0 breadth20<=40%; bull if ETF20>0 breadth20>=60%; bear if ETF20<0 breadth20<=40%; otherwise range. All known at close.",
+  "candidates": "10 historical cap bins, five fixed single factor selectors (20day vol high/low, 5day reversal, 20day momentum, actual low turnover); policy acute/repair highvol, bull momentum, narrow bull ETF, range lowvol, bear cash. Compare same state always lowvol, matched ETF, whole, cash. No parameter tuning.",
+  "execution": "next real open; conservative within4.7% actual ref trade guard, actual trade status, .6% stock/.2% ETF round cost, sell max five days delayed and last actual mark if unsold (report). 5/12/20 sessions, fixed two conservative clocks h+6 and fresh market-state episodes locked h+6.",
+  "statistics": "date-level means, early/recent/late OOT periods, remove best3 date, paired date/block and overlapping entry/exit clusters; daily proxy not actual 100-share fills."
+}

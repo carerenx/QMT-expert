@@ -1,0 +1,11 @@
+{
+  "source_sha": "aadc3fc4c55f72988eb8dddd5d5948e64d3f51eef7f6b93f03af642bf95a6288",
+  "fund_days": 717,
+  "minute_overlap": 430,
+  "all_5m_bars": 34416,
+  "exact_daily": 285,
+  "within_tick_daily": 614,
+  "actual_1m_identical": 365,
+  "max_1m_5m_price_diff": 0.0030000000000001137,
+  "clock_entries": 8
+}

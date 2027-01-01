@@ -1,0 +1,14 @@
+{
+  "source_sha": "2baa0f1d800b9c01a00b729a42231d77df5528adddba1924f59aa8140737f4db",
+  "states": 8160,
+  "paths": 4117,
+  "dates": 657,
+  "state_counts": {
+    "range": 2789,
+    "bear": 1970,
+    "bull": 1917,
+    "narrow_bull": 739,
+    "repair": 487,
+    "acute": 258
+  }
+}

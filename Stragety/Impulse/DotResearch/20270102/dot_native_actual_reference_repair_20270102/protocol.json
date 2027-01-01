@@ -1,0 +1,4 @@
+{
+  "source": "BaoStock unadjusted actual preclose; match source close and native minute session trade status before using; retain all original corporate action inventory and cash flows, ETF reference unchanged",
+  "compare": "cent-round native vs actual reference, reference > 0.01 difference separately; no source status/close mismatch repair; conservative reference replacement only verified traded rows; compare native realized signal, target selection, exact fills; no production changes"
+}

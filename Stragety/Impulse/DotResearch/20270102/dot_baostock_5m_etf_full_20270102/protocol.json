@@ -1,0 +1,13 @@
+{
+  "scope": "true public raw 5-minute source for 510300 2026-07-06 onward and six other equity ETFs 2026-08-07 onward; 2020 first-quarter query explicitly returned no rows, no retry, prioritize verified recent coverage; non-overlapping requests at most 63 trading sessions each, reuse verified probe dates, 1.5s rate; no fabrication of 1-minute quote or fill. Public provider documented 5m API.",
+  "symbols": [
+    "sh.510300",
+    "sh.510050",
+    "sh.510210",
+    "sh.510500",
+    "sh.588000",
+    "sz.159845",
+    "sz.159915"
+  ],
+  "documentation": "https://www.baostock.com/mainContent?file=stockKData.md"
+}

@@ -1,0 +1,94 @@
+{
+  "original_sha": "07e042bf1722217026ef77fe3fa66b58764e8644aa92611ca10743832d5d149f",
+  "safe_sha": "2baa0f1d800b9c01a00b729a42231d77df5528adddba1924f59aa8140737f4db",
+  "dates": 1697,
+  "codes": 5571,
+  "members": [
+    {
+      "member": "codes.npy",
+      "changed": false,
+      "sha": "67301d21d88bfb48fd96cabf3416dd8c31e2d92ae3270565e3525c02c696745d",
+      "bytes": 200684
+    },
+    {
+      "member": "dates.npy",
+      "changed": true,
+      "sha": "c7bca9ded59d881c05727f23849dc8341616624d2f75cbd1adbdbc1961a3b0f1",
+      "bytes": 68008
+    },
+    {
+      "member": "trade.npy",
+      "changed": false,
+      "sha": "bfeb58f8357acf225cb42cf1adc6971f76278045befb2626e29596d7439f5b32",
+      "bytes": 9454115
+    },
+    {
+      "member": "st.npy",
+      "changed": false,
+      "sha": "8f5f2387b39609a5b1f648386bb42cc8d0c214969ae4ad7f0825113fc0a77b9e",
+      "bytes": 9454115
+    },
+    {
+      "member": "amount.npy",
+      "changed": false,
+      "sha": "705dfd89a9b52fd821ae08c76f4f5553257a10e2905536e6ec932d38b58fd167",
+      "bytes": 75632024
+    },
+    {
+      "member": "volume.npy",
+      "changed": false,
+      "sha": "376f95e2aae0966197d9ff31011333bfcc3bc30423bef2eb713a50b6b7dd7648",
+      "bytes": 75632024
+    },
+    {
+      "member": "open.npy",
+      "changed": false,
+      "sha": "47dd662989def5721a4ea27f5d66e9a5e61b27032af14973cd71af197e7a5425",
+      "bytes": 37816076
+    },
+    {
+      "member": "high.npy",
+      "changed": false,
+      "sha": "c0de3578766e93ccfb9b70f977c68398a8a999c8af14e4bd64df4dd50ce11e7a",
+      "bytes": 37816076
+    },
+    {
+      "member": "low.npy",
+      "changed": false,
+      "sha": "036e2be57589cf9bc5208cddd0e2c8fc8e136fba6fe1baa5449f9792a17d15dd",
+      "bytes": 37816076
+    },
+    {
+      "member": "close.npy",
+      "changed": false,
+      "sha": "f290a14dd8e3523ef6c9017d38d244f499c90585172c523ba2b58f7bd511f7ee",
+      "bytes": 37816076
+    },
+    {
+      "member": "preclose.npy",
+      "changed": false,
+      "sha": "0eb492a956d46a389f25c4ff94d000fa669b66e4b32ac3bcd3c4547fb415b07f",
+      "bytes": 37816076
+    },
+    {
+      "member": "turn.npy",
+      "changed": false,
+      "sha": "6e5c747f6364c59cefaf44e4f127e74be36f2e9d22cce707970be461387c27ba",
+      "bytes": 37816076
+    },
+    {
+      "member": "peTTM.npy",
+      "changed": false,
+      "sha": "56ded37223abc1891c2301d6790eb539f34d1bbcd6ad93b6e1e6d63c5100c999",
+      "bytes": 37816076
+    },
+    {
+      "member": "pbMRQ.npy",
+      "changed": false,
+      "sha": "d437c60bc8f00d9513b7c3d2b1e093097fc64b6f79571601a191c8cdb1bf0430",
+      "bytes": 37816076
+    }
+  ],
+  "numeric_arrays_unchanged": true,
+  "note": "No pickle loading; all numeric array bytes copied unchanged, only deterministic date strings reserialized from hash verified source manifest."
+}

@@ -1,0 +1,27 @@
+{
+  "dates": 1697,
+  "codes": 5571,
+  "unknown": 0,
+  "totals": {
+    "source_rows": 8124627,
+    "unknown": 0,
+    "actual": 8100594,
+    "actual_return_usable": 8100594,
+    "actual_st": 270679,
+    "mapped": 8122926,
+    "mapped_trade": 8098904,
+    "ohlc_exact": 8098904,
+    "ohlc_conflict": 0,
+    "source_trade_local_missing": 0,
+    "source_no_trade_local_trade": 6,
+    "reference_pairs": 8098904,
+    "reference_10bp": 8093423,
+    "reference_5pp_conflicts": 1895,
+    "reference_different": 14323,
+    "vol_1pct": 8098904,
+    "amount_1pct": 8098840
+  },
+  "official_sha": "07e042bf1722217026ef77fe3fa66b58764e8644aa92611ca10743832d5d149f",
+  "breadth_rows": 10182,
+  "source_sha": "8a2403458d89008dd3123e83352aee18934d741385e929093041ef9f553b5194"
+}

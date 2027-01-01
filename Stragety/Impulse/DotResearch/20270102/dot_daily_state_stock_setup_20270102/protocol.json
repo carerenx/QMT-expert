@@ -1,0 +1,7 @@
+{
+  "scope": "full actual 2020-2026 all-market daily stock data, five disjoint peer universes, known trading/non-ST/current close and lagged liquidity/cap; conservative real next-open daily price, not minute execution",
+  "setups": "(1) expansion breakout: close above prior 20 adjusted max with prior10 daily log volatility at most .75*prior60; choose highest rel20 from eligible. (2) repair pullback: 20d return>0, prior5d return<-.02, today>0; choose strongest 5d reversal. (3) range selective bounce: 2d prior loss at least 1.5 prior20 vol, current return>0; pick lowest prior2d standardized return. (4) acute baseline highvol. No trading in bear or narrow except narrow ETF if state policy. Missing seats cash, one per cap bin. Compare each setup all states and same exposure base on matched sample; rank fixed no sweep.",
+  "timing": "close decision, next observed open entry, hold 5 or12 sessions, retry exit up to 5; .6% cost, 4.7% conservative open/ref guard. Fixed clocks h+6 two offsets, fresh nonoverlap. Report matched-date cohorts and capital bin opportunity coverage.",
+  "acceptance": "positive OOT and late, remove top3, opposite state comparison, no cherry-picked state/clock and no commitment based on daily proxy alone.",
+  "serialization_note": "actual run read safe numeric-identical NPZ; result original data hash refers to original canonical snapshot, numeric content unchanged, see report217"
+}

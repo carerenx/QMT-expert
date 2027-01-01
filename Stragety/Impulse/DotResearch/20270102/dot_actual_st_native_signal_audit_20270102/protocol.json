@@ -1,0 +1,4 @@
+{
+  "scope": "all 105 original stocks point-in-time actual source trade and ST flags on original 60 fresh signals plus 53 fresh stricter jump signals, and daily holdings in actual simulated trades at three capitals. Native code filters price, volume, turnover and main board but does not itself explicitly check actual ST flags. Test actual selected/held status, not future metadata. Also audit all selected targets in historical seven-pool source tests, 2020 and novel time; classify missing or nontraded from actual daily status, do not fabricate quotes.",
+  "execution": "source actual ST available at day; filing may change status before trading session. Daily trade=1 does not guarantee 10am tradability; existing real minutes used for execution. This is a compliance/data quality audit not new transaction or trade recommendation."
+}

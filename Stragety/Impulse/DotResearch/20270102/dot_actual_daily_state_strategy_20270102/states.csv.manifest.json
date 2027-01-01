@@ -1,0 +1,17 @@
+{
+  "source": "states.csv",
+  "bytes": 1035298,
+  "sha256": "aeaeb38afdaa620c421ddb5ce9c3c2225cec0466fb7c45ab4dcea0fec7df9ebb",
+  "parts": [
+    {
+      "name": "states.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "536f337696493cfab5a45347eb0948eb1d5c009d7a8d6f6d2cbd2e881a7e6cf7"
+    },
+    {
+      "name": "states.csv.xz.part001",
+      "bytes": 61556,
+      "sha256": "41308a2fd7fa7732f11a16c2753bffc4a111b4335becef76bded5e534e4f90b0"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "source_sha": "2baa0f1d800b9c01a00b729a42231d77df5528adddba1924f59aa8140737f4db",
+  "rows": 24768,
+  "unique_stock_days": 4800,
+  "exceptions": 92,
+  "actual_st_rows": 32,
+  "unknown_st_rows": 0,
+  "untraded_rows": 60
+}

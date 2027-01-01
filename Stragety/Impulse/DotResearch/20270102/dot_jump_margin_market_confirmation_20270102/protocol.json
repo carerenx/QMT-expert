@@ -1,0 +1,5 @@
+{
+  "scope": "explanatory follow-up after seeing 2.6 candidate and early2020 mixed outcomes, not an independent new strategy. 38 native union historical events + 12 earlier true 2020 dates, all actual stock minute reset returns; full actual lagged stock breadth used, no same-day full-market lookahead.",
+  "frozen_rules": "edge if raw 10am ETF short return in (2.5%,2.6%]; possible confirmation: prior full-market 5d breadth>=50%, current ETF morning return positive, and both, thresholds intuitive/fixed rather than tuned. Explore edge rejection only when prior breadth<50% or ETF morning<=0; compare always trade, reject every edge, reject when weak breadth, reject weak morning, reject both weak, reject either weak. No clock feedback claimed because these are reset cohort paths; need new independent data and full native simulation if useful.",
+  "evaluation": "date mean across external groups, separate 2020 early actual and 2021\u201326, 3w/5w, normal/half real minute; counts and remove3 where meaningful; report state on every edge date, no selecting best by name."
+}

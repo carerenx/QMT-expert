@@ -1,0 +1,16 @@
+{
+  "source_sha": "7fcc0f6823f0d12997fb1f2f7ee9c60c5e491cb1faf300d6f13e0496f85be8a5",
+  "accounts": 80,
+  "daily_rows": 130480,
+  "orders": 6918,
+  "actions": 382,
+  "state_counts": {
+    "range": 564,
+    "bear": 411,
+    "expansion": 391,
+    "narrow": 146,
+    "repair": 109,
+    "acute": 56,
+    "warmup": 20
+  }
+}

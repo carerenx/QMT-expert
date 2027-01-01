@@ -1,0 +1,5 @@
+{
+  "scope": "actual full point-in-time 2020\u201326 daily source versus previous same-date local TDX daily universe and weekly-corrected reference; isolate reference error holding common eligible set constant, then historical universe and status coverage effects. 5/20-day positive breadth, thresholds .2/.4/.6, group-exclusion range and agreement. No returns or strategy adjustment from this audit.",
+  "method": "trade today and real non-ST, valid history through gaps; actual return chain = daily close/preclose with known flat suspensions continuity; only common local segment/actual finite histories for matched comparison. Full actual universe true breadth separate. Compare original 23 fresh dips using prior day only, old actual map may have distinct stock membership.",
+  "caveat": "source provider BaoStock can still have data errors; threshold disagreement is data sensitivity, not trading signal benefit."
+}

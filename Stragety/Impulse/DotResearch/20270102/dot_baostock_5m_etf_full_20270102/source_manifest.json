@@ -1,0 +1,200 @@
+[
+  {
+    "code": "sh.510300",
+    "start": "2026-09-21",
+    "end": "2026-09-24",
+    "rows": 192,
+    "source": "verified_probe_cache",
+    "path": "dot_baostock_5m_gap_probe_20270102/raw/sh.510300_2026-09-21.csv",
+    "sha": "4d2a797b3bb91df7ce42beb482d39dd2a195e4bf72775ae8d27d8e5ad9ce3456"
+  },
+  {
+    "code": "sh.510300",
+    "start": "2026-07-10",
+    "end": "2026-07-13",
+    "rows": 96,
+    "source": "verified_probe_cache",
+    "path": "dot_baostock_5m_gap_probe_20270102/raw/sh.510300_2026-07-10.csv",
+    "sha": "9fe03086a116040a921bd7568bfbd39848150f8f6e017ff401965b23581d0c5c"
+  },
+  {
+    "code": "sh.510300",
+    "start": "2026-11-19",
+    "end": "2026-11-23",
+    "rows": 144,
+    "source": "verified_probe_cache",
+    "path": "dot_baostock_5m_gap_probe_20270102/raw/sh.510300_2026-11-19.csv",
+    "sha": "ed5f6ca7fa238b683e79aecec68fa46705da489a2da25b2bafb7effde77630bd"
+  },
+  {
+    "code": "sh.510300",
+    "start": "2026-07-06",
+    "end": "2026-07-09",
+    "rows": 192,
+    "source": "actual",
+    "path": "dot_baostock_5m_etf_full_20270102/raw/sh.510300_2026-07-06.csv",
+    "sha": "c69935f556b5f9a61ebe71aa052d8b1f6ba62980540b927125e9ed88ca9f0d00"
+  },
+  {
+    "code": "sh.510300",
+    "start": "2026-07-14",
+    "end": "2026-09-18",
+    "rows": 2352,
+    "source": "actual",
+    "path": "dot_baostock_5m_etf_full_20270102/raw/sh.510300_2026-07-14.csv",
+    "sha": "de715c4d40f4f98ef29d5323597bff8021992fef27baf02f63bdac2a5cc7480b"
+  },
+  {
+    "code": "sh.510300",
+    "start": "2026-09-28",
+    "end": "2026-11-18",
+    "rows": 1584,
+    "source": "actual",
+    "path": "dot_baostock_5m_etf_full_20270102/raw/sh.510300_2026-09-28.csv",
+    "sha": "6099a506c760bfca27e4ce12f2d659f3c5fbb71d81e70649eaabd089718533c7"
+  },
+  {
+    "code": "sh.510300",
+    "start": "2026-11-24",
+    "end": "2026-12-31",
+    "rows": 1344,
+    "source": "actual",
+    "path": "dot_baostock_5m_etf_full_20270102/raw/sh.510300_2026-11-24.csv",
+    "sha": "60eb53c8daa8173ca9a3abf0012d03e5818c59e43287a422933d235ff7eb1f21"
+  },
+  {
+    "code": "sh.510050",
+    "start": "2026-09-21",
+    "end": "2026-09-24",
+    "rows": 192,
+    "source": "verified_probe_cache",
+    "path": "dot_baostock_5m_gap_probe_20270102/raw/sh.510050_2026-09-21.csv",
+    "sha": "9325d2fc67b86e487272e51698ed12612b74088100da6e5a67fe35c2c7c92856"
+  },
+  {
+    "code": "sh.510050",
+    "start": "2026-11-19",
+    "end": "2026-11-23",
+    "rows": 144,
+    "source": "verified_probe_cache",
+    "path": "dot_baostock_5m_gap_probe_20270102/raw/sh.510050_2026-11-19.csv",
+    "sha": "45fe6cde6363458f4ace8a05984ab14d7e901b52db9bd05080004fa89a6df1bf"
+  },
+  {
+    "code": "sh.510050",
+    "start": "2026-08-07",
+    "end": "2026-09-18",
+    "rows": 1488,
+    "source": "actual",
+    "path": "dot_baostock_5m_etf_full_20270102/raw/sh.510050_2026-08-07.csv",
+    "sha": "9579854466ee61c74137bbb57094d12797651f47e57d537b45ae9a1025efd8aa"
+  },
+  {
+    "code": "sh.510050",
+    "start": "2026-09-28",
+    "end": "2026-11-18",
+    "rows": 1584,
+    "source": "actual",
+    "path": "dot_baostock_5m_etf_full_20270102/raw/sh.510050_2026-09-28.csv",
+    "sha": "b669e67be8a19311e6bffed92511c41b478753bf6423e7c444311db4b825ed92"
+  },
+  {
+    "code": "sh.510050",
+    "start": "2026-11-24",
+    "end": "2026-12-31",
+    "rows": 1344,
+    "source": "actual",
+    "path": "dot_baostock_5m_etf_full_20270102/raw/sh.510050_2026-11-24.csv",
+    "sha": "5863dddbe74eb8857ca32d0039025e5ffe4c3196f0e46e916a332f878b4bef5c"
+  },
+  {
+    "code": "sh.510210",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_etf_full_20270102/raw/sh.510210_2026-08-07.csv",
+    "sha": "108028ebc133f5284a24f524b5ffe280d701db3377a58142666b558a07ee3e57"
+  },
+  {
+    "code": "sh.510210",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_etf_full_20270102/raw/sh.510210_2026-11-12.csv",
+    "sha": "57560d0179fb00b4747d8b3265344354dcad5e4d16820711b46095c80f6a6520"
+  },
+  {
+    "code": "sh.510500",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_etf_full_20270102/raw/sh.510500_2026-08-07.csv",
+    "sha": "4807fc814fdf5d78970961f2411ac184bdf343ea57ce8e07a5bba45667350815"
+  },
+  {
+    "code": "sh.510500",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_etf_full_20270102/raw/sh.510500_2026-11-12.csv",
+    "sha": "6657f56211510149abf2c0a603225d6da4c8e6d47d0e3cb05a25597d0bbb0c43"
+  },
+  {
+    "code": "sh.588000",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_etf_full_20270102/raw/sh.588000_2026-08-07.csv",
+    "sha": "96f0a11147cdd09536665995ab7429f55944de686dd1e4b65ce13eba494d392f"
+  },
+  {
+    "code": "sh.588000",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_etf_full_20270102/raw/sh.588000_2026-11-12.csv",
+    "sha": "0d7aa19df1f9e6a07ec38a7b29ccc14e22542f38c171d0b6ada2f299888545ec"
+  },
+  {
+    "code": "sz.159845",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_etf_full_20270102/raw/sz.159845_2026-08-07.csv",
+    "sha": "7c80db0d473100b07649ab360d7901507904a559eba7815d9898a7fef5572595"
+  },
+  {
+    "code": "sz.159845",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_etf_full_20270102/raw/sz.159845_2026-11-12.csv",
+    "sha": "58bb175a1daeb87c77ec1f433642b9fdc69d79c755a4d78981d8ec1e798ce782"
+  },
+  {
+    "code": "sz.159915",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_etf_full_20270102/raw/sz.159915_2026-08-07.csv",
+    "sha": "a908baa42d1577bbd24816c30948844a69c94e8eab36e7c5c73d0b662a36802b"
+  },
+  {
+    "code": "sz.159915",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_etf_full_20270102/raw/sz.159915_2026-11-12.csv",
+    "sha": "19de74349e178c8e7429c4c12d917ed9bb885f761f4c6b9a54f5b5675cd258b3"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "source": "signals.csv",
+  "bytes": 123963,
+  "sha256": "6b8846ca176859dd189dd305a71c601211ac426aa118e6c88b5f5d686d7fdc10",
+  "parts": [
+    {
+      "name": "signals.csv.xz.part000",
+      "bytes": 38656,
+      "sha256": "ccc02cf9a2247800d548d26bd139d139938544e42dfefe6f6abb5ec0a06729de"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "source": "audit_by_date.csv",
+  "bytes": 132963,
+  "sha256": "a3261b77d6a416d4262e151382fc2eb747bbc36ffb0ea8e9082a26b6398b19ac",
+  "parts": [
+    {
+      "name": "audit_by_date.csv.xz.part000",
+      "bytes": 15456,
+      "sha256": "642a36e43a40dfaafb0ce8a84ef7ab827d5a47e547aa5169cb6cf851cd393a81"
+    }
+  ]
+}

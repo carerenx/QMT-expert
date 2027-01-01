@@ -1,0 +1,18 @@
+{
+  "scope": "all 1697 actual trading dates 2020-2026, public BaoStock daily A-stock market snapshots, one normal request per missing date, reuse previous verified sources if full schema; no invented reference or status",
+  "rate": "at least 1.5 seconds after each successful new public request; stop on unexpected response, resume from cached valid dates",
+  "schema": [
+    "date",
+    "code",
+    "open",
+    "high",
+    "low",
+    "close",
+    "preclose",
+    "tradestatus",
+    "isST",
+    "volume",
+    "amount",
+    "turn"
+  ]
+}

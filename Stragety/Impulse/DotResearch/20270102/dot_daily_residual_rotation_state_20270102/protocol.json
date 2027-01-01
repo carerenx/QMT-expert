@@ -1,0 +1,6 @@
+{
+  "scope": "actual full daily public source; no synthetic minutes; all selection at actual close, trade next actual open plus fees; market state from disjoint peer groups; keep fixed clocks and independent regime episodes",
+  "signal": "calculate prior-only 60d beta of each stock to ETF log return, residual return using beta estimated through prior close; 5d residual mean-reversion when breadth recovers from capitulation, 20d residual strength in broad expansion, low residual volatility in range. Require residual 60d history of 60, no backfill. Higher dispersion follows risk concentration and not automatically an opportunity.",
+  "states": "repair: prior 5 sessions peer breadth5<=20%, current>=50%, ETF5>0; expansion: ETF20>0, breadth20>=60%; decline: ETF20<0, breadth20<=40%; narrow up: ETF20>0, breadth20<=40%; range otherwise. For repair, buy residual losers (most negative 5d residual per cap bin); expansion residual winners; range low idiosyncratic risk. Decline cash, narrow ETF. Control policies same regimes and exposure, raw momentum/reversal/lowvol, highvol repair, ETF/cash.",
+  "interpretation": "predefined no optimization, early/2024-2026/late after Aug6, 10/20 day clocks non-overlap, block uncertainty, remove best3, daily open not full execution. Test incremental residualization vs raw factor at identical horizon and dates."
+}

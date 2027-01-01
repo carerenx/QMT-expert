@@ -1,0 +1,22 @@
+{
+  "source": "daily_aggregate.csv",
+  "bytes": 841210,
+  "sha256": "c98279c4e0ce1a25aac1abfa8c3091edbe72bb3efdd168d8bad29d82e9f2b0bf",
+  "parts": [
+    {
+      "name": "daily_aggregate.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "9db8be5fae4cc10fa6794e3b799c2b772237220199ed07ea3018fb6053278e95"
+    },
+    {
+      "name": "daily_aggregate.csv.xz.part001",
+      "bytes": 110000,
+      "sha256": "769ed87d61e63ff6a405c63bdb9a306c1b4cc6ee51aa6ddc77089dd6d3d568f0"
+    },
+    {
+      "name": "daily_aggregate.csv.xz.part002",
+      "bytes": 23956,
+      "sha256": "a6d211f7fd9bee0344a8d18afae9c6a398a106ec8684da4c633e57815ef82acb"
+    }
+  ]
+}
