@@ -141,3 +141,17 @@ Study 76: Official forecast and flash actual announcement date audit: 32924 fore
 Study 77: Forecast event study: bear turnaround positive reaction candidate and late-period failure. [Report and aggregate evidence](20270102/dot_forecast_event_state_20270102/report.md).
 
 Study 78: Ring-fenced pulse and value portfolio: return-drawdown tradeoff, preserve pulse core. [Report and aggregate evidence](20270102/dot_pulse_value_portfolio_20270102/report.md).
+
+Study 79: Frozen bear-turnaround extra 2020 test: one date, 12-day failure. [Report and aggregate evidence](20270102/dot_forecast_2020_extra_20270102/report.md).
+
+Study 80: 1596 actual dip minute paths: financial quality improves some drawdown at return cost, no gate. [Report and aggregate evidence](20270102/dot_pulse_financial_resilience_20270102/report.md).
+
+Study 81: Actual latest daily ST, trading and preclose metadata: 122567 OHLC exact cross-source. [Report and aggregate evidence](20270102/dot_baostock_status_20270102/report.md).
+
+Study 82: LFS-verified 160 additional actual minute tapes: matched bear event return decays and concentration persists. [Report and aggregate evidence](20270102/dot_forecast_turnaround_minute_20270102/report.md).
+
+Study 83: Market-wide valuation and fundamental breadth: extra structural filter not robustly useful. [Report and aggregate evidence](20270102/dot_market_valuation_breadth_20270102/report.md).
+
+Study 84: Frozen new-price rules rerun with verified actual ST and reference, no production promotion. [Report and aggregate evidence](20270102/dot_verified_status_retest_20270102/report.md).
+
+Study 85: Real 5-minute source endpoint limitations and genuine historical industry/index snapshots. [Report and aggregate evidence](20270102/dot_baostock_new_channels_20270102/report.md).

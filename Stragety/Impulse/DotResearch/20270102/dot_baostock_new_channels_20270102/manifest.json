@@ -1,0 +1,170 @@
+{
+  "files": [
+    {
+      "file": "audit.py",
+      "source_bytes": 5152,
+      "source_sha256": "d921db49ee07894731df51dcab1ae1c64ea4fe3717ee8ff0bdffe2fda37a75a4",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "daily_audit.csv",
+      "source_bytes": 299,
+      "source_sha256": "100bdd326ec37b29bebaf8621d54d1907abb9d346c18aebfdd9b2b7334be784b",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "five_coverage.csv",
+      "source_bytes": 200,
+      "source_sha256": "3f518850a73afdbaa746cfc083c8c1e6a99a0d1b32b3f95b93940ba1794b4520",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "five_daily_comparison.csv",
+      "source_bytes": 42223,
+      "source_sha256": "be4cd1065af5d359f1a02340bfbb04043d0f2d39c33f0cfe338aa26c29b362ec",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "five_min_sh.510300.csv",
+      "source_bytes": 549685,
+      "source_sha256": "2fe9c5163aeda824ee1a42b49616d3a9a5ceb41381703a4ad9db15517c0b5784",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "five_min_sh.600519.csv",
+      "source_bytes": 605661,
+      "source_sha256": "b3fafeaf9ba58e7e6686ec45c2ac38fe514582484bb843603cb0ff18ad96b45d",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "five_min_sz.002812.csv",
+      "source_bytes": 559439,
+      "source_sha256": "ffae9e70d9b7e509e130f07a390ec212113494612d25f66c131faea9d1115ac0",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "five_min_sz.300209.csv",
+      "source_bytes": 563951,
+      "source_sha256": "fbd21fc5ec1d74eaff585f0acc2587ab82f885c305393a54fcb38ae9f0d67f41",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "five_minute_comparison.csv",
+      "source_bytes": 143869,
+      "source_sha256": "7d4963a64a21d558892b0ed484f721711c5fc421bf656a43b5f825cc6911d4e8",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "hs300_2020-12-31.csv",
+      "source_bytes": 10458,
+      "source_sha256": "bf65c608239461a8f16bae7c0282f30198475a349ee5f28d7f659307712e5b25",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "hs300_2026-12-31.csv",
+      "source_bytes": 10468,
+      "source_sha256": "3ad397ee258f2557a556aefde9feb7542fc89531592b7423db22fc86f4d6d30c",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "industry_2020-12-31.csv",
+      "source_bytes": 366553,
+      "source_sha256": "6fa2bb6397e9d1d3fe064bc93cdc85e2a67fd310ced0247d991ef091239154b9",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "industry_2026-12-31.csv",
+      "source_bytes": 476069,
+      "source_sha256": "c58f43eba43392f5036af32c17b2c608c1ae0ad9f4896184bfd57edf5426a7e0",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "membership_audit.json",
+      "source_bytes": 537,
+      "source_sha256": "12c1bf7451365d160582b12fac0c8ef0796b44b4fad408ed809c4cdf0504991f",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "minute_audit.csv",
+      "source_bytes": 171,
+      "source_sha256": "e825eaa769bd25b0f69b039302ba680f80eff4640dec485afade30a468930154",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "protocol.md",
+      "source_bytes": 815,
+      "source_sha256": "55ac9583f9a59c75a110460dba974dc56ab95871b41d48b453429b7ff14d71b1",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "report.md",
+      "source_bytes": 1819,
+      "source_sha256": "e1d98bba98a6996bd5d3a0f8fcc1cf8cd966776225d263cd12cc92da1f254e22",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "sample.py",
+      "source_bytes": 1886,
+      "source_sha256": "344c9226250bde435c811a472b629964b91491597386609a83a25b435b02f539",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "source_manifest.json",
+      "source_bytes": 7185,
+      "source_sha256": "98be43c19afce51f16e3f38f3859cfac1a450f954284eafee5e7b18e8fd4529f",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "ten_audit.csv",
+      "source_bytes": 140,
+      "source_sha256": "b23b3f844ba8b12b2c69203680886d4effdac492c7f2fbf3c99c810e97dabfaf",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "zz500_2020-12-31.csv",
+      "source_bytes": 17290,
+      "source_sha256": "666539340bdcb1212cb56e05b5b6dbd441a42d7fd1fb609a531a06e77070e7fa",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "zz500_2026-12-31.csv",
+      "source_bytes": 17330,
+      "source_sha256": "36b0789252207e7e5856bb37d52798d1196b24361d6c3a0d96b7b79ee3f152b6",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    }
+  ]
+}

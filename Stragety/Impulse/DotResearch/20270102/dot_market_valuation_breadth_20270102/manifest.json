@@ -1,0 +1,69 @@
+{
+  "files": [
+    {
+      "file": "paths.csv",
+      "source_bytes": 1568741,
+      "source_sha256": "8263056ec3c788bd06df8fdbd2f7850cb24b0ab7ecaa83008c2103c5bb2a21e4",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "protocol.md",
+      "source_bytes": 1424,
+      "source_sha256": "317082ab9d7373d645e947dd136d50173a1892c00f99b17556af0b08b0ddca5a",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "report.md",
+      "source_bytes": 1630,
+      "source_sha256": "cf783ece0db6a3bcac759cb54d5f3fff988c3a5f59dae1fe22ac237d47e34b98",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "result.json",
+      "source_bytes": 77,
+      "source_sha256": "3541d2b3ea955ddcaa050ffc62a2617d7d4f96f4568864644654375952238b19",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "state_summary.csv",
+      "source_bytes": 55244,
+      "source_sha256": "c55828e42a3d4ffa41bd4e9da6744d9fe4dc4ffbb3af79045543ce08dbe89432",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "states.csv",
+      "source_bytes": 102646,
+      "source_sha256": "cdea0f6e2cd77c81ae6b70e5066c409786889a26f73efbac954e0069bd8e35b3",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; code and aggregate provided"
+    },
+    {
+      "file": "study.py",
+      "source_bytes": 6753,
+      "source_sha256": "1c2b3057b19333f315a604ac8cfa18f0db2fd7eb9240f5368677a84d4c1d38fa",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "summary.csv",
+      "source_bytes": 168941,
+      "source_sha256": "2cd784a30f70871ee9b968160f23942d662fc97ef733988371b614e85f5bed12",
+      "archive": true,
+      "encoding": "xz_parts",
+      "parts": [
+        {
+          "file": "summary.csv.xz.part000",
+          "sha256": "adff4ef1fa0624b5c853f0887b94a6e01a5cb1f5af7d690ae781770752d18161",
+          "bytes": 39728
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "days": 34,
+  "new_days": 29,
+  "provided_rows": 177620,
+  "new_valid": 122567,
+  "new_adjusted": 122567,
+  "new_status_known": 122728,
+  "new_st": 4196,
+  "new_zero_status_traded": 118448,
+  "old_snapshot_changes": 67,
+  "reference_pairs": 122567,
+  "ref_within_half_tick": 122553,
+  "ref_max": 1.3100002288818358,
+  "adjusted_abs_pairs": 122567,
+  "adj_within10bp": 122487,
+  "anchors": 4250,
+  "shared_pairs": 31060,
+  "within1bp": 31019,
+  "within10bp": 31019,
+  "disagreement_codes": 22,
+  "verified_sha": "9e10bd8b6104e3fccb463b6a5cc7be42582e288f3470f5d8e843b1a8ad4d695a"
+}

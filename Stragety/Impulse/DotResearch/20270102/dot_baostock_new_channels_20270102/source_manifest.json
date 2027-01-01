@@ -1,0 +1,298 @@
+[
+  {
+    "query": "five_min_sz.300209",
+    "rows": 5904,
+    "fields": [
+      "date",
+      "time",
+      "code",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "amount",
+      "adjustflag"
+    ],
+    "sha256": "fbd21fc5ec1d74eaff585f0acc2587ab82f885c305393a54fcb38ae9f0d67f41",
+    "sample": {
+      "date": "2026-07-06",
+      "time": "20260706093500000",
+      "code": "sz.300209",
+      "open": "27.1000",
+      "high": "27.1000",
+      "low": "26.0000",
+      "close": "26.0100",
+      "volume": "7876800",
+      "amount": "207511364.0000",
+      "adjustflag": "3"
+    },
+    "last": {
+      "date": "2026-12-31",
+      "time": "20261231150000000",
+      "code": "sz.300209",
+      "open": "16.8800",
+      "high": "16.8900",
+      "low": "16.8800",
+      "close": "16.8800",
+      "volume": "970691",
+      "amount": "16387437.0800",
+      "adjustflag": "3"
+    }
+  },
+  {
+    "query": "five_min_sz.002812",
+    "rows": 5904,
+    "fields": [
+      "date",
+      "time",
+      "code",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "amount",
+      "adjustflag"
+    ],
+    "sha256": "ffae9e70d9b7e509e130f07a390ec212113494612d25f66c131faea9d1115ac0",
+    "sample": {
+      "date": "2026-07-06",
+      "time": "20260706093500000",
+      "code": "sz.002812",
+      "open": "63.0100",
+      "high": "63.4500",
+      "low": "62.1400",
+      "close": "63.3600",
+      "volume": "2717612",
+      "amount": "170906640.8300",
+      "adjustflag": "3"
+    },
+    "last": {
+      "date": "2026-12-31",
+      "time": "20261231150000000",
+      "code": "sz.002812",
+      "open": "43.3100",
+      "high": "43.3800",
+      "low": "43.2900",
+      "close": "43.3800",
+      "volume": "762321",
+      "amount": "33049683.9300",
+      "adjustflag": "3"
+    }
+  },
+  {
+    "query": "five_min_sh.600519",
+    "rows": 5904,
+    "fields": [
+      "date",
+      "time",
+      "code",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "amount",
+      "adjustflag"
+    ],
+    "sha256": "b3fafeaf9ba58e7e6686ec45c2ac38fe514582484bb843603cb0ff18ad96b45d",
+    "sample": {
+      "date": "2026-07-06",
+      "time": "20260706093500000",
+      "code": "sh.600519",
+      "open": "1186.0000",
+      "high": "1189.9900",
+      "low": "1180.0100",
+      "close": "1183.8800",
+      "volume": "310395",
+      "amount": "367552070.0000",
+      "adjustflag": "3"
+    },
+    "last": {
+      "date": "2026-12-31",
+      "time": "20261231150000000",
+      "code": "sh.600519",
+      "open": "1573.3800",
+      "high": "1573.3800",
+      "low": "1568.0000",
+      "close": "1568.0000",
+      "volume": "137103",
+      "amount": "215179085.0000",
+      "adjustflag": "3"
+    }
+  },
+  {
+    "query": "five_min_sh.510300",
+    "rows": 5904,
+    "fields": [
+      "date",
+      "time",
+      "code",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "amount",
+      "adjustflag"
+    ],
+    "sha256": "2fe9c5163aeda824ee1a42b49616d3a9a5ceb41381703a4ad9db15517c0b5784",
+    "sample": {
+      "date": "2026-07-06",
+      "time": "20260706093500000",
+      "code": "sh.510300",
+      "open": "4.9000",
+      "high": "4.9030",
+      "low": "4.8830",
+      "close": "4.8830",
+      "volume": "53324502",
+      "amount": "260900316.0000",
+      "adjustflag": "3"
+    },
+    "last": {
+      "date": "2026-12-31",
+      "time": "20261231150000000",
+      "code": "sh.510300",
+      "open": "4.0700",
+      "high": "4.0730",
+      "low": "4.0660",
+      "close": "4.0670",
+      "volume": "248624400",
+      "amount": "1012393582.0000",
+      "adjustflag": "3"
+    }
+  },
+  {
+    "query": "industry_2020-12-31",
+    "rows": 4259,
+    "fields": [
+      "updateDate",
+      "code",
+      "code_name",
+      "industry",
+      "industryClassification"
+    ],
+    "sha256": "6fa2bb6397e9d1d3fe064bc93cdc85e2a67fd310ced0247d991ef091239154b9",
+    "sample": {
+      "updateDate": "2020-12-28",
+      "code": "sh.600000",
+      "code_name": "浦发银行",
+      "industry": "J66货币金融服务",
+      "industryClassification": "证监会行业分类"
+    },
+    "last": {
+      "updateDate": "2020-12-28",
+      "code": "sz.300999",
+      "code_name": "金龙鱼",
+      "industry": "C13农副食品加工业",
+      "industryClassification": "证监会行业分类"
+    }
+  },
+  {
+    "query": "hs300_2020-12-31",
+    "rows": 300,
+    "fields": [
+      "updateDate",
+      "code",
+      "code_name"
+    ],
+    "sha256": "bf65c608239461a8f16bae7c0282f30198475a349ee5f28d7f659307712e5b25",
+    "sample": {
+      "updateDate": "2020-12-28",
+      "code": "sh.600000",
+      "code_name": "浦发银行"
+    },
+    "last": {
+      "updateDate": "2020-12-28",
+      "code": "sz.300676",
+      "code_name": "华大基因"
+    }
+  },
+  {
+    "query": "zz500_2020-12-31",
+    "rows": 500,
+    "fields": [
+      "updateDate",
+      "code",
+      "code_name"
+    ],
+    "sha256": "666539340bdcb1212cb56e05b5b6dbd441a42d7fd1fb609a531a06e77070e7fa",
+    "sample": {
+      "updateDate": "2020-12-28",
+      "code": "sh.600006",
+      "code_name": "东风汽车"
+    },
+    "last": {
+      "updateDate": "2020-12-28",
+      "code": "sz.300699",
+      "code_name": "光威复材"
+    }
+  },
+  {
+    "query": "industry_2026-12-31",
+    "rows": 5567,
+    "fields": [
+      "updateDate",
+      "code",
+      "code_name",
+      "industry",
+      "industryClassification"
+    ],
+    "sha256": "c58f43eba43392f5036af32c17b2c608c1ae0ad9f4896184bfd57edf5426a7e0",
+    "sample": {
+      "updateDate": "2026-12-28",
+      "code": "sh.600000",
+      "code_name": "浦发银行",
+      "industry": "J66货币金融服务",
+      "industryClassification": "证监会行业分类"
+    },
+    "last": {
+      "updateDate": "2026-12-28",
+      "code": "sz.302132",
+      "code_name": "中航成飞",
+      "industry": "C37铁路、船舶、航空航天和其他运输设备制造业",
+      "industryClassification": "证监会行业分类"
+    }
+  },
+  {
+    "query": "hs300_2026-12-31",
+    "rows": 300,
+    "fields": [
+      "updateDate",
+      "code",
+      "code_name"
+    ],
+    "sha256": "3ad397ee258f2557a556aefde9feb7542fc89531592b7423db22fc86f4d6d30c",
+    "sample": {
+      "updateDate": "2026-12-28",
+      "code": "sh.600000",
+      "code_name": "浦发银行"
+    },
+    "last": {
+      "updateDate": "2026-12-28",
+      "code": "sz.302132",
+      "code_name": "中航成飞"
+    }
+  },
+  {
+    "query": "zz500_2026-12-31",
+    "rows": 500,
+    "fields": [
+      "updateDate",
+      "code",
+      "code_name"
+    ],
+    "sha256": "36b0789252207e7e5856bb37d52798d1196b24361d6c3a0d96b7b79ee3f152b6",
+    "sample": {
+      "updateDate": "2026-12-28",
+      "code": "sh.600004",
+      "code_name": "白云机场"
+    },
+    "last": {
+      "updateDate": "2026-12-28",
+      "code": "sz.301611",
+      "code_name": "珂玛科技"
+    }
+  }
+]

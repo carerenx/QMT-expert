@@ -1,0 +1,12 @@
+{
+  "events": 101,
+  "sources": 193,
+  "verified_source_days": 3544,
+  "all_source_days": 3577,
+  "paths": 404,
+  "actual_model_fills": 2085,
+  "clean_pairs": 192,
+  "unsettled": 4,
+  "guard": 12,
+  "source_sha": "058cefe1282cf07e725b965f626f4dcf4e7c2a6465d88c9735502d9e84185a80"
+}

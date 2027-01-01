@@ -191,3 +191,17 @@
 - [Forecast event study: bear turnaround positive reaction candidate and late-period failure](20270102/dot_forecast_event_state_20270102/report.md)
 
 - [Ring-fenced pulse and value portfolio: return-drawdown tradeoff, preserve pulse core](20270102/dot_pulse_value_portfolio_20270102/report.md)
+
+- [Frozen bear-turnaround extra 2020 test: one date, 12-day failure](20270102/dot_forecast_2020_extra_20270102/report.md)
+
+- [1596 actual dip minute paths: financial quality improves some drawdown at return cost, no gate](20270102/dot_pulse_financial_resilience_20270102/report.md)
+
+- [Actual latest daily ST, trading and preclose metadata: 122567 OHLC exact cross-source](20270102/dot_baostock_status_20270102/report.md)
+
+- [LFS-verified 160 additional actual minute tapes: matched bear event return decays and concentration persists](20270102/dot_forecast_turnaround_minute_20270102/report.md)
+
+- [Market-wide valuation and fundamental breadth: extra structural filter not robustly useful](20270102/dot_market_valuation_breadth_20270102/report.md)
+
+- [Frozen new-price rules rerun with verified actual ST and reference, no production promotion](20270102/dot_verified_status_retest_20270102/report.md)
+
+- [Real 5-minute source endpoint limitations and genuine historical industry/index snapshots](20270102/dot_baostock_new_channels_20270102/report.md)

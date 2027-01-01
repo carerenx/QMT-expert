@@ -1,0 +1,212 @@
+{
+  "api": "baostock.query_daily_history_k_AStock",
+  "version": "0.9.4",
+  "source_doc": "https://baostock.com/mainContent?file=pythonAPI.md",
+  "files": [
+    {
+      "date": "2026-11-16",
+      "rows": 5224,
+      "bytes": 769336,
+      "sha256": "7c325cb042c0a3c42d441ae04d3b99e4cee01f409c2ae098a277b8e9be871f01"
+    },
+    {
+      "date": "2026-11-17",
+      "rows": 5224,
+      "bytes": 768843,
+      "sha256": "f3678445edaa92e4bf2ac07eac6827bd9cec447a4927bc54de8bbd0f512fb3ca"
+    },
+    {
+      "date": "2026-11-18",
+      "rows": 5224,
+      "bytes": 768317,
+      "sha256": "70cfb995e924bb76fd91c35149e581fedc16e00617fc6693ee2e79a4537e230c"
+    },
+    {
+      "date": "2026-11-19",
+      "rows": 5224,
+      "bytes": 768433,
+      "sha256": "145750e40e0b62a67c63894645481ac355073773bcda03df25c32be325c4b1c6"
+    },
+    {
+      "date": "2026-11-20",
+      "rows": 5224,
+      "bytes": 769027,
+      "sha256": "40a6f6e2039fbf2643bed8a256019ad19776b4c6635daf635d7539528b14baa2"
+    },
+    {
+      "date": "2026-11-23",
+      "rows": 5224,
+      "bytes": 765124,
+      "sha256": "1c2dacd8e576f9ab7ee7ba9b0ddbea806c17bdeea063476204540f5bf6f7b6d5"
+    },
+    {
+      "date": "2026-11-24",
+      "rows": 5224,
+      "bytes": 767628,
+      "sha256": "3825eb5312abde01f093df16877a788de123641d82bd2a66ed78cc0ceb27f4bb"
+    },
+    {
+      "date": "2026-11-25",
+      "rows": 5224,
+      "bytes": 768161,
+      "sha256": "81bdc3a28512d69216377754f91e30dfeaa6f6c30b90708ba87986f2b6ea6f71"
+    },
+    {
+      "date": "2026-11-26",
+      "rows": 5224,
+      "bytes": 766539,
+      "sha256": "2ebf39de572b56219d5428d218c4ef86d6d5b89acf9f83ff680f79e80eccbedd"
+    },
+    {
+      "date": "2026-11-27",
+      "rows": 5224,
+      "bytes": 766872,
+      "sha256": "c3b06637d63cd833f023f1c370dc92e68a247da20a14e729d0183fff9dccc102"
+    },
+    {
+      "date": "2026-11-30",
+      "rows": 5224,
+      "bytes": 767444,
+      "sha256": "11f7ea6fb0810bf2ccb4ec0cfcfeecffb3d9868ccfce2a0e78ed7cf5d5acb916"
+    },
+    {
+      "date": "2026-12-01",
+      "rows": 5224,
+      "bytes": 769226,
+      "sha256": "4a76c7edf589b30f41d180ba8fa8be92c89a45512965d531bc545219e18177d6"
+    },
+    {
+      "date": "2026-12-02",
+      "rows": 5225,
+      "bytes": 766972,
+      "sha256": "5720e530a3df21c1ecae66cb139c1bcb35a4760309c0fff0f40bce5b938f2060"
+    },
+    {
+      "date": "2026-12-03",
+      "rows": 5225,
+      "bytes": 767078,
+      "sha256": "ffa59d1ea231aa3c01c45da0114c13349f0fac0f84ee2661adef9f607077d515"
+    },
+    {
+      "date": "2026-12-04",
+      "rows": 5224,
+      "bytes": 770783,
+      "sha256": "4be2c5d7963772f2ba4b8cd4818ac27812fa14a3b6bd8d056cf3aa88d2f9a86f"
+    },
+    {
+      "date": "2026-12-07",
+      "rows": 5224,
+      "bytes": 768039,
+      "sha256": "25c11c1f6bcb889fec5d4eccaf4b78d6bb9ae2d184fca8f0a192a4070f6258df"
+    },
+    {
+      "date": "2026-12-08",
+      "rows": 5225,
+      "bytes": 765239,
+      "sha256": "bb73536cfea503cb67f9abfbbcb603f93336fbbbe29e27e5fabc018da368d1f5"
+    },
+    {
+      "date": "2026-12-09",
+      "rows": 5225,
+      "bytes": 768532,
+      "sha256": "cf479753d00f61d88080963ee3b4487faa3401b5f247edb657de7dd854742f06"
+    },
+    {
+      "date": "2026-12-10",
+      "rows": 5225,
+      "bytes": 765817,
+      "sha256": "26ff5fab71d6487e91dd001c26c649b4fb243ce95633b8f913305f94014dfec5"
+    },
+    {
+      "date": "2026-12-11",
+      "rows": 5224,
+      "bytes": 767391,
+      "sha256": "405695acb001a620de2dfd3ef959aae83dc9c49e2465895e5f4398a511168759"
+    },
+    {
+      "date": "2026-12-14",
+      "rows": 5223,
+      "bytes": 766713,
+      "sha256": "52e5c0689eeb633456e104def9aa2eaf2ccb1821af093ae05a989d8ac31f17a0"
+    },
+    {
+      "date": "2026-12-15",
+      "rows": 5223,
+      "bytes": 767513,
+      "sha256": "fe67490138bbc7a2eda85464bc0f739ebd9d33a1eadd8f2876d56f811fe7a870"
+    },
+    {
+      "date": "2026-12-16",
+      "rows": 5223,
+      "bytes": 767848,
+      "sha256": "2979c638312a3f13c642baa3b6d97f78890438b2fa9accda714127e1284e4903"
+    },
+    {
+      "date": "2026-12-17",
+      "rows": 5223,
+      "bytes": 766403,
+      "sha256": "61b34fd950465ad88cf3532e43a657b2e43e63da863ae9c20049a2ecccf3f0dc"
+    },
+    {
+      "date": "2026-12-18",
+      "rows": 5223,
+      "bytes": 767784,
+      "sha256": "54c1b295557b18d2b1144667cbaffbda9b95da40aab5aa8c311172833230b6ff"
+    },
+    {
+      "date": "2026-12-21",
+      "rows": 5223,
+      "bytes": 765405,
+      "sha256": "9e2f4209343b34cf29e2f77afd05772687ecca8ac627a3735ccf36065c646936"
+    },
+    {
+      "date": "2026-12-22",
+      "rows": 5223,
+      "bytes": 768455,
+      "sha256": "20cc9842fedbaac7b0dbb9b527c6c78087802dedc12d06ea46c371e05002308f"
+    },
+    {
+      "date": "2026-12-23",
+      "rows": 5224,
+      "bytes": 768543,
+      "sha256": "af871b6186b1e1f8e6cfdbaaf134503254863561b53c82c5b6b5778e92b7809b"
+    },
+    {
+      "date": "2026-12-24",
+      "rows": 5224,
+      "bytes": 765662,
+      "sha256": "e8135ce3ea6f1ce1c9caef33a2b321ec559474b066f4e4ad2600b0555302348e"
+    },
+    {
+      "date": "2026-12-25",
+      "rows": 5225,
+      "bytes": 768344,
+      "sha256": "81dc050176d07c75cde49be2ae4b784dd5adf98e7b26272af3dbdee40e67857b"
+    },
+    {
+      "date": "2026-12-28",
+      "rows": 5225,
+      "bytes": 766203,
+      "sha256": "a9f0cd8fe288d8ebc4112c34b822383359762ffda759eb7cd110130ea5d2af27"
+    },
+    {
+      "date": "2026-12-29",
+      "rows": 5225,
+      "bytes": 764970,
+      "sha256": "8c85adbf218bb131530f87ec1c538c80bad4a70a660325ff879e062665ae108e"
+    },
+    {
+      "date": "2026-12-30",
+      "rows": 5225,
+      "bytes": 767442,
+      "sha256": "773a1f5f3a487b8034e920c7bb9360d0a95718af92b39c3f20a2e264bef159a3"
+    },
+    {
+      "date": "2026-12-31",
+      "rows": 5226,
+      "bytes": 764410,
+      "sha256": "1ddb3129f3ead1c5718889f3f1642d9da812591dda836c201d7a9cf0e531531d"
+    }
+  ],
+  "errors": []
+}
