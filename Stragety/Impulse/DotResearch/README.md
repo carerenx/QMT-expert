@@ -46,3 +46,8 @@
 使用 Git 归档复查现有结果时，阅读对应 report、preregister、result/verification 和 summary。要重新运行，优先在原研究目录或新的隔离工作副本中将已归档文件恢复为同名文件，先确认输入是否缺失；不要覆盖仍在运行的历史结果。若缺少未上传的明细/中间特征，应从原本地资料恢复或依照预登记与脚本按顺序再生成。原始 parquet、权息及真实数据凭证不在此 Git 归档内。每个研究都注明所需上游研究及样本限制。
 
 后续建议：先冻结「ETF三日涨幅高于此前20次原始急涨事件中位数」和「早盘ETF量比<1」两条探索规则，使用2026-08-06之后新验收的独立分钟资料，比较同事件同模型、压力、剔除极值和等数量随机对照。只有跨时间、跨股票池、完整持续账户和独立账本/重启验证通过，才修改策略。
+
+## Subsequent research
+
+- [New-period data coverage and concentration audit](20270101/dot_jump_new_sample_20270101/report.md)
+- [Remote evidence transfer status](UPLOAD_STATUS.md)
