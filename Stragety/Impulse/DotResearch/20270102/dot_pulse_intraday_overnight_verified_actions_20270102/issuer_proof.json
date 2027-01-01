@@ -1,0 +1,28 @@
+[
+  {
+    "code": "603179",
+    "issuer_notice": "2022-027",
+    "record": "2022-04-25",
+    "ex": "2022-04-26",
+    "first_trade": "2022-04-27",
+    "payment": "2022-04-26",
+    "gross_cash": 0.3,
+    "capital_reserve_transfer": 0.3,
+    "tax_on_transfer": 0,
+    "source": "https://pdf.dfcfw.com/pdf/H2_AN202204181560024959_1.pdf",
+    "exchange": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2022-04-19/603179_20220419_1_p3ZJgprk.pdf",
+    "sha": "048e70f20cc93d4e8e38782ef9c72d08818c1adfc96f6cc193d421dffdecbd54"
+  },
+  {
+    "code": "600850",
+    "issuer_notice": "2026-024",
+    "record": "2026-06-25",
+    "ex": "2026-06-26",
+    "first_trade": "2026-06-26",
+    "payment": "2026-06-26",
+    "gross_cash": 0.16,
+    "capital_reserve_transfer": 0.2,
+    "tax_on_transfer": 0,
+    "source": "https://www.shecc.com/Files/202606/18/bd9c082d-3b2e-41de-a233-e4314d34b469.pdf"
+  }
+]

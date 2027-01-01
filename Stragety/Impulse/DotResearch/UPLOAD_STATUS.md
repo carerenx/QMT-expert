@@ -385,3 +385,7 @@ Study 198: 一手保留剩余预算9账户真实分钟风险复核. [Report and 
 Study 199: 剩余预算60个原生同钟事件的真正配对鲁棒性. [Report and aggregate evidence](20270102/dot_lot_residual_paired_episode_20270102/report.md).
 
 Study 200: 公开发行人证据确认原参考价的配股、特别分红与差异化除息遗漏. [Report and aggregate evidence](20270102/dot_native_reference_issuer_exceptions_20270102/report.md).
+
+Study 201: 急跌真实分钟选股：拆分隔夜与日内波动是否优于总波动. [Report and aggregate evidence](20270102/dot_pulse_intraday_overnight_rank_20270102/report.md).
+
+Study 202: 两件发行人上市日及股息保守税费修正、同1596路径重放. [Report and aggregate evidence](20270102/dot_pulse_intraday_overnight_verified_actions_20270102/report.md).

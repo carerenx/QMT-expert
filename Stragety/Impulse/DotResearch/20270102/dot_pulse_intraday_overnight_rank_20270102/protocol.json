@@ -1,0 +1,4 @@
+{
+  "scope": "old 19 qualified acute dips, seven nonoverlapping fixed historical pools of 972, 3w/5w, normal and half liquidity actual minute simulator, actual stock intraday OHLC/trade volumes; same native 12 day/refill and eligibility; no parameter tuning",
+  "arms": "baseline total log close/reference volatility 20 sessions, high day volatility (log close / actual first minute open), high overnight (log first minute open / previous native ex-reference), only past20 complete actual bars before signal. Note source reference discrepancies in overnight and raw eligibility; preserve original reference for comparison until official full reference audit. Do not treat old 19 events as independent test after repeated research."
+}
