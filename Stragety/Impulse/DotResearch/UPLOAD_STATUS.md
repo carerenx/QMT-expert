@@ -43,3 +43,5 @@ Twenty-seventh study: pulse cash availability, threshold proximity and Treasury 
 Twenty-eighth study: pre-pulse threshold proximity and breadth-confirmed failure/continuation states. [Report and evidence](20270102/dot_pre_pulse_20270102/report.md). No promotion; next: decompose actual acute pulse into overnight versus intraday and gradual decline.
 
 Twenty-ninth study: actual pulse source decomposition, strict 41 qualified events, 972 stock proxy and seven ETF diagnostics. [Report and evidence](20270102/dot_pulse_origin_20270102/report.md). New subtype sample insufficient; retain cumulative dip baseline. Next: equal risk capital budget and signal frequency.
+
+Thirtieth study: existing pulse risk-scaled budget compared to same-exposure benchmark. [Report and evidence](20270102/dot_pulse_risk_budget_20270102/report.md). No promotion. Next: independent dates/universe and new mechanism beyond size scaling.

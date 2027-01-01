@@ -91,3 +91,5 @@
 - [Pre-pulse threshold proximity, failure and continuation states](20270102/dot_pre_pulse_20270102/report.md)
 
 - [Actual pulse source decomposition: cumulative, overnight, intraday](20270102/dot_pulse_origin_20270102/report.md)
+
+- [Pulse capital risk-budget and matched-exposure comparison](20270102/dot_pulse_risk_budget_20270102/report.md)
