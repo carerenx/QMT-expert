@@ -53,3 +53,5 @@ Thirty-second study: market-wide price-limit pressure and stock selection. [Repo
 Thirty-third study: price-limit first release and duration. [Report and aggregate evidence](20270102/dot_limit_release_20270102/report.md). Detailed derivative data retained local with hashes. Next: market overnight/intraday return source, selection and breadth.
 
 Thirty-fourth study: daily gap and intraday states, gap-up fade weak-stock relative reversal. [Report and aggregate evidence](20270102/dot_daily_price_discovery_20270102/report.md). Detailed derivatives retained local. Next: 972-stock minute-clock validation.
+
+Thirty-fifth study: two-minute-clock gap-up fade reversal falsification with all 972 minute codes excluded from peer states. [Report and aggregate evidence](20270102/dot_gap_fade_minute_20270102/report.md). Detailed derivatives local. Next: broad dynamic daily stock factors and market state interactions.
