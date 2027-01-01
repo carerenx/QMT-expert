@@ -1,0 +1,69 @@
+{
+  "files": [
+    {
+      "file": "paths.csv",
+      "source_bytes": 2459092,
+      "source_sha256": "f9c79ccab67a4633885fd9e1d6400649afcb02d911959b35a444239f7b0b3575",
+      "archive": false,
+      "retained_local": true,
+      "reason": "research-only detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "protocol.md",
+      "source_bytes": 1480,
+      "source_sha256": "be9f09d2014c943f22283706ae7905aaeb504d14a7c23ff294d9e31cfbc7e491",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "report.md",
+      "source_bytes": 3964,
+      "source_sha256": "6ecbc677fca9355533a3d50a996c96979f402ad07c56c191b7f7652d3469dae5",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "result.json",
+      "source_bytes": 78,
+      "source_sha256": "6554ec4f0137b061423c8c12c25f35ee76464e466c67bef06f1c64f75c17ec88",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "state_summary.csv",
+      "source_bytes": 33550,
+      "source_sha256": "6ae40fc61a03cfa0a44090c07b863ef119ca1d4558b1b9c416d6caa74d106850",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "states.csv",
+      "source_bytes": 70487,
+      "source_sha256": "5691b8caf1920331c4450b66bc15f6d651fa535cb59b349399686afe3edbc5a6",
+      "archive": false,
+      "retained_local": true,
+      "reason": "research-only detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "study.py",
+      "source_bytes": 5885,
+      "source_sha256": "ca0d7fdac0b3a22d60565aaf589375137d89a79875c464822c6fd3449578fa9c",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "summary.csv",
+      "source_bytes": 240109,
+      "source_sha256": "96041939f0628899298ca6bcc62918665563a014baee4217ff09570ef1d4e209",
+      "archive": true,
+      "encoding": "xz-split",
+      "parts": [
+        {
+          "file": "summary.csv.xz.part000",
+          "bytes": 68876,
+          "sha256": "a1d42df8aa6eadf014798dd93a07f57e87da53a0d37310e87e67c65423144df7"
+        }
+      ]
+    }
+  ]
+}
