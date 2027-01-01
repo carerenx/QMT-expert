@@ -63,3 +63,5 @@ Thirty-seventh study: announcement-date financial quality/regime falsification. 
 Thirty-eighth study: earnings event date and price confirmation. [Report and aggregate evidence](20270102/dot_earnings_event_20270102/report.md). No promotion. Next: industry relative leadership.
 
 Thirty-ninth study: industry leadership at 12/40 sessions. [Report and aggregate evidence](20270102/dot_industry_leadership_20270102/report.md). No promotion; medium-horizon low-vol diagnostic. Next: peer salience.
+
+Fortieth study: industry deviation salience and reversal. [Report and aggregate evidence](20270102/dot_industry_salience_20270102/report.md). Strong negative chasing diagnostic but no long-only promotion. Next: slow low-vol continuous account.
