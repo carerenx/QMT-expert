@@ -1,0 +1,12 @@
+{
+  "rows": 13524,
+  "events": 1136,
+  "stocks": 972,
+  "sectors": 79,
+  "first": "2021-01-06",
+  "last": "2026-07-21",
+  "raw_dip_count": 93,
+  "raw_jump_count": 75,
+  "raw_dip_existing_disagreement": 0,
+  "raw_jump_existing_disagreement": 0
+}

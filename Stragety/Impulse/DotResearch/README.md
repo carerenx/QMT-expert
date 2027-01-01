@@ -63,3 +63,5 @@
 - [Systemic versus structural market regimes and common-factor falsification](20270101/dot_regime_commonality_20270101/report.md)
 
 - [Walk-forward state-conditioned strategy return, risk and probability response](20270101/dot_strategy_response_20270101/report.md)
+
+- [Industry-local shock and prospective repair confirmation: rejection](20270102/dot_industry_shock_20270102/report.md)

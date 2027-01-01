@@ -15,3 +15,5 @@ Thirteenth study: market-state first transitions, maturity and state-driven exit
 Fourteenth study: systemic and structural market regimes, three common-factor measurements and strategy complementarity. [Report and selected reproducibility evidence](20270101/dot_regime_commonality_20270101/report.md). Deduplicated deterministic intermediate joins remain local with original SHA-256 in the manifest.
 
 Fifteenth study: walk-forward strategy response models and falsification. [Report and reproducibility evidence](20270101/dot_strategy_response_20270101/report.md). Core response panel and fit/candidate evidence archived; deterministic detailed forecast/label joins remain locally hash-recorded.
+
+Sixteenth study: industry-local shock and prospective confirmation. [Report and evidence](20270102/dot_industry_shock_20270102/report.md). All selected output tables are archived losslessly, with hash-verified XZ parts where needed. Next study: early-session liquidity shock and market breadth repair.

@@ -1,0 +1,17 @@
+{
+  "events": 369,
+  "watches": 2639,
+  "statuses": {
+    "not_selected_or_locked": 967,
+    "expired": 754,
+    "broad_priority": 549,
+    "confirmed": 369
+  },
+  "lag": {
+    "1": 106,
+    "2": 105,
+    "3": 84,
+    "4": 44,
+    "5": 30
+  }
+}
