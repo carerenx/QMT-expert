@@ -83,3 +83,5 @@ Forty-seventh study: pre-pulse bear salience historical falsification. [Report a
 Forty-eighth study: pulse risk component daily analogue. [Report and aggregate evidence](20270102/dot_pulse_risk_split_20270102/report.md). Acute dip relative candidate; real-minute 19 events pending, no promotion.
 
 Forty-ninth study: strict 1064 dip-event minute accounts. [Report and aggregate evidence](20270102/dot_pulse_systemic_minute_20270102/report.md). Systemic-risk variants failed versus original. Next: cross-asset macro state mechanism.
+
+Fiftieth study: cross-asset macro state mapping. [Report and aggregate evidence](20270102/dot_macro_linkage_20270102/report.md). No promotion; pure bond defensive benchmark. Next: subsequent mechanism research.

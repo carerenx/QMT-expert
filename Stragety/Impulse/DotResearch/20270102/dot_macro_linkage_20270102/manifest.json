@@ -1,0 +1,69 @@
+{
+  "files": [
+    {
+      "file": "daily_paths.csv",
+      "source_bytes": 22683974,
+      "source_sha256": "f62be4361c156f487820484800c192ceefba955fff9dafd800104c2977f21722",
+      "archive": false,
+      "retained_local": true,
+      "reason": "detailed account/order or raw source derivative; aggregate and code provided"
+    },
+    {
+      "file": "macro_states.csv",
+      "source_bytes": 242021,
+      "source_sha256": "d7b90ba058d54f6e14f5fd3faa3ffc15b648df147ea426011e3c63b8835cd932",
+      "archive": true,
+      "encoding": "xz-split",
+      "parts": [
+        {
+          "file": "macro_states.csv.xz.part000",
+          "bytes": 53160,
+          "sha256": "42e5647d4b17754c97fc533e1d5cba3b5ef7537eb394d866a4a9fe97adb05433"
+        }
+      ]
+    },
+    {
+      "file": "orders.csv",
+      "source_bytes": 969180,
+      "source_sha256": "10b322b4e9e24acceb102ddd88b51f79d6fdd38f63688f00bb5c79bdb0428367",
+      "archive": false,
+      "retained_local": true,
+      "reason": "detailed account/order or raw source derivative; aggregate and code provided"
+    },
+    {
+      "file": "protocol.md",
+      "source_bytes": 1275,
+      "source_sha256": "740df3f3e4e3af5e4229e4ea0bf69f92a157acaa06bac271f8a76d45e88bdf8d",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "report.md",
+      "source_bytes": 3299,
+      "source_sha256": "2b1171e7c60d53e35e3f4f1232ba75668fad6de7f1fc3cbf33774f78817ebba3",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "result.json",
+      "source_bytes": 143,
+      "source_sha256": "c0318f7630e4689f54be9ec4b2285402afcf6ebc2a98df869822a432febcf291",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "study.py",
+      "source_bytes": 3037,
+      "source_sha256": "822088d66eef39ecbdbeea3d6a6b114fb328edcd114aa67c44f9d335ed800292",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "summary.csv",
+      "source_bytes": 103700,
+      "source_sha256": "fd2d470e0a13f0428ea0ddc9fd5a4177f47a0960e6bfc4a1553a7bb81538fd2f",
+      "archive": true,
+      "encoding": "raw"
+    }
+  ]
+}

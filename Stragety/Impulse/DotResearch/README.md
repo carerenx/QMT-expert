@@ -131,3 +131,5 @@
 - [Systematic vs idiosyncratic risk in broad-index pulse daily analogue](20270102/dot_pulse_risk_split_20270102/report.md)
 
 - [Original 19 acute-dip events: strict minute systemic-risk candidate replay](20270102/dot_pulse_systemic_minute_20270102/report.md)
+
+- [Cross-asset macro linkage: equity/bond stress and gold defense](20270102/dot_macro_linkage_20270102/report.md)
