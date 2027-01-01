@@ -1,0 +1,16 @@
+{
+  "source": "hf_510300_20260820.parquet",
+  "sha256": "a1503d8f91ef6f47524799b7126f30a7e3cbf3f2622cd813429cb7680eb112ec",
+  "full_days": 2827,
+  "days_pre2020": 1219,
+  "overlap": 385118,
+  "close_match": 385118,
+  "volume_match": 385118,
+  "raw_pre2020": 107,
+  "fresh_pre2020": 48,
+  "eligible": 42,
+  "first": "2015-04-14",
+  "last": "2019-10-14",
+  "dividend_source": "https://fund.stockstar.com/funds/f10/fundfh_510300.html",
+  "data_source": "https://huggingface.co/datasets/neigezhu/china-etf-1min-ohlcv"
+}

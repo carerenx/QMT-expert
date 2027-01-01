@@ -51,3 +51,5 @@
 
 - [New-period data coverage and concentration audit](20270101/dot_jump_new_sample_20270101/report.md)
 - [Remote evidence transfer status](UPLOAD_STATUS.md)
+
+- [Earlier independent time-window 2015-2019: frozen jump rule rejection](20270101/dot_jump_backward_20270101/report.md)

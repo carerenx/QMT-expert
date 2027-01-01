@@ -1,0 +1,15 @@
+{
+  "scheduled": 252,
+  "settled": 243,
+  "unsettled": 9,
+  "common_dates": 37,
+  "stocks": 362,
+  "initial_fills": 5103,
+  "initial_orders": 4093,
+  "initial_unsettled": 34,
+  "reference_matches": 111786,
+  "reference_n": 111867,
+  "stock_complete_days": 456216,
+  "stock_valid_days": 454686,
+  "actions": 1612
+}
