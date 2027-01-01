@@ -2,6 +2,7 @@
 # python -X utf8 Stragety/Impulse/review_native302.py [日期目录]。见V302.md。只读完整模拟账。
 # 重算原105股信号、逐日计时、模拟申请、持仓和资金。原始分钟真实性与外部成交无法由日期文件核实。
 import argparse
+from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR
 from hashlib import sha256
 import json
 import math
@@ -96,6 +97,19 @@ def seed(s):
     return frozenset(result)
 
 
+def cent_reserves(data, names):
+    # Independently compute the original per-name ceiling using decimal yuan.
+    floors = {}
+    for c in sorted(names):
+        quote = data[c]
+        price = min(Decimal(str(quote["close"]))*101, Decimal(str(quote["ref"]))*Decimal("109.5"))
+        gross = price.to_integral_value(rounding=ROUND_FLOOR)
+        required = gross*Decimal("1.00152")+max(Decimal("5"), gross*Decimal("0.0003"))
+        fen = (required*102+Decimal("0.000001")).to_integral_value(rounding=ROUND_CEILING)
+        floors[c] = fen/100
+    return {c: float(v) for c, v in floors.items()}, float(sum(floors.values()))
+
+
 def examine(s, previous):
     check(s["done"] is True and not s["halt"] and not s["missed"], "本日未完整结束")
     trigger = screen(s, previous)
@@ -118,9 +132,14 @@ def examine(s, previous):
         first = s["day"]
     after = advance(before, trigger)
     check(s["left"] in after and after <= advance(plain, trigger), "持有期冲突")
+    units = {}
+    if "reserve_unit" in clock:
+        units["reserve_unit"] = "fen"
+    elif previous and "reserve_unit" in previous["clock"]:
+        raise ValueError("日账预留口径倒退")
     same(clock, dict(origin=clock["origin"], before=sorted(before), after=sorted(after), plain_before=sorted(plain),
                      plain_after=sorted(advance(plain, trigger)), first=first, plain=fresh and plain == {0},
-                     potential=trigger, fresh=fresh, conditional=qualified, qualified=qualified, revision=None),
+                     potential=trigger, fresh=fresh, conditional=qualified, qualified=qualified, revision=None, **units),
          "开轮计时")
     anchor = previous["anchor"] if carried else s["snapshot"][ETF]["close"]
     same(s["anchor"], anchor, "起算价")
@@ -133,7 +152,7 @@ def examine(s, previous):
     same(s["refill"], s["mode"] == "dip" and s["left"] == 8 and confirmed and
          set(s["opening"]) <= set(s["targets"]), "追加")
     account = opening(s, previous)
-    orders = transactions(s, account)
+    orders = transactions(s, account, cent_reserves if units else None)
     return len(orders), sum(len(o["deals"]) for o in orders.values())
 
 

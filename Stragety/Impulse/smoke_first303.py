@@ -14,9 +14,14 @@ INPUT = "7d0de82cae0c5441927dce4389ad74f35165f232fbaf57ff3577663ff9341c39"
 ORIGINAL = "3009f2665431c0551dec692c94877961a82a77794c43bde2c1ec59fe285a09cb"
 
 
-def load():
-    with open(SOURCE, "rb") as f:
+def load(label):
+    artifact = os.path.join(ROOT, "v303", "prior302.txt")
+    path = artifact if label == "original" and os.path.isfile(artifact) else SOURCE
+    with open(path, "rb") as f:
         raw = f.read().replace(b"\r\n", b"\n")
+    expected = ORIGINAL if label == "original" else "85ad706f04f34b00c04811b5d57e1961d14b0301d3b6e57c8fe3bcb5bcb8dc2f"
+    if sha256(raw).hexdigest() != expected:
+        raise ValueError("different script, first run check_first303.py")
     q = ModuleType("paper")
     exec(compile(raw, SOURCE, "exec"), q.__dict__)
     assert q.MODE == "PAPER" and q.NAME == "Impulse302"
@@ -57,7 +62,7 @@ def synthetic(q):
 def trial(label):
     if not __debug__ or label not in ("original", "revised"):
         raise ValueError("need original or revised")
-    q, code_hash = load()
+    q, code_hash = load(label)
     assert (label == "original") == (code_hash == ORIGINAL)
     with open(os.path.join(ROOT, "v303", "first.json"), "rb") as f:
         raw = f.read()

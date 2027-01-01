@@ -2,13 +2,17 @@
 # python Stragety/Impulse/check_first303.py。V303.md。核对原105空仓首批五股各申请一手的最低分位。
 # 只读本机分钟和12月31日封存资料，1月4日只作昨收假设。无账户、无实盘操作。
 import csv
+from hashlib import sha256
+import subprocess
+from types import ModuleType
 import math
 import json
 
 import check_close298 as sealed
 from capture300 import SESSION
 from check_drill276 import inputs
-from check_native302 import model
+from check_native302 import SOURCE
+from smoke_first303 import ORIGINAL
 from check_priority259 import SIDES, quotes, reason
 from execution_review_core import folder, get
 from first_budget_core import snapshot
@@ -18,6 +22,26 @@ from selection_core import assemble_pool, market_cache
 
 OUT = ROOT/"v303"
 CAPITALS = (10000, 30000, 50000, 100000)
+
+
+def original():
+    # Preserve the input to the historical comparison even after V302 is maintained in place.
+    path = OUT/"prior302.txt"
+    if not path.exists():
+        raw = SOURCE.read_bytes().replace(b"\r\n", b"\n")
+        if sha256(raw).hexdigest() != ORIGINAL:
+            rel = SOURCE.relative_to(SOURCE.parents[2]).as_posix()
+            raw = subprocess.check_output(["git", "show", "e20f1e301ab7d123f9216729158c37ba5c7debad:"+rel],
+                                          cwd=SOURCE.parents[2])
+        assert sha256(raw).hexdigest() == ORIGINAL
+        path.write_bytes(raw)
+    raw = path.read_bytes()
+    if sha256(raw).hexdigest() != ORIGINAL:
+        raise ValueError("expected original V302")
+    q = ModuleType("original302")
+    exec(compile(raw, str(path), "exec"), q.__dict__)
+    assert q.MODE == "PAPER"
+    return q
 
 
 def trial(modules, day, side, quotes, spec, cash):
@@ -159,7 +183,7 @@ if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("assertions required")
     OUT.mkdir(exist_ok=True)
-    modules = (model(), sealed.c.model())
+    modules = (original(), sealed.c.model())
     results = history(modules)
     save("cases", results)
     print("historical", len(results), flush=True)

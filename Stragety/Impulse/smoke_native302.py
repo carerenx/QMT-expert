@@ -13,7 +13,7 @@ fixture.__file__ = os.path.join(HERE, "smoke_native291.py")
 with open(fixture.__file__, "rb") as fixture_file:
     exec(compile(fixture_file.read(), fixture.__file__, "exec"), fixture.__dict__)
 fixture.SOURCE = os.path.join(os.path.dirname(HERE), "MyPy-Q", "QMT_宽基脉冲_v302_逐日计时模拟.py")
-fixture.DIGEST = "3009f2665431c0551dec692c94877961a82a77794c43bde2c1ec59fe285a09cb"
+fixture.DIGEST = "85ad706f04f34b00c04811b5d57e1961d14b0301d3b6e57c8fe3bcb5bcb8dc2f"
 
 
 class Mixed(fixture.Demo):

@@ -4,6 +4,7 @@
 # 十点信号在10:02至10:05前核算。原105股20日成交额中位≥1亿，3<价<90，有量且绝对涨跌<9.3%。
 # 510300十日跌超4%优先取高波动五股持12日，半仓，前三日修复后第4日加仓。
 # 否则三日涨超2.5%取滞后动量五股持3日。先卖后买，前两根量的1%，限价±1%。
+# 首批按整数分合计2%预留，再与未进位余额比较。算术核查见同名说明。
 # 首日09:35至10:00前读取已有510300分时。按日用完整十点或日高低核对计时，不改变模拟操作。
 # 用已结束的分钟线模拟，买取高卖取低，最多11根，延后两根确认。说明见 QMT_宽基脉冲_v302_逐日计时模拟.md
 import datetime
@@ -144,11 +145,11 @@ def allocate(state, quotes, cash):
     amount = max(0., nav * state["exposure"] - held)
     slot = amount / len(names)
     prices = {c: limit_price(quotes[c], 1) for c in names}
-    floors = {c: math.ceil(reserve(prices[c] * 100) * 102 + 1e-6) / 100 for c in names}
+    floor_cents = {c: math.ceil(reserve(prices[c] * 100) * 102 + 1e-6) for c in names}
     budget = dict.fromkeys(names, slot)
-    if all(quotes[c]["volume"] > 0 for c in names) and sum(floors.values()) <= amount:
-        for i, code in enumerate(sorted(names, key=floors.get, reverse=True)):
-            budget[code] = max(floors[code], amount / (len(names) - i))
+    if all(quotes[c]["volume"] > 0 for c in names) and sum(floor_cents.values()) / 100 <= amount:
+        for i, code in enumerate(sorted(names, key=floor_cents.get, reverse=True)):
+            budget[code] = max(floor_cents[code] / 100, amount / (len(names) - i))
             amount -= budget[code]
     return {c: min(v, nav * .25) for c, v in budget.items()}
 
@@ -561,7 +562,8 @@ def decision_clock(old, state, dates, history, bounds):
             "新账计时不一致")
     if clock["conditional"] and not revision and not first:
         first = day
-    clock.update(origin=root, first=first, revision=revision, qualified=clock["conditional"] and not revision)
+    clock.update(origin=root, first=first, revision=revision, qualified=clock["conditional"] and not revision,
+                 reserve_unit="fen")
     return clock
 
 

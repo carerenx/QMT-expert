@@ -187,7 +187,7 @@ def cost(gross):
     return gross*1.00152+max(5., gross*.0003)
 
 
-def allocation(s, account, data, names):
+def allocation(s, account, data, names, reserve_fn=None):
     cash = account["cash"]
     assets = {c: account["pos"].get(c, 0)*data[c]["close"] for c in s["targets"]}
     held = math.fsum(assets.values())
@@ -197,8 +197,14 @@ def allocation(s, account, data, names):
         total = math.fsum(gaps.values())
         return {c: gap*(cash/total if total > cash else 1.) for c, gap in gaps.items()}
     available = max(0., nav*s["exposure"]-held)
-    floors = {c: math.ceil(cost(100*ceiling(data[c], 1))*102+1e-6)/100 for c in sorted(names)}
-    if any(data[c]["volume"] == 0 for c in names) or sum(floors.values()) > available:
+    if reserve_fn is None:
+        floors = {c: math.ceil(cost(100*ceiling(data[c], 1))*102+1e-6)/100 for c in sorted(names)}
+        required = sum(floors.values())
+    else:
+        calculated = reserve_fn(data, names)
+        floors = calculated[0]
+        required = calculated[1]
+    if any(data[c]["volume"] == 0 for c in names) or required > available:
         return dict.fromkeys(names, min(nav*.25, available/len(names)))
     result = {}
     for c in sorted(floors, key=floors.get, reverse=True):
@@ -246,7 +252,7 @@ def settle(order, q, label, tax, account):
         order["final"] = order["filled"]
 
 
-def issue(s, account, minute, step, buy_at, buyers):
+def issue(s, account, minute, step, buy_at, buyers, reserve_fn=None):
     data = step["quotes"]
     orders = account["orders"]
     pending = {o["code"] for o in orders.values() if o["closed"] is None}
@@ -258,7 +264,7 @@ def issue(s, account, minute, step, buy_at, buyers):
         names = buyers
         side = 1
         if minute == buy_at:
-            account["budget"] = allocation(s, account, data, names)
+            account["budget"] = allocation(s, account, data, names, reserve_fn)
         if account["budget"] is None:
             return []
     else:
@@ -336,7 +342,7 @@ def check_book(row, q, side, at):
         same(row["margin"], (edge-row["limit"])*side, "盘口余量")
 
 
-def transactions(s, state):
+def transactions(s, state, reserve_fn=None):
     day = s["day"]
     tax = .001 if day < "20230828" else .0005
     same(s["sell_extra"], tax, "模拟卖出费率")
@@ -374,7 +380,7 @@ def transactions(s, state):
         same(step["examined"], [o["key"] for o in examined], key+" 待核成交")
         for o in examined:
             settle(o, step["quotes"][o["code"]], label, tax, state)
-        issued = issue(s, state, last, step, buy_at, buyers) if last <= 99 else []
+        issued = issue(s, state, last, step, buy_at, buyers, reserve_fn) if last <= 99 else []
         same(step["issued"], issued, key+" 申请")
         same(step["cash"], state["cash"], key+" 分钟现金")
         same(step["positions"], state["pos"], key+" 分钟持仓")

@@ -18,7 +18,7 @@ from paper_clock289 import inspect
 BASE = Path(__file__).resolve().parent
 OUT = ROOT/"v302"
 SOURCE = BASE.parent/"MyPy-Q"/"QMT_宽基脉冲_v302_逐日计时模拟.py"
-DIGEST = "3009f2665431c0551dec692c94877961a82a77794c43bde2c1ec59fe285a09cb"
+DIGEST = "85ad706f04f34b00c04811b5d57e1961d14b0301d3b6e57c8fe3bcb5bcb8dc2f"
 CASES = ("20220208", "20230109", "20240208", "20240219")
 
 

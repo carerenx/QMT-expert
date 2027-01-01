@@ -54,7 +54,8 @@ def audit():
 
 def deliver():
     files = {p.name: p.read_bytes().replace(b"\r\n", b"\n") for p in
-             [SOURCE, SOURCE.with_suffix(".md"), HERE/"V302.md", HERE/"V302_sessions.csv", HERE/"V302_seeds.csv"]}
+             [SOURCE, SOURCE.with_suffix(".md"), HERE/"V302.md", HERE/"V302_sessions.csv", HERE/"V302_seeds.csv",
+              HERE/"V304.md", HERE/"V304_runtime.csv", HERE/"V304_ledgers.csv"]}
     files[APP.name] = APP.read_bytes()
     for kind in ("daily", "related"):
         page = OUT/("20240219_"+kind+".html")
