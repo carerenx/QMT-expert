@@ -137,3 +137,5 @@
 - [12-hour research session: progress and evidence index](20270102/SESSION_12H_PROGRESS.md)
 
 - [Cross-index ETF dispersion rotation in pulse cash opportunities](20270102/dot_etf_rotation_state_20270102/report.md)
+
+- [Trading amount anomaly, price pressure and market activity state](20270102/dot_activity_price_regime_20270102/report.md)

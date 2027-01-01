@@ -87,3 +87,5 @@ Forty-ninth study: strict 1064 dip-event minute accounts. [Report and aggregate 
 Fiftieth study: cross-asset macro state mapping. [Report and aggregate evidence](20270102/dot_macro_linkage_20270102/report.md). No promotion; pure bond defensive benchmark. Next: subsequent mechanism research.
 
 Fifty-first study: ETF dispersion rotation using minute/daily data. [Report and aggregate evidence](20270102/dot_etf_rotation_state_20270102/report.md). Rare state, no promotion. Next: stock trading amount and price pressure.
+
+Fifty-second study: amount anomaly and market activity. [Report and aggregate evidence](20270102/dot_activity_price_regime_20270102/report.md). No promotion; chasing risk diagnostic. Next: lottery-type extreme return tail.
