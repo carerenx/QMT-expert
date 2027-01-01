@@ -1,0 +1,92 @@
+{
+  "repository": "https://huggingface.co/datasets/panxy1019/qtrade",
+  "revision": "382b312d486153a9ae89aefcbd25e1d3c0204f8e",
+  "files": [
+    {
+      "type": "file",
+      "oid": "570aa45f4d226751f7850166bfec48095de7f109",
+      "size": 40433021,
+      "lfs": {
+        "oid": "cd86e767fe1b2beb1abab2c7f3847e1675d4bfcfd8777b5387901630212591cf",
+        "size": 40433021,
+        "pointerSize": 133
+      },
+      "xetHash": "8b5ddee3ff7018d265f46aa38a955f5e34b7205c21df5d7b304f771e19341f0e",
+      "path": "data/historical_daily/historical_daily_2020.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "5d300aa0b1569bbd05b207e824d6bad9809f6c2e",
+      "size": 44958861,
+      "lfs": {
+        "oid": "16403f5f71f5ea13fb46fed30207e6c4b48564f01b9613669ac528f3c93ef603",
+        "size": 44958861,
+        "pointerSize": 133
+      },
+      "xetHash": "3d3aaee44e8b98cce28a972343aa00c359226539651080cfaf0849e5a3f34e04",
+      "path": "data/historical_daily/historical_daily_2021.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "fcc201680d4f38c2dbe3055dede17e2f5944ec72",
+      "size": 48684650,
+      "lfs": {
+        "oid": "c967b7c93d7b81a74c18de949b296fd42752a210e27fa5fe8c07cd01ef8bfafe",
+        "size": 48684650,
+        "pointerSize": 133
+      },
+      "xetHash": "eb3f768140ce3b76344202d3896c3c9ac9f1b20869304c8794a4f180ab0512ab",
+      "path": "data/historical_daily/historical_daily_2022.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "acaf397ea507c61dae4411bf4f0e0a5d9d752b00",
+      "size": 50286082,
+      "lfs": {
+        "oid": "d14e469a7500547b20d41e99c8c7f66af74ee75f1461d8f2ea68b88ecbcf09af",
+        "size": 50286082,
+        "pointerSize": 133
+      },
+      "xetHash": "a2bc7dc6ed101b4716f610d3936990850baa665902d7d1a6b7c8c84485b4b15a",
+      "path": "data/historical_daily/historical_daily_2023.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "6b00eddae4877d6ce31ab384201d7bdfb5dec64b",
+      "size": 52949555,
+      "lfs": {
+        "oid": "479b6da156827dc8a52654e19b17037b0831b7ae3c0596a5eb38a2ec274df500",
+        "size": 52949555,
+        "pointerSize": 133
+      },
+      "xetHash": "7722cd5b3f1494755e7e7c5b13372e72c6ab7ebcef0b76ab2883ca0ec408419e",
+      "path": "data/historical_daily/historical_daily_2024.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "870af49a3fa8417f016373df09209eff48f9ff99",
+      "size": 53860276,
+      "lfs": {
+        "oid": "8a08fb21230c81e5615da3115064a0a8225db0ce2f8e36dc8f592f04adb807c0",
+        "size": 53860276,
+        "pointerSize": 133
+      },
+      "xetHash": "451782fe225cd4c5e3525f00b4de1be160a0414df42849971566488ee866e940",
+      "path": "data/historical_daily/historical_daily_2025.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "2a68b34946f2ca230455f69fe6075094839a1983",
+      "size": 49743709,
+      "lfs": {
+        "oid": "683b179b29b0f615da4a01e5b491109a8b1bd14f0c63c2f9dcea48ea66b9265d",
+        "size": 49743709,
+        "pointerSize": 133
+      },
+      "xetHash": "4fd2f9c5b9f0eeef359bcbc92091afe9fcd6361eab9256afda819bc40844c813",
+      "path": "data/historical_daily/historical_daily_2026.parquet"
+    }
+  ],
+  "license": "other",
+  "use": "Private historical research only; no upstream redistribution rights, historical PIT uncertified"
+}

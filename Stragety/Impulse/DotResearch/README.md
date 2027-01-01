@@ -93,3 +93,5 @@
 - [Actual pulse source decomposition: cumulative, overnight, intraday](20270102/dot_pulse_origin_20270102/report.md)
 
 - [Pulse capital risk-budget and matched-exposure comparison](20270102/dot_pulse_risk_budget_20270102/report.md)
+
+- [4,422-security independent research universe, late-2026 daily market breadth shock](20270102/dot_wide_daily_20270102/report.md)

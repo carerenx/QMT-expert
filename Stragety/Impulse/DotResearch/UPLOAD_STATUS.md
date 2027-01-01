@@ -45,3 +45,5 @@ Twenty-eighth study: pre-pulse threshold proximity and breadth-confirmed failure
 Twenty-ninth study: actual pulse source decomposition, strict 41 qualified events, 972 stock proxy and seven ETF diagnostics. [Report and evidence](20270102/dot_pulse_origin_20270102/report.md). New subtype sample insufficient; retain cumulative dip baseline. Next: equal risk capital budget and signal frequency.
 
 Thirtieth study: existing pulse risk-scaled budget compared to same-exposure benchmark. [Report and evidence](20270102/dot_pulse_risk_budget_20270102/report.md). No promotion. Next: independent dates/universe and new mechanism beyond size scaling.
+
+Thirty-first study: 4422-security independent daily data expansion and market breadth shock. [Report and aggregate reproducibility evidence](20270102/dot_wide_daily_20270102/report.md). Research-only source and detailed derivative events retained locally, hash verified. Next: price-limit stress and delayed discovery.
