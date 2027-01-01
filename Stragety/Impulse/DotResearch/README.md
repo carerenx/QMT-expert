@@ -87,3 +87,5 @@
 - [Cross-asset equal risk contribution and target-volatility allocation](20270102/dot_cross_asset_risk_20270102/report.md)
 
 - [Pulse cash availability and Treasury overlay collision bounds](20270102/dot_cash_overlay_20270102/report.md)
+
+- [Pre-pulse threshold proximity, failure and continuation states](20270102/dot_pre_pulse_20270102/report.md)
