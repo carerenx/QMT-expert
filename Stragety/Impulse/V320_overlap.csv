@@ -1,0 +1,5 @@
+field,days,unequal,max_error,beyond_float,ten_outside
+open,541,34,5E-16,0,0
+close,541,34,5E-16,0,0
+high,541,27,5E-16,0,0
+low,541,29,5E-16,0,0
