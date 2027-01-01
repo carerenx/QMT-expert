@@ -1,0 +1,6 @@
+{
+  "events": 42,
+  "diagnostic_paths": 840,
+  "definition": "pretrade budget floor at minute 39, not actual fill or return; exact V314 actual costs and buffer, per-stock 25% max, no live orders",
+  "source_sha": "ce814dab77a60de4d34318061464c963b37747d4569a671216e0d52f334b27f6"
+}

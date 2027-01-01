@@ -1,0 +1,19 @@
+{
+  "trials": "fixed prequential rule, no parameter grid",
+  "train": "past signals only, all potentially delayed exits known before decision; date-level averages; use last 156 weeks",
+  "min_dates": 20,
+  "min_subsample": 8,
+  "shrink_equivalent_dates": 20,
+  "rule": "lower of both chronological half means >0 and full mean minus 1.28 block-SE >0, shrink mean by n/(n+20), compare absolute or excess vs ETF; use cash fallback absolute, ETF fallback excess. No same-day information.",
+  "test": "2022+ annual year holdings proxies, report full and conservative nonoverlap sequence; equal groups",
+  "arms": [
+    "highvol",
+    "lowvol",
+    "reversal5",
+    "momentum20",
+    "lowturn",
+    "etf",
+    "cash"
+  ],
+  "source_sha": "b2ddc4486a975d19d71f38351e8980a675e47cbc4d527bfbbce5798a5307d1fd"
+}

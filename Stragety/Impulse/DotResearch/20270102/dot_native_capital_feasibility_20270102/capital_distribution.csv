@@ -1,0 +1,7 @@
+sample,scenario,mode,count,min,median,max
+historical,base,dip,19,19231.7,26633.82,53435.24
+historical,base,jump,22,11253.4,22664.120000000003,35872.76
+historical,joint,dip,19,19301.82,26711.38,53539.52
+historical,joint,jump,22,11285.0,22707.12,35928.96
+new_discovery,base,dip,1,48325.42,48325.42,48325.42
+new_discovery,joint,dip,1,48424.62,48424.62,48424.62

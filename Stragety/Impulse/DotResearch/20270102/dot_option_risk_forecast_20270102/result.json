@@ -1,0 +1,8 @@
+{
+  "source_dates": 1697,
+  "source_rows": 6171,
+  "etf_days": 1608,
+  "actual_last": "2026-08-20",
+  "prediction_rows": 13044,
+  "method": "expanding 2022 onward annual frozen logistic ridge, exact same out-of-time dates, official prior day activity vs actual ETF next 10:00 pulse, no trade"
+}

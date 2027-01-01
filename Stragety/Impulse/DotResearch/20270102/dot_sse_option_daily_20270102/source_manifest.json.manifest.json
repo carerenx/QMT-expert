@@ -1,0 +1,12 @@
+{
+  "source": "source_manifest.json",
+  "bytes": 305796,
+  "sha256": "502093bd9c422e4360ddb54991afefdad1ce37c4f280f6b5d580c5b41cb7cfae",
+  "parts": [
+    {
+      "name": "source_manifest.json.xz.part000",
+      "bytes": 64532,
+      "sha256": "22ef373a4c21e03f035bccffcaaa81bcda82f404b6a027e07d19338b9bb45a33"
+    }
+  ]
+}

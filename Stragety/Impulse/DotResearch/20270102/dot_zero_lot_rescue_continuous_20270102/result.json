@@ -1,0 +1,12 @@
+{
+  "accounts": 7,
+  "days": 1353,
+  "source_hashes": {
+    "budget_checkpoint.py": "553b0038c0206d7695f2d29617980fe53fb2a72e1b6217a20b25de82040d27a0",
+    "buffered_core.py": "a85bac3a6ebce1622674aea046fe4c230d3f5c77d1a1e27f077e0a513f7d29d8",
+    "paired_replay_core.py": "b25a32cf917ed43daff440e7f65b87b50896980b360c3adc77da2480d7596eed",
+    "paper_session_core.py": "10b2e983782038229c1a8de869074bbe097f8bc565a04b46b3afa83e3b839c10",
+    "order_journal.py": "49ed2983b41064790394e295c077bb4930bc9130e0d61e6273909c8ad5bb61c8"
+  },
+  "rule": "only all-five zero-lot initial dip, exactly one lot floor, max count then ranked priority, same original signals and refill"
+}

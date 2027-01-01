@@ -341,3 +341,17 @@ Study 151: 359 actual weekly cross-market reference snapshots; 1.713m exact trad
 Study 152: Actual 1697-day four-index spot source verified against local market history.. [Report and aggregate evidence](20270102/dot_cffex_spot_index_source_20270102/report.md).
 
 Study 153: Actual weekly market-state repair/deterioration, 30,840 forward paths; promising repair effect fails independent clocks.. [Report and aggregate evidence](20270102/dot_weekly_state_transition_20270102/report.md).
+
+Study 154: Seven original/disjoint stock pools; 1,064 minute paths, zero-lot rescue fails independent historical replication.. [Report and aggregate evidence](20270102/dot_zero_lot_rescue_external_20270102/report.md).
+
+Study 155: Predetermined walk-forward state strategy selector; low conviction, no reliable independent-clock improvement.. [Report and aggregate evidence](20270102/dot_weekly_state_adaptive_20270102/report.md).
+
+Study 156: Full actual SSE daily option activity 2020–2026: 1697 dates and verified 6171 product rows.. [Report and aggregate evidence](20270102/dot_sse_option_daily_20270102/report.md).
+
+Study 157: Annual out-of-time option activity plus price forecasts: no robust incremental pulse prediction on 2020–Aug 2026 history.. [Report and aggregate evidence](20270102/dot_option_risk_forecast_20270102/report.md).
+
+Study 158: Actual 42 pulse starting budgets: five-lot feasibility is capital- and state-dependent, not a guaranteed fill.. [Report and aggregate evidence](20270102/dot_native_capital_feasibility_20270102/report.md).
+
+Study 159: 53 newly verified 2026 late minute dates give limited option-risk forecast benefit for dips, not enough new events.. [Report and aggregate evidence](20270102/dot_option_risk_late_validation_20270102/report.md).
+
+Study 160: 1353-day original continuous accounts: zero-lot rescue only changes 2k small-capital paths; no robust general promotion.. [Report and aggregate evidence](20270102/dot_zero_lot_rescue_continuous_20270102/report.md).

@@ -1,0 +1,7 @@
+{
+  "late_actual_10am_dates": 53,
+  "predictions": 13647,
+  "method": "fully observed daily ETF, exact old and new actual 10:00 only; next-day labels never bridge missing minute gap; annual frozen model excludes labels crossing year boundary",
+  "actual_late_days": 53,
+  "source_sha": "620ae11268008abf39c84fd7a3ac74405f662f16ca42b42cf8fd987fc7f3d310"
+}
