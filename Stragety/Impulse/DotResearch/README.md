@@ -391,3 +391,5 @@ Study 176: Actual bond ETF cash overlay before verified native 2026 dip: 24 path
 Study 177: Exact 8 continuous native accounts show statistically better risk forecasts do not improve trading budget; retain native timing.. [Report and aggregate evidence](20270102/dot_native_horizon_risk_budget_20270102/report.md).
 
 Study 178: New 2026-11-19 972-stock actual open-state ranking: all seven disjoint historical pools proven stable before future bar download.. [Report and aggregate evidence](20270102/dot_ths_external_late_rank_20270102/report.md).
+
+Study 179: Seven independently frozen stock groups in new real 2026-11-19 dip; 210 exact paths all settled and 1654 fills audited.. [Report and aggregate evidence](20270102/dot_ths_external_late_replay_20270102/report.md).
