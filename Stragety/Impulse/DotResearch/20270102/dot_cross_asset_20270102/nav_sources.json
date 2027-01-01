@@ -1,0 +1,50 @@
+[
+  {
+    "code": "511010",
+    "url": "https://fund.eastmoney.com/pingzhongdata/511010.js",
+    "n": 3362,
+    "last": {
+      "x": 1798646400000,
+      "y": 140.753,
+      "equityReturn": -0.11,
+      "unitMoney": ""
+    },
+    "sha": "9e3048b268256a3a3f92bf4775dbd26151e27536c626866d1b187197f4bb4177"
+  },
+  {
+    "code": "511260",
+    "url": "https://fund.eastmoney.com/pingzhongdata/511260.js",
+    "n": 2282,
+    "last": {
+      "x": 1798646400000,
+      "y": 134.671,
+      "equityReturn": -0.03,
+      "unitMoney": ""
+    },
+    "sha": "d8202fa86c191da76e87acade34ae9f7bc144d25685fa6328e394b952e79a92c"
+  },
+  {
+    "code": "518880",
+    "url": "https://fund.eastmoney.com/pingzhongdata/518880.js",
+    "n": 3279,
+    "last": {
+      "x": 1798646400000,
+      "y": 7.2943,
+      "equityReturn": 0.37,
+      "unitMoney": ""
+    },
+    "sha": "2fce9f9705c44f84b3c4e6ca6e69ff6deaf1df116cb54beabd3816ebf21b83de"
+  },
+  {
+    "code": "159934",
+    "url": "https://fund.eastmoney.com/pingzhongdata/159934.js",
+    "n": 3187,
+    "last": {
+      "x": 1798646400000,
+      "y": 7.6207,
+      "equityReturn": 0.37,
+      "unitMoney": ""
+    },
+    "sha": "b6bcb51effff77ffd1c70877c8ae8346db5aebccbcb6654d5e1b445168af07da"
+  }
+]

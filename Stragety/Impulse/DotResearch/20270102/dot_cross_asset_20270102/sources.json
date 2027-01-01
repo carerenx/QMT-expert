@@ -1,0 +1,312 @@
+[
+  {
+    "code": "511010",
+    "rows": 1697,
+    "first": "2020-01-02",
+    "last": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh511010%2Cday%2C%2C2026-12-31%2C640%2C&r=0.751892490072597",
+        "rows": 640,
+        "first": "2024-05-17",
+        "last": "2026-12-31",
+        "sha256": "bc99f49c50fd99e95f8c4b01e1bd044441fc2e1f4b3a26f252f9cc5001156589"
+      },
+      {
+        "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh511010%2Cday%2C%2C2024-05-16%2C640%2C&r=0.751892490072597",
+        "rows": 640,
+        "first": "2021-09-17",
+        "last": "2024-05-16",
+        "sha256": "6a3103831d5afa55f60c17771dbbed02f429f239f389eb2a8f0b3900ef53dae4"
+      },
+      {
+        "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh511010%2Cday%2C%2C2021-09-16%2C640%2C&r=0.751892490072597",
+        "rows": 640,
+        "first": "2019-01-31",
+        "last": "2021-09-16",
+        "sha256": "c45bcd5281f2b9376534f8bcbd8855e1e3ee3aa9f76da20a9739a4c25bf9a8a1"
+      }
+    ],
+    "action_source": "https://fundf10.eastmoney.com/fhsp_511010.html",
+    "action_hash": "e3a485ccfb211c6df3117859fa4df7a48895864c709efebd3addb59e36db9228",
+    "tables": [
+      [
+        [
+          "年份",
+          "权益登记日",
+          "除息日",
+          "每10份分红",
+          "分红发放日"
+        ],
+        [
+          "2026年",
+          "2026-12-21",
+          "2026-12-22",
+          "每10份派现金11.0840元",
+          "2026-12-25"
+        ],
+        [
+          "2026年",
+          "2026-09-17",
+          "2026-09-18",
+          "每10份派现金6.2040元",
+          "2026-09-23"
+        ],
+        [
+          "2026年",
+          "2026-06-24",
+          "2026-06-25",
+          "每10份派现金8.1440元",
+          "2026-06-30"
+        ],
+        [
+          "2026年",
+          "2026-03-24",
+          "2026-03-25",
+          "每10份派现金5.7150元",
+          "2026-03-30"
+        ],
+        [
+          "2025年",
+          "2025-12-25",
+          "2025-12-26",
+          "每10份派现金6.5420元",
+          "2025-12-31"
+        ],
+        [
+          "2025年",
+          "2025-09-22",
+          "2025-09-23",
+          "每10份派现金14.5000元",
+          "2025-09-26"
+        ],
+        [
+          "2015年",
+          "2015-10-08",
+          "2015-10-09",
+          "每10份派现金10.0000元",
+          "2015-10-14"
+        ],
+        [
+          "2013年",
+          "2013-05-31",
+          "2013-06-03",
+          "每10份派现金2.8000元",
+          "2013-06-07"
+        ]
+      ],
+      [
+        [
+          "年份",
+          "拆分折算日",
+          "拆分类型",
+          "拆分折算比例"
+        ],
+        [
+          "2013年",
+          "2013-03-05",
+          "份额折算",
+          "1:0.0100"
+        ]
+      ]
+    ]
+  },
+  {
+    "code": "511260",
+    "rows": 1697,
+    "first": "2020-01-02",
+    "last": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh511260%2Cday%2C%2C2026-12-31%2C640%2C&r=0.751892490072597",
+        "rows": 640,
+        "first": "2024-05-17",
+        "last": "2026-12-31",
+        "sha256": "2d85b944b1aae980f33fe07dbfdd2a0ebc56c76b0f222b86f636bf1059804776"
+      },
+      {
+        "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh511260%2Cday%2C%2C2024-05-16%2C640%2C&r=0.751892490072597",
+        "rows": 640,
+        "first": "2021-09-17",
+        "last": "2024-05-16",
+        "sha256": "941a4281e3c1e11ab7683db61f3c8caf9700e118db4b3fb61c1e7b07d7801fc7"
+      },
+      {
+        "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh511260%2Cday%2C%2C2021-09-16%2C640%2C&r=0.751892490072597",
+        "rows": 640,
+        "first": "2019-01-31",
+        "last": "2021-09-16",
+        "sha256": "885d544f31d156b6c0637788bc22445a46c76189b486ea94ba4503496a5d71db"
+      }
+    ],
+    "action_source": "https://fundf10.eastmoney.com/fhsp_511260.html",
+    "action_hash": "b5b2be652dd535c4cde2a631b172b2e3bfa36070bd1c0cef645f60059b3caef6",
+    "tables": [
+      [
+        [
+          "年份",
+          "权益登记日",
+          "除息日",
+          "每10份分红",
+          "分红发放日"
+        ],
+        [
+          "2026年",
+          "2026-12-22",
+          "2026-12-22",
+          "每10份派现金20.3810元",
+          "2026-12-23"
+        ],
+        [
+          "2026年",
+          "2026-09-18",
+          "2026-09-18",
+          "每10份派现金12.7470元",
+          "2026-09-21"
+        ],
+        [
+          "2026年",
+          "2026-06-25",
+          "2026-06-25",
+          "每10份派现金12.6860元",
+          "2026-06-26"
+        ],
+        [
+          "2026年",
+          "2026-03-24",
+          "2026-03-25",
+          "每10份派现金6.7110元",
+          "2026-03-30"
+        ],
+        [
+          "2025年",
+          "2025-12-26",
+          "2025-12-26",
+          "每10份派现金8.3300元",
+          "2025-12-29"
+        ],
+        [
+          "2025年",
+          "2025-09-23",
+          "2025-09-23",
+          "每10份派现金13.6000元",
+          "2025-09-24"
+        ]
+      ],
+      [
+        [
+          "年份",
+          "拆分折算日",
+          "拆分类型",
+          "拆分折算比例"
+        ],
+        [
+          "2017年",
+          "2017-08-04",
+          "份额折算",
+          "1:0.0100"
+        ]
+      ]
+    ]
+  },
+  {
+    "code": "518880",
+    "rows": 1697,
+    "first": "2020-01-02",
+    "last": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh518880%2Cday%2C%2C2026-12-31%2C640%2C&r=0.751892490072597",
+        "rows": 640,
+        "first": "2024-05-17",
+        "last": "2026-12-31",
+        "sha256": "6c34e37b33efd343166be68893b54e91eb461e5ffef7cf643e493fc67ac10537"
+      },
+      {
+        "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh518880%2Cday%2C%2C2024-05-16%2C640%2C&r=0.751892490072597",
+        "rows": 640,
+        "first": "2021-09-17",
+        "last": "2024-05-16",
+        "sha256": "c00015ab8ba789f674d1d8106708f2ded8bf52ecdc1a5e4fcb4c7c76e1a58f82"
+      },
+      {
+        "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh518880%2Cday%2C%2C2021-09-16%2C640%2C&r=0.751892490072597",
+        "rows": 640,
+        "first": "2019-01-31",
+        "last": "2021-09-16",
+        "sha256": "e70191a87cb83040fd0ef96115d706018ad38a1bc7c34df321efae9db771c580"
+      }
+    ],
+    "action_source": "https://fundf10.eastmoney.com/fhsp_518880.html",
+    "action_hash": "1a529d539b39d34337d4c8751370dbd6b5489e17acf0e3f3f5b2476ba293b3fb",
+    "tables": [
+      [
+        [
+          "年份",
+          "拆分折算日",
+          "拆分类型",
+          "拆分折算比例"
+        ],
+        [
+          "2013年",
+          "2013-07-24",
+          "份额折算",
+          "1:0.3776"
+        ]
+      ]
+    ]
+  },
+  {
+    "code": "159934",
+    "rows": 1697,
+    "first": "2020-01-02",
+    "last": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sz159934%2Cday%2C%2C2026-12-31%2C640%2C&r=0.751892490072597",
+        "rows": 640,
+        "first": "2024-05-17",
+        "last": "2026-12-31",
+        "sha256": "b45c67d0d3207d25449b4b678417f2d21f0da52152c34ef27f0edcc3e811d500"
+      },
+      {
+        "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sz159934%2Cday%2C%2C2024-05-16%2C640%2C&r=0.751892490072597",
+        "rows": 640,
+        "first": "2021-09-17",
+        "last": "2024-05-16",
+        "sha256": "2c08088ee1ece8a1c8e9aa924589a502782dd42fd99a48ecc1775d01e361cfa6"
+      },
+      {
+        "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sz159934%2Cday%2C%2C2021-09-16%2C640%2C&r=0.751892490072597",
+        "rows": 640,
+        "first": "2019-01-31",
+        "last": "2021-09-16",
+        "sha256": "bd4a2278cd0560a1abf18a68126a45ebc5390f706a32ccff8b3ef535ffc23226"
+      }
+    ],
+    "action_source": "https://fundf10.eastmoney.com/fhsp_159934.html",
+    "action_hash": "a4f0568c0655678142d815235c0d94e45de4636a7d2d3dd74e33b176c1e14e99",
+    "tables": [
+      [
+        [
+          "年份",
+          "拆分折算日",
+          "拆分类型",
+          "拆分折算比例"
+        ],
+        [
+          "2025年",
+          "2025-09-19",
+          "份额折算",
+          "1:0.9481"
+        ],
+        [
+          "2013年",
+          "2013-12-11",
+          "份额折算",
+          "1:0.4074"
+        ]
+      ]
+    ]
+  }
+]

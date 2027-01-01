@@ -1,0 +1,387 @@
+{
+  "files": [
+    {
+      "file": "159934_actions.html",
+      "source_bytes": 44004,
+      "source_sha256": "a4f0568c0655678142d815235c0d94e45de4636a7d2d3dd74e33b176c1e14e99",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "159934_daily.json",
+      "source_bytes": 182952,
+      "source_sha256": "64fb97efea8580d9086a168d4aed05039949bc9c1f9093634c4e8234cff622b6",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "159934_nav.json",
+      "source_bytes": 240058,
+      "source_sha256": "2311add413fe245d8a3f597014638951a9bcdaeceb16716b5c2b2daede705e82",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "159934_price0.json",
+      "source_bytes": 64019,
+      "source_sha256": "b45c67d0d3207d25449b4b678417f2d21f0da52152c34ef27f0edcc3e811d500",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "159934_price1.json",
+      "source_bytes": 63160,
+      "source_sha256": "2c08088ee1ece8a1c8e9aa924589a502782dd42fd99a48ecc1775d01e361cfa6",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "159934_price2.json",
+      "source_bytes": 63880,
+      "source_sha256": "bd4a2278cd0560a1abf18a68126a45ebc5390f706a32ccff8b3ef535ffc23226",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "511010_actions.html",
+      "source_bytes": 44832,
+      "source_sha256": "e3a485ccfb211c6df3117859fa4df7a48895864c709efebd3addb59e36db9228",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "511010_daily.json",
+      "source_bytes": 193855,
+      "source_sha256": "7b01be2e289a9933f6d9fc029556903d0713a7f4478fe4d3049222acd9ae6719",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "511010_nav.json",
+      "source_bytes": 256428,
+      "source_sha256": "b3d7f86d42ec8536492965a6b24869d9b4843e8626fc557f35a0631acf75e9e4",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "511010_price0.json",
+      "source_bytes": 68613,
+      "source_sha256": "bc99f49c50fd99e95f8c4b01e1bd044441fc2e1f4b3a26f252f9cc5001156589",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "511010_price1.json",
+      "source_bytes": 67833,
+      "source_sha256": "6a3103831d5afa55f60c17771dbbed02f429f239f389eb2a8f0b3900ef53dae4",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "511010_price2.json",
+      "source_bytes": 66759,
+      "source_sha256": "c45bcd5281f2b9376534f8bcbd8855e1e3ee3aa9f76da20a9739a4c25bf9a8a1",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "511260_actions.html",
+      "source_bytes": 44652,
+      "source_sha256": "b5b2be652dd535c4cde2a631b172b2e3bfa36070bd1c0cef645f60059b3caef6",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "511260_daily.json",
+      "source_bytes": 194442,
+      "source_sha256": "8aee963df77108a71bb6a0fa8d9a9516c59912bdd3482afa150a408e8bf7dcc9",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "511260_nav.json",
+      "source_bytes": 173087,
+      "source_sha256": "6aaa5b054155116e8bf5d2e2c6b74889d987ed22425d2a2258c7db1166a44f07",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "511260_price0.json",
+      "source_bytes": 69059,
+      "source_sha256": "2d85b944b1aae980f33fe07dbfdd2a0ebc56c76b0f222b86f636bf1059804776",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "511260_price1.json",
+      "source_bytes": 68083,
+      "source_sha256": "941a4281e3c1e11ab7683db61f3c8caf9700e118db4b3fb61c1e7b07d7801fc7",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "511260_price2.json",
+      "source_bytes": 66255,
+      "source_sha256": "885d544f31d156b6c0637788bc22445a46c76189b486ea94ba4503496a5d71db",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "518880_actions.html",
+      "source_bytes": 44098,
+      "source_sha256": "1a529d539b39d34337d4c8751370dbd6b5489e17acf0e3f3f5b2476ba293b3fb",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "518880_daily.json",
+      "source_bytes": 184702,
+      "source_sha256": "33755afbfdf30e29d1e4776a2110a8e071fd3b38a49e9fb2170683aeaa5545ec",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "518880_nav.json",
+      "source_bytes": 246304,
+      "source_sha256": "d0871fc97459f217f0a14db85d8a0efd2263b1586f0aca01a3cdfcb8926edbc0",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "518880_price0.json",
+      "source_bytes": 64753,
+      "source_sha256": "6c34e37b33efd343166be68893b54e91eb461e5ffef7cf643e493fc67ac10537",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "518880_price1.json",
+      "source_bytes": 64011,
+      "source_sha256": "c00015ab8ba789f674d1d8106708f2ded8bf52ecdc1a5e4fcb4c7c76e1a58f82",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "518880_price2.json",
+      "source_bytes": 64342,
+      "source_sha256": "e70191a87cb83040fd0ef96115d706018ad38a1bc7c34df321efae9db771c580",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "actions.csv",
+      "source_bytes": 1190,
+      "source_sha256": "e4069d37932dc2d38fe7dc599f083f6288e991ea63e329b4fedf11910c632dcb",
+      "archive": true,
+      "parts": [
+        {
+          "name": "actions.csv",
+          "sha256": "e4069d37932dc2d38fe7dc599f083f6288e991ea63e329b4fedf11910c632dcb",
+          "bytes": 1190
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "audit.csv",
+      "source_bytes": 807,
+      "source_sha256": "89f3438fc7723c37dfb95c2d6d12ec85e72ea06716891fc7ac3b575aa1e7ed77",
+      "archive": true,
+      "parts": [
+        {
+          "name": "audit.csv",
+          "sha256": "89f3438fc7723c37dfb95c2d6d12ec85e72ea06716891fc7ac3b575aa1e7ed77",
+          "bytes": 807
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "daily_paths.csv",
+      "source_bytes": 26581634,
+      "source_sha256": "2fa9ee7605d8f4833fb93df9b9431b9bdfca79f15c5c16100fc39ca34bdb5dc6",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw source or full deterministic account path; reconstruction by archived script from sources"
+    },
+    {
+      "file": "fetch.py",
+      "source_bytes": 2905,
+      "source_sha256": "ad333148387e8edcbcd77e1ab051e3ec20ac9e32447a3c1e950d49a39d9edc1e",
+      "archive": true,
+      "parts": [
+        {
+          "name": "fetch.py",
+          "sha256": "ad333148387e8edcbcd77e1ab051e3ec20ac9e32447a3c1e950d49a39d9edc1e",
+          "bytes": 2905
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "nav_fetch.py",
+      "source_bytes": 1032,
+      "source_sha256": "0521b7fd96bf90e2ad33aa7c58ca35b9af87855b131a16c84be433bb14ac1866",
+      "archive": true,
+      "parts": [
+        {
+          "name": "nav_fetch.py",
+          "sha256": "0521b7fd96bf90e2ad33aa7c58ca35b9af87855b131a16c84be433bb14ac1866",
+          "bytes": 1032
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "nav_sources.json",
+      "source_bytes": 1275,
+      "source_sha256": "7c29884452726b2a379209f2e0ef0adfe4418d0a2cf4d9f1da14b868cd105a99",
+      "archive": true,
+      "parts": [
+        {
+          "name": "nav_sources.json",
+          "sha256": "7c29884452726b2a379209f2e0ef0adfe4418d0a2cf4d9f1da14b868cd105a99",
+          "bytes": 1275
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "orders.csv",
+      "source_bytes": 1273588,
+      "source_sha256": "67577ad13dc92bee54be2eaa7ffcdbb6231f96057a7846882a7e519de83b2369",
+      "archive": true,
+      "parts": [
+        {
+          "name": "orders.csv.xz.part000",
+          "sha256": "ea35ca3b828a2ac20d671f957330c621b62df698571ec61811a4a8d3f4a881d9",
+          "bytes": 96292
+        }
+      ],
+      "encoding": "xz"
+    },
+    {
+      "file": "preregister.md",
+      "source_bytes": 1771,
+      "source_sha256": "efae8d0e2086728b311077f3ce4923d91657559061050d3aabe8f8d95e484152",
+      "archive": true,
+      "parts": [
+        {
+          "name": "preregister.md",
+          "sha256": "efae8d0e2086728b311077f3ce4923d91657559061050d3aabe8f8d95e484152",
+          "bytes": 1771
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "report.md",
+      "source_bytes": 5274,
+      "source_sha256": "e2fff8821387a6fb0728c5359e58a70bbb9fd127a9fa31d198e1aae92b581ed3",
+      "archive": true,
+      "parts": [
+        {
+          "name": "report.md",
+          "sha256": "e2fff8821387a6fb0728c5359e58a70bbb9fd127a9fa31d198e1aae92b581ed3",
+          "bytes": 5274
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "result.json",
+      "source_bytes": 143,
+      "source_sha256": "e23fd4641c9b5f77e471f2140f28cc1c8cc4ec12a5b104f687ab5cbbad72fdf7",
+      "archive": true,
+      "parts": [
+        {
+          "name": "result.json",
+          "sha256": "e23fd4641c9b5f77e471f2140f28cc1c8cc4ec12a5b104f687ab5cbbad72fdf7",
+          "bytes": 143
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "sources.json",
+      "source_bytes": 9345,
+      "source_sha256": "b62555f637a2ff28547a4411a3fd29f4ff4ebe9e32f0c26c78a46a4661887111",
+      "archive": true,
+      "parts": [
+        {
+          "name": "sources.json",
+          "sha256": "b62555f637a2ff28547a4411a3fd29f4ff4ebe9e32f0c26c78a46a4661887111",
+          "bytes": 9345
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "states.csv",
+      "source_bytes": 59215,
+      "source_sha256": "413c4d0dd2ca2a3c82c8bc16c28d25187c7f3c5d7a280bedf31af1ddeac3eed4",
+      "archive": true,
+      "parts": [
+        {
+          "name": "states.csv",
+          "sha256": "413c4d0dd2ca2a3c82c8bc16c28d25187c7f3c5d7a280bedf31af1ddeac3eed4",
+          "bytes": 59215
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "study.py",
+      "source_bytes": 9234,
+      "source_sha256": "bc6f2c708e3c1d125254f37b5b9bad8c83e6d2d647b4d0a5aca0ea9f9b022fd1",
+      "archive": true,
+      "parts": [
+        {
+          "name": "study.py",
+          "sha256": "bc6f2c708e3c1d125254f37b5b9bad8c83e6d2d647b4d0a5aca0ea9f9b022fd1",
+          "bytes": 9234
+        }
+      ],
+      "encoding": "raw"
+    },
+    {
+      "file": "summary.csv",
+      "source_bytes": 127869,
+      "source_sha256": "ede28717cbc29f881a7d8f549a58cb486950018ac0942efad268784feb5fe73c",
+      "archive": true,
+      "parts": [
+        {
+          "name": "summary.csv.xz.part000",
+          "sha256": "99920eaabc8055baee517541d586e9fa015f9340061db1e237c26abb72517e1c",
+          "bytes": 44240
+        }
+      ],
+      "encoding": "xz"
+    }
+  ],
+  "equity_source_sha256": "eb223057afb34e969622d1ff842b4928af0de813eabc8a76405201d0d84610b4"
+}

@@ -81,3 +81,5 @@
 - [Late-2026 independent ETF daily proxy: 89 new dates](20270102/dot_etf_new_time_20270102/report.md)
 
 - [Genuine daily ETF market regime and risk budget allocation](20270102/dot_etf_daily_regime_20270102/report.md)
+
+- [True cross-asset ETF regimes: equity, Treasury bonds and gold, round-lot account](20270102/dot_cross_asset_20270102/report.md)

@@ -33,3 +33,5 @@ Twenty-second study: volatility-normalized ETF pulse, 59 historical dates and st
 Twenty-third study: late-2026 public ETF daily history, 89 untouched dates, cross-validated OHLC, frozen daily proxy. [Report and evidence](20270102/dot_etf_new_time_20270102/report.md). Source raw daily responses retained locally. Next: genuine daily risk-budget regime research.
 
 Twenty-fourth study: daily market breadth and risk-budget allocation. [Report and evidence](20270102/dot_etf_daily_regime_20270102/report.md). Cross-equity diversification does not pass; next: genuine non-equity ETFs and cross-asset risk allocation.
+
+Twenty-fifth study: independent public Treasury/gold daily history and true cross-asset regime allocation. [Report and evidence](20270102/dot_cross_asset_20270102/report.md). Selected orders and summaries archived; original source and deterministic daily paths local and hash-recorded. Next: cross-asset own-trend target-volatility and cash availability.
