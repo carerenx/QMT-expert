@@ -61,3 +61,5 @@
 - [Market-state transitions, maturity and state-driven exits](20270101/dot_regime_transition_20270101/report.md)
 
 - [Systemic versus structural market regimes and common-factor falsification](20270101/dot_regime_commonality_20270101/report.md)
+
+- [Walk-forward state-conditioned strategy return, risk and probability response](20270101/dot_strategy_response_20270101/report.md)

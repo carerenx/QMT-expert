@@ -1,0 +1,27 @@
+{
+  "forecast_rows": 13748,
+  "fits": 1386,
+  "fixed_policy_paths": 27440,
+  "admitted_paths": 3237,
+  "forecast_label_paths": 13720,
+  "first_eval": "2022-07-06",
+  "last_eval": "2026-07-23",
+  "gate": {
+    "own/ridge_mean": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "own/ridge_risk": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "peer/ridge_mean": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "peer/ridge_risk": {
+      "groups": [],
+      "pass_gate": false
+    }
+  }
+}

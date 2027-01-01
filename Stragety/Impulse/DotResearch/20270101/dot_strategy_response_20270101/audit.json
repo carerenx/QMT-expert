@@ -1,0 +1,25 @@
+{
+  "stocks": 972,
+  "groups": 7,
+  "panel": 9401,
+  "daily_stock_arms": 18802,
+  "first": "2021-01-06",
+  "last": "2026-07-23",
+  "features": [
+    "etf_r20",
+    "etf_vol",
+    "etf_dd60",
+    "breadth",
+    "breadth_delta",
+    "common_dev",
+    "disp_dev",
+    "style_vote"
+  ],
+  "arms": [
+    "ETF",
+    "sector_m",
+    "sector_r",
+    "stock_m",
+    "stock_r"
+  ]
+}

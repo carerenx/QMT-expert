@@ -1,0 +1,43 @@
+{
+  "forecast_rows": 13622,
+  "fits": 13622,
+  "fixed_policy_paths": 32760,
+  "admitted_paths": 4783,
+  "forecast_label_paths": 13650,
+  "first_eval": "2022-07-19",
+  "last_eval": "2026-07-23",
+  "gate": {
+    "own/decomp_mean": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "own/decomp_risk": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "own/ridge_mean": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "own/ridge_risk": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "peer/decomp_mean": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "peer/decomp_risk": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "peer/ridge_mean": {
+      "groups": [],
+      "pass_gate": false
+    },
+    "peer/ridge_risk": {
+      "groups": [],
+      "pass_gate": false
+    }
+  }
+}
