@@ -1,0 +1,6 @@
+{
+  "required_conditions": 6,
+  "true_minute_confirmed": 3,
+  "remaining_1m": 3,
+  "target_match": true
+}

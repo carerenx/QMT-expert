@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-19",
+  "native_v328": [
+    "600183",
+    "002008",
+    "601138",
+    "600487",
+    "600584"
+  ],
+  "true_rank": [
+    "600183",
+    "002008",
+    "601138",
+    "600487",
+    "600584"
+  ],
+  "eligible": 97,
+  "true_r10": -0.04076281287246786,
+  "true_r3": -0.007400098667982635,
+  "identical": true,
+  "native_v328_pools_sha": "008e98df2704c143f7a2bfce60003ca4435ab8ed6850602f1998b89fd41f3a1f",
+  "exact_new_time_v314_path": "dot_ths_external_late_replay_20270102",
+  "exact_new_time_result": {
+    "groups": 7,
+    "one_independent_time_event": true,
+    "paths": 210,
+    "valid": 210,
+    "invalid": 0,
+    "settled": 210,
+    "audited_fills": 1654,
+    "source_sha": "ce814dab77a60de4d34318061464c963b37747d4569a671216e0d52f334b27f6",
+    "frozen_rank_sha": "4042f0d5be0943259faf6a970c758018f10045d47995574041d43c4dbd7e8304"
+  }
+}
