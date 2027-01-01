@@ -1,0 +1,9 @@
+{
+  "rounds": {
+    "rounds.csv": 11075,
+    "adaptive_rounds.csv": 5508
+  },
+  "random_draws": 7500,
+  "fixed_matches": 1308,
+  "reconstructed": 30
+}
