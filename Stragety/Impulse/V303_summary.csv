@@ -1,0 +1,9 @@
+side,category,cases,checked,thin,invalid,cash10000,cash30000,cash50000,cash100000
+dip,signal,19,19,0,0,0,11,18,19
+dip,idle,793,782,5,6,0,289,726,782
+dip,other,28,28,0,0,0,8,26,28
+dip,all,840,829,5,6,0,308,770,829
+jump,signal,28,28,0,0,0,21,28,28
+jump,idle,793,755,29,9,25,617,755,755
+jump,other,19,18,1,0,0,15,18,18
+jump,all,840,801,30,9,25,653,801,801
