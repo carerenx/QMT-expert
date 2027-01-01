@@ -407,3 +407,7 @@ Study 209: 原一分钟缺口的真实15分钟宽基边缘事件定位. [Report 
 Study 210: 2020较早真实时间急涨2.5与2.6候选对照，新增反例. [Report and aggregate evidence](20270102/dot_jump_threshold_2020_time_extension_20270102/report.md).
 
 Study 211: 海鸥住工差异化除权与股份真实上市日补证，2020全部路径结清. [Report and aggregate evidence](20270102/dot_jump_threshold_2020_verified_entitlement_20270102/report.md).
+
+Study 212: 10个真实急涨边缘日期的严格先前已结清证据门控. [Report and aggregate evidence](20270102/dot_jump_margin_prequential_guard_20270102/report.md).
+
+Study 213: 仅前序证据成熟后从2025-09-01启用2.6%的3原生账户. [Report and aggregate evidence](20270102/dot_native_prequential_jump_activation_20270102/report.md).

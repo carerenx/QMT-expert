@@ -1,0 +1,6 @@
+{
+  "planned": 3,
+  "completed": 3,
+  "observation_sha": "a3db2076154875cf47c93e270aa60eea13682c71190c3818e3ff814828600617",
+  "method": "only frozen alternate thresholds in isolated original observation using both source checks; all ranking, confirmation and executor kept"
+}
