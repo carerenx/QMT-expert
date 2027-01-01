@@ -1,0 +1,13 @@
+{
+  "code": "002084",
+  "issuer_notice": "2020-063",
+  "record": "2020-06-04",
+  "ex": "2020-06-05",
+  "first_trade": "2020-06-05",
+  "actual_capital_reserve_transfer": 0.1,
+  "virtual_exchange_share_ratio": 0.096352,
+  "cash": 0.0,
+  "verified_preclose": 7.46,
+  "source": "https://disc.static.szse.cn/disc/disk02/finalpage/2020-05-30/43af43a3-ec2a-4529-8097-3126313bb711.PDF",
+  "daily_source_sha": "7291875a7b7ed8c590d18a63dbaadcbf615b95dcfc0a4349324f5f60a1dc5019"
+}

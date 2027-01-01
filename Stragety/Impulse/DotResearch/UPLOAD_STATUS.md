@@ -403,3 +403,7 @@ Study 207: 佛燃能源实际转增上市核验与急涨边缘分档. [Report an
 Study 208: 真实53个独立旧档之后10am急涨阈值时钟核验. [Report and aggregate evidence](20270102/dot_late_exact_jump_threshold_clock_20270102/report.md).
 
 Study 209: 原一分钟缺口的真实15分钟宽基边缘事件定位. [Report and aggregate evidence](20270102/dot_jump_threshold_late_15m_proxy_20270102/report.md).
+
+Study 210: 2020较早真实时间急涨2.5与2.6候选对照，新增反例. [Report and aggregate evidence](20270102/dot_jump_threshold_2020_time_extension_20270102/report.md).
+
+Study 211: 海鸥住工差异化除权与股份真实上市日补证，2020全部路径结清. [Report and aggregate evidence](20270102/dot_jump_threshold_2020_verified_entitlement_20270102/report.md).

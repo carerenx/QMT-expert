@@ -1,0 +1,21 @@
+{
+  "plans": 168,
+  "rounds": 336,
+  "orders": 5129,
+  "fills": 6139,
+  "days": 1401,
+  "checks": 6139,
+  "unique_stocks": 277,
+  "issues": 0,
+  "invalid_quotes": 5,
+  "invalid_paths": 5,
+  "unsettled": 0,
+  "source_hashes": {
+    "paper_clock289.py": "78d5393a8445e9102c472df33459352428b88526fa3a2067964d2b84b9531d1a",
+    "paper_review296.py": "32f709d680a65ce366380622a2224e326fd225f19724f9c635bf4524cbfd8de2",
+    "review_native302.py": "2c45309aa9854d8b3016262c976f5a37b4002d1093a63ba46f55bc01b555533e",
+    "single_exit306.py": "5fe425bb8a9d21def65eed98d2f91dc6152de1bb5d4d635b80fdffd7d9e13987",
+    "paired_pool307.py": "a866a8d72eddbb4c9fddbd43f0f5514a8b15db733ecb32e38e425ea18069baf9",
+    "listing_core.py": "049c5462bc93456f9732a3a5411ae8cdc417bda2ff48b2b771271eda4b5b67e3"
+  }
+}
