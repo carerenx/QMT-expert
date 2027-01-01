@@ -1,0 +1,13 @@
+formula,scope,period,days,signal_days
+turn,cash,full,900,0
+turn,cash,early,482,0
+turn,cash,late,418,0
+turn,standalone,full,1353,0
+turn,standalone,early,725,0
+turn,standalone,late,628,0
+continue,cash,full,900,40
+continue,cash,early,482,16
+continue,cash,late,418,24
+continue,standalone,full,1353,75
+continue,standalone,early,725,30
+continue,standalone,late,628,45

@@ -1,0 +1,12 @@
+{
+  "source": "https://huggingface.co/datasets/neigezhu/china-etf-1min-ohlcv",
+  "sha256": "a1503d8f91ef6f47524799b7126f30a7e3cbf3f2622cd813429cb7680eb112ec",
+  "overlap_rows": 11568,
+  "close_match": 11568,
+  "volume_match": 11568,
+  "new_days": 10,
+  "fresh_jump": 0,
+  "raw_jump": 0,
+  "raw_ref_assumption": true,
+  "stock_outcomes_available": false
+}

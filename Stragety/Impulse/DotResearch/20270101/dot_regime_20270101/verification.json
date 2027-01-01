@@ -1,0 +1,81 @@
+{
+  "verified_orders": 1120,
+  "account_days": 10824,
+  "simulations": 12,
+  "cross_paths": 316,
+  "cross_summaries": 18,
+  "exploratory_next5": [
+    {
+      "period": "full",
+      "control": "pool_return",
+      "n": 66,
+      "mean_next": 0.009574720409556276,
+      "delta": 0.006738239033423547,
+      "median": 0.005660519626025737,
+      "trim3": 0.004550046774507986,
+      "after_06": 0.003574720409556276,
+      "capacity": 34,
+      "corp": 3
+    },
+    {
+      "period": "full",
+      "control": "etf",
+      "n": 66,
+      "mean_next": 0.009574720409556276,
+      "delta": 0.00743463408706789,
+      "median": 0.007416056518782799,
+      "trim3": 0.004742636848868797,
+      "after_06": 0.003574720409556276,
+      "capacity": 34,
+      "corp": 3
+    },
+    {
+      "period": "early",
+      "control": "pool_return",
+      "n": 38,
+      "mean_next": 0.010875078585863448,
+      "delta": 0.00632290535088769,
+      "median": 0.003701939304236173,
+      "trim3": 0.0030446647497677118,
+      "after_06": 0.004875078585863448,
+      "capacity": 17,
+      "corp": 2
+    },
+    {
+      "period": "early",
+      "control": "etf",
+      "n": 38,
+      "mean_next": 0.010875078585863448,
+      "delta": 0.00840711553555951,
+      "median": 0.00679243752262111,
+      "trim3": 0.004556291485522608,
+      "after_06": 0.004875078585863448,
+      "capacity": 17,
+      "corp": 2
+    },
+    {
+      "period": "late",
+      "control": "pool_return",
+      "n": 28,
+      "mean_next": 0.007809948598853687,
+      "delta": 0.007301906174007924,
+      "median": 0.008685778767851883,
+      "trim3": 0.003376289470201104,
+      "after_06": 0.0018099485988536867,
+      "capacity": 17,
+      "corp": 1
+    },
+    {
+      "period": "late",
+      "control": "etf",
+      "n": 28,
+      "mean_next": 0.007809948598853687,
+      "delta": 0.00611483783554355,
+      "median": 0.008402492293383468,
+      "trim3": 0.001862606737505611,
+      "after_06": 0.0018099485988536867,
+      "capacity": 17,
+      "corp": 1
+    }
+  ]
+}
