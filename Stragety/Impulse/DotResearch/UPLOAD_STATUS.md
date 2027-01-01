@@ -19,3 +19,5 @@ Fifteenth study: walk-forward strategy response models and falsification. [Repor
 Sixteenth study: industry-local shock and prospective confirmation. [Report and evidence](20270102/dot_industry_shock_20270102/report.md). All selected output tables are archived losslessly, with hash-verified XZ parts where needed. Next study: early-session liquidity shock and market breadth repair.
 
 Seventeenth study: opening liquidity shock and breadth repair. [Report and selected evidence](20270102/dot_open_liquidity_20270102/report.md). All output tables are hash-verified lossless archives. Next: index participation and cross-sectional breadth divergence.
+
+Eighteenth study: index participation and breadth divergence. [Report and selected evidence](20270102/dot_participation_20270102/report.md). All output tables are hash-verified lossless archives. Next: pulse frequency and clustered shock exposure.

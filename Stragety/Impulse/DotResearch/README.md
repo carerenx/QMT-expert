@@ -67,3 +67,5 @@
 - [Industry-local shock and prospective repair confirmation: rejection](20270102/dot_industry_shock_20270102/report.md)
 
 - [Opening liquidity shock and breadth repair: state and clock stability](20270102/dot_open_liquidity_20270102/report.md)
+
+- [Index participation and cross-sectional breadth divergence: fixed catchup and continuation](20270102/dot_participation_20270102/report.md)

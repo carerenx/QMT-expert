@@ -1,0 +1,12 @@
+{
+  "stocks": 972,
+  "rows": 9401,
+  "paths": 12572,
+  "states": {
+    "other": 8328,
+    "index_led": 545,
+    "stocks_led": 528
+  },
+  "first": "2021-01-06",
+  "last": "2026-07-23"
+}
