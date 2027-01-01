@@ -1,0 +1,148 @@
+{
+  "features": 441,
+  "raw_feature_checks": 18,
+  "feature_hash": "7d6b5be5ae0d6bc70cdabbed099146ca7bdfb1bee84efec7e4a2ab02655e5464",
+  "outcomes": 882,
+  "fixed_cases": 7056,
+  "ridge_cases": 540,
+  "ridge_predictions": 270,
+  "permutation_groups": 648,
+  "permutations": 324000,
+  "gates": {
+    "trend": {
+      "passed": [],
+      "passing_cells": {
+        "original": 0,
+        "E": 0,
+        "F": 0,
+        "C": 0,
+        "D": 0,
+        "V84": 0,
+        "peer72": 0,
+        "external": 0,
+        "all": 0
+      },
+      "pass_gate": false
+    },
+    "morning": {
+      "passed": [],
+      "passing_cells": {
+        "original": 0,
+        "E": 0,
+        "F": 0,
+        "C": 2,
+        "D": 0,
+        "V84": 0,
+        "peer72": 0,
+        "external": 0,
+        "all": 0
+      },
+      "pass_gate": false
+    },
+    "broad": {
+      "passed": [],
+      "passing_cells": {
+        "original": 0,
+        "E": 0,
+        "F": 2,
+        "C": 0,
+        "D": 0,
+        "V84": 0,
+        "peer72": 0,
+        "external": 0,
+        "all": 0
+      },
+      "pass_gate": false
+    },
+    "target": {
+      "passed": [],
+      "passing_cells": {
+        "original": 0,
+        "E": 0,
+        "F": 0,
+        "C": 0,
+        "D": 0,
+        "V84": 0,
+        "peer72": 0,
+        "external": 0,
+        "all": 0
+      },
+      "pass_gate": false
+    },
+    "volume": {
+      "passed": [],
+      "passing_cells": {
+        "original": 0,
+        "E": 0,
+        "F": 0,
+        "C": 0,
+        "D": 0,
+        "V84": 0,
+        "peer72": 0,
+        "external": 0,
+        "all": 0
+      },
+      "pass_gate": false
+    },
+    "fresh": {
+      "passed": [],
+      "passing_cells": {
+        "original": 0,
+        "E": 0,
+        "F": 0,
+        "C": 0,
+        "D": 0,
+        "V84": 0,
+        "peer72": 0,
+        "external": 0,
+        "all": 0
+      },
+      "pass_gate": false
+    },
+    "moderate": {
+      "passed": [],
+      "passing_cells": {
+        "original": 0,
+        "E": 0,
+        "F": 0,
+        "C": 0,
+        "D": 0,
+        "V84": 0,
+        "peer72": 0,
+        "external": 0,
+        "all": 0
+      },
+      "pass_gate": false
+    },
+    "broad_morning": {
+      "passed": [],
+      "passing_cells": {
+        "original": 0,
+        "E": 0,
+        "F": 0,
+        "C": 0,
+        "D": 0,
+        "V84": 0,
+        "peer72": 0,
+        "external": 0,
+        "all": 0
+      },
+      "pass_gate": false
+    },
+    "ridge": {
+      "passed": [],
+      "passing_cells": {
+        "original": 0,
+        "E": 0,
+        "F": 0,
+        "C": 0,
+        "D": 0,
+        "V84": 0,
+        "peer72": 0,
+        "external": 0,
+        "all": 0
+      },
+      "pass_gate": false
+    }
+  }
+}

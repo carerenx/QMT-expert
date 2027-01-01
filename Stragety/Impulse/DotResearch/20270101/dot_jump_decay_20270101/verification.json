@@ -1,0 +1,64 @@
+{
+  "result": {
+    "plans": 1029,
+    "events": 49,
+    "main": 36,
+    "supplemental": 13,
+    "diagnostics": 15428,
+    "unavailable": 1,
+    "rounds": 6174,
+    "orders": 92073,
+    "fills": 110087,
+    "days": 18998,
+    "checks": 110087,
+    "unique_stocks": 737,
+    "issues": 4,
+    "invalid_quotes": 184,
+    "invalid_paths": 160,
+    "unsettled": 4,
+    "source_hashes": {
+      "paper_clock289.py": "78d5393a8445e9102c472df33459352428b88526fa3a2067964d2b84b9531d1a",
+      "paper_review296.py": "32f709d680a65ce366380622a2224e326fd225f19724f9c635bf4524cbfd8de2",
+      "review_native302.py": "2c45309aa9854d8b3016262c976f5a37b4002d1093a63ba46f55bc01b555533e",
+      "single_exit306.py": "5fe425bb8a9d21def65eed98d2f91dc6152de1bb5d4d635b80fdffd7d9e13987",
+      "paired_pool307.py": "a866a8d72eddbb4c9fddbd43f0f5514a8b15db733ecb32e38e425ea18069baf9",
+      "listing_core.py": "049c5462bc93456f9732a3a5411ae8cdc417bda2ff48b2b771271eda4b5b67e3"
+    }
+  },
+  "account_rechecks": 6174,
+  "order_rechecks": 92073,
+  "prefix_account_checks": 6174,
+  "prefix_fill_checks": 35963,
+  "prefix_order_checks": 29918,
+  "prior_model_matches": 756,
+  "adaptive_paths": 6174,
+  "gates": {
+    "market": {
+      "passed": [],
+      "supplemental_pass": [
+        "F",
+        "C",
+        "V84"
+      ],
+      "pass_gate": false
+    },
+    "rel": {
+      "passed": [],
+      "supplemental_pass": [
+        "F",
+        "external",
+        "all"
+      ],
+      "pass_gate": false
+    },
+    "both": {
+      "passed": [],
+      "supplemental_pass": [
+        "F",
+        "external",
+        "all"
+      ],
+      "pass_gate": false
+    }
+  }
+}
