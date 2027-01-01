@@ -1,0 +1,13 @@
+{
+  "codes": 5457,
+  "reference_pairs": 401210,
+  "reference_match": 401095,
+  "added_pairs": 75894,
+  "added_match": 75873,
+  "known_actions": 26838,
+  "unresolved_breaks": 0,
+  "historical_adjusted_pairs": 6416127,
+  "within1bp": 6410534,
+  "within10bp": 6415229,
+  "adjusted_sha": "cf5459afc4600f07a7e9d27c8784fdb5a1287e0cea80445332a313c1e1394a6e"
+}

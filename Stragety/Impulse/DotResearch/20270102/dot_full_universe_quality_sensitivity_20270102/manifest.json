@@ -1,0 +1,70 @@
+{
+  "files": [
+    {
+      "source": "report.md",
+      "bytes": 1063,
+      "sha256": "dcf58a3a05fbb1753e6b9bdd1ce210ec4c185654fc2042533bfa59a872b0ec07",
+      "encoding": "plain",
+      "parts": [
+        {
+          "name": "report.md",
+          "bytes": 1063,
+          "sha256": "dcf58a3a05fbb1753e6b9bdd1ce210ec4c185654fc2042533bfa59a872b0ec07"
+        }
+      ]
+    },
+    {
+      "source": "study.py",
+      "bytes": 8831,
+      "sha256": "bc790eed3f4750750cfc7c8e3d09027b681720e1501f25ada900a636b6b4fc57",
+      "encoding": "plain",
+      "parts": [
+        {
+          "name": "study.py",
+          "bytes": 8831,
+          "sha256": "bc790eed3f4750750cfc7c8e3d09027b681720e1501f25ada900a636b6b4fc57"
+        }
+      ]
+    },
+    {
+      "source": "result.json",
+      "bytes": 107,
+      "sha256": "1199eeaa81e39cebe294268f35ec98f4ca3ca5238cd0a2629f0a15bc93423266",
+      "encoding": "plain",
+      "parts": [
+        {
+          "name": "result.json",
+          "bytes": 107,
+          "sha256": "1199eeaa81e39cebe294268f35ec98f4ca3ca5238cd0a2629f0a15bc93423266"
+        }
+      ]
+    },
+    {
+      "source": "paired_quality_summary.csv",
+      "bytes": 11265,
+      "sha256": "3a8da077e493dbc75608e960a187617469c494fe51d32dffb7c03d76fa56455f",
+      "encoding": "plain",
+      "parts": [
+        {
+          "name": "paired_quality_summary.csv",
+          "bytes": 11265,
+          "sha256": "3a8da077e493dbc75608e960a187617469c494fe51d32dffb7c03d76fa56455f"
+        }
+      ]
+    },
+    {
+      "source": "affected_summary.csv",
+      "bytes": 448,
+      "sha256": "cd0cde0d9bb59b929600e4a91f523a3e93374c3d09e07fbabb5e43455af951f3",
+      "encoding": "plain",
+      "parts": [
+        {
+          "name": "affected_summary.csv",
+          "bytes": 448,
+          "sha256": "cd0cde0d9bb59b929600e4a91f523a3e93374c3d09e07fbabb5e43455af951f3"
+        }
+      ]
+    }
+  ],
+  "local_only": "Raw source, individual trade and stock records remain in local research cache."
+}

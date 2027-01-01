@@ -1,0 +1,57 @@
+{
+  "files": [
+    {
+      "source": "report.md",
+      "bytes": 1287,
+      "sha256": "0bf8189b4c3610b27093734538c197f9cbb516964de143b1619648b0fd52a099",
+      "encoding": "plain",
+      "parts": [
+        {
+          "name": "report.md",
+          "bytes": 1287,
+          "sha256": "0bf8189b4c3610b27093734538c197f9cbb516964de143b1619648b0fd52a099"
+        }
+      ]
+    },
+    {
+      "source": "study.py",
+      "bytes": 3649,
+      "sha256": "ec7fa4475943e872897e1b8e9f59b69ecd80d658c773976e3914080c4ce8e072",
+      "encoding": "plain",
+      "parts": [
+        {
+          "name": "study.py",
+          "bytes": 3649,
+          "sha256": "ec7fa4475943e872897e1b8e9f59b69ecd80d658c773976e3914080c4ce8e072"
+        }
+      ]
+    },
+    {
+      "source": "result.json",
+      "bytes": 276,
+      "sha256": "a3070706451a9a8ee6e5972cacb53f84e523b8d18896a25a61baf422e08187f4",
+      "encoding": "plain",
+      "parts": [
+        {
+          "name": "result.json",
+          "bytes": 276,
+          "sha256": "a3070706451a9a8ee6e5972cacb53f84e523b8d18896a25a61baf422e08187f4"
+        }
+      ]
+    },
+    {
+      "source": "summary.csv",
+      "bytes": 42406,
+      "sha256": "fd0b5cfc03282ce63a22f392a3d026d51169dc5ff209719e55d21f8d4c43c317",
+      "encoding": "plain",
+      "parts": [
+        {
+          "name": "summary.csv",
+          "bytes": 42406,
+          "sha256": "fd0b5cfc03282ce63a22f392a3d026d51169dc5ff209719e55d21f8d4c43c317"
+        }
+      ]
+    }
+  ],
+  "local_only": "Raw source, individual trade and stock records remain in local research cache."
+}

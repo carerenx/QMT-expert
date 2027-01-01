@@ -1,0 +1,102 @@
+{
+  "files": [
+    {
+      "date": "2020-02-06",
+      "rows": 3779,
+      "bytes": 549785,
+      "sha256": "12f5a18127abd280eb24ff2b2e7392e479c5a4f616da55c7b52558b1d596de07"
+    },
+    {
+      "date": "2020-03-03",
+      "rows": 3798,
+      "bytes": 555162,
+      "sha256": "d0594bfa20cf198f7ee16ea8a7c644e8c3e3de0954ced223624207de4efd8638"
+    },
+    {
+      "date": "2020-03-13",
+      "rows": 3803,
+      "bytes": 556685,
+      "sha256": "265aecc5f94b79ba5d8cab0c50e420f2abbf67acdee2bc8c07947ab8d2475ac6"
+    },
+    {
+      "date": "2020-04-03",
+      "rows": 3811,
+      "bytes": 554663,
+      "sha256": "32cbb46e4da099bf64c8588fd24178834e900f0eea4160dc3a3afc86f4772f53"
+    },
+    {
+      "date": "2020-04-29",
+      "rows": 3833,
+      "bytes": 556303,
+      "sha256": "437263cacc7eef844ae80ba2750394e9d97b5e87dcc6443f563fd2575a7d1b6e"
+    },
+    {
+      "date": "2020-06-01",
+      "rows": 3853,
+      "bytes": 559852,
+      "sha256": "eec38211e32c6af1bf3c3301246d21b2c0b3b891fe514cee9f95904b08951227"
+    },
+    {
+      "date": "2020-07-01",
+      "rows": 3879,
+      "bytes": 565610,
+      "sha256": "3fda03003055737aec912fe7333523f71272654a723857eec09d2711fe96347c"
+    },
+    {
+      "date": "2020-07-07",
+      "rows": 3882,
+      "bytes": 569917,
+      "sha256": "3ea6ac96bf007eae4eaf29431cd1bc25db014a57486788063cd325edbc1a9c86"
+    },
+    {
+      "date": "2020-07-17",
+      "rows": 3900,
+      "bytes": 570871,
+      "sha256": "deb12c3b8744867449fe07acfd29d9b9b9ab418ed416728191b6da6dc0d0a1c8"
+    },
+    {
+      "date": "2020-08-14",
+      "rows": 3938,
+      "bytes": 575796,
+      "sha256": "8f50986d38a893398e1699882e5486ccb75d54015745ffca3bdefb5c457a13ed"
+    },
+    {
+      "date": "2020-08-24",
+      "rows": 3970,
+      "bytes": 581308,
+      "sha256": "5d13c11cefa4bdba97663923b24643b14b5afb834bb157c6462dc51c61482b0b"
+    },
+    {
+      "date": "2020-08-28",
+      "rows": 3975,
+      "bytes": 581691,
+      "sha256": "6e9276cd522c337c4fef66673810328e04da054f7e5bc5f1a85ea2f7c5c21737"
+    },
+    {
+      "date": "2020-09-10",
+      "rows": 3996,
+      "bytes": 587084,
+      "sha256": "b17835d5f5cf318a40b62429193d1467a0845b5a63aeddef48f70c2f8fa949d2"
+    },
+    {
+      "date": "2020-10-09",
+      "rows": 4042,
+      "bytes": 588762,
+      "sha256": "43ea039d7e6ac703988ce0b805879df59620a26b349c16d65e307e346af49e76"
+    },
+    {
+      "date": "2020-11-04",
+      "rows": 4069,
+      "bytes": 594433,
+      "sha256": "6aabad4c125e238ba8f97fc72561b164ac7c840ef2a4233dfba3bd12e7755144"
+    },
+    {
+      "date": "2020-12-30",
+      "rows": 4138,
+      "bytes": 603198,
+      "sha256": "15a2f1da56977eba0141395e959a8ffbbe0c8bb04f99ebcfb06ce0435b4d3b8f"
+    }
+  ],
+  "errors": [],
+  "events": 16
+}

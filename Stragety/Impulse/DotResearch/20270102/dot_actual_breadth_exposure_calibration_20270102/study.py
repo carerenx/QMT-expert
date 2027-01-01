@@ -1,0 +1,18 @@
+from pathlib import Path
+import pandas as pd,numpy as np,json,itertools,hashlib
+R=Path(r'C:\01MyProject\QMT-expert\output\impulse');O=R/'dot_actual_breadth_exposure_calibration_20270102';O.mkdir(exist_ok=True);U=R/'dot_pulse_actual_breadth_source_20270102';F=pd.read_csv(U/'features.csv');F=F[(F.scope=='full')&(F.kind=='all')][['date','up5','up20']];P=pd.read_csv(R/'v319/paths.csv');P['date']=pd.to_datetime(P.start.astype(str),format='%Y%m%d').dt.strftime('%Y-%m-%d');P=P.merge(F,on='date',validate='many_to_one');P['ret']=P.net/P.cash;P['period']=np.where(P.date<'2024-01-01','early','recent');rows=[]
+def calculate(W,scope,mode,capital,scenario,gate):
+ W=W.sort_values('date');mask=(W.up5<=.2 if mode=='dip' else W.up5>=.6).to_numpy() if gate=='broad5' else (W.up20<=.4 if mode=='dip' else W.up20>=.6).to_numpy()
+ r=W.ret.to_numpy();early=W.period.eq('early').to_numpy();a=r[early];b=r[~early];ka=int(mask[early].sum());kb=int(mask[~early].sum());assert len(a)>0 and len(b)>0
+ sums=lambda x,k:np.array([x[list(i)].sum() for i in itertools.combinations(range(len(x)),k)])
+ A=sums(a,ka);B=sums(b,kb);null=(A[:,None]+B[None,:]).ravel()/len(r);selected=float((r*mask).mean());base=float(r.mean());scaled=(ka+kb)/len(r)*base;delta=r*mask-r*((ka+kb)/len(r))
+ for period,v in [('all',np.ones(len(r),bool)),('early',early),('recent',~early)]:
+  q=r[v];z=mask[v];diff=q*z-q*z.mean();rows.append(dict(scope=scope,mode=mode,capital=capital,scenario=scenario,gate=gate,period=period,n=int(v.sum()),selected=int(z.sum()),net=float((q*z).mean()),baseline=float(q.mean()),equal_exposure=float(q.mean()*z.mean()),equal_exposure_delta=float(diff.mean()),trim3_delta=np.sort(diff)[:-3].mean() if len(diff)>3 else np.nan,selected_mean=float(q[z].mean()) if z.any() else np.nan,unselected_mean=float(q[~z].mean()) if (~z).any() else np.nan,exact_null_count=len(null) if period=='all' else None,percentile=float((null<=selected+1e-12).mean()) if period=='all' else None,null_p95=float(np.quantile(null,.95)) if period=='all' else None))
+for (capital,scenario,mode),W in P.groupby(['cash','scenario','mode']):
+ for gate in ['broad5','state20']:calculate(W,'native',mode,capital,scenario,gate)
+# 6 external stock groups real strict execution, matched same signal date (not an independent time holdout).
+X=pd.read_csv(R/'dot_pulse_semivariance_20270102'/'rounds.csv');I=pd.read_csv(R/'dot_pulse_semivariance_20270102'/'invalid_quotes.csv');X=X[(X.variant=='base')&X.settled&~X.runid.isin(I.runid)&(X.group!='original')];X=X.groupby(['pressure','start']).ret.mean().reset_index().rename(columns={'start':'date'}).merge(F,on='date',validate='many_to_one');X['period']=np.where(X.date<'2024-01-01','early','recent')
+for sc,W in X.groupby('pressure'):
+ for gate in ['broad5','state20']:calculate(W,'external','dip',50000,sc,gate)
+S=pd.DataFrame(rows);S.to_csv(O/'summary.csv',index=False);(O/'result.json').write_text(json.dumps(dict(native_paths=len(P),external_date_paths=len(X),source_sha=hashlib.sha256((U/'features.csv').read_bytes()).hexdigest(),method='exact all combinations within early/recent, matching exposures; not statistical independence or complete cash account'),indent=2));print(S.query("scope=='native' and capital==50000 and scenario=='base' and period=='all'")[['mode','gate','n','selected','net','baseline','equal_exposure','equal_exposure_delta','trim3_delta','percentile']].to_string(index=False,float_format=lambda x:f'{x:.4f}'));print(S.query("scope=='external'")[['scenario','gate','period','n','selected','net','baseline','equal_exposure_delta','trim3_delta','percentile']].to_string(index=False,float_format=lambda x:f'{x:.4f}'),flush=True)
+

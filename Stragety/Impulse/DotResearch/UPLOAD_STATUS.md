@@ -209,3 +209,29 @@ Study 110: Observed core capital paths: positive historical concentration after 
 Study 111: 139 real one-minute late exit sources and strict whole-day quality guard: initially unresolved corporate actions and incomplete bars. [Report and aggregate evidence](20270102/dot_monthly_late_exit_minute_20270102/report.md).
 
 Study 112: True exit minute window and six issuer dividend notices resolve missing evidence; all normal cost seats settled but three arms negative. [Report and aggregate evidence](20270102/dot_monthly_late_exit_verified_dividends_20270102/report.md).
+
+Study 113: Major universe expansion: 5457 actual monthly observed A-shares, 1053 added; 401310 monthly raw OHLC exact with full historical archive. [Report and aggregate evidence](20270102/dot_all_monthly_universe_20270102/report.md).
+
+Study 114: Expanded historical universe same-source comparison: 1053 added securities do not rescue valuation and low-turnover mechanisms. [Report and aggregate evidence](20270102/dot_full_universe_regime_20270102/report.md).
+
+Study 115: Same selections reproduce exactly; adjustment-disagreement flagged sensitivity confirms no robust expanded-universe upgrade. [Report and aggregate evidence](20270102/dot_full_universe_quality_sensitivity_20270102/report.md).
+
+Study 116: Expanded actual-announcement quarterly financial source: 140472 records, 988 new securities; free cash flow feature evidence. [Report and aggregate evidence](20270102/dot_full_universe_financial_20270102/report.md).
+
+Study 117: Full historical FCF/operating cash value and persistent profitability: no robust nonbear or bear promotion. [Report and aggregate evidence](20270102/dot_full_universe_fcf_regime_20270102/report.md).
+
+Study 118: 41 prior-event full-market actual ST and trading snapshots, 205460 exact prices; broad dip gate promising only as risk-efficiency candidate. [Report and aggregate evidence](20270102/dot_pulse_actual_breadth_source_20270102/report.md).
+
+Study 119: Matched-risk exact date enumeration supports broad dip risk efficiency: native 98.94th percentile, external 92.8th; not independent time validation. [Report and aggregate evidence](20270102/dot_actual_breadth_exposure_calibration_20270102/report.md).
+
+Study 120: Expanded forecast and flash records: 45112 observations, 8325 new-code records with actual dates. [Report and aggregate evidence](20270102/dot_full_universe_forecast_20270102/report.md).
+
+Study 121: 2660 real minute cash-account resets: broad dip based sizing reduces drawdown, early trim weak, full continuous validation required. [Report and aggregate evidence](20270102/dot_actual_breadth_minute_budget_20270102/report.md).
+
+Study 122: 2020 extra 16 genuine ETF raw triggers and prior-market snapshots: all four dips broad, cannot discriminate narrow-dip gate. [Report and aggregate evidence](20270102/dot_pulse_breadth_2020_extra_20270102/report.md).
+
+Study 123: Independent 1053-added-code universe bear turnaround confirmation falsifies prior event: paired 12-day alpha negative. [Report and aggregate evidence](20270102/dot_full_universe_turnaround_event_20270102/report.md).
+
+Study 124: Extra 2020 actual 1m replays: all four dips pass breadth threshold; 12 jump cases fail incremental breadth gate. [Report and aggregate evidence](20270102/dot_actual_breadth_2020_minute_budget_20270102/report.md).
+
+Study 125: Complete V193 23 dip start breadth mapping: four previously omitted dates all narrow, no missing real prior-day quote data. [Report and aggregate evidence](20270102/dot_v193_breadth_extra_20270102/report.md).

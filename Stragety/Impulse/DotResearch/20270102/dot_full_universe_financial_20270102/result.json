@@ -1,0 +1,22 @@
+{
+  "rows": 140472,
+  "codes": 5210,
+  "fixed_rows": 114133,
+  "added_rows": 26339,
+  "added_codes": 988,
+  "quarter_count": 31,
+  "latest_rows": 5209,
+  "last_announcement": "2026-11-13",
+  "common_rows": 114133,
+  "exact": {
+    "FN40": 114133,
+    "FN63": 114133,
+    "FN96": 114133,
+    "FN107": 114133,
+    "FN307": 114133,
+    "FN308": 114133,
+    "announce": 114133
+  },
+  "source_sha": "d8d5934e3d4fa2a9b7d84316fa192c853f2e704c8545c1f29a9199f163f1e64a",
+  "result_sha": "200b9d180a3090147a35cbe6977d49810f924b94534821c18dbe6f9cf472e929"
+}

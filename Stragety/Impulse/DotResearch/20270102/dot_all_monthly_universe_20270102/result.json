@@ -1,0 +1,20 @@
+{
+  "codes": 5457,
+  "fixed_intersection": 4404,
+  "added": 1053,
+  "snapshots": 84,
+  "days": 1697,
+  "provider_pairs": 402713,
+  "traded": 401310,
+  "price_match": 401310,
+  "traded_added": 75910,
+  "match_added": 75910,
+  "absent_latest": 232,
+  "absent_latest_added": 58,
+  "daily_valid": 8098910,
+  "daily_valid_added": 1532240,
+  "fixed_raw_source_sha": "dbbbf2c7e634acde284db6075dd303eb7279c4141ba80dcba90c7d111e8bdcd2",
+  "monthly_source_sha": "bb3209e8051f28b8393c590743791becb5db53a0c9f85f1c2649195cc9ccf928",
+  "raw_matrix_sha": "9892cdd8915f5619a8016a22e1bc21ff228fdf6ea68ca3b429ad99fb678953cc",
+  "monthly_matrix_sha": "4ca235b6cdafdf43b2900139a22175e93c1505f4b7318929240989be92f5a07b"
+}

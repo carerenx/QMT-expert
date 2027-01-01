@@ -1,0 +1,11 @@
+from pathlib import Path
+import pandas as pd,numpy as np,json
+R=Path(r'C:\01MyProject\QMT-expert\output\impulse');O=R/'dot_actual_breadth_2020_minute_budget_20270102';P=pd.read_csv(O/'rounds.csv');I=pd.read_csv(O/'invalid_quotes.csv');P['guard']=P.runid.isin(set(I.runid));assert len(P)==1904;out=[]
+for base in ['base','uniform_half','uniform_75']:
+ B=P[P.variant==base][['capital','group','pressure','start','mode','ret','ret_mark','dd','guard','settled','firstseats','invested']].rename(columns={x:'base_'+x for x in ['ret','ret_mark','dd','guard','settled','firstseats','invested']});T=P.merge(B,on=['capital','group','pressure','start','mode'],validate='many_to_one')
+ for scope,X in [('all_mark',T),('clean',T[T.settled&T.base_settled&~T.guard&~T.base_guard])]:
+  X=X.copy();X['use']=X.ret_mark if scope=='all_mark' else X.ret;X['base_use']=X.base_ret_mark if scope=='all_mark' else X.base_ret;X['delta']=X.use-X.base_use;X['dddelta']=X.dd-X.base_dd
+  for g,W in [('ALL',X),('EXTERNAL',X[X.group!='original'])]+list(X.groupby('group')):
+   for (capital,pressure,mode,k),Z in W.groupby(['capital','pressure','mode','variant']):
+    Q=Z.groupby('start')[['use','base_use','delta','dd','dddelta']].mean();d=Q.delta.to_numpy();out.append(dict(base_variant=base,capital=capital,scope=scope,group=g,pressure=pressure,mode=mode,variant=k,dates=len(Q),paths=len(Z),net=Q.use.mean(),base_net=Q.base_use.mean(),delta=d.mean(),trim3_delta=np.sort(d)[:-3].mean() if len(d)>3 else np.nan,dd=Q.dd.mean(),dd_delta=Q.dddelta.mean(),invested=Z.invested.mean(),base_invested=Z.base_invested.mean(),unsettled=int((~Z.settled).sum())))
+S=pd.DataFrame(out);S.to_csv(O/'summary.csv',index=False);print(S.query("scope=='clean' and base_variant=='base' and capital==50000 and pressure=='strict' and group in ['original','EXTERNAL']")[['group','mode','variant','dates','net','base_net','delta','trim3_delta','invested']].to_string(index=False,float_format=lambda x:f'{x:.4f}'));print(S.query("scope=='clean' and (base_variant=='uniform_half' and variant=='broad_only' or base_variant=='uniform_75' and variant=='half_narrow') and capital==50000 and pressure=='strict' and group in ['EXTERNAL','original']")[['group','base_variant','variant','dates','net','base_net','delta','trim3_delta']].to_string(index=False,float_format=lambda x:f'{x:.4f}'))

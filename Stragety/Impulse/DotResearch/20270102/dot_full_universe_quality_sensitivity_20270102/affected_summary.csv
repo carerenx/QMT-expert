@@ -1,0 +1,16 @@
+scope,policy,paths,affected_paths,affected_seats
+added,actual_value,54,0,0
+added,high_turn,54,0,0
+added,implied_low_turn,54,0,0
+added,lowvol,54,0,0
+added,whole,54,0,0
+fixed,actual_value,785,49,56
+fixed,high_turn,785,19,23
+fixed,implied_low_turn,785,73,82
+fixed,lowvol,785,49,53
+fixed,whole,785,285,830
+full,actual_value,785,47,49
+full,high_turn,785,11,11
+full,implied_low_turn,785,59,63
+full,lowvol,785,48,55
+full,whole,785,288,876
