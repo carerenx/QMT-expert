@@ -109,3 +109,5 @@
 - [Financial quality and market regime: announcement-date screening](20270102/dot_fundamental_20270102/report.md)
 
 - [Post-announcement operating improvement and market state](20270102/dot_earnings_event_20270102/report.md)
+
+- [Industry leadership and 12/40-session regime portfolios](20270102/dot_industry_leadership_20270102/report.md)

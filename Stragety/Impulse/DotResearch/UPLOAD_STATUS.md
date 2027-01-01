@@ -61,3 +61,5 @@ Thirty-sixth study: wide-universe dynamic daily stock factor state maps. [Report
 Thirty-seventh study: announcement-date financial quality/regime falsification. [Report and aggregate evidence](20270102/dot_fundamental_20270102/report.md). No promotion. Next: post-announcement earnings improvement.
 
 Thirty-eighth study: earnings event date and price confirmation. [Report and aggregate evidence](20270102/dot_earnings_event_20270102/report.md). No promotion. Next: industry relative leadership.
+
+Thirty-ninth study: industry leadership at 12/40 sessions. [Report and aggregate evidence](20270102/dot_industry_leadership_20270102/report.md). No promotion; medium-horizon low-vol diagnostic. Next: peer salience.
