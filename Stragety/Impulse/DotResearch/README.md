@@ -115,3 +115,5 @@
 - [Industry-relative salience and cross-sectional reversal](20270102/dot_industry_salience_20270102/report.md)
 
 - [Slow low-volatility strategy: continuous cash-funded daily proxy](20270102/dot_slow_lowvol_20270102/report.md)
+
+- [Walk-forward market-state policy selection with strict gate](20270102/dot_walkforward_policy_20270102/report.md)

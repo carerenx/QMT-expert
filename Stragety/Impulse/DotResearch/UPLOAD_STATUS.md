@@ -67,3 +67,5 @@ Thirty-ninth study: industry leadership at 12/40 sessions. [Report and aggregate
 Fortieth study: industry deviation salience and reversal. [Report and aggregate evidence](20270102/dot_industry_salience_20270102/report.md). Strong negative chasing diagnostic but no long-only promotion. Next: slow low-vol continuous account.
 
 Forty-first study: 40-session slow low-volatility cash ledger. [Report and aggregate evidence](20270102/dot_slow_lowvol_20270102/report.md). Positive mean candidate; minute settlement needed. Next: state selection and strict minute portfolio.
+
+Forty-second study: walk-forward strategy admission. [Report and aggregate evidence](20270102/dot_walkforward_policy_20270102/report.md). Strict gate sparse; no promotion. Next: slow low-volatility minute account.
