@@ -1,0 +1,43 @@
+{
+  "dates": 53,
+  "raw_boundary": 0,
+  "clock_changes": 0,
+  "source_hash": "0e86a9c7b220357316c6d41511ace3ba69b98294d66a67f946f40a909d7fb206",
+  "counts": {
+    "0.024": {
+      "raw_jump": 2,
+      "certain_jump": 0,
+      "possible_jump": 0,
+      "certain_dip": 1,
+      "unique_state": 36
+    },
+    "0.025": {
+      "raw_jump": 2,
+      "certain_jump": 0,
+      "possible_jump": 0,
+      "certain_dip": 1,
+      "unique_state": 36
+    },
+    "0.026": {
+      "raw_jump": 2,
+      "certain_jump": 0,
+      "possible_jump": 0,
+      "certain_dip": 1,
+      "unique_state": 36
+    },
+    "0.027": {
+      "raw_jump": 2,
+      "certain_jump": 0,
+      "possible_jump": 0,
+      "certain_dip": 1,
+      "unique_state": 36
+    },
+    "0.028": {
+      "raw_jump": 2,
+      "certain_jump": 0,
+      "possible_jump": 0,
+      "certain_dip": 1,
+      "unique_state": 36
+    }
+  }
+}

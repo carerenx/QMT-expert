@@ -1,0 +1,16 @@
+account,capital,days,fills,modeled_action_count,max_ledger_abs_error
+dot_native_fixed_threshold_neighborhood_20270102/30000_both_loose,30000,1353,720,9,1.4551915228366852e-11
+dot_native_fixed_threshold_neighborhood_20270102/30000_both_strict,30000,1353,596,7,1.4551915228366852e-11
+dot_native_fixed_threshold_neighborhood_20270102/50000_both_loose,50000,1353,798,9,2.9103830456733704e-11
+dot_native_fixed_threshold_neighborhood_20270102/50000_both_strict,50000,1353,660,7,4.3655745685100555e-11
+dot_native_fixed_threshold_neighborhood_20270102/50000_dip_loose,50000,1353,757,8,2.9103830456733704e-11
+dot_native_fixed_threshold_neighborhood_20270102/50000_dip_strict,50000,1353,727,7,2.9103830456733704e-11
+dot_native_fixed_threshold_neighborhood_20270102/50000_jump_loose,50000,1353,776,8,2.9103830456733704e-11
+dot_native_fixed_threshold_neighborhood_20270102/50000_jump_strict,50000,1353,658,7,2.9103830456733704e-11
+dot_native_jump_threshold_multicap_20270102/20000_jump_loose,20000,1353,601,8,1.4551915228366852e-11
+dot_native_jump_threshold_multicap_20270102/20000_jump_strict,20000,1353,511,7,1.4551915228366852e-11
+dot_native_jump_threshold_multicap_20270102/30000_jump_loose,30000,1353,692,8,1.4551915228366852e-11
+dot_native_jump_threshold_multicap_20270102/30000_jump_strict,30000,1353,603,7,2.9103830456733704e-11
+dot_pulse_capital_replay_20270102/20000,20000,1353,576,7,1.4551915228366852e-11
+dot_pulse_capital_replay_20270102/30000,30000,1353,661,7,1.4551915228366852e-11
+dot_pulse_capital_replay_20270102/50000,50000,1353,734,7,2.9103830456733704e-11

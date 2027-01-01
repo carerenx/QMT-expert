@@ -1,0 +1,5 @@
+{
+  "method": "reconstruct daily cash, receivable and inventory from existing exact historical minute fills and original raw bar marks; separately check actual fill price bounds, T+1 available shares, corporate action inventory and original modeled i+5 cash payment, day-end NAV/cash match. i+5 is existing simulator assumption, not independent issuer payment verification.",
+  "risk": "minute close mark after actual simulated fills; day-end risk comparison, exact peak/trough, intraday adverse day tail, no claim of live slippage/guarantee",
+  "sources": "original fixed historical minute data, native-account saved actual fills; no production code"
+}

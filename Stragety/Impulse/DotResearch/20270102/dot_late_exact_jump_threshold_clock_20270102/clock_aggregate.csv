@@ -1,0 +1,266 @@
+date,threshold,r3,r10,raw_jump,possible_actions,certain_jump,possible_jump,certain_dip,unique_state,state_labels
+2026-10-20,0.024,-0.005657708628005631,-0.04483695652173891,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11 jump:0 jump:1
+2026-10-20,0.025,-0.005657708628005631,-0.04483695652173891,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11 jump:0 jump:1
+2026-10-20,0.026,-0.005657708628005631,-0.04483695652173891,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11 jump:0 jump:1
+2026-10-20,0.027,-0.005657708628005631,-0.04483695652173891,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11 jump:0 jump:1
+2026-10-20,0.028,-0.005657708628005631,-0.04483695652173891,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11 jump:0 jump:1
+2026-10-21,0.024,-0.0030689329556183864,-0.04715703971119123,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11 jump:0
+2026-10-21,0.025,-0.0030689329556183864,-0.04715703971119123,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11 jump:0
+2026-10-21,0.026,-0.0030689329556183864,-0.04715703971119123,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11 jump:0
+2026-10-21,0.027,-0.0030689329556183864,-0.04715703971119123,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11 jump:0
+2026-10-21,0.028,-0.0030689329556183864,-0.04715703971119123,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11 jump:0
+2026-10-22,0.024,-0.021226415094339757,-0.05445431761221231,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11
+2026-10-22,0.025,-0.021226415094339757,-0.05445431761221231,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11
+2026-10-22,0.026,-0.021226415094339757,-0.05445431761221231,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11
+2026-10-22,0.027,-0.021226415094339757,-0.05445431761221231,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11
+2026-10-22,0.028,-0.021226415094339757,-0.05445431761221231,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11
+2026-10-23,0.024,-0.03886255924170634,-0.07502850627137969,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11
+2026-10-23,0.025,-0.03886255924170634,-0.07502850627137969,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11
+2026-10-23,0.026,-0.03886255924170634,-0.07502850627137969,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11
+2026-10-23,0.027,-0.03886255924170634,-0.07502850627137969,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11
+2026-10-23,0.028,-0.03886255924170634,-0.07502850627137969,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11
+2026-10-26,0.024,-0.010752688172043334,-0.05045871559633042,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11
+2026-10-26,0.025,-0.010752688172043334,-0.05045871559633042,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11
+2026-10-26,0.026,-0.010752688172043334,-0.05045871559633042,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11
+2026-10-26,0.027,-0.010752688172043334,-0.05045871559633042,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11
+2026-10-26,0.028,-0.010752688172043334,-0.05045871559633042,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11
+2026-10-27,0.024,0.014609203798392922,-0.04096662830840048,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11
+2026-10-27,0.025,0.014609203798392922,-0.04096662830840048,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11
+2026-10-27,0.026,0.014609203798392922,-0.04096662830840048,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11
+2026-10-27,0.027,0.014609203798392922,-0.04096662830840048,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11
+2026-10-27,0.028,0.014609203798392922,-0.04096662830840048,False,carry dip,False,False,False,False,dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10 dip:11
+2026-10-28,0.024,-0.006941120153183267,-0.033768048439683396,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10
+2026-10-28,0.025,-0.006941120153183267,-0.033768048439683396,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10
+2026-10-28,0.026,-0.006941120153183267,-0.033768048439683396,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10
+2026-10-28,0.027,-0.006941120153183267,-0.033768048439683396,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10
+2026-10-28,0.028,-0.006941120153183267,-0.033768048439683396,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9 dip:10
+2026-10-29,0.024,-0.014596793491265858,-0.029231494578029316,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9
+2026-10-29,0.025,-0.014596793491265858,-0.029231494578029316,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9
+2026-10-29,0.026,-0.014596793491265858,-0.029231494578029316,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9
+2026-10-29,0.027,-0.014596793491265858,-0.029231494578029316,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9
+2026-10-29,0.028,-0.014596793491265858,-0.029231494578029316,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8 dip:9
+2026-10-30,0.024,-0.009216589861751445,-0.03564683663833845,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8
+2026-10-30,0.025,-0.009216589861751445,-0.03564683663833845,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8
+2026-10-30,0.026,-0.009216589861751445,-0.03564683663833845,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8
+2026-10-30,0.027,-0.009216589861751445,-0.03564683663833845,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8
+2026-10-30,0.028,-0.009216589861751445,-0.03564683663833845,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7 dip:8
+2026-11-02,0.024,-0.019267822736031004,-0.03962264150943429,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7
+2026-11-02,0.025,-0.019267822736031004,-0.03962264150943429,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7
+2026-11-02,0.026,-0.019267822736031004,-0.03962264150943429,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7
+2026-11-02,0.027,-0.019267822736031004,-0.03962264150943429,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7
+2026-11-02,0.028,-0.019267822736031004,-0.03962264150943429,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6 dip:7
+2026-11-03,0.024,-0.010702991972756037,-0.036255924170616405,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6
+2026-11-03,0.025,-0.010702991972756037,-0.036255924170616405,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6
+2026-11-03,0.026,-0.010702991972756037,-0.036255924170616405,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6
+2026-11-03,0.027,-0.010702991972756037,-0.036255924170616405,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6
+2026-11-03,0.028,-0.010702991972756037,-0.036255924170616405,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5 dip:6
+2026-11-04,0.024,0.003936039360393551,-0.02485065710872192,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5
+2026-11-04,0.025,0.003936039360393551,-0.02485065710872192,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5
+2026-11-04,0.026,0.003936039360393551,-0.02485065710872192,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5
+2026-11-04,0.027,0.003936039360393551,-0.02485065710872192,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5
+2026-11-04,0.028,0.003936039360393551,-0.02485065710872192,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4 dip:5
+2026-11-05,0.024,0.023990208078335185,0.018504991477963806,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4
+2026-11-05,0.025,0.023990208078335185,0.018504991477963806,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4
+2026-11-05,0.026,0.023990208078335185,0.018504991477963806,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4
+2026-11-05,0.027,0.023990208078335185,0.018504991477963806,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4
+2026-11-05,0.028,0.023990208078335185,0.018504991477963806,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3 dip:4
+2026-11-06,0.024,0.009530791788856519,-0.011249401627573041,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3
+2026-11-06,0.025,0.009530791788856519,-0.011249401627573041,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3
+2026-11-06,0.026,0.009530791788856519,-0.011249401627573041,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3
+2026-11-06,0.027,0.009530791788856519,-0.011249401627573041,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3
+2026-11-06,0.028,0.009530791788856519,-0.011249401627573041,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2 dip:3
+2026-11-09,0.024,-0.0057485029940121946,-0.006700167504188115,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2
+2026-11-09,0.025,-0.0057485029940121946,-0.006700167504188115,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2
+2026-11-09,0.026,-0.0057485029940121946,-0.006700167504188115,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2
+2026-11-09,0.027,-0.0057485029940121946,-0.006700167504188115,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2
+2026-11-09,0.028,-0.0057485029940121946,-0.006700167504188115,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1 dip:2
+2026-11-10,0.024,-0.01120381406436255,0.0060635459616777965,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1
+2026-11-10,0.025,-0.01120381406436255,0.0060635459616777965,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1
+2026-11-10,0.026,-0.01120381406436255,0.0060635459616777965,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1
+2026-11-10,0.027,-0.01120381406436255,0.0060635459616777965,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1
+2026-11-10,0.028,-0.01120381406436255,0.0060635459616777965,False,carry cash,False,False,False,False,cash:0 dip:0 dip:1
+2026-11-11,0.024,0.0012124151309402809,-0.005539499036609774,False,carry cash,False,False,False,False,cash:0 dip:0
+2026-11-11,0.025,0.0012124151309402809,-0.005539499036609774,False,carry cash,False,False,False,False,cash:0 dip:0
+2026-11-11,0.026,0.0012124151309402809,-0.005539499036609774,False,carry cash,False,False,False,False,cash:0 dip:0
+2026-11-11,0.027,0.0012124151309402809,-0.005539499036609774,False,carry cash,False,False,False,False,cash:0 dip:0
+2026-11-11,0.028,0.0012124151309402809,-0.005539499036609774,False,carry cash,False,False,False,False,cash:0 dip:0
+2026-11-12,0.024,0.007021791767554353,0.011675991243006001,False,cash,False,False,False,True,cash:0
+2026-11-12,0.025,0.007021791767554353,0.011675991243006001,False,cash,False,False,False,True,cash:0
+2026-11-12,0.026,0.007021791767554353,0.011675991243006001,False,cash,False,False,False,True,cash:0
+2026-11-12,0.027,0.007021791767554353,0.011675991243006001,False,cash,False,False,False,True,cash:0
+2026-11-12,0.028,0.007021791767554353,0.011675991243006001,False,cash,False,False,False,True,cash:0
+2026-11-13,0.024,-0.0026602176541717926,0.014514145141450774,False,cash,False,False,False,True,cash:0
+2026-11-13,0.025,-0.0026602176541717926,0.014514145141450774,False,cash,False,False,False,True,cash:0
+2026-11-13,0.026,-0.0026602176541717926,0.014514145141450774,False,cash,False,False,False,True,cash:0
+2026-11-13,0.027,-0.0026602176541717926,0.014514145141450774,False,cash,False,False,False,True,cash:0
+2026-11-13,0.028,-0.0026602176541717926,0.014514145141450774,False,cash,False,False,False,True,cash:0
+2026-11-16,0.024,-0.024578313253012185,-0.009057527539780064,False,cash,False,False,False,True,cash:0
+2026-11-16,0.025,-0.024578313253012185,-0.009057527539780064,False,cash,False,False,False,True,cash:0
+2026-11-16,0.026,-0.024578313253012185,-0.009057527539780064,False,cash,False,False,False,True,cash:0
+2026-11-16,0.027,-0.024578313253012185,-0.009057527539780064,False,cash,False,False,False,True,cash:0
+2026-11-16,0.028,-0.024578313253012185,-0.009057527539780064,False,cash,False,False,False,True,cash:0
+2026-11-17,0.024,-0.02017501215362194,-0.014907135874878463,False,cash,False,False,False,True,cash:0
+2026-11-17,0.025,-0.02017501215362194,-0.014907135874878463,False,cash,False,False,False,True,cash:0
+2026-11-17,0.026,-0.02017501215362194,-0.014907135874878463,False,cash,False,False,False,True,cash:0
+2026-11-17,0.027,-0.02017501215362194,-0.014907135874878463,False,cash,False,False,False,True,cash:0
+2026-11-17,0.028,-0.02017501215362194,-0.014907135874878463,False,cash,False,False,False,True,cash:0
+2026-11-18,0.024,-0.008572128337007157,-0.030419161676647155,False,cash,False,False,False,True,cash:0
+2026-11-18,0.025,-0.008572128337007157,-0.030419161676647155,False,cash,False,False,False,True,cash:0
+2026-11-18,0.026,-0.008572128337007157,-0.030419161676647155,False,cash,False,False,False,True,cash:0
+2026-11-18,0.027,-0.008572128337007157,-0.030419161676647155,False,cash,False,False,False,True,cash:0
+2026-11-18,0.028,-0.008572128337007157,-0.030419161676647155,False,cash,False,False,False,True,cash:0
+2026-11-19,0.024,-0.007400098667982302,-0.040762812872467635,False,dip,False,False,True,True,dip:11
+2026-11-19,0.025,-0.007400098667982302,-0.040762812872467635,False,dip,False,False,True,True,dip:11
+2026-11-19,0.026,-0.007400098667982302,-0.040762812872467635,False,dip,False,False,True,True,dip:11
+2026-11-19,0.027,-0.007400098667982302,-0.040762812872467635,False,dip,False,False,True,True,dip:11
+2026-11-19,0.028,-0.007400098667982302,-0.040762812872467635,False,dip,False,False,True,True,dip:11
+2026-11-20,0.024,-0.012864918357248789,-0.03249272550921478,False,carry,False,False,False,True,dip:10
+2026-11-20,0.025,-0.012864918357248789,-0.03249272550921478,False,carry,False,False,False,True,dip:10
+2026-11-20,0.026,-0.012864918357248789,-0.03249272550921478,False,carry,False,False,False,True,dip:10
+2026-11-20,0.027,-0.012864918357248789,-0.03249272550921478,False,carry,False,False,False,True,dip:10
+2026-11-20,0.028,-0.012864918357248789,-0.03249272550921478,False,carry,False,False,False,True,dip:10
+2026-11-23,0.024,-0.018482010842779673,-0.03559322033898327,False,carry,False,False,False,True,dip:9
+2026-11-23,0.025,-0.018482010842779673,-0.03559322033898327,False,carry,False,False,False,True,dip:9
+2026-11-23,0.026,-0.018482010842779673,-0.03559322033898327,False,carry,False,False,False,True,dip:9
+2026-11-23,0.027,-0.018482010842779673,-0.03559322033898327,False,carry,False,False,False,True,dip:9
+2026-11-23,0.028,-0.018482010842779673,-0.03559322033898327,False,carry,False,False,False,True,dip:9
+2026-11-24,0.024,0.002463054187192615,-0.015719467956469058,False,carry,False,False,False,True,dip:8
+2026-11-24,0.025,0.002463054187192615,-0.015719467956469058,False,carry,False,False,False,True,dip:8
+2026-11-24,0.026,0.002463054187192615,-0.015719467956469058,False,carry,False,False,False,True,dip:8
+2026-11-24,0.027,0.002463054187192615,-0.015719467956469058,False,carry,False,False,False,True,dip:8
+2026-11-24,0.028,0.002463054187192615,-0.015719467956469058,False,carry,False,False,False,True,dip:8
+2026-11-25,0.024,-0.003982080637132568,-0.035662650602409585,False,carry,False,False,False,True,dip:7
+2026-11-25,0.025,-0.003982080637132568,-0.035662650602409585,False,carry,False,False,False,True,dip:7
+2026-11-25,0.026,-0.003982080637132568,-0.035662650602409585,False,carry,False,False,False,True,dip:7
+2026-11-25,0.027,-0.003982080637132568,-0.035662650602409585,False,carry,False,False,False,True,dip:7
+2026-11-25,0.028,-0.003982080637132568,-0.035662650602409585,False,carry,False,False,False,True,dip:7
+2026-11-26,0.024,-0.011931394481729973,-0.03378706854642688,False,carry,False,False,False,True,dip:6
+2026-11-26,0.025,-0.011931394481729973,-0.03378706854642688,False,carry,False,False,False,True,dip:6
+2026-11-26,0.026,-0.011931394481729973,-0.03378706854642688,False,carry,False,False,False,True,dip:6
+2026-11-26,0.027,-0.011931394481729973,-0.03378706854642688,False,carry,False,False,False,True,dip:6
+2026-11-26,0.028,-0.011931394481729973,-0.03378706854642688,False,carry,False,False,False,True,dip:6
+2026-11-27,0.024,-0.016860897594842772,-0.028900318393338287,False,carry,False,False,False,True,dip:5
+2026-11-27,0.025,-0.016860897594842772,-0.028900318393338287,False,carry,False,False,False,True,dip:5
+2026-11-27,0.026,-0.016860897594842772,-0.028900318393338287,False,carry,False,False,False,True,dip:5
+2026-11-27,0.027,-0.016860897594842772,-0.028900318393338287,False,carry,False,False,False,True,dip:5
+2026-11-27,0.028,-0.016860897594842772,-0.028900318393338287,False,carry,False,False,False,True,dip:5
+2026-11-30,0.024,0.039546599496221635,0.018006906758756713,True,carry,False,False,False,True,dip:4
+2026-11-30,0.025,0.039546599496221635,0.018006906758756713,True,carry,False,False,False,True,dip:4
+2026-11-30,0.026,0.039546599496221635,0.018006906758756713,True,carry,False,False,False,True,dip:4
+2026-11-30,0.027,0.039546599496221635,0.018006906758756713,True,carry,False,False,False,True,dip:4
+2026-11-30,0.028,0.039546599496221635,0.018006906758756713,True,carry,False,False,False,True,dip:4
+2026-12-01,0.024,0.051275574640060606,0.029688273132113085,True,carry,False,False,False,True,dip:3
+2026-12-01,0.025,0.051275574640060606,0.029688273132113085,True,carry,False,False,False,True,dip:3
+2026-12-01,0.026,0.051275574640060606,0.029688273132113085,True,carry,False,False,False,True,dip:3
+2026-12-01,0.027,0.051275574640060606,0.029688273132113085,True,carry,False,False,False,True,dip:3
+2026-12-01,0.028,0.051275574640060606,0.029688273132113085,True,carry,False,False,False,True,dip:3
+2026-12-02,0.024,-0.0024026910139356428,0.023164120256284004,False,carry,False,False,False,True,dip:2
+2026-12-02,0.025,-0.0024026910139356428,0.023164120256284004,False,carry,False,False,False,True,dip:2
+2026-12-02,0.026,-0.0024026910139356428,0.023164120256284004,False,carry,False,False,False,True,dip:2
+2026-12-02,0.027,-0.0024026910139356428,0.023164120256284004,False,carry,False,False,False,True,dip:2
+2026-12-02,0.028,-0.0024026910139356428,0.023164120256284004,False,carry,False,False,False,True,dip:2
+2026-12-03,0.024,-0.009562514941429678,0.020443349753694884,False,carry,False,False,False,True,dip:1
+2026-12-03,0.025,-0.009562514941429678,0.020443349753694884,False,carry,False,False,False,True,dip:1
+2026-12-03,0.026,-0.009562514941429678,0.020443349753694884,False,carry,False,False,False,True,dip:1
+2026-12-03,0.027,-0.009562514941429678,0.020443349753694884,False,carry,False,False,False,True,dip:1
+2026-12-03,0.028,-0.009562514941429678,0.020443349753694884,False,carry,False,False,False,True,dip:1
+2026-12-04,0.024,-0.004568405866794856,0.03036336485813851,False,carry,False,False,False,True,dip:0
+2026-12-04,0.025,-0.004568405866794856,0.03036336485813851,False,carry,False,False,False,True,dip:0
+2026-12-04,0.026,-0.004568405866794856,0.03036336485813851,False,carry,False,False,False,True,dip:0
+2026-12-04,0.027,-0.004568405866794856,0.03036336485813851,False,carry,False,False,False,True,dip:0
+2026-12-04,0.028,-0.004568405866794856,0.03036336485813851,False,carry,False,False,False,True,dip:0
+2026-12-07,0.024,-0.01758612382558422,0.013671389510315768,False,cash,False,False,False,True,cash:0
+2026-12-07,0.025,-0.01758612382558422,0.013671389510315768,False,cash,False,False,False,True,cash:0
+2026-12-07,0.026,-0.01758612382558422,0.013671389510315768,False,cash,False,False,False,True,cash:0
+2026-12-07,0.027,-0.01758612382558422,0.013671389510315768,False,cash,False,False,False,True,cash:0
+2026-12-07,0.028,-0.01758612382558422,0.013671389510315768,False,cash,False,False,False,True,cash:0
+2026-12-08,0.024,-0.015984499878905156,0.0074386312918424125,False,cash,False,False,False,True,cash:0
+2026-12-08,0.025,-0.015984499878905156,0.0074386312918424125,False,cash,False,False,False,True,cash:0
+2026-12-08,0.026,-0.015984499878905156,0.0074386312918424125,False,cash,False,False,False,True,cash:0
+2026-12-08,0.027,-0.015984499878905156,0.0074386312918424125,False,cash,False,False,False,True,cash:0
+2026-12-08,0.028,-0.015984499878905156,0.0074386312918424125,False,cash,False,False,False,True,cash:0
+2026-12-09,0.024,-0.0022058823529411686,0.02544080604534016,False,cash,False,False,False,True,cash:0
+2026-12-09,0.025,-0.0022058823529411686,0.02544080604534016,False,cash,False,False,False,True,cash:0
+2026-12-09,0.026,-0.0022058823529411686,0.02544080604534016,False,cash,False,False,False,True,cash:0
+2026-12-09,0.027,-0.0022058823529411686,0.02544080604534016,False,cash,False,False,False,True,cash:0
+2026-12-09,0.028,-0.0022058823529411686,0.02544080604534016,False,cash,False,False,False,True,cash:0
+2026-12-10,0.024,0.004430223972434533,0.03081586259156377,False,cash,False,False,False,True,cash:0
+2026-12-10,0.025,0.004430223972434533,0.03081586259156377,False,cash,False,False,False,True,cash:0
+2026-12-10,0.026,0.004430223972434533,0.03081586259156377,False,cash,False,False,False,True,cash:0
+2026-12-10,0.027,0.004430223972434533,0.03081586259156377,False,cash,False,False,False,True,cash:0
+2026-12-10,0.028,0.004430223972434533,0.03081586259156377,False,cash,False,False,False,True,cash:0
+2026-12-11,0.024,-0.012230919765166215,-0.02979336857280135,False,cash,False,False,False,True,cash:0
+2026-12-11,0.025,-0.012230919765166215,-0.02979336857280135,False,cash,False,False,False,True,cash:0
+2026-12-11,0.026,-0.012230919765166215,-0.02979336857280135,False,cash,False,False,False,True,cash:0
+2026-12-11,0.027,-0.012230919765166215,-0.02979336857280135,False,cash,False,False,False,True,cash:0
+2026-12-11,0.028,-0.012230919765166215,-0.02979336857280135,False,cash,False,False,False,True,cash:0
+2026-12-14,0.024,0.004177930695502763,-0.023189098732966373,False,cash,False,False,False,True,cash:0
+2026-12-14,0.025,0.004177930695502763,-0.023189098732966373,False,cash,False,False,False,True,cash:0
+2026-12-14,0.026,0.004177930695502763,-0.023189098732966373,False,cash,False,False,False,True,cash:0
+2026-12-14,0.027,0.004177930695502763,-0.023189098732966373,False,cash,False,False,False,True,cash:0
+2026-12-14,0.028,0.004177930695502763,-0.023189098732966373,False,cash,False,False,False,True,cash:0
+2026-12-15,0.024,-0.008795504519911845,-0.02452512623226699,False,cash,False,False,False,True,cash:0
+2026-12-15,0.025,-0.008795504519911845,-0.02452512623226699,False,cash,False,False,False,True,cash:0
+2026-12-15,0.026,-0.008795504519911845,-0.02452512623226699,False,cash,False,False,False,True,cash:0
+2026-12-15,0.027,-0.008795504519911845,-0.02452512623226699,False,cash,False,False,False,True,cash:0
+2026-12-15,0.028,-0.008795504519911845,-0.02452512623226699,False,cash,False,False,False,True,cash:0
+2026-12-16,0.024,-0.004179985247111051,-0.024331486388821877,False,cash,False,False,False,True,cash:0
+2026-12-16,0.025,-0.004179985247111051,-0.024331486388821877,False,cash,False,False,False,True,cash:0
+2026-12-16,0.026,-0.004179985247111051,-0.024331486388821877,False,cash,False,False,False,True,cash:0
+2026-12-16,0.027,-0.004179985247111051,-0.024331486388821877,False,cash,False,False,False,True,cash:0
+2026-12-16,0.028,-0.004179985247111051,-0.024331486388821877,False,cash,False,False,False,True,cash:0
+2026-12-17,0.024,0.0039312039312036084,-0.010414143860498881,False,cash,False,False,False,True,cash:0
+2026-12-17,0.025,0.0039312039312036084,-0.010414143860498881,False,cash,False,False,False,True,cash:0
+2026-12-17,0.026,0.0039312039312036084,-0.010414143860498881,False,cash,False,False,False,True,cash:0
+2026-12-17,0.027,0.0039312039312036084,-0.010414143860498881,False,cash,False,False,False,True,cash:0
+2026-12-17,0.028,0.0039312039312036084,-0.010414143860498881,False,cash,False,False,False,True,cash:0
+2026-12-18,0.024,0.005166051660516313,0.0014705882352941124,False,cash,False,False,False,True,cash:0
+2026-12-18,0.025,0.005166051660516313,0.0014705882352941124,False,cash,False,False,False,True,cash:0
+2026-12-18,0.026,0.005166051660516313,0.0014705882352941124,False,cash,False,False,False,True,cash:0
+2026-12-18,0.027,0.005166051660516313,0.0014705882352941124,False,cash,False,False,False,True,cash:0
+2026-12-18,0.028,0.005166051660516313,0.0014705882352941124,False,cash,False,False,False,True,cash:0
+2026-12-21,0.024,0.0029476787030215945,0.004922471080482715,False,cash,False,False,False,True,cash:0
+2026-12-21,0.025,0.0029476787030215945,0.004922471080482715,False,cash,False,False,False,True,cash:0
+2026-12-21,0.026,0.0029476787030215945,0.004922471080482715,False,cash,False,False,False,True,cash:0
+2026-12-21,0.027,0.0029476787030215945,0.004922471080482715,False,cash,False,False,False,True,cash:0
+2026-12-21,0.028,0.0029476787030215945,0.004922471080482715,False,cash,False,False,False,True,cash:0
+2026-12-22,0.024,-0.00024576062914705155,-0.004892367906066619,False,cash,False,False,False,True,cash:0
+2026-12-22,0.025,-0.00024576062914705155,-0.004892367906066619,False,cash,False,False,False,True,cash:0
+2026-12-22,0.026,-0.00024576062914705155,-0.004892367906066619,False,cash,False,False,False,True,cash:0
+2026-12-22,0.027,-0.00024576062914705155,-0.004892367906066619,False,cash,False,False,False,True,cash:0
+2026-12-22,0.028,-0.00024576062914705155,-0.004892367906066619,False,cash,False,False,False,True,cash:0
+2026-12-23,0.024,-0.011280039234919048,-0.009093143278446791,False,cash,False,False,False,True,cash:0
+2026-12-23,0.025,-0.011280039234919048,-0.009093143278446791,False,cash,False,False,False,True,cash:0
+2026-12-23,0.026,-0.011280039234919048,-0.009093143278446791,False,cash,False,False,False,True,cash:0
+2026-12-23,0.027,-0.011280039234919048,-0.009093143278446791,False,cash,False,False,False,True,cash:0
+2026-12-23,0.028,-0.011280039234919048,-0.009093143278446791,False,cash,False,False,False,True,cash:0
+2026-12-24,0.024,-0.015990159901599132,-0.022721720009772794,False,cash,False,False,False,True,cash:0
+2026-12-24,0.025,-0.015990159901599132,-0.022721720009772794,False,cash,False,False,False,True,cash:0
+2026-12-24,0.026,-0.015990159901599132,-0.022721720009772794,False,cash,False,False,False,True,cash:0
+2026-12-24,0.027,-0.015990159901599132,-0.022721720009772794,False,cash,False,False,False,True,cash:0
+2026-12-24,0.028,-0.015990159901599132,-0.022721720009772794,False,cash,False,False,False,True,cash:0
+2026-12-25,0.024,-0.006200396825396637,-0.014752889107450096,False,cash,False,False,False,True,cash:0
+2026-12-25,0.025,-0.006200396825396637,-0.014752889107450096,False,cash,False,False,False,True,cash:0
+2026-12-25,0.026,-0.006200396825396637,-0.014752889107450096,False,cash,False,False,False,True,cash:0
+2026-12-25,0.027,-0.006200396825396637,-0.014752889107450096,False,cash,False,False,False,True,cash:0
+2026-12-25,0.028,-0.006200396825396637,-0.014752889107450096,False,cash,False,False,False,True,cash:0
+2026-12-28,0.024,-0.008993255058705962,-0.02530712530712531,False,cash,False,False,False,True,cash:0
+2026-12-28,0.025,-0.008993255058705962,-0.02530712530712531,False,cash,False,False,False,True,cash:0
+2026-12-28,0.026,-0.008993255058705962,-0.02530712530712531,False,cash,False,False,False,True,cash:0
+2026-12-28,0.027,-0.008993255058705962,-0.02530712530712531,False,cash,False,False,False,True,cash:0
+2026-12-28,0.028,-0.008993255058705962,-0.02530712530712531,False,cash,False,False,False,True,cash:0
+2026-12-29,0.024,-0.006989515726410267,-0.021402214022140154,False,cash,False,False,False,True,cash:0
+2026-12-29,0.025,-0.006989515726410267,-0.021402214022140154,False,cash,False,False,False,True,cash:0
+2026-12-29,0.026,-0.006989515726410267,-0.021402214022140154,False,cash,False,False,False,True,cash:0
+2026-12-29,0.027,-0.006989515726410267,-0.021402214022140154,False,cash,False,False,False,True,cash:0
+2026-12-29,0.028,-0.006989515726410267,-0.021402214022140154,False,cash,False,False,False,True,cash:0
+2026-12-30,0.024,0.004022121669180478,-0.018914271677720196,False,cash,False,False,False,True,cash:0
+2026-12-30,0.025,0.004022121669180478,-0.018914271677720196,False,cash,False,False,False,True,cash:0
+2026-12-30,0.026,0.004022121669180478,-0.018914271677720196,False,cash,False,False,False,True,cash:0
+2026-12-30,0.027,0.004022121669180478,-0.018914271677720196,False,cash,False,False,False,True,cash:0
+2026-12-30,0.028,0.004022121669180478,-0.018914271677720196,False,cash,False,False,False,True,cash:0
+2026-12-31,0.024,0.014354066985645897,-0.01007618579503522,False,cash,False,False,False,True,cash:0
+2026-12-31,0.025,0.014354066985645897,-0.01007618579503522,False,cash,False,False,False,True,cash:0
+2026-12-31,0.026,0.014354066985645897,-0.01007618579503522,False,cash,False,False,False,True,cash:0
+2026-12-31,0.027,0.014354066985645897,-0.01007618579503522,False,cash,False,False,False,True,cash:0
+2026-12-31,0.028,0.014354066985645897,-0.01007618579503522,False,cash,False,False,False,True,cash:0

@@ -1,0 +1,12 @@
+{
+  "dates": 123,
+  "date_first": "2026-07-06",
+  "date_last": "2026-12-31",
+  "overlap": 87,
+  "exact": 55,
+  "max_abs": 0.0019999999999997797,
+  "within_15m_range": 86,
+  "clock_changes": 0,
+  "gap_possible_boundary": 1,
+  "source_sha": "c3c7df49ee21e7b4ad12d85ac5ca9fb5532e6a731ea452f853b11a6d9a4348fa"
+}

@@ -1,0 +1,7 @@
+{
+  "accounts": 15,
+  "verified": 15,
+  "all_fills": 10070,
+  "days_per_account": 1353,
+  "method": "reconstruct daily cash, receivable and inventory from existing exact historical minute fills and original raw bar marks; separately check actual fill price bounds, T+1 available shares, corporate action inventory and original modeled i+5 cash payment, day-end NAV/cash match. i+5 is existing simulator assumption, not independent issuer payment verification."
+}

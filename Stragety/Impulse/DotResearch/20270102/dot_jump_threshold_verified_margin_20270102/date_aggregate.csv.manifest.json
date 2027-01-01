@@ -1,0 +1,12 @@
+{
+  "source": "date_aggregate.csv",
+  "bytes": 122361,
+  "sha256": "d4dc252bd607a071f05b465732caf57f1a1501e3237112f7ed0cadfe2fd24605",
+  "parts": [
+    {
+      "name": "date_aggregate.csv.xz.part000",
+      "bytes": 17108,
+      "sha256": "00f793f2fa36e55fdfafe9098f9ca61aceaaaee47ab0b12924868a6954577a59"
+    }
+  ]
+}

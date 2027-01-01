@@ -393,3 +393,13 @@ Study 202: 两件发行人上市日及股息保守税费修正、同1596路径�
 Study 203: 原急跌急涨阈值±0.1百分点的8个真实连续账户稳健性. [Report and aggregate evidence](20270102/dot_native_fixed_threshold_neighborhood_20270102/report.md).
 
 Study 204: 急涨边缘2.5–2.6%真实38日期7股池配对风险诊断. [Report and aggregate evidence](20270102/dot_jump_threshold_external_margin_20270102/report.md).
+
+Study 205: 急涨2.6%候选延伸2万/3万实际资金验证. [Report and aggregate evidence](20270102/dot_native_jump_threshold_multicap_20270102/report.md).
+
+Study 206: 急涨阈值15账户实际241分钟独立风险与账本复核. [Report and aggregate evidence](20270102/dot_jump_threshold_actual_minute_risk_20270102/report.md).
+
+Study 207: 佛燃能源实际转增上市核验与急涨边缘分档. [Report and aggregate evidence](20270102/dot_jump_threshold_verified_margin_20270102/report.md).
+
+Study 208: 真实53个独立旧档之后10am急涨阈值时钟核验. [Report and aggregate evidence](20270102/dot_late_exact_jump_threshold_clock_20270102/report.md).
+
+Study 209: 原一分钟缺口的真实15分钟宽基边缘事件定位. [Report and aggregate evidence](20270102/dot_jump_threshold_late_15m_proxy_20270102/report.md).
