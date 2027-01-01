@@ -1,0 +1,10 @@
+{
+  "states": 360,
+  "paths": 3525,
+  "dates": 71,
+  "structure_counts": {
+    "ordinary": 320,
+    "repair": 20,
+    "deep_low": 20
+  }
+}

@@ -235,3 +235,7 @@ Study 123: Independent 1053-added-code universe bear turnaround confirmation fal
 Study 124: Extra 2020 actual 1m replays: all four dips pass breadth threshold; 12 jump cases fail incremental breadth gate. [Report and aggregate evidence](20270102/dot_actual_breadth_2020_minute_budget_20270102/report.md).
 
 Study 125: Complete V193 23 dip start breadth mapping: four previously omitted dates all narrow, no missing real prior-day quote data. [Report and aggregate evidence](20270102/dot_v193_breadth_extra_20270102/report.md).
+
+Study 126: Exact continuous native account: broad versus narrow acute-down-market cash budget. [Report and aggregate evidence](20270102/dot_v193_breadth_continuous_20270102/report.md).
+
+Study 127: 52-week low and high breadth structural regime, out-of-universe tests. [Report and aggregate evidence](20270102/dot_market_structure_52week_20270102/report.md).
