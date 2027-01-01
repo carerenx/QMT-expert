@@ -1,0 +1,12 @@
+{
+  "source": "paired_aggregate.csv",
+  "bytes": 120561,
+  "sha256": "ec4c4620f8a0694a370655addaa44ebfe00d60759525cf3e97ae50880e49c3e0",
+  "parts": [
+    {
+      "name": "paired_aggregate.csv.xz.part000",
+      "bytes": 15824,
+      "sha256": "4c8d4c82a0eaeba851a7f89d2f5ce569c27893aee6578cbd5500a91f34e74d21"
+    }
+  ]
+}

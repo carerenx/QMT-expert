@@ -1,0 +1,5 @@
+from pathlib import Path
+import hashlib
+R=Path(r'C:\01MyProject\QMT-expert\output\impulse');O=R/'dot_dip_diverse_late_20270102';p=R/'dot_ths_external_late_replay_20270102/download.py';s=p.read_text(encoding='utf8');s=s.replace("O=R/'dot_ths_external_late_replay_20270102'","O=R/'dot_dip_diverse_late_20270102'");s=s.replace("freeze=RANK/'frozen_ranked_targets_local.json';fr=json.loads(freeze.read_text())","freeze=O/'frozen_targets_local.json';fr=[dict(group=x['group'],ranked_targets=x['diverse']) for x in json.loads(freeze.read_text())]");s=s.replace("native=R/'dot_ths_native_late_minute_20270102/raw'/(c+'.json')","native=R/'dot_ths_native_late_minute_20270102/raw'/(c+'.json'); old=R/'dot_ths_external_late_replay_20270102/raw'/(c+'.json'); native=old if old.exists() else native");s=s.replace("30 external","only new eight not already verified; reuse historical selected raw") 
+(O/'download_generated.py').write_text(s,encoding='utf8');exec(compile(s,'independent_diversity_actual_source','exec'),globals())
+

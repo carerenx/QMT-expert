@@ -1,0 +1,9 @@
+{
+  "groups": 7,
+  "stable": 7,
+  "changed_groups": 4,
+  "new_targets": 8,
+  "frozen_sha": "38782ebba74fc8d31bdcf59b29902b18146f20dccd7a573ced1fe8f8d8a7a5c9",
+  "source_sha": "89e32891df5af3fa93ea961ace5ab2af8a8e091ec7eb8eb2e2fb5a185c541c0f",
+  "criterion": "same predeclared top15 max pair corr0.65 greedy; if no candidate meets, minimum max correlation; no future outcome used for alternate ranks"
+}

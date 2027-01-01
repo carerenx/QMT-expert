@@ -393,3 +393,9 @@ Study 177: Exact 8 continuous native accounts show statistically better risk for
 Study 178: New 2026-11-19 972-stock actual open-state ranking: all seven disjoint historical pools proven stable before future bar download.. [Report and aggregate evidence](20270102/dot_ths_external_late_rank_20270102/report.md).
 
 Study 179: Seven independently frozen stock groups in new real 2026-11-19 dip; 210 exact paths all settled and 1654 fills audited.. [Report and aggregate evidence](20270102/dot_ths_external_late_replay_20270102/report.md).
+
+Study 180: Historical seven-stock-pool diversified high-volatility basket: 1,064 true minute paths, return and risk gains not robust.. [Report and aggregate evidence](20270102/dot_dip_diversified_basket_20270102/report.md).
+
+Study 181: 61 actual pre-entry daily reference snapshots for the independent diversified basket, 27 newly fetched.. [Report and aggregate evidence](20270102/dot_external_late_60day_reference_20270102/report.md).
+
+Study 182: Independent actual seven-group diversification validation: correlation falls, five-capital returns decline in every changed group.. [Report and aggregate evidence](20270102/dot_dip_diverse_late_20270102/report.md).

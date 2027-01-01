@@ -1,0 +1,8 @@
+{
+  "pairs": 532,
+  "valid": 512,
+  "invalid": 20,
+  "unchanged_exact": 452,
+  "baseline_max_diff": 0.0,
+  "source": "actual historical seven pools, 19 dates; paired normal and half liquidity; no joint claim"
+}
