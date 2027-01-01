@@ -1,0 +1,116 @@
+{
+  "files": [
+    {
+      "file": "daily.csv",
+      "source_bytes": 849389,
+      "source_sha256": "3a146cc143ef51255d357fbe2860a626f5ca3642b422f9b54b6a9132ad05ac1d",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "fills.csv",
+      "source_bytes": 3182857,
+      "source_sha256": "1886d09e055241432d8606c5142084442e8ecb2f4a60cce171678789f69a744f",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "invalid_quotes.csv",
+      "source_bytes": 1955,
+      "source_sha256": "87035818aacfc9a07e035c328b85759151e7946c5d692579efd89b00442deed3",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "issues.csv",
+      "source_bytes": 2,
+      "source_sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "native_compare.json",
+      "source_bytes": 114,
+      "source_sha256": "8b807d24bda0ca18b83c5d75d6c460b65ce65baaab7df0bdd14719faba50efe8",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "orders.csv",
+      "source_bytes": 2230322,
+      "source_sha256": "1764c54fdaf671c08106640464359295bd6c6a462d45ffb6161ee108557a7350",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "plans.csv",
+      "source_bytes": 115654,
+      "source_sha256": "971e7c229e7f6f00ec00d9c84a6e9f1eb036c243402f9519de00bf2d695bfc8f",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "protocol.md",
+      "source_bytes": 1649,
+      "source_sha256": "a96f8cf7b17e36be157401689034802ba7bb6d5bd443edc50c96554ec639e1b7",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "report.md",
+      "source_bytes": 2198,
+      "source_sha256": "eac193c41a545b3eceb0d570945ad1fc42f738b630b7b74ad8e0bb1f66fe6e89",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "result.json",
+      "source_bytes": 816,
+      "source_sha256": "53e908e187cf171a51691645be18a83f461f453388b15021d2b624c303cc71ec",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "rounds.csv",
+      "source_bytes": 508515,
+      "source_sha256": "3fa21db258110acb532d5487637d148ac2d3e25dcacaa423c623f99353b1ec6d",
+      "archive": false,
+      "retained_local": true,
+      "reason": "raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "study.py",
+      "source_bytes": 18683,
+      "source_sha256": "461a92edf501043e76635a18b8a5b3112c5ee8725aba5aa1566aa37229030260",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "summary.csv",
+      "source_bytes": 113879,
+      "source_sha256": "2d4bb5112336c7ebedf332441e03dd894549c37bf3a42836614edce439884897",
+      "archive": true,
+      "encoding": "xz_parts",
+      "parts": [
+        {
+          "file": "summary.csv.xz.part000",
+          "sha256": "c19aff79c038ace0f7cbfc9b8c035c86bbd41ac2b3bae3d480d286e76beed1a7",
+          "bytes": 21864
+        }
+      ]
+    },
+    {
+      "file": "summary.py",
+      "source_bytes": 2530,
+      "source_sha256": "9ae4eecc53bde23832a801bd271f916c9592294dfea507d61deeec9301cfb02e",
+      "archive": true,
+      "encoding": "raw"
+    }
+  ]
+}

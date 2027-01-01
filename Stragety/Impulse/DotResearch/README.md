@@ -155,3 +155,5 @@
 - [Official SSE margin leverage and price market state: timing rules did not beat matched benchmark consistently](20270102/dot_exchange_margin_20270102/report.md)
 
 - [Original 41-minute pulse events matched to real leverage: no robust production gate](20270102/dot_native_pulse_credit_20270102/report.md)
+
+- [Actual jump event stock participation mechanism and original rank](20270102/dot_jump_stock_participation_20270102/report.md)
