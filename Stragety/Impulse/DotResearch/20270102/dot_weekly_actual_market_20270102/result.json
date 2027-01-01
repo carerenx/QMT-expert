@@ -1,0 +1,10 @@
+{
+  "dates": 359,
+  "codes": 5457,
+  "outside_rows": 1,
+  "outside_codes": 1,
+  "patches": 2304,
+  "raw_source_hash": "9a3c2c1d02507047cbdc8d762adc5c92c840a72f4ee42e41080765658ad7920f",
+  "weekly_sha": "3b3709fe7fc9cf1ee4d16ee09729016226d3c5300161b9449fa8289d12704438",
+  "adjusted_sha": "ac97bb56f9ceda03212aa60e50ff3285fcb407460451dd17b66950176d0f57e9"
+}

@@ -1,0 +1,16 @@
+{
+  "states": 1730,
+  "paths": 30840,
+  "dates": 344,
+  "transition_counts": {
+    "ordinary": 693,
+    "persistent_bear": 285,
+    "persistent_bull": 217,
+    "repair": 169,
+    "narrow_bull": 168,
+    "deteriorate": 133,
+    "narrow_bear": 65
+  },
+  "source_sha": "ac97bb56f9ceda03212aa60e50ff3285fcb407460451dd17b66950176d0f57e9",
+  "method": "actual week-end status and reference, cross-group state, date clusters. h-clock diagnostic may overlap holidays; not continuous accounts"
+}

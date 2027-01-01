@@ -283,3 +283,11 @@ Study 147: New public genuine late-2026 241-minute source: 53 ETF days with exac
 Study 148: 112 late genuine minute files covering original 105 and 7 ETFs; all 5427 stock-days exact daily OHLC, complete from Nov16. [Report and aggregate evidence](20270102/dot_ths_native_late_minute_20270102/report.md).
 
 Study 149: First genuinely new V312 frozen complete dip November 19: five-wan +4.936%, joint +3.890%; three-wan correctly remains unfilled. [Report and aggregate evidence](20270102/dot_ths_v312_late_round_20270102/report.md).
+
+Study 150: Exact single-round zero-lot budget rescue: original five ranks, 19 historical and one new dip, 240 paths; conditional mechanism not ready for production.. [Report and aggregate evidence](20270102/dot_zero_lot_rescue_reset_20270102/report.md).
+
+Study 151: 359 actual weekly cross-market reference snapshots; 1.713m exact traded OHLC and 2304 additional reference corrections.. [Report and aggregate evidence](20270102/dot_weekly_actual_market_20270102/report.md).
+
+Study 152: Actual 1697-day four-index spot source verified against local market history.. [Report and aggregate evidence](20270102/dot_cffex_spot_index_source_20270102/report.md).
+
+Study 153: Actual weekly market-state repair/deterioration, 30,840 forward paths; promising repair effect fails independent clocks.. [Report and aggregate evidence](20270102/dot_weekly_state_transition_20270102/report.md).
