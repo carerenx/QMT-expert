@@ -1,0 +1,5 @@
+{
+  "scope": "fixed identical native mode/target clocks for original and three residual budget variants at both 3w/5w, 1353-day exact accounts; no new replay, paired statistical robustness not proof of future performance",
+  "episode": "start at each mode fresh entry; cut immediately before next fresh episode, include following cash days and settlement; cash-only leading period separately; compare log NAV differences at same episode boundaries and minute drawdown within same chronological window",
+  "uncertainty": "paired block bootstrap of log-return difference, preserve 3/5/10 consecutive episodes; report remove1/3 best episode, all vs 2024+, annual result; no selection from observed result; mode subgroups descriptive only"
+}

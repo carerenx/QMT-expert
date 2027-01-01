@@ -1,0 +1,10 @@
+account,capital,days,fills,modeled_action_count,max_ledger_abs_error
+dot_native_affordability_preserving_risk_20270102/30000_breadth_residual,30000,1353,659,7,2.1827872842550278e-11
+dot_native_affordability_preserving_risk_20270102/30000_har_residual,30000,1353,657,7,1.4551915228366852e-11
+dot_native_affordability_preserving_risk_20270102/30000_uniform_residual,30000,1353,635,7,1.4551915228366852e-11
+dot_native_affordability_preserving_risk_20270102/50000_breadth_residual,50000,1353,731,7,2.9103830456733704e-11
+dot_native_affordability_preserving_risk_20270102/50000_har_residual,50000,1353,726,7,2.9103830456733704e-11
+dot_native_affordability_preserving_risk_20270102/50000_uniform_residual,50000,1353,696,7,1.4551915228366852e-11
+dot_pulse_capital_replay_20270102/20000,20000,1353,576,7,1.4551915228366852e-11
+dot_pulse_capital_replay_20270102/30000,30000,1353,661,7,1.4551915228366852e-11
+dot_pulse_capital_replay_20270102/50000,50000,1353,734,7,2.9103830456733704e-11
