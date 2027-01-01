@@ -1,0 +1,8 @@
+{
+  "paths": 24,
+  "dates": 34,
+  "trades": 139,
+  "settled": 22,
+  "collision_paths": 2,
+  "method": "same native fixed historical 50k stock orders, actual ETF minute overlay compatibility only; no promise of fill or live priority cash"
+}

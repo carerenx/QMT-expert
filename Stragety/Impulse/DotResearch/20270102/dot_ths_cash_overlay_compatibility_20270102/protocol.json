@@ -1,0 +1,8 @@
+{
+  "scope": "actual 2026-11-16 through Dec31 original 50k V312 verified historical account, 2 bond ETFs. Only previous confirmed strategy cash day; safe buffer +/-2% as report27 vs no buffer. Buy from 09:40 next known minute; exit if unsafe at 09:40 or actual native trigger observed 10:00, attempt sale before original 10:11 commitment. Native fixed historical stock orders preserved, collision flagged, no claim reoptimized shared ledger.",
+  "execution": "100 shares/0.001 tick; public SSE bond ETF intraday round-trip and proceeds usable same day; normal actual close with 5bp conservative slip, pressure actual high/low with 15bp, cap1%/.5% min previous/current real volume, 5/10 minimum fee, exact real amount/volume guard, delayed 3min/first attempt loss in stress. No order connection.",
+  "source_rules": [
+    "https://etf.sse.com.cn/fund/learning/knowledge/c/5704296.shtml",
+    "https://etf.sse.com.cn/fund/quertion/"
+  ]
+}

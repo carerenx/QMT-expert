@@ -1,0 +1,12 @@
+{
+  "weekly_states": 1635,
+  "paths": 4855,
+  "dates": 325,
+  "matched_pairs": 15466,
+  "state_counts": {
+    "calm": 777,
+    "mixed": 541,
+    "stress": 317
+  },
+  "source_sha": "ac97bb56f9ceda03212aa60e50ff3285fcb407460451dd17b66950176d0f57e9"
+}

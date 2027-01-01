@@ -1,0 +1,12 @@
+{
+  "actual_sh_dates": 1697,
+  "actual_sz_dates": 1696,
+  "joint_dates": 1696,
+  "missing_sz_dates": [
+    "2026-12-31"
+  ],
+  "signal_dates": 1576,
+  "events": 4788,
+  "weekly_decisions": 290,
+  "source_sha": "74ca7619af57ad3cad8f98702262ef7b32f886235f17275b7c1d457f2d15a021"
+}

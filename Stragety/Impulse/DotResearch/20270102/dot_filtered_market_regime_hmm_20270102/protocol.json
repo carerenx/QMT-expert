@@ -1,0 +1,7 @@
+{
+  "model": "4-state diagonal Gaussian HMM, sticky transitions, fixed single deterministic initialization; each annual model trained only dates before that year; live filtering posterior (no future smoothing at test)",
+  "features": "ETF510300 lag-free close20 log return, realized20 log vol, cross seven ETF 20d positive breadth, cross-index 20d dispersion. All known at market close; all seven ETFs require actual full lookback from listing; no missing return counted as negative. Minimum 150 training dates.",
+  "labels": "high_vol assigned greatest fitted vol mean; among other states bull highest 20day return, bear lowest, range remaining. No semantic labels inferred from future returns.",
+  "strategy": "next-open 510300 exposure bull=1 range=.5 bear=0 high_vol=.5 only if known 5day market return>0 else0; soft posterior-weighted arm and hard most probable state (uncertain max posterior<.6 => .5). Compare price trend and fixed historical train average risk, no leverage.",
+  "risk": "actual future 5/20 trading sessions return and realized vol; date-clock and annual OOT; transaction .1% per side daily changes; proxy not executable lots"
+}

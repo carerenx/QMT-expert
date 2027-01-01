@@ -1,0 +1,12 @@
+{
+  "source": "matching_quality.csv",
+  "bytes": 270133,
+  "sha256": "c13e83dd70440fe145d8572daac7a90b896ade6a749f4b9d8586b8fe28c80c17",
+  "parts": [
+    {
+      "name": "matching_quality.csv.xz.part000",
+      "bytes": 88880,
+      "sha256": "f24b57563a6a5f1b34f47146be23a90c9940ecdf5ba9089361537f0f0865182c"
+    }
+  ]
+}

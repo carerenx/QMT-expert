@@ -1,0 +1,11 @@
+{
+  "filtered_days": 1211,
+  "states": {
+    "bear": 332,
+    "range": 323,
+    "bull": 319,
+    "high_vol": 237
+  },
+  "uncertain": 27,
+  "protocol": "annual forward filter only, 4 states no outcome optimization"
+}

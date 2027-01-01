@@ -1,0 +1,6 @@
+{
+  "definition": "previous published Shanghai and Shenzhen actual financing balances, 20-session growth SZ-SH. Relative financing strength extreme above prior 120d 80th percentile/below 20th; use only relative strength direction, separate momentum and contrarian hypotheses.",
+  "execution": "large ETF 510300, mid 510500, small 159845; only equity exposures, ETF daily next open; costs .002 per reset, weekly rebalance continuous .001 per side on turnover; 5/12/20d two clocks; compare equal 3, price relative rule, credit relation",
+  "missing": "do not interpolate official source or roll across missing exact trading days",
+  "periods": "2021-23, 2024-Aug2026, new late 2026; date-level block pair and equal exposure"
+}

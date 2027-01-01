@@ -321,3 +321,23 @@ Study 166: Previously frozen local ETF jump on 44 new actual common minute dates
 Study 167: 14 actual-traded records with unverifiable OHLC on two dates; conservative quarantine leaves all 927 risk-forecast observations unchanged.. [Report and aggregate evidence](20270102/dot_cffex_conflict_audit_20270102/report.md).
 
 Study 168: Actual CSI300 underlying risk calibration: price HAR outperforms trailing risk and no robust whole-history IV increment.. [Report and aggregate evidence](20270102/dot_index_volatility_calibration_20270102/report.md).
+
+Study 169: 3/12-trading-day calibrated price HAR improves held-horizon risk forecasts over trailing20 in common actual index dates.. [Report and aggregate evidence](20270102/dot_horizon_native_risk_forecast_20270102/report.md).
+
+Study 170: Liquidity-disruption market state with 15,466 matched high/low illiquidity pairs, no robust strategy response.. [Report and aggregate evidence](20270102/dot_amihud_liquidity_state_20270102/report.md).
+
+Study 171: Official Shenzhen aggregate margin 1697 dates queried, 1696 actual published, one unpublished day retained missing.. [Report and aggregate evidence](20270102/dot_szse_margin_source_20270102/report.md).
+
+Study 172: Actual Shanghai/Shenzhen relative financing rotation: continuous equity allocation underperforms equal benchmark.. [Report and aggregate evidence](20270102/dot_cross_exchange_credit_rotation_20270102/report.md).
+
+Study 173: Independent actual 192 bond/gold ETF trading-day minute grids; all daily OHLC and trading totals match.. [Report and aggregate evidence](20270102/dot_ths_cross_asset_minute_20270102/report.md).
+
+Study 174: Forward-only four latent market states with actual seven ETF listing coverage; descriptive risk value, no profitable equity timing.. [Report and aggregate evidence](20270102/dot_filtered_market_regime_hmm_20270102/report.md).
+
+Study 175: Previous-close latent states against 385 actual-minute native/external pulse paths; conditional risk effects lack independent robustness.. [Report and aggregate evidence](20270102/dot_hmm_native_pulse_state_20270102/report.md).
+
+Study 176: Actual bond ETF cash overlay before verified native 2026 dip: 24 paths, two cash collisions, pressure and minimum lot invalidate safe-overlay benefit.. [Report and aggregate evidence](20270102/dot_ths_cash_overlay_compatibility_20270102/report.md).
+
+Study 177: Exact 8 continuous native accounts show statistically better risk forecasts do not improve trading budget; retain native timing.. [Report and aggregate evidence](20270102/dot_native_horizon_risk_budget_20270102/report.md).
+
+Study 178: New 2026-11-19 972-stock actual open-state ranking: all seven disjoint historical pools proven stable before future bar download.. [Report and aggregate evidence](20270102/dot_ths_external_late_rank_20270102/report.md).

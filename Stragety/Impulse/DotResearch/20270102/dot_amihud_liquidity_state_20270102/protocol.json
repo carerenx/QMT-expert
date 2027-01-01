@@ -1,0 +1,6 @@
+{
+  "definition": "daily abs adjusted log return / actual amount in 100m yuan. Current20day mean compared with prior120day median of rolling20 measure, lagged20 to avoid overlap. Peer groups (excluded target group) breadth of ratio>=1.5, stress>=40%, calm<=15%; ETF20 down and ETF5 up are repair proxy.",
+  "match": "5 cap bins \u00d7 2 volatility bins, high/low shock quartile pairs matched amount within factor2, vol within factor1.5, 20day return within5pp, nearest normalized distance; independently fixed 5 groups",
+  "trade": "real weekly status and corrected reference; next open, .6% total cost, delayed sell 5 days, nonfills cash, report group date clusters and 5/10/20 day clocks",
+  "hypotheses": "liquidity resilience low shock during stress; illiquid high shock rebound after price repair, no short sales; compare same-date equal matched and ETF"
+}

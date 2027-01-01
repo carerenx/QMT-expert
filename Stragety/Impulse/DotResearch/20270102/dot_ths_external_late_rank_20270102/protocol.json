@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-19",
+  "groups": [
+    [
+      "original",
+      "v64/data",
+      105
+    ],
+    [
+      "E",
+      "v73/E/data",
+      134
+    ],
+    [
+      "F",
+      "v73/F/data",
+      123
+    ],
+    [
+      "C",
+      "v73/C/data",
+      127
+    ],
+    [
+      "D",
+      "v73/D/data",
+      123
+    ],
+    [
+      "V84",
+      "v84/data",
+      257
+    ],
+    [
+      "peer72",
+      "audit72/peer/data",
+      103
+    ]
+  ],
+  "scope": "one historical day; freeze ranks from 10:00 only before retrieving subsequent paths",
+  "criteria": "actual trade status, median prior 20day amount>=1e8, 3<price<90, positive current volume, abs return<9.3%, highest prior 20day log volatility; absent traded quote not assumed zero",
+  "source": "https://quota-h.10jqka.com.cn/fuyao/common_hq_aggr/quote/v1/single_kline"
+}

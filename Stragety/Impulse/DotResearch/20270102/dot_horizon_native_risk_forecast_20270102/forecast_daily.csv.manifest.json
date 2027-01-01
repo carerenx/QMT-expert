@@ -1,0 +1,12 @@
+{
+  "source": "forecast_daily.csv",
+  "bytes": 286137,
+  "sha256": "be4bb8c283a62151e89dcd3f92b955e789622c59df660d0231e7a88635addf5c",
+  "parts": [
+    {
+      "name": "forecast_daily.csv.xz.part000",
+      "bytes": 67260,
+      "sha256": "90aa6b56d31aa40724a87eb7a18c7ed82394ab846de534d03b0649af7479bf5e"
+    }
+  ]
+}

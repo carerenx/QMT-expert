@@ -1,0 +1,6 @@
+{
+  "target": "actual index next 3 and 12 trading sessions realized annualized variance; exact label end and annual frozen training cutoff",
+  "calibration": "past QLIKE-optimal multiplier, no tuning; fixed target volatility 2020 median past20 annual vol",
+  "budget": "at first native jump/dip, previous actual trading-day forecast only. factor min(1,sigma0/sqrt(forecast)); no leverage; frozen for full pulse and existing refill. Prior 2021 neutral, since OOT 2022.",
+  "comparator": "trailing20 same target, prospective constant per year computed from training factors, and unaltered strategy"
+}

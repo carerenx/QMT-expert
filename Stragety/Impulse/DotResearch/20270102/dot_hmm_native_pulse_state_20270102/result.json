@@ -1,0 +1,6 @@
+{
+  "paths": 385,
+  "unique_dates": 49,
+  "state_model_sha": "162147772d1b8d7177fe98840d1cabe507e0529e6c08c94ab20e9b18de2b2a4f",
+  "method": "previous close filtered HMM state only, native and external actual-minute round outcome weight proxies (not new real orders); date clustered"
+}

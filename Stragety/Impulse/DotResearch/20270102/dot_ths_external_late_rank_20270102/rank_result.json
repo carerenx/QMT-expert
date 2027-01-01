@@ -1,0 +1,7 @@
+{
+  "groups": 7,
+  "stable_groups": 7,
+  "frozen_sha": "4042f0d5be0943259faf6a970c758018f10045d47995574041d43c4dbd7e8304",
+  "source_sha": "6fb080619351a4d16924fa5fea7b7775bc2b7e6038976c3961a8ee8446059249",
+  "method": "exact known 20 actual daily reference returns, past median amount, source minute eligibility; missing candidates bounded by observed actual daily high/low and score; no rank if any missing possible outranks fifth"
+}

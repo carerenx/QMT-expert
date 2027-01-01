@@ -1,0 +1,10 @@
+{
+  "total": 972,
+  "reasons": {
+    "ok": 961,
+    "no quote": 9,
+    "source missing": 1,
+    "suspended": 1
+  },
+  "manifest_sha": "6fb080619351a4d16924fa5fea7b7775bc2b7e6038976c3961a8ee8446059249"
+}
