@@ -133,3 +133,5 @@
 - [Original 19 acute-dip events: strict minute systemic-risk candidate replay](20270102/dot_pulse_systemic_minute_20270102/report.md)
 
 - [Cross-asset macro linkage: equity/bond stress and gold defense](20270102/dot_macro_linkage_20270102/report.md)
+
+- [12-hour research session: progress and evidence index](20270102/SESSION_12H_PROGRESS.md)
