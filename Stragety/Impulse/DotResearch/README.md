@@ -75,3 +75,5 @@
 - [Acute-dip held-position recovery divergence and early exit rejection](20270102/dot_pulse_exit_divergence_20270102/report.md)
 
 - [Seven ETF minute archives, split-date validation and cross-index pulse mechanics](20270102/dot_etf_expansion_20270102/report.md)
+
+- [Volatility-normalized multi-ETF local pulse and strict minute execution](20270102/dot_etf_risk_scale_20270102/report.md)
