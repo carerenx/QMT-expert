@@ -1,0 +1,17 @@
+test,passed,accepted,error
+native exact unchanged cash,True,True,
+native unregistered interest rejects,True,False,opening snapshot mismatch
+native locked principal rejects,True,False,opening snapshot mismatch
+verified book,True,True,
+idempotent duplicate book,True,True,
+changed duplicate book,True,False,duplicate booking conflict
+unknown receipt,True,False,unknown receipt
+early receipt,True,False,maturity/amount mismatch
+partial receipt,True,False,maturity/amount mismatch
+unavailable repo not passed as cash,True,False,repo principal unavailable; no virtual equity cash
+unexpected cash even on pending,True,False,unexpected broker cash
+verified exact maturity receipt,True,True,
+idempotent maturity,True,True,
+changed maturity duplicate,True,False,duplicate settlement conflict
+isolated authorized interest normalized,True,True,
+unknown one cent never ignored,True,False,unexpected broker cash

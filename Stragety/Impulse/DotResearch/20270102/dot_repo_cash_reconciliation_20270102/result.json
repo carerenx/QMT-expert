@@ -1,0 +1,9 @@
+{
+  "fixtures": 16,
+  "native_sources": {
+    "session_guard.py": "247ad9b090cd1349212445499942ddebbfb5a64ac39131dae28a1c87752377dd",
+    "order_guard.py": "bf31a2de6365b117b138cc9f0cea65549bf4fe25351a0bc5e739cadbd142641b",
+    "order_journal.py": "49ed2983b41064790394e295c077bb4930bc9130e0d61e6273909c8ad5bb61c8"
+  },
+  "research_only": true
+}

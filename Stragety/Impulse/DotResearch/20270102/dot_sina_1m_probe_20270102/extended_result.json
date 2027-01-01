@@ -1,0 +1,7 @@
+{
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+  "url": "https://quotes.sina.cn/cn/api/json_v2.php/CN_MarketDataService.getKLineData?symbol=sh510300&scale=1&ma=no&datalen=10000"
+}

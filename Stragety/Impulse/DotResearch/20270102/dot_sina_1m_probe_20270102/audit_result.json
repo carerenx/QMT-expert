@@ -1,0 +1,7 @@
+{
+  "complete_equity_days": 8,
+  "complete_stock_days": 8,
+  "complete_repo_days": 7,
+  "signal_count": 0,
+  "actual_schema": "238 equity bars: no separate 09:30, absent 14:58/59 as closing auction aggregation; real10:00, not 241-bar exact engine tape"
+}

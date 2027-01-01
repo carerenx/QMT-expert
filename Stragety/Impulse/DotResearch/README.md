@@ -233,3 +233,13 @@ Study 97: Fee-aware safe multi-calendar-day repo guard: modest added yield, no h
 Study 98: True repo post-15:00 5/15-minute quotes: 36/109 dates per instrument, matched daily OHL and intraday endpoints, daily close VWAP differs. [Report and aggregate evidence](20270102/dot_repo_minute_source_20270102/report.md).
 
 Study 99: Actual post-close repo 5/15m sequential limit simulation, independent late guard sample remains positive, limited overlap with core account. [Report and aggregate evidence](20270102/dot_repo_minute_execution_20270102/report.md).
+
+Study 100: Native cash journal rejects unverified interest and deferred principal; isolated receipt fixtures preserve exact ledger only after maturity. [Report and aggregate evidence](20270102/dot_repo_cash_reconciliation_20270102/report.md).
+
+Study 101: Real overnight funding pressure and term slope: no robust native pulse gate or ETF timing strategy. [Report and aggregate evidence](20270102/dot_funding_stress_pulse_20270102/report.md).
+
+Study 102: 1330 actual dip minute replays reject replacing original total volatility with downside or upside semivariance. [Report and aggregate evidence](20270102/dot_pulse_semivariance_20270102/report.md).
+
+Study 103: Market-state upside/downside semivariance: low-upside-vol 40-day candidate has weak recent outlier-adjusted incremental edge. [Report and aggregate evidence](20270102/dot_semivariance_market_states_20270102/report.md).
+
+Study 104: New actual late-December one-minute source: eight ETF/stock days OHLC match, no new 10:00 pulse, 238 equity bars not native 241. [Report and aggregate evidence](20270102/dot_sina_1m_probe_20270102/report.md).
