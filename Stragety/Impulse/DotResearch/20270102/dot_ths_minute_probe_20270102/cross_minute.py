@@ -1,0 +1,6 @@
+from pathlib import Path
+import pandas as pd,numpy as np,json
+R=Path(r'C:\01MyProject\QMT-expert\output\impulse');O=R/'dot_ths_minute_probe_20270102';Q=pd.read_csv(O/'510300_2026-08-07_2026-12-31.csv',parse_dates=['time','date']);s=json.loads((R/'dot_sina_1m_probe_20270102'/'sh510300.json').read_text(encoding='utf8'));B=pd.DataFrame(s);B['time']=pd.to_datetime(B.day);cols=['open','high','low','close','volume','amount'];B[cols]=B[cols].astype(float);M=Q.merge(B[['time']+cols],on='time',suffixes=('_ths','_sina'),validate='one_to_one');M['date']=M.time.dt.date;M['close_exact']=abs(M.close_ths-M.close_sina)<.00051;M['ohlc_exact']=(abs(M[['open_ths','high_ths','low_ths','close_ths']].to_numpy()-M[['open_sina','high_sina','low_sina','close_sina']].to_numpy()).max(1)<.00051);M['vol_exact']=abs(M.volume_ths-M.volume_sina)<.5;M['amt_within1pct']=abs(M.amount_ths/M.amount_sina-1)<=.01
+A=M.groupby('date').agg(bars=('time','size'),close_exact=('close_exact','sum'),ohlc_exact=('ohlc_exact','sum'),volume_exact=('vol_exact','sum'),amount_within1pct=('amt_within1pct','sum')).reset_index();A.to_csv(O/'cross_minute_audit.csv',index=False)
+print(A.to_string(index=False));print('total',A.sum(numeric_only=True).to_dict());print('10:00',M[M.time.dt.strftime('%H:%M')=='10:00'][['date','close_ths','close_sina','volume_ths','volume_sina']].to_string(index=False),flush=True)
+

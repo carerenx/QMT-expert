@@ -1,0 +1,13 @@
+{
+  "dates": 76,
+  "paths": 519,
+  "coverage": {
+    "put_skew_positive": 69,
+    "front_inversion": 69,
+    "both_stress": 67,
+    "actual_close_skew": 69,
+    "actual_close_inversion": 68
+  },
+  "source_sha": "4281e30cb28a8b7a9f94a5cd512698e285193214a8f78f94262027e7212aab7b",
+  "method": "settlement and actual traded close risk skew/term inversion, same eligible dates and matched risk"
+}

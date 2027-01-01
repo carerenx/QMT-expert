@@ -1,0 +1,3 @@
+capital,start,first,end,settled,net,cash,fees,orders,fills,restarts,close_dd,post_settle_inactive,stock_count
+30000,20261116,20261119,20261207,True,0.0,30000.0,0.0,0,0,0,0.0,True,5
+50000,20261116,20261119,20261207,True,2467.99192,52467.99192,138.00808,10,10,2,-0.04637412046156275,True,5

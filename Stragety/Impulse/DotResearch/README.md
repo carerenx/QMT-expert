@@ -323,3 +323,13 @@ Study 142: Official SSE option volume and open interest for all 76 prior-event d
 Study 143: Official CFFEX futures and options actual 76 prior dates; reconstructed 30-day basis, settlement and traded-close ATM IV. [Report and aggregate evidence](20270102/dot_cffex_market_features_20270102/report.md).
 
 Study 144: Real CFFEX implied-vs-realized volatility and 30-day basis pulse gates: no robust promotion. [Report and aggregate evidence](20270102/dot_cffex_pulse_state_20270102/report.md).
+
+Study 145: Real CFFEX 25-delta tail skew and 30/60-day volatility term structure; settlement/traded consistency. [Report and aggregate evidence](20270102/dot_cffex_skew_term_20270102/report.md).
+
+Study 146: Real option skew and 30/60-day inversion pulse gating rejected across native and independent-minute pools. [Report and aggregate evidence](20270102/dot_cffex_skew_pulse_20270102/report.md).
+
+Study 147: New public genuine late-2026 241-minute source: 53 ETF days with exact daily OHLC and cross-source trigger agreement. [Report and aggregate evidence](20270102/dot_ths_minute_probe_20270102/report.md).
+
+Study 148: 112 late genuine minute files covering original 105 and 7 ETFs; all 5427 stock-days exact daily OHLC, complete from Nov16. [Report and aggregate evidence](20270102/dot_ths_native_late_minute_20270102/report.md).
+
+Study 149: First genuinely new V312 frozen complete dip November 19: five-wan +4.936%, joint +3.890%; three-wan correctly remains unfilled. [Report and aggregate evidence](20270102/dot_ths_v312_late_round_20270102/report.md).

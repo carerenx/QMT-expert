@@ -1,0 +1,12 @@
+{
+  "daily_dates": 55,
+  "stock_daily": 5775,
+  "actual_traded": 5765,
+  "known_suspended": 10,
+  "complete_days_from_start": 34,
+  "start": "2026-11-16",
+  "first_signal": "2026-11-19",
+  "eligible": 97,
+  "held_action_count": 0,
+  "material_sha": "3937df509204c6b60ff21bde243d056aa1afdac521d16cd25f0d76d3ddd40f32"
+}

@@ -1,0 +1,7 @@
+scope,period,stock_days,grid_ok,traded,daily_match,volume_within1pct,amount_within1pct,invalid_avg
+all,all,5427,5427,5427,5427,5427,5427,2452
+all,late_round,3919,3919,3919,3919,3919,3919,1807
+etf,all,336,336,336,336,336,336,34
+etf,late_round,245,245,245,245,245,245,24
+stock,all,5091,5091,5091,5091,5091,5091,2418
+stock,late_round,3674,3674,3674,3674,3674,3674,1783

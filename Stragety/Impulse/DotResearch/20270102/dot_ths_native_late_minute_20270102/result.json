@@ -1,0 +1,13 @@
+{
+  "files": 112,
+  "source_rows": 1307907,
+  "source_days": 5427,
+  "native_days": 53,
+  "native_expected": 5618,
+  "native_observed": 5140,
+  "native_late_expected": 3710,
+  "native_late_observed": 3709,
+  "missing_traded": 468,
+  "late_missing_traded": 0,
+  "sha": "0e86a9c7b220357316c6d41511ace3ba69b98294d66a67f946f40a909d7fb206"
+}

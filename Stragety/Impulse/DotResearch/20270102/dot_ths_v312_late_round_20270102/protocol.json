@@ -1,0 +1,11 @@
+{
+  "start": "2026-11-16",
+  "reason": "first date with all 106 actual grid data after 002129 official suspension, 20-day actual daily warmup; first signal determined by unchanged V312 timing",
+  "capital": [
+    30000,
+    50000
+  ],
+  "criteria": "actual source OHLC and timestamps, all current signals legitimate, ETF 10am external coarse endpoint comparison only, no invented minutes, PAPER V312 unmodified, independent review and V314 joint stress; no real orders, report losses and missing as such",
+  "raw_source_sha": "eb9a298468a750aa21c9615e24e30d22f534b1ac1515a3f5953e7f00a250b90f",
+  "daily_source_sha": "e5831f73751ecac5a7bb0a0027e9cde3f9e75fb7f075c779167301b67132b25f"
+}

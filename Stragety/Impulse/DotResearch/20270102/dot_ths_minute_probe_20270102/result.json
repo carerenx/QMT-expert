@@ -1,0 +1,10 @@
+{
+  "etf_days": 47,
+  "etf_ohlc_exact": 47,
+  "etf_volume_within1pct": 47,
+  "etf_amount_within1pct": 47,
+  "stock_days": 21,
+  "stock_ohlc_exact": 21,
+  "first": "2026-10-28",
+  "last": "2026-12-31"
+}
