@@ -1,0 +1,14 @@
+period,scope,day,nominal,alternative,path
+full,first,2026-09-22,jump,cash,2026-10-09_dip
+full,continuous,2026-09-22,jump,cash,2026-10-09_dip 2026-10-27_dip 2026-11-19_dip
+full,continuous,2026-10-08,cash,dip,2026-09-22_jump 2026-10-08_dip 2026-10-26_dip 2026-11-19_dip
+full,continuous,2026-10-09,dip,cash,2026-09-22_jump 2026-10-12_dip 2026-11-19_dip
+full,continuous,2026-10-27,dip,cash,2026-09-22_jump 2026-10-09_dip 2026-11-19_dip
+full,continuous,2026-11-19,dip,cash,2026-09-22_jump 2026-10-09_dip 2026-10-27_dip 2026-11-30_jump
+full,continuous,2026-12-31,cash,jump,2026-09-22_jump 2026-10-09_dip 2026-10-27_dip 2026-11-19_dip 2026-12-31_jump
+autumn,first,2026-09-22,jump,cash,2026-10-09_dip
+autumn,continuous,2026-09-22,jump,cash,2026-10-09_dip 2026-10-27_dip 2026-11-19_dip
+autumn,continuous,2026-10-08,cash,dip,2026-09-22_jump 2026-10-08_dip 2026-10-26_dip 2026-11-19_dip
+autumn,continuous,2026-10-09,dip,cash,2026-09-22_jump 2026-10-12_dip 2026-11-19_dip
+autumn,continuous,2026-10-27,dip,cash,2026-09-22_jump 2026-10-09_dip 2026-11-19_dip
+autumn,continuous,2026-11-19,dip,cash,2026-09-22_jump 2026-10-09_dip 2026-10-27_dip 2026-11-30_jump
