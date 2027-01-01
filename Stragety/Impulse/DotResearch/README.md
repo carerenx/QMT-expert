@@ -79,3 +79,5 @@
 - [Volatility-normalized multi-ETF local pulse and strict minute execution](20270102/dot_etf_risk_scale_20270102/report.md)
 
 - [Late-2026 independent ETF daily proxy: 89 new dates](20270102/dot_etf_new_time_20270102/report.md)
+
+- [Genuine daily ETF market regime and risk budget allocation](20270102/dot_etf_daily_regime_20270102/report.md)
