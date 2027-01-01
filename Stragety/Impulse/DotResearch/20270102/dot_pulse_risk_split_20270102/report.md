@@ -1,6 +1,8 @@
 # 48. 急跌与急涨脉冲内的系统性风险/特质风险（日频类比，2027-01-02）
 ## 结论：急跌候选有值得实际分钟复验的相对收益，急涨不支持
 报告46发现一般市场的高特质风险负向。反转脉冲本质不同：在日频类比急跌内，高正系统性波动及基准高波分位中的高系统性风险占比共同优于原高波概念对照，尤其近期。急涨内同样替换没有稳定正收益。急跌早期去极值相对增量失败、独立新日期绝对亏损，仍不能变更原策略；下一步已启动实际V306确认19次的订单与压力回放。
+**Clarification (2027-01-02):** the actual V307/V306 jump selector (paired_pool307.py: rank) uses the product of the earliest ten daily price-reference ratios in its prior twenty-day window (cumulative return), NOT the volatility of those ten days. The jump base arm in this daily study is an exploratory earlier-ten-day volatility proxy. Do not interpret its results as an evaluation of the original jump ranking. The dip comparison and all recorded numerical results remain unchanged. Study 55 uses the correct older-ten cumulative-return analogue.
+
 ## 设计
 详见 protocol.md。4422日线与5互斥组，ETF收盘10日<-4%急跌优先、3日>2.5%急涨，12/3交易日锁定。实际原策略是10:00分钟，因此这里只称日频类比。比较急跌前20高波、急涨前20中较前10波动的原概念对照；另用截至前日60日日收益对ETF回归，≥50有效配对估计正系统性波动、特质波动及正系统性方差份额。对照全池最高系统性波动5、最高特质5、高原波前25%中最高/最低正系统性份额5、最低特质5和全池。固定持有12/3，次日开盘，股票60bp/ETF20bp、保守开盘限制与退出延迟。不模拟原V308确认加仓。
 ## 结果
