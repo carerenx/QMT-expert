@@ -1,0 +1,128 @@
+[
+  {
+    "code": "510050",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh510050%2Cday%2C2026-06-01%2C2026-12-31%2C640%2C&r=0.751892490072597",
+    "rows": 640,
+    "first": "2024-05-17",
+    "last": "2026-12-31",
+    "sample": [
+      "2026-12-31",
+      "2.870",
+      "2.893",
+      "2.899",
+      "2.861",
+      "8650692.00",
+      {},
+      "3.17",
+      "249503.39"
+    ]
+  },
+  {
+    "code": "510210",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh510210%2Cday%2C2026-06-01%2C2026-12-31%2C640%2C&r=0.751892490072597",
+    "rows": 640,
+    "first": "2024-05-17",
+    "last": "2026-12-31",
+    "sample": [
+      "2026-12-31",
+      "0.936",
+      "0.943",
+      "0.944",
+      "0.934",
+      "5006098.00",
+      {},
+      "3.47",
+      "46997.47"
+    ]
+  },
+  {
+    "code": "510300",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh510300%2Cday%2C2026-06-01%2C2026-12-31%2C640%2C&r=0.751892490072597",
+    "rows": 640,
+    "first": "2024-05-17",
+    "last": "2026-12-31",
+    "sample": [
+      "2026-12-31",
+      "4.023",
+      "4.067",
+      "4.074",
+      "4.022",
+      "50841425.00",
+      {},
+      "7.08",
+      "2062850.51"
+    ]
+  },
+  {
+    "code": "510500",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh510500%2Cday%2C2026-06-01%2C2026-12-31%2C640%2C&r=0.751892490072597",
+    "rows": 640,
+    "first": "2024-05-17",
+    "last": "2026-12-31",
+    "sample": [
+      "2026-12-31",
+      "6.350",
+      "6.491",
+      "6.514",
+      "6.344",
+      "5341197.00",
+      {},
+      "3.69",
+      "344630.27"
+    ]
+  },
+  {
+    "code": "588000",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh588000%2Cday%2C2026-06-01%2C2026-12-31%2C640%2C&r=0.751892490072597",
+    "rows": 640,
+    "first": "2024-05-17",
+    "last": "2026-12-31",
+    "sample": [
+      "2026-12-31",
+      "1.285",
+      "1.311",
+      "1.316",
+      "1.281",
+      "52592562.00",
+      {},
+      "4.89",
+      "683348.99"
+    ]
+  },
+  {
+    "code": "159845",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sz159845%2Cday%2C2026-06-01%2C2026-12-31%2C640%2C&r=0.751892490072597",
+    "rows": 640,
+    "first": "2024-05-17",
+    "last": "2026-12-31",
+    "sample": [
+      "2026-12-31",
+      "2.463",
+      "2.517",
+      "2.527",
+      "2.460",
+      "11105272.00",
+      {},
+      "23.19",
+      "277822.52"
+    ]
+  },
+  {
+    "code": "159915",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sz159915%2Cday%2C2026-06-01%2C2026-12-31%2C640%2C&r=0.751892490072597",
+    "rows": 640,
+    "first": "2024-05-17",
+    "last": "2026-12-31",
+    "sample": [
+      "2026-12-31",
+      "2.206",
+      "2.243",
+      "2.248",
+      "2.202",
+      "35931599.00",
+      {},
+      "5.23",
+      "799480.15"
+    ]
+  }
+]

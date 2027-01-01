@@ -1,0 +1,86 @@
+[
+  {
+    "code": "510050",
+    "klt": 101,
+    "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&ut=7eea3edcaed734bea9cbfc24409ed989&klt=101&fqt=0&beg=20260601&end=20261231&secid=1.510050&lmt=100000",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "510050",
+    "klt": 5,
+    "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&ut=7eea3edcaed734bea9cbfc24409ed989&klt=5&fqt=0&beg=20260601&end=20261231&secid=1.510050&lmt=100000",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "510210",
+    "klt": 101,
+    "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&ut=7eea3edcaed734bea9cbfc24409ed989&klt=101&fqt=0&beg=20260601&end=20261231&secid=1.510210&lmt=100000",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "510210",
+    "klt": 5,
+    "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&ut=7eea3edcaed734bea9cbfc24409ed989&klt=5&fqt=0&beg=20260601&end=20261231&secid=1.510210&lmt=100000",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "510300",
+    "klt": 101,
+    "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&ut=7eea3edcaed734bea9cbfc24409ed989&klt=101&fqt=0&beg=20260601&end=20261231&secid=1.510300&lmt=100000",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "510300",
+    "klt": 5,
+    "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&ut=7eea3edcaed734bea9cbfc24409ed989&klt=5&fqt=0&beg=20260601&end=20261231&secid=1.510300&lmt=100000",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "510500",
+    "klt": 101,
+    "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&ut=7eea3edcaed734bea9cbfc24409ed989&klt=101&fqt=0&beg=20260601&end=20261231&secid=1.510500&lmt=100000",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "510500",
+    "klt": 5,
+    "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&ut=7eea3edcaed734bea9cbfc24409ed989&klt=5&fqt=0&beg=20260601&end=20261231&secid=1.510500&lmt=100000",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "588000",
+    "klt": 101,
+    "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&ut=7eea3edcaed734bea9cbfc24409ed989&klt=101&fqt=0&beg=20260601&end=20261231&secid=1.588000&lmt=100000",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "588000",
+    "klt": 5,
+    "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&ut=7eea3edcaed734bea9cbfc24409ed989&klt=5&fqt=0&beg=20260601&end=20261231&secid=1.588000&lmt=100000",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "159845",
+    "klt": 101,
+    "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&ut=7eea3edcaed734bea9cbfc24409ed989&klt=101&fqt=0&beg=20260601&end=20261231&secid=0.159845&lmt=100000",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "159845",
+    "klt": 5,
+    "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&ut=7eea3edcaed734bea9cbfc24409ed989&klt=5&fqt=0&beg=20260601&end=20261231&secid=0.159845&lmt=100000",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "159915",
+    "klt": 101,
+    "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&ut=7eea3edcaed734bea9cbfc24409ed989&klt=101&fqt=0&beg=20260601&end=20261231&secid=0.159915&lmt=100000",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "159915",
+    "klt": 5,
+    "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&ut=7eea3edcaed734bea9cbfc24409ed989&klt=5&fqt=0&beg=20260601&end=20261231&secid=0.159915&lmt=100000",
+    "error": "Remote end closed connection without response"
+  }
+]

@@ -29,3 +29,5 @@ Twentieth study: held-position recovery divergence and early exit. [Report and e
 Twenty-first study: seven ETF public data expansion, correct adjustment dates and local/systemic ETF pulse research. [Report and evidence](20270102/dot_etf_expansion_20270102/report.md). Raw source files are retained locally; all selected study evidence and source hashes archived. Next: unified volatility-adjusted multi-ETF pulse and independent time sample.
 
 Twenty-second study: volatility-normalized ETF pulse, 59 historical dates and strict minute execution cases. [Report and evidence](20270102/dot_etf_risk_scale_20270102/report.md). Positive relative effect, no absolute strategy promotion; selected evidence archived with SHA-256. Next: independent late-2026 time sample and relative ETF substitution without additional exposure.
+
+Twenty-third study: late-2026 public ETF daily history, 89 untouched dates, cross-validated OHLC, frozen daily proxy. [Report and evidence](20270102/dot_etf_new_time_20270102/report.md). Source raw daily responses retained locally. Next: genuine daily risk-budget regime research.

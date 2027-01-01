@@ -77,3 +77,5 @@
 - [Seven ETF minute archives, split-date validation and cross-index pulse mechanics](20270102/dot_etf_expansion_20270102/report.md)
 
 - [Volatility-normalized multi-ETF local pulse and strict minute execution](20270102/dot_etf_risk_scale_20270102/report.md)
+
+- [Late-2026 independent ETF daily proxy: 89 new dates](20270102/dot_etf_new_time_20270102/report.md)
