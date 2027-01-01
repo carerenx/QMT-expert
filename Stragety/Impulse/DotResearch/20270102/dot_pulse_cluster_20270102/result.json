@@ -1,0 +1,10 @@
+{
+  "strict": 19,
+  "raw": 22,
+  "paths": 287,
+  "strict_cluster": 3,
+  "strict_confirmed": 9,
+  "strict_cluster_confirmed": 2,
+  "raw_cluster": 4,
+  "recovery_max_delta": 4.7371319089606345e-09
+}
