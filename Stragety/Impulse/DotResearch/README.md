@@ -141,3 +141,5 @@
 - [Trading amount anomaly, price pressure and market activity state](20270102/dot_activity_price_regime_20270102/report.md)
 
 - [Extreme positive return tail (MAX) and lottery preference controls](20270102/dot_lottery_tail_20270102/report.md)
+
+- [Official TDX full daily archive and rights audit through 2026-12-31](20270102/dot_tdx_daily_20270102/report.md)

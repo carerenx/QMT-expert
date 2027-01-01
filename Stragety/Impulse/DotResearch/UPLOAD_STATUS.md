@@ -91,3 +91,5 @@ Fifty-first study: ETF dispersion rotation using minute/daily data. [Report and 
 Fifty-second study: amount anomaly and market activity. [Report and aggregate evidence](20270102/dot_activity_price_regime_20270102/report.md). No promotion; chasing risk diagnostic. Next: lottery-type extreme return tail.
 
 Fifty-third study: MAX/lottery risk matching. [Report and aggregate evidence](20270102/dot_lottery_tail_20270102/report.md). Risk matched effect inconsistent; no promotion. Next: additional independent mechanism.
+
+Fifty-fourth study: official full daily/rights data acquisition and quality audit. [Report and aggregate evidence](20270102/dot_tdx_daily_20270102/report.md). 29 new price sessions, 122567 valid stocks/day rows. Next: truly new December test and share-cap research.

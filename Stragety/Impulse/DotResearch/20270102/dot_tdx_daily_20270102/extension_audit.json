@@ -1,0 +1,21 @@
+{
+  "formal_2026_adj_return_pairs": 892023,
+  "formal_within1bp": 891071,
+  "formal_within10bp": 891868,
+  "formal_corporate_pairs": 3670,
+  "formal_corporate_within1bp": 2719,
+  "formal_corporate_within10bp": 3516,
+  "shared_new_return_pairs": 31060,
+  "shared_new_within1bp": 31019,
+  "shared_new_within10bp": 31019,
+  "shared_new_absolute_pairs": 33663,
+  "shared_new_abs_normalized_match": 33583,
+  "new_corporate_applied": 171,
+  "anchors": 4250,
+  "ambiguous_event_count": 0,
+  "new_adjusted_valid": 122567,
+  "new_days": 29,
+  "last": "2026-12-31",
+  "rights_sha256": "fe4a712240ed6b430c9bb2d0299b6bf18a6575d0cde0dc8c830665c75a5efa98",
+  "disagreement_codes": 22
+}

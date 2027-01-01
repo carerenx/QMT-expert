@@ -1,0 +1,28 @@
+{
+  "url": "https://www.tdx.com.cn/products/data/data/dbf/gbbq.zip",
+  "bytes": 6153112,
+  "sha256": "be6f3892d59470ca7abc21d7687e9644dc3fdd3bc9d92ffa27b437abe6a96736",
+  "headers": {},
+  "parser_repo": "https://github.com/ShanNing-YU/a-share-tdxdata",
+  "parser_commit": "d032195da4e0fe53f446152ef73d779c39e45088",
+  "source_sha256": {
+    "gbbq.py": "e75a71dd70c855afca03da6456984c2defef6d381d99c713d6072f4a634241af",
+    "gbbq_keys.py": "001d7d41ad3896055c2c7ff9947cc20ecd5c173fc121e78c2a727e67c3d47f93"
+  },
+  "raw_sha256": "e4f659dc4e91dc30f1756f4c0baff06b4c6eead0d36f18e3eca27e4c6d9fc791",
+  "rows": 209193,
+  "fields": [
+    "market",
+    "code",
+    "datetime",
+    "category",
+    "hongli_panqianliutong",
+    "peigujia_qianzongguben",
+    "songgu_qianzongguben",
+    "peigu_houzongguben"
+  ],
+  "min_date": 18991230,
+  "max_date": 20270111,
+  "codes": 7449,
+  "parquet_sha256": "fe4a712240ed6b430c9bb2d0299b6bf18a6575d0cde0dc8c830665c75a5efa98"
+}

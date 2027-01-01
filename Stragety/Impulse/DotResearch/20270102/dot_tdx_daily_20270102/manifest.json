@@ -1,0 +1,164 @@
+{
+  "files": [
+    {
+      "file": "additional_event_sources.json",
+      "source_bytes": 2276,
+      "source_sha256": "88ece087f023911c3175d5deea8113931e2a59e1622eb1ed2c3cb478014c35a7",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "adjustment_audit_local.csv",
+      "source_bytes": 135947,
+      "source_sha256": "e71b9bb71090eab3e6b467d800e7a8654ad0231110e7840dd0765a14be3d663a",
+      "archive": false,
+      "retained_local": true,
+      "reason": "licensed market data raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "adjustment_disagreement_local.json",
+      "source_bytes": 286,
+      "source_sha256": "cf657a03b2900a3f40273e6866e25912b002456dd8408a3a1e1f5cb26ee82342",
+      "archive": false,
+      "retained_local": true,
+      "reason": "licensed market data raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "audit_raw.py",
+      "source_bytes": 7632,
+      "source_sha256": "f5bd648a9fbccf9de13d76e7cbad6d307a251cd8c7df28c7f4e5e2578597eb66",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "audit_result.json",
+      "source_bytes": 497,
+      "source_sha256": "0c2aaf31c24cb1940a115f75ab3e6def4d64951093ad43341288ac2eee9fbc5f",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "daily_coverage.csv",
+      "source_bytes": 44179,
+      "source_sha256": "d898cff121712fa2b940ccb1f90b92b250fa2d5743ce64fc69e76c3b60805a8e",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "download.py",
+      "source_bytes": 2179,
+      "source_sha256": "f96d04590b428e2bddc8f04a5e5af81d4cef3c71ce8200934a3e089c2a35891c",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "etf_crosscheck.csv",
+      "source_bytes": 257,
+      "source_sha256": "25917d732ce3f6ba61c2966196a080cf4be967c52a9e98e1a7198c1054410702",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "extend_adjusted.py",
+      "source_bytes": 7151,
+      "source_sha256": "41cb19c912ec89a971990073fbb560428be3e558dbf198275e641ab9ad634fd3",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "extended_2026.npz",
+      "source_bytes": 3808361,
+      "source_sha256": "f74450389f7f98b22c8948630e9895136b90ab5eb725c1655b99c3870ce16057",
+      "archive": false,
+      "retained_local": true,
+      "reason": "licensed market data raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "extension_audit.json",
+      "source_bytes": 691,
+      "source_sha256": "b1a36c978b7438250ad888021fe2b23bde6b85af60f48598f19597c1c8dab5dd",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "extension_coverage.csv",
+      "source_bytes": 1105,
+      "source_sha256": "e2f375c4231436e5320a6accc93a1385171010a5540ff0c9d0487fc33d53b3f3",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "hsjday.zip",
+      "source_bytes": 558999915,
+      "source_sha256": "c1727393596f056acfae1614e4a32a64abf27346373372b78dc321c1f956ad0f",
+      "archive": false,
+      "retained_local": true,
+      "reason": "licensed market data raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "inventory.json",
+      "source_bytes": 551,
+      "source_sha256": "34ecf4c30fbfb703414187991c0653f7c894551d884500bc8665a27a742d825d",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "member_manifest.json",
+      "source_bytes": 841009,
+      "source_sha256": "3d790bc52ed12e642d63a9100c04f751ca116e775f58c4742b7c32bab8150fae",
+      "archive": false,
+      "retained_local": true,
+      "reason": "licensed market data raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "official_fixed_2020_2026.npz",
+      "source_bytes": 113559316,
+      "source_sha256": "3e4e812a1c58f1a2e4d5a3b5786d5555f3f3c79116869c73b4dfd00a8b20b017",
+      "archive": false,
+      "retained_local": true,
+      "reason": "licensed market data raw or detailed derivative; aggregate and code provided"
+    },
+    {
+      "file": "overlap_audit.csv",
+      "source_bytes": 904,
+      "source_sha256": "03a009d0ca520ab31b8d0ba777999e92bb5d70f187880e073a47f55b4f5708cc",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "report.md",
+      "source_bytes": 5788,
+      "source_sha256": "bb08b170ad72e7cb55e77a0bfd7a53e2367c2fce8d05d30db2ff273fd6bd8251",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "rights_crosscheck.json",
+      "source_bytes": 211,
+      "source_sha256": "083adc61d36dab89cad72c3ff5f7bf3117c67df6e72713e920d1f459aeb889ec",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "rights_download_and_decode.py",
+      "source_bytes": 4959,
+      "source_sha256": "aca2e1319f462171a129cfc6bb2dd870d2b8f4706cae7a1fa060976cb1893ba3",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "rights_source.json",
+      "source_bytes": 983,
+      "source_sha256": "50fb7d6e0f5cb46280c008a2d199afa1e705eb54cb5603ee3d24ea92a3d860d7",
+      "archive": true,
+      "encoding": "raw"
+    },
+    {
+      "file": "source.json",
+      "source_bytes": 271,
+      "source_sha256": "dbbbf2c7e634acde284db6075dd303eb7279c4141ba80dcba90c7d111e8bdcd2",
+      "archive": true,
+      "encoding": "raw"
+    }
+  ]
+}

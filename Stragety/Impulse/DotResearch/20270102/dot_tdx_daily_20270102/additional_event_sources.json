@@ -1,0 +1,66 @@
+{
+  "repo": "https://huggingface.co/datasets/yifishbossman/financial-analyst-data-full",
+  "revision": "d16be984b73673c0db594cd33f777af1bff0babb",
+  "files": [
+    {
+      "type": "file",
+      "oid": "9f4f7cb68a620f1856f3d21881ec1b58998b450c",
+      "size": 77882,
+      "lfs": {
+        "oid": "52b8c7e2f8ca6780b4614e6c4fb5f7cbd5f99a2c0c57aa68e9630fe08a2dcaba",
+        "size": 77882,
+        "pointerSize": 130
+      },
+      "xetHash": "1d5d3348b7c4d6e63fc307b888d4164ee9821add477d67694b320645f7135f31",
+      "path": "parquet/events/block_trades.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "047058cfe79aaea5cca768932da5016c44df124c",
+      "size": 234685,
+      "lfs": {
+        "oid": "ae480a364704293b8b19c44829096a50fefd94b23b7e248ac1e8f2afe980eb6c",
+        "size": 234685,
+        "pointerSize": 131
+      },
+      "xetHash": "f42b82448891a9d6d456fe5c8ae7672c40921a06142b6387cd2d8b796f8b9e60",
+      "path": "parquet/events/dragon_tiger.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "f820b35ecf372ca0937a3f32abf291588feab5e4",
+      "size": 1743453,
+      "lfs": {
+        "oid": "a445fd267c1ed4a4bb228c37c6ef804d9aae7f292f54a270313e2cd33a202493",
+        "size": 1743453,
+        "pointerSize": 132
+      },
+      "xetHash": "0a03b36ed8d36c29a048821e71c67d39336d76fde5a595dab1f1d9f37507bc8f",
+      "path": "parquet/institutional/top_shareholders.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "8b7a23c85fcaba8211070d94360b075cc3e4fc42",
+      "size": 196316,
+      "lfs": {
+        "oid": "ef26c5535579b21b8dc74569f78c5fa321668150d36c5806b783b02e3d1d4e1a",
+        "size": 196316,
+        "pointerSize": 131
+      },
+      "xetHash": "3bd31cf3b95aa8c4319327484758b41321d89640d09dae457a8df1496a7d6050",
+      "path": "parquet/northbound_holding.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "b99a03a6868ce9de4e9d4dc55b8ff1b571144550",
+      "size": 3445873,
+      "lfs": {
+        "oid": "0ca271a5797fd9c1389d76a344aafecfefa64d6d772ef31299361703577e67c9",
+        "size": 3445873,
+        "pointerSize": 132
+      },
+      "xetHash": "d12d52f4b311907d5111c784ccec9110b9fcdbc268dd9110c5a2bc520b209ebb",
+      "path": "parquet/xdxr/gbbq.parquet"
+    }
+  ]
+}

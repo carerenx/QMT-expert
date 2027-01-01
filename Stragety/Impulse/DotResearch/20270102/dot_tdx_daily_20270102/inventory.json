@@ -1,0 +1,21 @@
+{
+  "zip_sha256": "c1727393596f056acfae1614e4a32a64abf27346373372b78dc321c1f956ad0f",
+  "size": 558999915,
+  "members": 12302,
+  "day_members": 12302,
+  "examples": [
+    "sh/lday/sh000001.day",
+    "sh/lday/sh000002.day",
+    "sh/lday/sh000003.day",
+    "sh/lday/sh000004.day",
+    "sh/lday/sh000005.day",
+    "sh/lday/sh000006.day",
+    "sh/lday/sh000007.day",
+    "sh/lday/sh000008.day",
+    "sh/lday/sh000009.day",
+    "sh/lday/sh000010.day",
+    "sh/lday/sh000011.day",
+    "sh/lday/sh000012.day"
+  ],
+  "verified_crc": true
+}
