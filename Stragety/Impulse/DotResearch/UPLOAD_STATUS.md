@@ -37,3 +37,5 @@ Twenty-fourth study: daily market breadth and risk-budget allocation. [Report an
 Twenty-fifth study: independent public Treasury/gold daily history and true cross-asset regime allocation. [Report and evidence](20270102/dot_cross_asset_20270102/report.md). Selected orders and summaries archived; original source and deterministic daily paths local and hash-recorded. Next: cross-asset own-trend target-volatility and cash availability.
 
 Twenty-sixth study: cross-asset risk contribution, target volatility and Treasury-only comparisons. [Report and selected evidence](20270102/dot_cross_asset_risk_20270102/report.md). Large deterministic account and order files remain local, hash recorded. Next: original pulse cash availability and execution trade-off.
+
+Twenty-seventh study: pulse cash availability, threshold proximity and Treasury overlay conflict. [Report and evidence](20270102/dot_cash_overlay_20270102/report.md). The fixed safety band identifies collision risk but short-duration bond overlay fails costs. Next: pre-pulse market states and conditional equity performance.
