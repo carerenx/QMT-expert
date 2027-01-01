@@ -1,0 +1,4 @@
+{
+  "rule": "original pinned budget B_i computed first using native logic. If an original seat could fund one actual fee-adjusted lot at snapshot, preserve min(B_i, buffered one-lot requirement). Scale only surplus B_i-floor by fixed market risk factor. Never increase any slot above original, no target replacement, no forced affordability of formerly zero slots. Freeze risk factor throughout original dip/jump and refill. Compare HAR prior forecast, actual breadth half narrow, uniform 75; all previous policy inputs frozen.",
+  "note": "snapshot capacity preservation only, not actual fill guarantee; exposure reduction may be smaller than naive scaling"
+}

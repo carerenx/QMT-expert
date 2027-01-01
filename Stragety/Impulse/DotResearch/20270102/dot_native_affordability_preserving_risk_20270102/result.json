@@ -1,0 +1,23 @@
+{
+  "accounts": 6,
+  "days_per_account": 1353,
+  "pins_changed": 297,
+  "affordable_seats_preserved": 1179,
+  "sources": {
+    "paired_replay_core.py": "b25a32cf917ed43daff440e7f65b87b50896980b360c3adc77da2480d7596eed",
+    "paper_session_core.py": "10b2e983782038229c1a8de869074bbe097f8bc565a04b46b3afa83e3b839c10",
+    "rematch_core.py": "1101f6e09841ab3e537c5d3c993b21f47ed5e847533d1629cbe5efad9ae05f37",
+    "order_journal.py": "49ed2983b41064790394e295c077bb4930bc9130e0d61e6273909c8ad5bb61c8",
+    "order_guard.py": "bf31a2de6365b117b138cc9f0cea65549bf4fe25351a0bc5e739cadbd142641b",
+    "recovery_checkpoint.py": "74bf459da0ec0a63a7cfd4ab2d52e4015995b6c7af303c7a3699d0cb027ea76e",
+    "budget_checkpoint.py": "553b0038c0206d7695f2d29617980fe53fb2a72e1b6217a20b25de82040d27a0",
+    "recovery_core.py": "d4d80be2f772bd7e49ebbd28cb84d7285c1586b3ff28161c44a3d63f48ed4621",
+    "minute_checkpoint.py": "a740db450ec0f1bec3a91c5f1c860bf54f8a83193704cf88281b8e26d5abca92",
+    "listing_core.py": "049c5462bc93456f9732a3a5411ae8cdc417bda2ff48b2b771271eda4b5b67e3",
+    "omission_core.py": "f88d3022d2aab02f12dddaa7c6a28368b0dfb4299c38ad497369aec4f350ec48",
+    "selection_core.py": "361527650ada55af65d6c0e0db28c88b871722e5e3eb33448d48c48c5950ab2c",
+    "capital_core.py": "a24409eefe3ed1ed47bc59c9df4725b6128bc6289085d62838105e037c4c5d25",
+    "main_data.py": "bd84ff0937f0398cb139b03e42ad297019fe9d7fa7f744546742397fceb3fa6d"
+  },
+  "method": "preserve each originally affordable single lot at actual observed quote, reduce only surplus budget; all source selection clocks unchanged"
+}

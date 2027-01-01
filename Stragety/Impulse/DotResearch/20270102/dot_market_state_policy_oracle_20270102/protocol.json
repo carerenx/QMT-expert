@@ -1,0 +1,6 @@
+{
+  "purpose": "separate whether regime has conditional opportunity from whether deployable past-only policy can learn it. Hindsight oracle explicitly nontradable, not alpha claim.",
+  "sample": "actual weekly group paths 5/10/20, same complete dates across price, transition, HMM, derivative (2022+), group returns averaged by date/state; all clocks separate; cutoff 2024-01-01 with last possible exit +5 actual trading dates strictly prior; test 2024\u201326, new Aug-Dec separate.",
+  "arms": "highvol, lowvol, reversal5, momentum20, lowturn, ETF, cash. static best trained mean; state best trained mean shrink 20 dates toward unconditional; if <10 dates fallback static. No tuning. Oracle choose max realized test mean by state just capacity diagnostic.",
+  "statistics": "date-level paired mean, trim top3, chronological early/recent conditional arm rank agreement; no treating groups as independent dates."
+}

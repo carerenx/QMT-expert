@@ -1,0 +1,10 @@
+criterion,status,evidence,source
+original old complete historical rounds,"verified from source, actual bars and 8 pressure paths",656 paths / 41 time events per capital,v314/paths.csv
+original true new time after old cutoff,"verified full 2026-11-19 to 12-07 3/5w, source actual minutes and ledger",16 paths 1 independent dip,dot_ths_v312_late_round_20270102/report.md
+six disjoint new stock groups,verified horizontal freeze and actual later source; one time event only,"210 base+rescue scenarios all settled, external not universally profitable",dot_ths_external_late_replay_20270102/report.md
+native continuous actual drawdown,"verified independent 40-account 241-minute marks, no live orders",25776 simulated fills; 5w minute DD17.009%,dot_native_actual_minute_risk_20270102/report.md
+corporate action entitlement and tax,new bonus tax and actual issuer payment correction isolated; old production unchanged,"six corrected accounts, all stock fill records unchanged",dot_native_stock_bonus_tax_20270102/report.md
+small capital target viability,dynamic five-lot floor and zero-lot case verified,"new 3w zero, 5w 5 target; rescue outside not robust",dot_native_capital_feasibility_20270102/report.md
+breadth state budget,"historical 5w half narrow stronger, 3w and external weak",new true broad event validates full budget not narrow gate,dot_late_breadth_native_validation_20270102/report.md
+gap/unknown period,"not verified, no synthetic minutes or inferred fills","ETF Aug21–Oct19 gap, original105 full from Nov16; 1 eligible new full time round",dot_ths_minute_probe_20270102/report.md
+production / broker readiness,not performed; user requested historical research only,"no live account, order, or guarantee; retain unresolved boundaries",dot_ths_external_late_replay_20270102/report.md

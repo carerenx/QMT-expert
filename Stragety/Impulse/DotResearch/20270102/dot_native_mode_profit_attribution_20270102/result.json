@@ -1,0 +1,6 @@
+{
+  "accounts": 3,
+  "lot_records": 1117,
+  "episodes": 180,
+  "method": "FIFO original buy-mode and episode economic attribution, including exit day sales, net dividends and real open-position closing marks; bonus-tax correction separate; fixed historical realized/mark ledger not independent mode portfolio"
+}

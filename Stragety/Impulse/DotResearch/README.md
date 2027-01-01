@@ -421,3 +421,11 @@ Study 191: New broad-dip breadth independently verified at 11%; 56 exact reduced
 Study 192: Actual 10:00 cross-stock breadth differentiates repair versus continuing shock; no stable incremental budget gate.. [Report and aggregate evidence](20270102/dot_intraday_breadth_transition_pulse_20270102/report.md).
 
 Study 193: Documented normal public quote protocol gap probe fails both ordinary handshakes; no invented historical minute rows.. [Report and aggregate evidence](20270102/dot_tdx_public_minute_probe_20270102/report.md).
+
+Study 194: Exact FIFO original market-mode profit attribution, including exit-day holdings and dividends; dip dominates but jump contributes in actual continuous path.. [Report and aggregate evidence](20270102/dot_native_mode_profit_attribution_20270102/report.md).
+
+Study 195: Interim historical acceptance decision matrix and comparable risk frontier; original strategy remains baseline after six hours of independent evidence.. [Report and aggregate evidence](20270102/dot_interim_acceptance_matrix_20270102/report.md).
+
+Study 196: Same-date market state arm learnability diagnostics: hindsight opportunity exists, limited independent training dates prevent robust deployment.. [Report and aggregate evidence](20270102/dot_market_state_policy_oracle_20270102/report.md).
+
+Study 197: 原始席位整手可买性保持的剩余风险预算. [Report and aggregate evidence](20270102/dot_native_affordability_preserving_risk_20270102/report.md).
