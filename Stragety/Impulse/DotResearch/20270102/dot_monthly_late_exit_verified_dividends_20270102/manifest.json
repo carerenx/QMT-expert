@@ -1,0 +1,70 @@
+{
+  "files": [
+    {
+      "source": "report.md",
+      "bytes": 2772,
+      "sha256": "5e157175c91519daa84cf25a98542df85436901c53f83a8cf67075a2b94321ca",
+      "encoding": "plain",
+      "parts": [
+        {
+          "name": "report.md",
+          "bytes": 2772,
+          "sha256": "5e157175c91519daa84cf25a98542df85436901c53f83a8cf67075a2b94321ca"
+        }
+      ]
+    },
+    {
+      "source": "study.py",
+      "bytes": 6870,
+      "sha256": "5af82240391db73bf90a8d4d5f0f69bd5dd602faf9e4e146f33a510507829fc3",
+      "encoding": "plain",
+      "parts": [
+        {
+          "name": "study.py",
+          "bytes": 6870,
+          "sha256": "5af82240391db73bf90a8d4d5f0f69bd5dd602faf9e4e146f33a510507829fc3"
+        }
+      ]
+    },
+    {
+      "source": "dividend_evidence.json",
+      "bytes": 1364,
+      "sha256": "3684861096cdc2392f2347f25886c5570751465f817e8cb930a7b67f1d0e4145",
+      "encoding": "plain",
+      "parts": [
+        {
+          "name": "dividend_evidence.json",
+          "bytes": 1364,
+          "sha256": "3684861096cdc2392f2347f25886c5570751465f817e8cb930a7b67f1d0e4145"
+        }
+      ]
+    },
+    {
+      "source": "result.json",
+      "bytes": 348,
+      "sha256": "07ca0e281fa9ff0e901487d0d865e19c1961794b7673f9afd46227eaf28718ca",
+      "encoding": "plain",
+      "parts": [
+        {
+          "name": "result.json",
+          "bytes": 348,
+          "sha256": "07ca0e281fa9ff0e901487d0d865e19c1961794b7673f9afd46227eaf28718ca"
+        }
+      ]
+    },
+    {
+      "source": "summary.csv",
+      "bytes": 8664,
+      "sha256": "e0e46d948c0c062fe18d2b1ab90da60c0850fd74deaa581e2a8a21e5a1a4b996",
+      "encoding": "plain",
+      "parts": [
+        {
+          "name": "summary.csv",
+          "bytes": 8664,
+          "sha256": "e0e46d948c0c062fe18d2b1ab90da60c0850fd74deaa581e2a8a21e5a1a4b996"
+        }
+      ]
+    }
+  ],
+  "local_only": "Raw source, individual trade and stock records remain in local research cache."
+}

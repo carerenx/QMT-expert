@@ -1,0 +1,10 @@
+{
+  "source_files": 139,
+  "frozen_codes": 139,
+  "good_stock_days": 934,
+  "stock_days": 1251,
+  "paths": 600,
+  "unknown_corp": 22,
+  "unsettled": 66,
+  "entry": "daily open only, not actual entry minute; strict observed exit minutes 10:11-10:30, no 241-grid reconstruction"
+}

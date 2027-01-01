@@ -1,0 +1,44 @@
+[
+  {
+    "code": "sh.600132",
+    "ex": "2026-12-18",
+    "pay": "2026-12-18",
+    "cash": 1.3,
+    "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-11/600132_20261211_8IE6.pdf"
+  },
+  {
+    "code": "sh.600388",
+    "ex": "2026-12-08",
+    "pay": "2026-12-08",
+    "cash": 0.15,
+    "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12735212&stockid=600388"
+  },
+  {
+    "code": "sh.600827",
+    "ex": "2026-12-11",
+    "pay": "2026-12-11",
+    "cash": 0.06,
+    "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12742417&stockid=600827"
+  },
+  {
+    "code": "sh.601339",
+    "ex": "2026-12-25",
+    "pay": "2026-12-25",
+    "cash": 0.1,
+    "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80154098&gather=1&id=12771808"
+  },
+  {
+    "code": "sh.603589",
+    "ex": "2026-12-23",
+    "pay": "2026-12-23",
+    "cash": 0.15,
+    "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12763453&stockid=603589"
+  },
+  {
+    "code": "sz.002026",
+    "ex": "2026-12-11",
+    "pay": "2026-12-11",
+    "cash": 0.08,
+    "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12741970&stockid=002026"
+  }
+]

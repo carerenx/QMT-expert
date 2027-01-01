@@ -1,0 +1,19 @@
+{
+  "days": 1353,
+  "seed": 20270102,
+  "simulations": 5000,
+  "blocks": [
+    20,
+    60
+  ],
+  "horizons": [
+    252,
+    1353
+  ],
+  "source_hashes": {
+    "20000": "cd766acfc29e8316269cf4a14116a65da033d6e043f51866489af4f20193e423",
+    "30000": "f62c52d941bd8a1114059969230aadcd3d608101757e857cf6ac7ece5d4a0ac6",
+    "50000": "79da4247d932d76c6563ca3772de9e724538f5f671ab34b86b4221ce5dc65237"
+  },
+  "caveat": "observed historical path re-sampling; not risk guarantee and not a forward simulation"
+}

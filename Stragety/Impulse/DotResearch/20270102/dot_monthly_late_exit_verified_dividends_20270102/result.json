@@ -1,0 +1,10 @@
+{
+  "source_files": 139,
+  "frozen_codes": 139,
+  "good_stock_days": 1099,
+  "stock_days": 1251,
+  "paths": 600,
+  "unknown_corp": 0,
+  "unsettled": 7,
+  "entry": "daily open only, not actual entry minute; strict real 10:10-10:30 window completeness, daily OHL+volume audit and issuer cash events net 20% tax; no 241-grid reconstruction"
+}

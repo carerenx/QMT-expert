@@ -193,3 +193,19 @@ Study 102: 1330 actual dip minute replays reject replacing original total volati
 Study 103: Market-state upside/downside semivariance: low-upside-vol 40-day candidate has weak recent outlier-adjusted incremental edge. [Report and aggregate evidence](20270102/dot_semivariance_market_states_20270102/report.md).
 
 Study 104: New actual late-December one-minute source: eight ETF/stock days OHLC match, no new 10:00 pulse, 238 equity bars not native 241. [Report and aggregate evidence](20270102/dot_sina_1m_probe_20270102/report.md).
+
+Study 105: Frozen monthly same-definition value and implied turnover extra 2020 and late-2026 actual close/exit prices: no robust value upgrade. [Report and aggregate evidence](20270102/dot_monthly_value_extra_time_20270102/report.md).
+
+Study 106: Dynamic sector dispersion states: high-dispersion leadership fails to outperform laggards robustly across clocks. [Report and aggregate evidence](20270102/dot_sector_dispersion_regime_20270102/report.md).
+
+Study 107: Native pulse with lagged sector dispersion gate: reject acute-dip skips; jump tiny unstable improvement. [Report and aggregate evidence](20270102/dot_native_pulse_sector_dispersion_20270102/report.md).
+
+Study 108: Small-capital dip seat affordability: first-day fills improve sharply but return falls; no forced cheap-stock substitution. [Report and aggregate evidence](20270102/dot_pulse_affordable_seats_20270102/report.md).
+
+Study 109: Small-capital three/four original high-rank seats: four seats may reduce drawdown, no robust return improvement. [Report and aggregate evidence](20270102/dot_pulse_variable_seats_20270102/report.md).
+
+Study 110: Observed core capital paths: positive historical concentration after deleting best months, but negative rolling years and broad bootstrap uncertainty. [Report and aggregate evidence](20270102/dot_pulse_capital_robustness_20270102/report.md).
+
+Study 111: 139 real one-minute late exit sources and strict whole-day quality guard: initially unresolved corporate actions and incomplete bars. [Report and aggregate evidence](20270102/dot_monthly_late_exit_minute_20270102/report.md).
+
+Study 112: True exit minute window and six issuer dividend notices resolve missing evidence; all normal cost seats settled but three arms negative. [Report and aggregate evidence](20270102/dot_monthly_late_exit_verified_dividends_20270102/report.md).
