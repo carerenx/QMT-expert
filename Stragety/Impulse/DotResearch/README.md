@@ -103,3 +103,5 @@
 - [Daily overnight/intraday discovery and gap-up fade reversal](20270102/dot_daily_price_discovery_20270102/report.md)
 
 - [Gap-up fade reversal: independent breadth and two minute execution-clock tests](20270102/dot_gap_fade_minute_20270102/report.md)
+
+- [Wide-universe daily factor and market regime interaction](20270102/dot_wide_factor_state_20270102/report.md)

@@ -55,3 +55,5 @@ Thirty-third study: price-limit first release and duration. [Report and aggregat
 Thirty-fourth study: daily gap and intraday states, gap-up fade weak-stock relative reversal. [Report and aggregate evidence](20270102/dot_daily_price_discovery_20270102/report.md). Detailed derivatives retained local. Next: 972-stock minute-clock validation.
 
 Thirty-fifth study: two-minute-clock gap-up fade reversal falsification with all 972 minute codes excluded from peer states. [Report and aggregate evidence](20270102/dot_gap_fade_minute_20270102/report.md). Detailed derivatives local. Next: broad dynamic daily stock factors and market state interactions.
+
+Thirty-sixth study: wide-universe dynamic daily stock factor state maps. [Report and aggregate evidence](20270102/dot_wide_factor_state_20270102/report.md). No promotion. Next: point-in-time financial information and state mechanics.
