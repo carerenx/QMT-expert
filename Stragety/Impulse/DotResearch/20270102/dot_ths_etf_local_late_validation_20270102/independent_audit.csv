@@ -1,0 +1,9 @@
+run,fills,invalid_avg_fills,verified
+all/risk/False/False/2026-11-06,2,0,True
+all/equal/False/False/2026-11-06,2,0,True
+all/base/False/False/2026-11-06,2,0,True
+all/other/False/False/2026-11-06,13,0,True
+all/risk/True/False/2026-11-06,2,0,True
+all/equal/True/False/2026-11-06,2,0,True
+all/base/True/False/2026-11-06,2,0,True
+all/other/True/False/2026-11-06,14,0,True

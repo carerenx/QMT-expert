@@ -1,0 +1,17 @@
+{
+  "date_count": 288,
+  "daily_valid": 1223,
+  "daily_states": {
+    "fear": 649,
+    "mixed": 521,
+    "missing": 474,
+    "calm": 53
+  },
+  "weekly_states": {
+    "fear": 136,
+    "mixed": 136,
+    "calm": 16
+  },
+  "features_sha": "dca1f32f783db21a5d7720d7c50ad0a27cdff2a331693f5b1bd7f84461a26165",
+  "skew_sha": "55496e7170a091fa3738c320a7665acd7b6ee41e1b9aa2764c7b8708f7dd0791"
+}

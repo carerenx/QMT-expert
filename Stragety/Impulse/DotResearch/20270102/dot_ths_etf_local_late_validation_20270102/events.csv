@@ -1,0 +1,2 @@
+date,state,n,basepulse,cash,clock_uncertain,fresh,codes,weights,after_warmup,complete_exit,scope
+2026-11-06,local,1,False,False,True,True,588000,1.0,True,True,all

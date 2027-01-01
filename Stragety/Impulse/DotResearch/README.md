@@ -355,3 +355,19 @@ Study 158: Actual 42 pulse starting budgets: five-lot feasibility is capital- an
 Study 159: 53 newly verified 2026 late minute dates give limited option-risk forecast benefit for dips, not enough new events.. [Report and aggregate evidence](20270102/dot_option_risk_late_validation_20270102/report.md).
 
 Study 160: 1353-day original continuous accounts: zero-lot rescue only changes 2k small-capital paths; no robust general promotion.. [Report and aggregate evidence](20270102/dot_zero_lot_rescue_continuous_20270102/report.md).
+
+Study 161: All 1697 official CFFEX daily contract files captured and hash-verified.. [Report and aggregate evidence](20270102/dot_cffex_daily_market_20270102/report.md).
+
+Study 162: Full historical futures basis and option IV: 916,986 contract rows; verified coverage, 14 missing OHLC records flagged.. [Report and aggregate evidence](20270102/dot_cffex_full_feature_20270102/report.md).
+
+Study 163: Full real IO 30/60-day term and 25-delta skew coverage and settlement-vs-close checks.. [Report and aggregate evidence](20270102/dot_cffex_full_skew_20270102/report.md).
+
+Study 164: True 30-day realized risk forecasting: same-date annual OOT, HAR price better QLIKE than actual option features.. [Report and aggregate evidence](20270102/dot_derivatives_realized_risk_forecast_20270102/report.md).
+
+Study 165: Derivative-informed weekly market states: tail losses improve with half exposure but no robust return increment.. [Report and aggregate evidence](20270102/dot_derivatives_weekly_state_policy_20270102/report.md).
+
+Study 166: Previously frozen local ETF jump on 44 new actual common minute dates; one noncash candidate, not independent cash-overlay support.. [Report and aggregate evidence](20270102/dot_ths_etf_local_late_validation_20270102/report.md).
+
+Study 167: 14 actual-traded records with unverifiable OHLC on two dates; conservative quarantine leaves all 927 risk-forecast observations unchanged.. [Report and aggregate evidence](20270102/dot_cffex_conflict_audit_20270102/report.md).
+
+Study 168: Actual CSI300 underlying risk calibration: price HAR outperforms trailing risk and no robust whole-history IV increment.. [Report and aggregate evidence](20270102/dot_index_volatility_calibration_20270102/report.md).

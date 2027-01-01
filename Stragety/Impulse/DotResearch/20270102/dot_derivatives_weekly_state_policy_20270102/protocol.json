@@ -1,0 +1,6 @@
+{
+  "state": "3 votes: IO close IV30 minus lagging realized20 positive; actual close IV30-IV60 positive; IF basis30 below own prior 252-day median. Fear all three or two; calm none; mixed one. All required observed, no imputation.",
+  "mechanism": "fixed input state map vs same price/breadth state-only map, no tuning; next session entry and already fixed 5/10/20d paths. Fear + repair highvol, other fear lowvol except bear cash; calm persistent bull momentum; all other nonbear lowvol. Compare price-only repair highvol, persistent bull momentum, nonbear lowvol. Separately exposure-only rule half risk in fear using same price strategy/cash.",
+  "benchmarks": "state-only / ETF / cash, same exact available dates and groups, date-level tail and bootstrap 10/20 dated blocks",
+  "sample": "early 2020-23, 2024-Aug2026, truly later to Dec2026, 7 annual slices; no selection with full future returns"
+}

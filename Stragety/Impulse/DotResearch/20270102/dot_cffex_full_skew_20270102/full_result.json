@@ -1,0 +1,29 @@
+{
+  "dates": 1697,
+  "terms": 10554,
+  "coverage": {
+    "settle_atm_30": 1379,
+    "settle_C_iv25_30": 1364,
+    "settle_P_iv25_30": 1364,
+    "settle_atm_60": 1646,
+    "settle_C_iv25_60": 1641,
+    "settle_P_iv25_60": 1643,
+    "settle_inversion": 1349,
+    "settle_skew30": 1352,
+    "close_atm_30": 1379,
+    "close_C_iv25_30": 1364,
+    "close_P_iv25_30": 1364,
+    "close_atm_60": 1637,
+    "close_C_iv25_60": 1632,
+    "close_P_iv25_60": 1634,
+    "close_inversion": 1340,
+    "close_skew30": 1352,
+    "inversion_pairs": 1340,
+    "inversion_median_abs_dist": 0.0007912271390873304,
+    "inversion_sign_agree": 1258,
+    "skew30_pairs": 1352,
+    "skew30_median_abs_dist": 0.0004703683230585648,
+    "skew30_sign_agree": 1326
+  },
+  "definition": "actual CFFEX delta nearest +/-0.25 within .08; Black-76 parity; 30/60 natural-day bracket; no quote interpolation through missing terms"
+}

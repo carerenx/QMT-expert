@@ -1,0 +1,12 @@
+{
+  "conflicts": 14,
+  "dates": [
+    "2020-03-31",
+    "2022-12-20"
+  ],
+  "source_sha": "fa652cedc8d39141f0b730c9b55d94f082232dea06a5209d5ad9bddaa9f1eb6d",
+  "method": "both full dates quarantine all features; rerun annual frozen forecast only; no source modification",
+  "forecast_n_before": 927,
+  "forecast_n_after": 927,
+  "max_abs_qlike_diff": 0.0
+}

@@ -1,0 +1,45 @@
+date,state,n,basepulse,cash,clock_uncertain,fresh,codes,weights,after_warmup,complete_exit
+2026-11-02,none,0,False,False,True,False,,,False,True
+2026-11-03,none,0,False,False,True,False,,,False,True
+2026-11-04,none,0,False,False,True,False,,,False,True
+2026-11-05,mixed,4,False,False,True,True,510050 510300 510500 588000,0.4737117145048662 0.30358752160530666 0.1391237965725119 0.08357696731731525,False,True
+2026-11-06,local,1,False,False,True,True,588000,1.0,True,True
+2026-11-09,none,0,False,False,True,True,,,True,True
+2026-11-10,none,0,False,False,True,False,,,True,True
+2026-11-11,none,0,False,False,True,False,,,True,True
+2026-11-12,none,0,False,True,False,False,,,True,True
+2026-11-13,none,0,False,True,False,False,,,True,True
+2026-11-16,none,0,False,True,False,False,,,True,True
+2026-11-17,none,0,False,True,False,False,,,True,True
+2026-11-18,none,0,False,True,False,False,,,True,True
+2026-11-19,none,0,True,False,True,False,,,True,True
+2026-11-20,none,0,False,False,True,False,,,True,True
+2026-11-23,none,0,False,False,True,False,,,True,True
+2026-11-24,none,0,False,False,True,False,,,True,True
+2026-11-25,none,0,False,False,True,False,,,True,True
+2026-11-26,none,0,False,False,True,False,,,True,True
+2026-11-27,none,0,False,False,True,False,,,True,True
+2026-11-30,systemic,7,True,False,True,True,159845 159915 510050 510210 510300 510500 588000,0.08376428130521447 0.07188119218556618 0.29079123394246226 0.2062380677911731 0.19378578742605052 0.09764931846393599 0.055890118885597515,True,True
+2026-12-01,systemic,7,True,False,True,False,159845 159915 510050 510210 510300 510500 588000,0.08323931424238877 0.07097427101184295 0.29169824103531283 0.20693209257945916 0.19434942910780503 0.09700378675547272 0.05580286526771844,True,True
+2026-12-02,none,0,False,False,True,True,,,True,True
+2026-12-03,none,0,False,False,True,False,,,True,True
+2026-12-04,none,0,False,False,True,False,,,True,True
+2026-12-07,none,0,False,True,False,False,,,True,True
+2026-12-08,none,0,False,True,False,False,,,True,True
+2026-12-09,none,0,False,True,False,False,,,True,True
+2026-12-10,none,0,False,True,False,False,,,True,True
+2026-12-11,none,0,False,True,False,False,,,True,True
+2026-12-14,none,0,False,True,False,False,,,True,True
+2026-12-15,none,0,False,True,False,False,,,True,True
+2026-12-16,none,0,False,True,False,False,,,True,True
+2026-12-17,none,0,False,True,False,False,,,True,True
+2026-12-18,none,0,False,True,False,False,,,True,True
+2026-12-21,none,0,False,True,False,False,,,True,True
+2026-12-22,none,0,False,True,False,False,,,True,True
+2026-12-23,none,0,False,True,False,False,,,True,True
+2026-12-24,none,0,False,True,False,False,,,True,True
+2026-12-25,none,0,False,True,False,False,,,True,True
+2026-12-28,none,0,False,True,False,False,,,True,True
+2026-12-29,none,0,False,True,False,False,,,True,False
+2026-12-30,none,0,False,True,False,False,,,True,False
+2026-12-31,local,2,False,True,False,True,510050 510300,0.534547764357163 0.46545223564283694,True,False

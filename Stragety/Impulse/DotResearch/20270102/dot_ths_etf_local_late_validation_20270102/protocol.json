@@ -1,0 +1,6 @@
+{
+  "source": "44 common fully actual 7 ETF days Nov2-Dec31; no filled gap",
+  "rule": "frozen sigma0 and prior20day volatility, local <=2 triggering ETFs, base raw pulse absent, fresh observed transition, cash scope only when all possible original clock states are cash; wait first 4 complete sessions to avoid unknown prior lock; 3day hold, exact frozen strict.py executor, no tuning",
+  "s0": 0.011592891875657894,
+  "executor_sha": "3d0e1d6803e814084cc72923513cde34204bc0c3ae03b7a7ba40661f335ab2d9"
+}

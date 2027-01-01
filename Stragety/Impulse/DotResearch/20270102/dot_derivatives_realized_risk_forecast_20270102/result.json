@@ -1,0 +1,7 @@
+{
+  "eligible_days": 1262,
+  "first": "2020-04-03",
+  "last": "2026-12-01",
+  "prediction_rows": 7416,
+  "method": "actual next 30 calendar day realized variance; annual expanding regression, label-end embargo, no future labels; QLIKE; common complete dates; no trading"
+}

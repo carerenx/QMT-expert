@@ -1,0 +1,610 @@
+[
+  {
+    "date": "20200206",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202002/06/20200206_1.csv",
+    "rows": 287,
+    "sha256": "6cfc3c2b779f2d4dfa7224bed8036cb07049f521f12b95bb6d64a78a8c45fb71",
+    "bytes": 28180,
+    "priority": "pulse"
+  },
+  {
+    "date": "20200303",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202003/03/20200303_1.csv",
+    "rows": 277,
+    "sha256": "3dc6961ff893c2d5861e71cd0944e33910b3881d5452aa32eaf6a1d8a688e85d",
+    "bytes": 26378,
+    "priority": "pulse"
+  },
+  {
+    "date": "20200313",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202003/13/20200313_1.csv",
+    "rows": 279,
+    "sha256": "49bd0acc44a7ca34f56a66c8c48a2996de6f341fb1969063a5b56ffcc6d12d57",
+    "bytes": 27377,
+    "priority": "pulse"
+  },
+  {
+    "date": "20200403",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202004/03/20200403_1.csv",
+    "rows": 299,
+    "sha256": "e34174d1dd71c3587ba9e0f0e39500a10eb33a83f7d24c54e2326e5d21f1f1bb",
+    "bytes": 28435,
+    "priority": "pulse"
+  },
+  {
+    "date": "20200429",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202004/29/20200429_1.csv",
+    "rows": 277,
+    "sha256": "a1b7743caa783786286a565095fbe044425183dc65a5cd400bdb00cf46d985e8",
+    "bytes": 25698,
+    "priority": "pulse"
+  },
+  {
+    "date": "20200601",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202006/01/20200601_1.csv",
+    "rows": 267,
+    "sha256": "5d02abe9ac3399ef30f60b50c49207f0b3ad271a5079e2eca152b6422ee0cab4",
+    "bytes": 26011,
+    "priority": "pulse"
+  },
+  {
+    "date": "20200701",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202007/01/20200701_1.csv",
+    "rows": 271,
+    "sha256": "8575445372df67347e48bedcc6387e7ded59fbd74e732e9c064d17bd2dfcb126",
+    "bytes": 26307,
+    "priority": "pulse"
+  },
+  {
+    "date": "20200707",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202007/07/20200707_1.csv",
+    "rows": 357,
+    "sha256": "37e5a8db8ba215be2a4c5601cbb19857c007b0a5b24148d37443fd6da82b606c",
+    "bytes": 35697,
+    "priority": "pulse"
+  },
+  {
+    "date": "20200717",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202007/17/20200717_1.csv",
+    "rows": 375,
+    "sha256": "2f33a08125fe85c7f89348a95ffb0db4482f00bc245698435fd497ee869f81ed",
+    "bytes": 36424,
+    "priority": "pulse"
+  },
+  {
+    "date": "20200814",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202008/14/20200814_1.csv",
+    "rows": 347,
+    "sha256": "c88b74ad06fd26b0d12555a4833365d298572fec545d94c351abd9f9ba146d90",
+    "bytes": 32776,
+    "priority": "pulse"
+  },
+  {
+    "date": "20200824",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202008/24/20200824_1.csv",
+    "rows": 311,
+    "sha256": "5f9c850cc5d092891515f65e4ea1a97d61f10571c12c73b4b5cc8dd4fa5375f5",
+    "bytes": 30125,
+    "priority": "pulse"
+  },
+  {
+    "date": "20200828",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202008/28/20200828_1.csv",
+    "rows": 313,
+    "sha256": "c84ed1bd879620f67c30671d488123b36229643820948bee7436fea3055ad513",
+    "bytes": 30473,
+    "priority": "pulse"
+  },
+  {
+    "date": "20200910",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202009/10/20200910_1.csv",
+    "rows": 321,
+    "sha256": "1a025a364c99d5523d666d45906b10f63082002856d425e5d5c8a567af6a9277",
+    "bytes": 30818,
+    "priority": "pulse"
+  },
+  {
+    "date": "20201009",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202010/09/20201009_1.csv",
+    "rows": 291,
+    "sha256": "c79b8745f85c426d9bcf73d60696ddda74a2ef847568a7222162523031fe8b18",
+    "bytes": 28095,
+    "priority": "pulse"
+  },
+  {
+    "date": "20201104",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202011/04/20201104_1.csv",
+    "rows": 283,
+    "sha256": "cd7895a01290a3580208294b010e551cc5fd0a518e5ec3e6b861a4cab34bc6e0",
+    "bytes": 27458,
+    "priority": "pulse"
+  },
+  {
+    "date": "20201230",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202012/30/20201230_1.csv",
+    "rows": 259,
+    "sha256": "4ad6bbd2eb806340060209389436644f798f431aba61e188f2f1b4977887c3b8",
+    "bytes": 25057,
+    "priority": "pulse"
+  },
+  {
+    "date": "20210105",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202101/05/20210105_1.csv",
+    "rows": 277,
+    "sha256": "c7fdac7a7c2f3c801b0e4cc82c456212ec9fd620249d872643ddc3c16792d1d7",
+    "bytes": 27019,
+    "priority": "pulse"
+  },
+  {
+    "date": "20210202",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202102/02/20210202_1.csv",
+    "rows": 289,
+    "sha256": "7ff288699ca9ea2895e09da83e6cb0bd54662df871006ed8ce40c813c374b006",
+    "bytes": 27554,
+    "priority": "pulse"
+  },
+  {
+    "date": "20210209",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202102/09/20210209_1.csv",
+    "rows": 289,
+    "sha256": "496ec22062350573a0c4f337540a36ab630a20639195a297218a67f3c86264fb",
+    "bytes": 27998,
+    "priority": "pulse"
+  },
+  {
+    "date": "20210301",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202103/01/20210301_1.csv",
+    "rows": 291,
+    "sha256": "728aae84b37bf28507b08eebf7750c300d2ef2c0f32d03754494d89597066738",
+    "bytes": 28219,
+    "priority": "pulse"
+  },
+  {
+    "date": "20210324",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202103/24/20210324_1.csv",
+    "rows": 273,
+    "sha256": "09be38efca03ae3c138f9d95263643c38a6a617523f671eb05967254e0e95415",
+    "bytes": 26504,
+    "priority": "pulse"
+  },
+  {
+    "date": "20210419",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202104/19/20210419_1.csv",
+    "rows": 265,
+    "sha256": "f65f8208fd710c93579ec4f9e4918713aabf927117d31772396e8201f093f633",
+    "bytes": 26278,
+    "priority": "pulse"
+  },
+  {
+    "date": "20210514",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202105/14/20210514_1.csv",
+    "rows": 269,
+    "sha256": "ed7fe33a2744343d417925f866fba457c59f41331ffb68023a5ea2918a7ee2de",
+    "bytes": 26175,
+    "priority": "pulse"
+  },
+  {
+    "date": "20210525",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202105/25/20210525_1.csv",
+    "rows": 249,
+    "sha256": "95bf91c000b5caffecb39b632fb269417bdab18abd24c37df030abceb8734d79",
+    "bytes": 24758,
+    "priority": "pulse"
+  },
+  {
+    "date": "20210726",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202107/26/20210726_1.csv",
+    "rows": 225,
+    "sha256": "204862c59ed5cf143d179e432af7b6446f3432b6bafbcd8f3f30a0fda88b01dc",
+    "bytes": 22722,
+    "priority": "pulse"
+  },
+  {
+    "date": "20210824",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202108/24/20210824_1.csv",
+    "rows": 259,
+    "sha256": "51ce5d51d1c7f89ae02943501b61c3a7b00c07e81861557b64bbc19dce881097",
+    "bytes": 25123,
+    "priority": "pulse"
+  },
+  {
+    "date": "20210907",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202109/07/20210907_1.csv",
+    "rows": 261,
+    "sha256": "9e512efcc04bee75bad56a9a056b3b6b017461322984a1f11ffa46f6ca7ff784",
+    "bytes": 25469,
+    "priority": "pulse"
+  },
+  {
+    "date": "20211208",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202112/08/20211208_1.csv",
+    "rows": 237,
+    "sha256": "523ae631b77403a530284318bb0c7cccf057a83361920294dc6d4ecd799d8da9",
+    "bytes": 23111,
+    "priority": "pulse"
+  },
+  {
+    "date": "20220207",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202202/07/20220207_1.csv",
+    "rows": 257,
+    "sha256": "6c08a23fb57274363163683189f7fe5c1c063ca0bfe790c4d028713a26e0f27b",
+    "bytes": 25434,
+    "priority": "pulse"
+  },
+  {
+    "date": "20220304",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202203/04/20220304_1.csv",
+    "rows": 261,
+    "sha256": "3f25c881a5a02b98129aed6f522563861ffa551723d3ec9b6a2088f8f32b1887",
+    "bytes": 25393,
+    "priority": "pulse"
+  },
+  {
+    "date": "20220421",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202204/21/20220421_1.csv",
+    "rows": 301,
+    "sha256": "ca060549c1bd2b9747fc9120a4dd48e0c815cebdbb8f4b2f2ac762da890e5335",
+    "bytes": 29677,
+    "priority": "pulse"
+  },
+  {
+    "date": "20220607",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202206/07/20220607_1.csv",
+    "rows": 305,
+    "sha256": "b8b190352a82c8e681862a874e0eb4055e30e62a04ba475f4ad9fc9fe2c2cfe7",
+    "bytes": 29835,
+    "priority": "pulse"
+  },
+  {
+    "date": "20220624",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202206/24/20220624_1.csv",
+    "rows": 291,
+    "sha256": "de0da6ae4b5fc5674c71b66659ab34cb8fc5596d5b4aff36b041705a8ed2b29b",
+    "bytes": 28696,
+    "priority": "pulse"
+  },
+  {
+    "date": "20220715",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202207/15/20220715_1.csv",
+    "rows": 315,
+    "sha256": "c0695b873e49ff7c7eee5b9f440ff3c9242304b1acc25133654c992fe29047fd",
+    "bytes": 30588,
+    "priority": "pulse"
+  },
+  {
+    "date": "20220812",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202208/12/20220812_1.csv",
+    "rows": 497,
+    "sha256": "559c980f762bb7accf876996fb498827e82df09f70524bee98d0770f82fcce8a",
+    "bytes": 46862,
+    "priority": "pulse"
+  },
+  {
+    "date": "20220923",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202209/23/20220923_1.csv",
+    "rows": 503,
+    "sha256": "2b9e717b2ae6ba9840e2b9ab6213ae08c11c8c32442890ebd318050339446693",
+    "bytes": 49256,
+    "priority": "pulse"
+  },
+  {
+    "date": "20221027",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202210/27/20221027_1.csv",
+    "rows": 523,
+    "sha256": "a1f76c1598c0cdc1bf428db73a2f4baf6fef5c8085e840bd9f69d81574830745",
+    "bytes": 49883,
+    "priority": "pulse"
+  },
+  {
+    "date": "20221114",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202211/14/20221114_1.csv",
+    "rows": 553,
+    "sha256": "aba056324278fbf04e10b12bc8d2a15406d365eef2fa409d6310a9901fe5a0c9",
+    "bytes": 53253,
+    "priority": "pulse"
+  },
+  {
+    "date": "20221130",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202211/30/20221130_1.csv",
+    "rows": 517,
+    "sha256": "fea8ded7960bcde1394c785cfb753d640044eb4f341581d517383f3c49dd2092",
+    "bytes": 48339,
+    "priority": "pulse"
+  },
+  {
+    "date": "20230106",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202301/06/20230106_1.csv",
+    "rows": 660,
+    "sha256": "f5200c99f684f8a40b0612064420471dbe58353d3356a7503961705c06f0745d",
+    "bytes": 61220,
+    "priority": "pulse"
+  },
+  {
+    "date": "20230113",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202301/13/20230113_1.csv",
+    "rows": 682,
+    "sha256": "754d1833e5fbc92ee1fed1e634b1cfbef812f3092cf423ea6826c025b8fa5c37",
+    "bytes": 63474,
+    "priority": "pulse"
+  },
+  {
+    "date": "20230120",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202301/20/20230120_1.csv",
+    "rows": 722,
+    "sha256": "3291221b58759417d5f05d01cfe351fbe083697a93deda31532ad93ceae4d1fb",
+    "bytes": 67645,
+    "priority": "pulse"
+  },
+  {
+    "date": "20230726",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202307/26/20230726_1.csv",
+    "rows": 638,
+    "sha256": "b2b725c725311fc1b021ed6fb8518eeb3ccf65b5e05f38017e4ace622c18d3d2",
+    "bytes": 58464,
+    "priority": "pulse"
+  },
+  {
+    "date": "20230731",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202307/31/20230731_1.csv",
+    "rows": 648,
+    "sha256": "b3ef5ddf96339a3286b06b3abe232999dcfa092642681560fc5b62d4c3c42a90",
+    "bytes": 61941,
+    "priority": "pulse"
+  },
+  {
+    "date": "20230811",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202308/11/20230811_1.csv",
+    "rows": 656,
+    "sha256": "e41b12ef36511cbb7208247a0ee81ed10dd943f08a33034974d5fce7e886fb46",
+    "bytes": 63139,
+    "priority": "pulse"
+  },
+  {
+    "date": "20230829",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202308/29/20230829_1.csv",
+    "rows": 684,
+    "sha256": "05a1fcf94e6b78cc75c1d6ea7607e5859fb2bd9163c8046dca79fa1e76c4059e",
+    "bytes": 65322,
+    "priority": "pulse"
+  },
+  {
+    "date": "20231019",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202310/19/20231019_1.csv",
+    "rows": 664,
+    "sha256": "2804ff02b717bbf3bad808a85942042c11449186c726e7e5ea594dad2589d9ba",
+    "bytes": 63677,
+    "priority": "pulse"
+  },
+  {
+    "date": "20231204",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202312/04/20231204_1.csv",
+    "rows": 682,
+    "sha256": "251ce26c7b91683716b06f3af1d6fec776cbb7c8e24d829c208836a77ecee123",
+    "bytes": 63134,
+    "priority": "pulse"
+  },
+  {
+    "date": "20231228",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202312/28/20231228_1.csv",
+    "rows": 692,
+    "sha256": "bbaf9c2604fe747de426c2230a430b1d5a6cb86fe5e35ee7685b515c7e13ae2d",
+    "bytes": 67173,
+    "priority": "pulse"
+  },
+  {
+    "date": "20240112",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202401/12/20240112_1.csv",
+    "rows": 714,
+    "sha256": "fe02b501268fb3daf1d897260f29aa4bdb5c0cf0da9dbc0090f5286a68340e0e",
+    "bytes": 67163,
+    "priority": "pulse"
+  },
+  {
+    "date": "20240206",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202402/06/20240206_1.csv",
+    "rows": 894,
+    "sha256": "11e1981f7dd23ecf529a63edfef30f64ce63c69c7c3f195eb718372213577bc4",
+    "bytes": 88631,
+    "priority": "pulse"
+  },
+  {
+    "date": "20240222",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202402/22/20240222_1.csv",
+    "rows": 838,
+    "sha256": "134c09dea6913444e335e304f45a6783f7129c1fd741689527e50874453dcfae",
+    "bytes": 79548,
+    "priority": "pulse"
+  },
+  {
+    "date": "20240429",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202404/29/20240429_1.csv",
+    "rows": 740,
+    "sha256": "86e9054696f88265ddb72a74ad3bb25e5cb730ff35076c242a1ea4b899ec32e3",
+    "bytes": 71648,
+    "priority": "pulse"
+  },
+  {
+    "date": "20240912",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202409/12/20240912_1.csv",
+    "rows": 778,
+    "sha256": "995404e03b1772990b98ab9ddaf08c245ec6b459a3fafd478992cc77bb0084fa",
+    "bytes": 72552,
+    "priority": "pulse"
+  },
+  {
+    "date": "20241018",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202410/18/20241018_1.csv",
+    "rows": 1094,
+    "sha256": "aa74f96c914c0f5602e355f28e1d5413e8ec3249744355506cdfedf2d72a5027",
+    "bytes": 107054,
+    "priority": "pulse"
+  },
+  {
+    "date": "20241105",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202411/05/20241105_1.csv",
+    "rows": 972,
+    "sha256": "be2d177b67b918e63aa1e5c475c1e857f760012700b1928230ffdbee5a6df2e3",
+    "bytes": 94180,
+    "priority": "pulse"
+  },
+  {
+    "date": "20241120",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202411/20/20241120_1.csv",
+    "rows": 880,
+    "sha256": "12b99b3d29e909fb27cbf754909a9391e66c377f7e659e45607ddea9c8308920",
+    "bytes": 83883,
+    "priority": "pulse"
+  },
+  {
+    "date": "20241209",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202412/09/20241209_1.csv",
+    "rows": 902,
+    "sha256": "dafa0d446a68c7e2e2659897d8bce932cc8afe25b2a59e53155550dcd1ba22c3",
+    "bytes": 84072,
+    "priority": "pulse"
+  },
+  {
+    "date": "20250103",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202501/03/20250103_1.csv",
+    "rows": 794,
+    "sha256": "61e0961356e1754bd96f4159ae890c0bbdd1124dae6acad5ed88cffe71742c89",
+    "bytes": 77652,
+    "priority": "pulse"
+  },
+  {
+    "date": "20250207",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202502/07/20250207_1.csv",
+    "rows": 784,
+    "sha256": "53b374d930fcde5f0d4b679c16aa8b559d42e0b183519cb56ccefe8fe273ddf7",
+    "bytes": 75956,
+    "priority": "pulse"
+  },
+  {
+    "date": "20250317",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202503/17/20250317_1.csv",
+    "rows": 808,
+    "sha256": "3b844662c7a16f41ab74c4a305f40505d9f2d79d75dd02791af8c3042b151981",
+    "bytes": 61334,
+    "priority": "pulse"
+  },
+  {
+    "date": "20250403",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202504/03/20250403_1.csv",
+    "rows": 720,
+    "sha256": "5e6564499ab1be61fa9613949f4e162963976cc3586b2c0273fa3a8e62e40f37",
+    "bytes": 55086,
+    "priority": "pulse"
+  },
+  {
+    "date": "20250625",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202506/25/20250625_1.csv",
+    "rows": 644,
+    "sha256": "565e20b70939e0e8e6dd6e6ed9544d1786a101a2cb389101915488b0712eb032",
+    "bytes": 50217,
+    "priority": "pulse"
+  },
+  {
+    "date": "20250822",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202508/22/20250822_1.csv",
+    "rows": 750,
+    "sha256": "fb9a1a9b1bcc134ba22a92b94ed31015b1f70c4dd05ccd2e4d31cd75db47479f",
+    "bytes": 59311,
+    "priority": "pulse"
+  },
+  {
+    "date": "20250829",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202508/29/20250829_1.csv",
+    "rows": 826,
+    "sha256": "c358ae59accb87bfdfe547e9540e06f7ffb8cc747a4b2ea2ef98be8b4fc22ec8",
+    "bytes": 65041,
+    "priority": "pulse"
+  },
+  {
+    "date": "20250911",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202509/11/20250911_1.csv",
+    "rows": 834,
+    "sha256": "bc40601d54996f53f8a4032e584d6fb54ea45b6639b813d05916b924e28a8df1",
+    "bytes": 65608,
+    "priority": "pulse"
+  },
+  {
+    "date": "20251024",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202510/24/20251024_1.csv",
+    "rows": 724,
+    "sha256": "8e5ea92fff3a6a384b4e1843624e3dbcb96240a31a614eb66ce55e609763c5c5",
+    "bytes": 56833,
+    "priority": "pulse"
+  },
+  {
+    "date": "20251121",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202511/21/20251121_1.csv",
+    "rows": 750,
+    "sha256": "199c0b5ec93441ace0969f37d8700bb3563ba00df6846f080855870f36b1f408",
+    "bytes": 59135,
+    "priority": "pulse"
+  },
+  {
+    "date": "20260106",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202601/06/20260106_1.csv",
+    "rows": 704,
+    "sha256": "a6eb7179f9d7df6788ad1390dbdcce363f8abf0098cbdb2965d40c33fddec6f6",
+    "bytes": 56166,
+    "priority": "pulse"
+  },
+  {
+    "date": "20260323",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202603/23/20260323_1.csv",
+    "rows": 686,
+    "sha256": "fe49d94aa69dd810fe539797e18a0559a0654649b99a792db30bd631a467aab3",
+    "bytes": 56199,
+    "priority": "pulse"
+  },
+  {
+    "date": "20260409",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202604/09/20260409_1.csv",
+    "rows": 744,
+    "sha256": "f78b67e4e547f478d81d39cdcdbdc005f0b9cab9f0af5d2268c4af9a2c4ff1f9",
+    "bytes": 58255,
+    "priority": "pulse"
+  },
+  {
+    "date": "20260430",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202604/30/20260430_1.csv",
+    "rows": 724,
+    "sha256": "e2325c1d0147f866a97c7986529f83ba750e9c5fbbbba9e0a74ee4552921a093",
+    "bytes": 56278,
+    "priority": "pulse"
+  },
+  {
+    "date": "20260525",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202605/25/20260525_1.csv",
+    "rows": 740,
+    "sha256": "85762f7fb23706ac00772795ad5ed5d8e1d513b27dd349a4d738e4d8f8bf3783",
+    "bytes": 58504,
+    "priority": "pulse"
+  },
+  {
+    "date": "20260608",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202606/08/20260608_1.csv",
+    "rows": 748,
+    "sha256": "59f35c36030ad24e31ebfffa0b1c1078fb425c7613ff2966da7960b21c8f1f88",
+    "bytes": 60396,
+    "priority": "pulse"
+  },
+  {
+    "date": "20260708",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202607/08/20260708_1.csv",
+    "rows": 710,
+    "sha256": "4cb8445eea878ff946bd4ca0e80eb1b37dd2011f0b39355c0e7271780ad5df5a",
+    "bytes": 56866,
+    "priority": "pulse"
+  },
+  {
+    "date": "20260728",
+    "url": "http://www.cffex.com.cn/sj/hqsj/rtj/202607/28/20260728_1.csv",
+    "rows": 760,
+    "sha256": "d69d496d92ef216e61187bafb76d7224824932be1aa24993b49840f3e99da8cb",
+    "bytes": 61009,
+    "priority": "pulse"
+  }
+]

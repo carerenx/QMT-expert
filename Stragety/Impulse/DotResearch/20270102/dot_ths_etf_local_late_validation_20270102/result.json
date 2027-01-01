@@ -1,0 +1,10 @@
+{
+  "common_actual_days": 44,
+  "candidate_events": 1,
+  "distinct_dates": 1,
+  "paths": 8,
+  "actual_fills": 39,
+  "settled": 8,
+  "invalid_avg_fills": 0,
+  "clock_certain_cash_dates": 24
+}

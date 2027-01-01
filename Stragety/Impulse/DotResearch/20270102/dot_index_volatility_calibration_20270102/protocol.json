@@ -1,0 +1,6 @@
+{
+  "target": "actual underlying CSI300 index, next 30 natural days realized variance annualized 365/30, not ETF; verified source, 2 exchange conflict dates quarantined",
+  "models": "trail20, actual implied variance, implied variance scaled to past QLIKE-optimal factor, ridge log-HAR price, same HAR past-only QLIKE calibration, same HAR+IV and calibration, fixed 50/50 calibrated combination",
+  "calibration": "c = mean(actual historical variance / fitted forecast), training only; annual frozen 2022+ with full 30day label embargo; same complete test dates",
+  "metrics": "QLIKE proper conditional second moment, log MSE, MAE, ROC for realized risk exceeding prior 60-day median; paired 20/60 day blocks"
+}
