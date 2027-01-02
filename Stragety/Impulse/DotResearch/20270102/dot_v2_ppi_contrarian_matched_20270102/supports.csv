@@ -1,0 +1,9 @@
+source,offset,mode,combinations,distinct_controls
+old_proxy,0,year_exact,8,7
+old_proxy,0,year_trend,1,0
+old_proxy,5,year_exact,8,7
+old_proxy,5,year_trend,1,0
+recent_actual,0,year_exact,1440,16
+recent_actual,0,year_trend,12,11
+recent_actual,5,year_exact,1440,16
+recent_actual,5,year_trend,12,11

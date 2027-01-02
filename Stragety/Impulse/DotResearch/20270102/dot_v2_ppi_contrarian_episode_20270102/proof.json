@@ -1,0 +1,9 @@
+{
+  "account_groups": 12,
+  "episode_rows": 150,
+  "relative_checks": 36,
+  "leave_one_checks": 450,
+  "maxerr": 0.0,
+  "daily_sha": "19d09fbe506d0d8dfca866e525197d51a4c9918e05cf3b50f2723a32063e78b3",
+  "not_new_backtest": true
+}

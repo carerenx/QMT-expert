@@ -1,0 +1,15 @@
+{
+  "accounts": 840,
+  "daily": 1416660,
+  "fills": 22021,
+  "states": {
+    "appreciation": 984,
+    "global_dollar": 373,
+    "china_specific": 280,
+    "mixed": 60
+  },
+  "source_sha": "f6a468cee4af63f93dbe43c4c7652b75c0ea9f2e3178c9e6afe6ae79b0a68271",
+  "maxerr": 1.4551915228366852e-11,
+  "prefix_future_test": true,
+  "all20_phases": true
+}

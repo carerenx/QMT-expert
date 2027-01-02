@@ -863,3 +863,9 @@ Study 468: 381 official H10 weekly release vintages, 1890 unique dates, original
 Study 469: Older 61 original monthly PPI release vintages, 35 direct table matches, dedicated independent historical source. [Source and Python](20270102/dot_v2_nbs_ppi_older_vintage_20270102/report.md).
 
 Study 470: Sample-discovered negative/falling PPI contrarian rule, independent 2015-19 proxy and actual 2020-26, 240 accounts; compelling recent contrast but timing/trim fail. [Python and report](20270102/dot_v2_ppi_contrarian_independent_20270102/report.md).
+
+Study 471: H10 China-specific relative currency stress gate, 840 accounts/1416660 actual rows; all three ETF medians under passive. [Python and report](20270102/dot_v2_h10_specific_fx_state_20270102/report.md).
+
+Study 472: PPI contrarian exact risk-day/switch/year and local-trend matched controls, 204 accounts; old independent matched effect negative. [Python and report](20270102/dot_v2_ppi_contrarian_matched_20270102/report.md).
+
+Study 473: PPI state contiguous episode attribution, 12 groups; only 3 earlier/9 recent events, advantage primarily cash-off intervals. [Python and report](20270102/dot_v2_ppi_contrarian_episode_20270102/report.md).

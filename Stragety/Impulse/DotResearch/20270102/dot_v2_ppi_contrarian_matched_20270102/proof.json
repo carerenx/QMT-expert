@@ -1,0 +1,8 @@
+{
+  "accounts": 204,
+  "days": 320700,
+  "fills": 3169,
+  "maxerr": 1.4551915228366852e-11,
+  "retrospective_noncausal": true,
+  "exact_planned_exposure_days_and_switches": true
+}

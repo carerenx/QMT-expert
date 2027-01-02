@@ -813,3 +813,9 @@ Study 468: 381/381 official H10 releases; 1905 dated version rows, 1890 unique o
 Study 469: 61 contemporaneous NBS PPI release months, 35 direct table crosschecks 70/70 values, 26 single-source caveat.
 
 Study 470: 2be06c3 frozen, 240 accounts, 343200 daily rows, 40116 corrected 467 ledger exact. Earlier disjoint proxy and recent actual not robust after trim.
+
+Study 471: 520c742 prereg, 840 accounts, 22021 fills, no primary robust advantage.
+
+Study 472: eb55a11 prereg, be3e78f imports, 204 controls and 320700 rows; earlier matched timing evidence rejected.
+
+Study 473: 9cc73fa prereg, 150 episode rows/450 leave-one checks; concentration and inactive avoidance explained.
