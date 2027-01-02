@@ -1,0 +1,11 @@
+{
+  "source_events": 156,
+  "accounts": 4368,
+  "fills": 9612,
+  "unsettled": 0,
+  "unfilled": 56,
+  "common_settled": 4368,
+  "source_sha": "32722c4ef8172e3690538edc3b3100fcac546035e5a52a2a4091d34b36503f2f",
+  "actual_5min": true,
+  "oracle_not_executable": true
+}

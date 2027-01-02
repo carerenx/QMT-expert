@@ -968,3 +968,5 @@ Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candid
 551 strict matched expiry OI risk compression limited to few supported HO/MO late pairs, directional no edge.
 
 550 exact attribution15600 pairs3840 primary reproduction15.37m matched days; no robust fee-rescued adoption.
+
+552 actual4368 event accounts9612 fills,56 no fills as cash, zero unsettled; reject.

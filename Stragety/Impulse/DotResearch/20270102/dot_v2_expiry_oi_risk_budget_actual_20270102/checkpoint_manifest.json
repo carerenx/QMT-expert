@@ -1,0 +1,72 @@
+[
+  {
+    "file": "510300_repair_matrix.npz",
+    "bytes": 6645,
+    "sha256": "50F029F7CE84FDC281528FF41095B1017A1699496C99B9F0E91835730F6733AA"
+  },
+  {
+    "file": "510500_repair_matrix.npz",
+    "bytes": 22267,
+    "sha256": "CEEA840D727EF73740B857BDC5F6A3FFA53578CC9B4707BD797D75B48C6111B4"
+  },
+  {
+    "file": "actual_source_audit.csv",
+    "bytes": 372,
+    "sha256": "25B750AA06D8EBAC07737A13A0A162FF95B8D671F37DA5E48CCC440E400AF889"
+  },
+  {
+    "file": "events.csv",
+    "bytes": 768516,
+    "sha256": "2E52B2E92F82DC5DB42289CEE7938C66DE11DD7B07DDB9DCDB22706F87704CDE"
+  },
+  {
+    "file": "loader_159845.py.txt",
+    "bytes": 4187,
+    "sha256": "729F3714B0193020E15B3159C69A97CB8AF5428CDCCB70D26E8EB2074B10B87D"
+  },
+  {
+    "file": "orders.csv",
+    "bytes": 923860,
+    "sha256": "C4167539010E483E17B7F8D839AF6D4E69C17C7FD5BE05667B222CCA0D348771"
+  },
+  {
+    "file": "paired.csv",
+    "bytes": 10370,
+    "sha256": "79A16CF35C59C49428DA4D0F822C3307905650120C5A133DC24B91432B146F11"
+  },
+  {
+    "file": "proof.json",
+    "bytes": 275,
+    "sha256": "B1420F96EBB5B3D643C560702C47ACDD49BCC440B0FC7064805BE3C9D89C3D52"
+  },
+  {
+    "file": "protocol.md",
+    "bytes": 1206,
+    "sha256": "77C95BF164C82EA42A0371AA011F2CC4DF7A0B660FF16584ADFCD185564642EF"
+  },
+  {
+    "file": "report.md",
+    "bytes": 1405,
+    "sha256": "82E96A54E71A6186F6F4C6AD65ED4040E29D63A0138E7A7313C9D39C240001AB"
+  },
+  {
+    "file": "source_recovery_proof.json",
+    "bytes": 720,
+    "sha256": "8D5EE0DEA07D2564CCDDDF6B7F35F5613494F9F5B6B167AF2778BB0922F29145"
+  },
+  {
+    "file": "source_recovery.csv",
+    "bytes": 7149,
+    "sha256": "7AE29D8E37A984DBA9ACA64D2D8D2E806E31805FFBB515AADCC68FAF0BA693EB"
+  },
+  {
+    "file": "strategy.py",
+    "bytes": 6097,
+    "sha256": "32A9C14F82B8ED81AC34D5C8194E7CB9C18847F477BDFBCC22A52B84C0AAB249"
+  },
+  {
+    "file": "summary.csv",
+    "bytes": 26425,
+    "sha256": "73BC423EA33D84216B3B69EF5CE7A5665FE6E3EB37A616BABE8970F3CD3017C5"
+  }
+]

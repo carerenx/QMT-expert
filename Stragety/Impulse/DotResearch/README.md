@@ -1025,3 +1025,5 @@ Study 549 official OI expiry state 892306 rows,156 events, raw risk compression 
 Study 551 strict matched expiry OI risk compression limited to few supported HO/MO late pairs, directional no edge. [Python and evidence](20270102/dot_v2_expiry_oi_matched_risk_20270102/report.md).
 
 Study 550: 15600 actual risk-target pairs15369400 matched days, fee addback fails robust stronger controls. [Python and evidence](20270102/dot_v2_forecast_target_actual_attribution_20270102/report.md).
+
+Study 552: Actual expiry OI risk budget156 events4368 accounts9612 fills, all settled, no robust trade gain. [Python and evidence](20270102/dot_v2_expiry_oi_risk_budget_actual_20270102/report.md).
