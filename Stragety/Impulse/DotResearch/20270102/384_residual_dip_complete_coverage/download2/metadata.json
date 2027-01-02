@@ -1,0 +1,62 @@
+[
+  {
+    "type": "file",
+    "oid": "57331f843a88eb07fbec1d99e4d4281ad7480db0",
+    "size": 4420099,
+    "lfs": {
+      "oid": "1011cead352253d82100535ae3202d1431a81ee43b229a67783eee4c84c6e713",
+      "size": 4420099,
+      "pointerSize": 132
+    },
+    "xetHash": "8ec60c9d55a26b5b9bfafed81cc800e1d08aba605c385ae22531649b7ca39fea",
+    "path": "data/stock_1m/SH/603529.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "31fc5ec35aaeea3be46bc37a06fa25eac2dc928d",
+    "size": 11833214,
+    "lfs": {
+      "oid": "e22bfdb95b86459b2cb77f1f383fadd6b9ac6575ab0fd2df9216dc833b9b9b42",
+      "size": 11833214,
+      "pointerSize": 133
+    },
+    "xetHash": "8c51b1958515ace4ae5d4aa3177eb6b588f2e73881b3c0aec70c91544b511a43",
+    "path": "data/stock_1m/SZ/002065.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "15318edb93072816fbeb4c51b702543e04a298a2",
+    "size": 12712563,
+    "lfs": {
+      "oid": "ae6aa1ce77509338c8ccf8bdd2499e092170579bbae0768f05d482bbbf3c7d37",
+      "size": 12712563,
+      "pointerSize": 133
+    },
+    "xetHash": "2ccc537da3d02670b256a65ecbb6980f79c5abdc664b6cee2462e61830ddffbc",
+    "path": "data/stock_1m/SZ/002326.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "ae786a4485f4341f6bedca4150369f3c257e3f9e",
+    "size": 13991667,
+    "lfs": {
+      "oid": "6948b9976afbca38f44d3ebce29f7fe2cc9b415ee7f11212e77051803858c092",
+      "size": 13991667,
+      "pointerSize": 133
+    },
+    "xetHash": "440862e585a6f04e17ee2826043248c1d3d43f46925219a02ff8cc48828f91c5",
+    "path": "data/stock_1m/SZ/002353.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "23ba3fcdd6c456df0de9b702c24e5191157a33c5",
+    "size": 9589446,
+    "lfs": {
+      "oid": "4c7e76e08861679f03077f4a04fe00215459277ecd311c88f20ee611aa88041e",
+      "size": 9589446,
+      "pointerSize": 132
+    },
+    "xetHash": "7358bd980ae69fc0ce106ce904095eacd5b759c6de1b661b582e6e8c13341fcd",
+    "path": "data/stock_1m/SZ/002756.parquet"
+  }
+]

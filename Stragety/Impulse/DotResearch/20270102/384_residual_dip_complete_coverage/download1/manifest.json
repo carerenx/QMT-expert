@@ -1,0 +1,154 @@
+[
+  {
+    "symbol": "sh.600039",
+    "path": "data/stock_1m/SH/600039.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 11094897,
+    "raw_sha": "b9ecd1b6e274d47faa3300669514e35c598e3e77fcf73c37aa3c7eed8162c0b5",
+    "wanted_dates": [
+      "2024-11-07",
+      "2024-11-13"
+    ],
+    "actual_dates": [
+      "2024-11-07",
+      "2024-11-13"
+    ],
+    "rows": 482,
+    "window_sha": "56c3859ed6b43fffce299a242e2eade90574c8d88016c71d804e83903ad81041"
+  },
+  {
+    "symbol": "sh.600737",
+    "path": "data/stock_1m/SH/600737.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 11815409,
+    "raw_sha": "ab22af5f1336d29cb36a037ee97b77358ec3ce98e8ae10ee46f1865a1799114e",
+    "wanted_dates": [
+      "2025-12-01"
+    ],
+    "actual_dates": [
+      "2025-12-01"
+    ],
+    "rows": 241,
+    "window_sha": "b49618167061f7d63c3d00b7d4c7d5a4dd5283820f175253444d0ac4c3ac2fa8"
+  },
+  {
+    "symbol": "sh.600918",
+    "path": "data/stock_1m/SH/600918.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 4253617,
+    "raw_sha": "d003ad58b15079ecb573cd4f979c9d929d50d0296c3ec9d1aa0f2ea0d628d840",
+    "wanted_dates": [
+      "2023-09-05"
+    ],
+    "actual_dates": [
+      "2023-09-05"
+    ],
+    "rows": 241,
+    "window_sha": "76df5ad4453f27a85185e764ba126ef98c59ea7edf44819503d56b69689a46a5"
+  },
+  {
+    "symbol": "sh.603650",
+    "path": "data/stock_1m/SH/603650.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 7070154,
+    "raw_sha": "6e7bea6bebb8eb605add564af83268444960cb477dc96cc5e2aac389d230282a",
+    "wanted_dates": [
+      "2025-12-08"
+    ],
+    "actual_dates": [
+      "2025-12-08"
+    ],
+    "rows": 241,
+    "window_sha": "45af908ebaabc88f98275325be17a89cdb0eecbb242aaa92e67272051935767e"
+  },
+  {
+    "symbol": "sz.000983",
+    "path": "data/stock_1m/SZ/000983.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 12511990,
+    "raw_sha": "8435d4a58d9f69fff2eed702a732df535b84824fafcc3a7991fc4021c7ced9c4",
+    "wanted_dates": [
+      "2023-12-05"
+    ],
+    "actual_dates": [
+      "2023-12-05"
+    ],
+    "rows": 241,
+    "window_sha": "dab7c62ff5a5965547865c0687ddfb99058acf3f356a924267c7282f472b366b"
+  },
+  {
+    "symbol": "sz.001203",
+    "path": "data/stock_1m/SZ/001203.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 3882871,
+    "raw_sha": "a383bdc94881eeacdaa7585a936b4a32cccf7bdfca5d205ee81e012f2369c270",
+    "wanted_dates": [
+      "2024-11-21"
+    ],
+    "actual_dates": [
+      "2024-11-21"
+    ],
+    "rows": 241,
+    "window_sha": "f1db2a952d0716ea66122a3a769f2da52b958cbdb9c02e02d70296751bd80ddc"
+  },
+  {
+    "symbol": "sz.002025",
+    "path": "data/stock_1m/SZ/002025.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 13573523,
+    "raw_sha": "32b7c4254303081264e754366ca27ee99a256a289c9d19d17a3b92fa33494d6c",
+    "wanted_dates": [
+      "2026-03-24"
+    ],
+    "actual_dates": [
+      "2026-03-24"
+    ],
+    "rows": 241,
+    "window_sha": "1802af1231fbc35756381413b46833d4af5c0cd25199c9db90a56772db53a98e"
+  },
+  {
+    "symbol": "sz.002459",
+    "path": "data/stock_1m/SZ/002459.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 12359712,
+    "raw_sha": "a47fd220dca2c361dddc3b8b4a6c53738099782ca6954440ab1576c69928b6c6",
+    "wanted_dates": [
+      "2024-09-13"
+    ],
+    "actual_dates": [
+      "2024-09-13"
+    ],
+    "rows": 241,
+    "window_sha": "30ca180e42e3a4477afdf82833b04abae53a81eab073e75ad7dd7795a0331dce"
+  },
+  {
+    "symbol": "sz.002595",
+    "path": "data/stock_1m/SZ/002595.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 11698246,
+    "raw_sha": "844125b72ef566d0b53944188220d62cbe3ce41673c67dd30490fe87ef2fe389",
+    "wanted_dates": [
+      "2025-01-06"
+    ],
+    "actual_dates": [
+      "2025-01-06"
+    ],
+    "rows": 241,
+    "window_sha": "972f108c81b6dd8f2f80ea18c33f887d68e3e3cb1f8706c09adcbc75c5355d67"
+  },
+  {
+    "symbol": "sz.002865",
+    "path": "data/stock_1m/SZ/002865.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 8326917,
+    "raw_sha": "9a1571e547774715402b021f9d52e083116cd086992bd254d8af912e5cf7f5d9",
+    "wanted_dates": [
+      "2024-01-15"
+    ],
+    "actual_dates": [
+      "2024-01-15"
+    ],
+    "rows": 241,
+    "window_sha": "70874cca853319221a78cefb98342fe67806887cccd56296b41f953802828105"
+  }
+]

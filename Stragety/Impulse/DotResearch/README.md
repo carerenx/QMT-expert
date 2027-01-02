@@ -770,3 +770,4 @@ Study 381: Hash-verified missing raw official trade/ST/reference evidence; fresh
 Study 382: PIT beta-residual resilience alternative to high-vol dip ranking; promising daily proxy, requires frozen actual-minute validation. [Python, report and evidence](20270102/dot_v2_pit_residual_dip_screen_20270102/report.md).
 
 Study 383: Actual minute residual dip fails proxy-to-execution validation. [Python, report and evidence](20270102/383_residual_dip_actual_minute/report.md).
+Study 384: All 25 matched residual dip dates recovered; dependency-scoped ETF gate proved exactly invariant, actual edge weak and not accepted. [Python, report and evidence](20270102/384_residual_dip_complete_coverage/report.md).
