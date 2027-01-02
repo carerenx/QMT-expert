@@ -1,0 +1,12 @@
+date,group,capital,mode,selected,blocked_symbol,reason,rank
+2025-02-10,zz500,30000,jump,4,sh.603298,unknown_quote,8
+2025-08-25,zz500,50000,jump,4,sh.603486,unknown_quote,5
+2025-09-12,zz500,30000,jump,4,sz.002195,unknown_quote,8
+2025-11-24,zz500,30000,dip,3,sh.601611,unknown_quote,6
+2025-11-24,zz500,50000,dip,4,sh.601611,unknown_quote,6
+2026-01-07,zz500,30000,jump,4,sz.000657,unknown_quote,9
+2026-07-09,zz500,30000,dip,2,sh.600909,unknown_quote,11
+2026-10-09,zz500,30000,dip,4,sh.600707,unknown_quote,8
+2026-10-27,zz500,30000,dip,4,sh.600032,unknown_quote,9
+2026-11-19,zz500,30000,dip,1,sh.600601,unknown_quote,10
+2026-11-19,zz500,50000,dip,2,sz.002008,unknown_quote,9

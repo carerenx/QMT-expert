@@ -1,0 +1,44 @@
+[
+  {
+    "symbol": "sh.600707",
+    "date": "2026-10-09",
+    "rows": 0,
+    "raw_sha": "1abed9e9784caa87498a6f16e7d73ee2b5a1af5fb6a99a358c63e8ca565f53b4",
+    "file": "sh.600707_2026-10-09.json"
+  },
+  {
+    "symbol": "sh.600032",
+    "date": "2026-10-27",
+    "rows": 0,
+    "raw_sha": "9ee3e417c128fe98a8aae36a05684941725ef4465fadbd90ff5c30b2893d9b2e",
+    "file": "sh.600032_2026-10-27.json"
+  },
+  {
+    "symbol": "sh.600601",
+    "date": "2026-11-19",
+    "rows": 241,
+    "raw_sha": "03adb582758eb4a421116cf216cf533c78771ecc9eab10f8787416da539f8e80",
+    "file": "sh.600601_2026-11-19.json"
+  },
+  {
+    "symbol": "sz.002008",
+    "date": "2026-11-19",
+    "rows": 241,
+    "raw_sha": "08165b93c1b5702b1870ce574e48b6ade0e2fac3dcb498b26a6b1d150980a368",
+    "file": "sz.002008_2026-11-19.json"
+  },
+  {
+    "symbol": "sz.000559",
+    "date": "2026-11-19",
+    "rows": 241,
+    "raw_sha": "22836545508ef4b09fe51242c50565e306d0e95b2ac9397ff5c7ae4dc14907e4",
+    "file": "sz.000559_2026-11-19.json"
+  },
+  {
+    "symbol": "sh.600105",
+    "date": "2026-11-19",
+    "rows": 241,
+    "raw_sha": "f322daea3c697f9df5e916f07a0f06fe8949808312f9dd273204b988d19e8633",
+    "file": "sh.600105_2026-11-19.json"
+  }
+]

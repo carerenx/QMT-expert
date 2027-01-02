@@ -732,3 +732,4 @@ Study 392: Interleaved bond and stock fills eliminate missed-pulse bias; reconst
 Study 393: Causal roundtrip-cost hurdle suppresses negative idle bond trades; no validated profit. [Python, report and evidence](20270102/dot_v2_pulse_bond_cost_hurdle_20270102/report.md).
 Study 394: Fixed state-specific stock buy authorization expiry; 3420 actual paths, slight risk reduction but no robust returns. [Python, report and evidence](20270102/dot_v2_pulse_entry_deadline_20270102/report.md).
 Study 395: Ranked lot-aware initial budget increases feasible actual seats but not robust returns. [Python, report and evidence](20270102/dot_v2_pulse_lot_coverage_budget_20270102/report.md).
+Study 396: Pre-outcome frozen actual-quote affordable selection resolves 92/96 groups; forward validation pending. [Python, report and frozen evidence](20270102/dot_v2_pulse_affordable_rank_selection_20270102/report.md).

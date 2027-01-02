@@ -1,0 +1,5 @@
+date,group,capital,mode,selected,blocked_symbol,reason,rank
+2025-08-25,zz500,50000,jump,4,sh.603486,unknown_quote,5
+2026-10-09,zz500,30000,dip,4,sh.600707,unknown_quote,8
+2026-10-27,zz500,30000,dip,4,sh.600032,unknown_quote,9
+2026-11-19,zz500,30000,dip,4,sz.002126,unknown_quote,17
