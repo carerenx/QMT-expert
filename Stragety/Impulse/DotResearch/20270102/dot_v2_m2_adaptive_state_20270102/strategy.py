@@ -8,7 +8,7 @@ POLICIES=("adaptive","relative_only","state_blind","m2","lagged","complement","l
 def module(p):
  s=importlib.util.spec_from_file_location("base",p);m=importlib.util.module_from_spec(s);s.loader.exec_module(m);return m
 def adaptive(E,adj):
- e=E.copy().reset_index(drop=True);q=np.log(adj[["510300","510500"]]).mean(1).reindex(e.signal_date).to_numpy();assert np.isfinite(q).all()
+ e=E.copy().reset_index(drop=True);q=np.log(adj[["510300","510500"]]).mean(axis=1).reindex(e.signal_date).to_numpy();assert np.isfinite(q).all()
  states=e.condition.to_numpy(bool);rows=[]
  for i in range(len(e)):
   # Label k matures at signal k+1; current close known, trades only next day.
@@ -16,7 +16,7 @@ def adaptive(E,adj):
   vals={};n={};se={}
   for v in (False,True):
    a=ret[st==v];n[v]=len(a);vals[v]=float(a.mean()) if len(a) else np.nan;se[v]=float(a.std(ddof=1)/np.sqrt(len(a))) if len(a)>1 else np.nan
-  full=(len(k)==24 and min(n.values())>=6);bad=None;relative=True;active=True;blind=True
+  full=(len(k)==24 and min(n.values())>=6);bad=-1;relative=True;active=True;blind=True
   if len(k)==24:
    blind=not(float(ret.mean()+ret.std(ddof=1)/np.sqrt(len(ret)))<0)
   if full:
