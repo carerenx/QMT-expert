@@ -809,3 +809,5 @@ Study 466: 252 official pages; 84 months, 336 exact headline crosschecks. Source
 Study 467: 45b54e2 prereg, 16d04e7 comparator-column repair; 168 actual accounts 280812 days; rejected contraction gate.
 
 Study 468: 381/381 official H10 releases; 1905 dated version rows, 1890 unique observations, 6 conservative-date corrections. Raw local, FRED crosscheck and provenance uploaded.
+
+Study 469: 61 contemporaneous NBS PPI release months, 35 direct table crosschecks 70/70 values, 26 single-source caveat.

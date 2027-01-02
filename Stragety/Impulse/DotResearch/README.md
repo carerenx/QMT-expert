@@ -859,3 +859,5 @@ Study 466: NBS 84 contemporaneous CPI/PPI months, 168 original direct tables plu
 Study 467: NBS CPI/PPI inflation cycle, 168 actual accounts, contraction cash gate rejected; accidental inverse only exploratory needing independent proof. [Python and report](20270102/dot_v2_cpi_ppi_inflation_cycle_20270102/report.md).
 
 Study 468: 381 official H10 weekly release vintages, 1890 unique dates, original-vs-current broad USD revisions extensive. [Source and Python](20270102/dot_v2_h10_currency_vintage_20270102/report.md).
+
+Study 469: Older 61 original monthly PPI release vintages, 35 direct table matches, dedicated independent historical source. [Source and Python](20270102/dot_v2_nbs_ppi_older_vintage_20270102/report.md).
