@@ -1,0 +1,56 @@
+[
+  {
+    "name": "dgs2_fred",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2019-01-01&coed=2026-12-31",
+    "status": 200,
+    "bytes": 33050,
+    "sha256": "1c195099c02abe2babc7c43a5b2fe7e14b2599f7f557d1df2d87eb0379d1dba0",
+    "rows": 2086,
+    "columns": [
+      "observation_date",
+      "DGS2"
+    ],
+    "first": "2019-01-02",
+    "last": "2026-12-30"
+  },
+  {
+    "name": "dgs10_fred",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2019-01-01&coed=2026-12-31",
+    "status": 200,
+    "bytes": 33051,
+    "sha256": "39c9ac86f12e67ab5b48d79826dfb90d94909c6d657d356b92f6b9c3876dc7fb",
+    "rows": 2086,
+    "columns": [
+      "observation_date",
+      "DGS10"
+    ],
+    "first": "2019-01-02",
+    "last": "2026-12-30"
+  },
+  {
+    "name": "treasury_archive",
+    "url": "https://home.treasury.gov/system/files/276/yield-curve-rates-1990-2024.csv",
+    "status": 200,
+    "bytes": 555456,
+    "sha256": "258a594eb64e9d21d9e8574b0b8580b0a5230dce56bb284ec6aa49a9a260897f",
+    "rows": 8757,
+    "columns": [
+      "Date",
+      "1 Mo",
+      "2 Mo",
+      "3 Mo",
+      "4 Mo",
+      "6 Mo",
+      "1 Yr",
+      "2 Yr",
+      "3 Yr",
+      "5 Yr",
+      "7 Yr",
+      "10 Yr",
+      "20 Yr",
+      "30 Yr"
+    ],
+    "first": "12/31/24",
+    "last": "1/2/90"
+  }
+]
