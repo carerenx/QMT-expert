@@ -1,0 +1,12 @@
+{
+  "actual_accounts": 288,
+  "actual_days": 69696,
+  "actual_fills": 2641,
+  "baseline_exact_rows": 46464,
+  "decisions": 3600,
+  "max_ledger_error": 0.0,
+  "prefix": true,
+  "future_mutation": true,
+  "matrix_sha": "6f7a84f4916a37a38e7e80ab081331d78ce7f7ceb68b66fd1f362ad2203dafd8",
+  "actual_dates": 242
+}
