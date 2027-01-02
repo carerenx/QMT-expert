@@ -1,0 +1,10 @@
+{
+  "events": 40,
+  "prefix_rows": 320,
+  "unknown_quotes": 0,
+  "resolved_dates": 37,
+  "blocked_dates": 3,
+  "baseline_sha": "40fd35480a5d5c6a883b86b22f4a404e833a85bbe21d0c08918844c8e406e8db",
+  "candidate_sha": "eee8ba64a951add5913b0a933a3b9ffd33b1402f0265069fc1fb3a0d23b42b56",
+  "signal_audit_sha": "a16ab8d0de7ae45d245c23fce828b742d41d006c1be47c301b210b46df11dc79"
+}

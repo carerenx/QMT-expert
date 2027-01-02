@@ -1,0 +1,4 @@
+date,mode,reason,eligible
+2020-02-03,dip,fewer_than_five_eligible,1
+2021-04-20,jump,fewer_than_five_eligible,2
+2026-08-25,dip,fewer_than_five_eligible,2
