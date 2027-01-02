@@ -867,3 +867,7 @@ Study 495: 0874ed7 freeze, 6758 extra observed membership-months, no latest memb
 Study 496: 0be630f freeze,110 accounts157410 days1403 fills; equal overall +12.75logpp CI/trim0, late all5 negative. Not accepted.
 
 Study 497: 4439fde freeze, 66/72 adequately covered relative growth breadth months; six unknown retained.
+
+Study 498: 7df07f2 freeze;130 accounts154570 days1833fills; primary rejected, four-vote comparator not accepted.
+
+Study 499: db25d1d freeze6991c27 dtype;30 accounts35670 rows180 fills11890 exact; no nonidentity controls; independent older required.

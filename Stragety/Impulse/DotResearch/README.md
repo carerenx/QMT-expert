@@ -917,3 +917,7 @@ Study 495: full 5571-code source restores 83/84 months >=90%, median CSI300100% 
 Study 496: low-turnover relative valuation consensus beats equal overall but late period reverses and passive500 wins full sample. [Python and report](20270102/dot_v2_relative_valuation_consensus_rotation_20270102/report.md).
 
 Study 497: relative profit/revenue growth source on prior historical membership; 66/72 months both80% coverage. [Python and audit](20270102/dot_v2_relative_earnings_breadth_source_20270102/report.md).
+
+Study 498: primary earnings breadth fails; predeclared value-growth four-vote persistence shows provisional lead. [Python and report](20270102/dot_v2_relative_earnings_state_rotation_20270102/report.md).
+
+Study 499: strict paired comparator audit; no exact matched alternatives, no CI/trim robustness vs static benchmark. [Python and report](20270102/dot_v2_value_growth_matched_controls_20270102/report.md).

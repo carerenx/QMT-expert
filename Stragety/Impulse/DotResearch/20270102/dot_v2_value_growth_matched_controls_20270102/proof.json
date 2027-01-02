@@ -1,0 +1,9 @@
+{
+  "accounts": 30,
+  "daily": 35670,
+  "fills": 180,
+  "maxerr": 3.183231456205249e-12,
+  "exact_498_candidate_rows": 11890,
+  "retrospective_matched_controls": true,
+  "selected_comparator_not_independent": true
+}
