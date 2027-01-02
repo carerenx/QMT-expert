@@ -647,3 +647,6 @@ Study 357: Executable causal ETF regime strategy v1; fails historical acceptance
 
 Study 358: Executable slow fractional risk-budget regime strategy; not better than simple allocation controls. [Python, report and evidence](20270102/dot_v2_fractional_regime_strategy_20270102/report.md).
 
+
+Study 359: Executable normalized ETF shock/repair strategy; earlier uptrend vs downtrend difference promising but insufficient independent proof. [Python, report and evidence](20270102/dot_v2_standardized_shock_repair_20270102/report.md).
+
