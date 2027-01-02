@@ -1,0 +1,7 @@
+{
+  "paths": 104,
+  "fifo_lots": 775,
+  "dates": 19,
+  "beta_observations": 95,
+  "max_ledger_error": 1.546140993013978e-11
+}
