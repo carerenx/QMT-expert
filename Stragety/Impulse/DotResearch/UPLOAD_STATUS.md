@@ -698,3 +698,6 @@ Study 374: Executable liquidity/capitulation and quiet-selloff state; small expl
 
 Study 375: Point-in-time lower-turnover industry-diversified dispersion rotation; apparent gains mainly cash exposure, matched controls fail. [Python, report and evidence](20270102/dot_v2_pit_dispersion_rotation_20270102/report.md).
 
+
+Study 376: Executable relative index-futures basis ETF rotation; contemporaneous coverage guard and same-active controls, no robust return. [Python, report and evidence](20270102/dot_v2_relative_basis_rotation_20270102/report.md).
+
