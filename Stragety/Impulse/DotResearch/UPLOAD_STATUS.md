@@ -886,3 +886,5 @@ Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candid
 
 504 c98c0f1 freeze bd95c98 unused momentum mechanical;320 accounts381600 rows1720 fills59450 actual71620 proxy exact, reject independent old.
 509 61c53d5 freeze400 accounts567800 rows12022 fills80400 proxy exact, reject.
+
+510 0cb7faf freeze,6 funds145 dates,141 valid groups,126 complete both;290 prior shares exact.

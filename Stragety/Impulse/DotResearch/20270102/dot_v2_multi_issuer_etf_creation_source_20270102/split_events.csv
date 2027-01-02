@@ -1,0 +1,9 @@
+code,date,ratio,source,sha256,official_confirmed_month
+510300,2012-05-11,1:0.3709,https://fundf10.eastmoney.com/fhsp_510300.html,caee13326e6516d35bbe2d7c00bc5b8c8f3ee7e994f377469689f01adb571b7c,False
+510310,2024-09-20,1:0.4998,https://fundf10.eastmoney.com/fhsp_510310.html,9dcb4943d1940cff12836c50bc6c683e89188f68d33f598d7581499968e67c92,True
+510330,2013-01-09,1:0.4093,https://fundf10.eastmoney.com/fhsp_510330.html,74e17eda7f2dad918d06774b99ecc05a9059d345efd66a97cce46f0ac6fb4e36,False
+510500,2022-08-26,1:1.1454,https://fundf10.eastmoney.com/fhsp_510500.html,8dc7aef758dbb9a4c695d90f94178c2d93f6dfcffcbe9bd7391d2a3ebae695ed,True
+510500,2015-04-14,1:0.2803,https://fundf10.eastmoney.com/fhsp_510500.html,8dc7aef758dbb9a4c695d90f94178c2d93f6dfcffcbe9bd7391d2a3ebae695ed,True
+510580,2024-08-30,1:0.2480,https://fundf10.eastmoney.com/fhsp_510580.html,71e55dcb303d89bc4b3d6f59ab2083540045e62926f553a45be7d295b9d4db31,True
+510580,2021-07-16,1:10.0000,https://fundf10.eastmoney.com/fhsp_510580.html,71e55dcb303d89bc4b3d6f59ab2083540045e62926f553a45be7d295b9d4db31,True
+510580,2015-09-09,1:0.1541,https://fundf10.eastmoney.com/fhsp_510580.html,71e55dcb303d89bc4b3d6f59ab2083540045e62926f553a45be7d295b9d4db31,True

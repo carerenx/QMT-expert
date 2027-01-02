@@ -1,0 +1,10 @@
+{
+  "dates": 145,
+  "codes": 6,
+  "same_primary_values_exact": 290,
+  "both_group_min2_valid": 141,
+  "excluded_known_or_extreme": 14,
+  "source_sha": "d87745d36c6e9e0c9f4e3362c6250de408c7bc8dfe1aa73748a7d19c75769ac3",
+  "split_vendor_not_independent_public_source": true,
+  "group_equal_issuer_median_not_aum_flow": true
+}
