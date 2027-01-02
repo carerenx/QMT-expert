@@ -788,3 +788,4 @@ Study 448: c5ab45f prereg, 80 actual accounts, 31 strict source recoveries; stra
 Study 449 exact P&L attribution: 130680 ledger rows, 4991 fills, max error 2.74e-11.
 Study 450 actual: 0aa5d93 prereg, 80 accounts, source proof exact, no promotion.
 Study 451: c917d10 freeze, 72 accounts, 13068 baseline exact, no promotion.
+Study 452: d074d75 prereg, 80 accounts, source proof exact, cash gate phase sensitivity.
