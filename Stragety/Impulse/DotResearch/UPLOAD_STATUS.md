@@ -662,3 +662,6 @@ Study 362: Executable compression-breakout strategy has weak, small-sample evide
 
 Study 363: Independent 2015-2019 daily proxy stress contradicts the prior-uptrend repair gate, despite exact cross-provider OHLC and calibrated 2020+ proxy. [Python, report and evidence](20270102/dot_v2_older_independent_source_20270102/report.md).
 
+
+Study 364: Executable full-market breadth-thrust strategy; breadth measurement stable under cohort omission, but rebound chase fails historical validation. [Python, report and evidence](20270102/dot_v2_market_breadth_thrust_strategy_20270102/report.md).
+
