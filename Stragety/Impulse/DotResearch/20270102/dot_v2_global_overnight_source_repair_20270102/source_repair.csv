@@ -1,0 +1,7 @@
+date,old_strict,new_strict,ohlc_error,volume_rel,amount_rel,invalid_avg,morning_close_max_diff
+2026-12-16,False,True,0.0,9.462567784890297e-08,0.0,False,0.0
+2026-12-17,False,True,0.0,9.183915006261145e-08,0.0,False,0.0
+2026-12-18,False,True,0.0,5.14443692090083e-08,0.0,False,0.0
+2026-12-21,False,True,0.0,5.658094370808442e-08,0.0,False,0.0
+2026-12-22,False,True,0.0,5.582759876610055e-08,0.0,False,0.0
+2026-12-23,False,True,0.0,8.850718691277848e-08,0.0,False,0.0

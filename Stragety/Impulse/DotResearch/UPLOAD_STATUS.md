@@ -783,3 +783,4 @@ Study 443 result: pre-outcome freeze 9802ac8; 72 continuous actual accounts, fai
 Study 444 actual results: prior freeze abd49ad, 192 accounts, failed alpha, quantization mechanism.
 Study 445 actual result: prior freeze 222de36, 288 accounts, exact 46464 benchmark rows, lot-state correction useful mechanically.
 Study 446 actual result: frozen 7e45b98, 84 shocks, 976 reset paths with 968 settled; no primary edge.
+Study 447 actual outcome: bf580ab prereg, 8 recovery paths, 968 old exact, 72 accounts all settled.

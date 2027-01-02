@@ -1,0 +1,8 @@
+{
+  "ths_sha": "b42b0fe9a67ad799e9713823cb924a7a440b77dc5e9ddedca8c5d24d2939b621",
+  "daily_sha": "bf16c56de089e66b40b88f08d4009d9d6442b361e3c1bca3d8727648759feae6",
+  "matrix_sha": "e24257afc462101949c2a9a9ca52d63c68c710c6675dafc5753ece282d76b986",
+  "recovered": 6,
+  "changed_only_exit_window": true,
+  "unchanged_strict": true
+}
