@@ -1,7 +1,7 @@
 """Study514: official original monthly SSE new account openings, not unique investors."""
 from pathlib import Path
 import argparse,hashlib,json,re,time,urllib.request,urllib.parse,html
-import pandas as pd,pypdfium2 as pdf
+import pandas as pd,pypdfium2 as pdf, numpy as np
 BASE="https://www.sse.com.cn";LIST=BASE+"/aboutus/publication/monthly/documents/";REF=BASE+"/aboutus/publication/monthly/investor/";API="https://query.sse.com.cn/commonQuery.do"
 def sha(b):return hashlib.sha256(b).hexdigest()
 def fetch(f,url,ref,delay=.7):
@@ -19,9 +19,11 @@ def parse_pdf(b,month):
   a=pattern.findall(t)
   if any(x[0].replace(".","-")==month for x in a):
    rows.extend((i+1,x) for x in a);break
- d.close();z=[(pg,x) for pg,x in rows if x[0].replace(".","-")==month];assert len(z)==1,(month,len(z),rows[:2])
- pg,x=z[0];y=[float(v.replace(",","")) for v in x[1:]];assert min(y)>=0 and abs(y[0]-y[2]-y[4])<.002 and abs(y[1]-y[3]-y[5])<.002
- return y,pg,rows
+ d.close();z=[(pg,x) for pg,x in rows if x[0].replace(".","-")==month]
+ if len(z)!=1:return [np.nan]*6,None,rows,"parse_missing_or_ambiguous"
+ pg,x=z[0];y=[float(v.replace(",","")) for v in x[1:]]
+ if not(min(y)>=0 and abs(y[0]-y[2]-y[4])<.002 and abs(y[1]-y[3]-y[5])<.002):return [np.nan]*6,pg,rows,"published_row_arithmetic_conflict:"+str(y)
+ return y,pg,rows,"valid"
 def api(o,month,which):
  md=month.replace("-","");sql="COMMON_SSE_TZZ_M_STOCK_ACCT_C" if which=="stock" else "COMMON_SSE_TZZ_M_ALL_ACCT_C"
  q=urllib.parse.urlencode(dict(jsonCallBack="callback",sqlId=sql,isPagination="false",MDATE=md));url=API+"?"+q;b=fetch(o/"raw"/f"{month}_{which}.json",url,REF)
@@ -43,13 +45,13 @@ def main():
  original={};annual={}
  for month in dates:
   url=links[month];b=fetch(o/"raw"/f"{month}.pdf",url,LIST)
-  y,pg,rows=parse_pdf(b,month);original[month]=y
+  y,pg,rows,status=parse_pdf(b,month);original[month]=y
   if month.endswith("-12"):annual.update({x[0].replace(".","-"):[float(v.replace(",","")) for v in x[1:]] for _,x in rows})
-  records.append(dict(month=month,person=y[0],org=y[1],a_person=y[2],a_org=y[3],b_person=y[4],b_org=y[5],source="original_monthly_pdf"))
-  audit.append(dict(month=month,type="pdf",url=url,page=pg,sha256=sha(b)))
+  records.append(dict(month=month,person=y[0],org=y[1],a_person=y[2],a_org=y[3],b_person=y[4],b_org=y[5],source="original_monthly_pdf",status=status))
+  audit.append(dict(month=month,type="pdf",url=url,page=pg,sha256=sha(b),status=status))
   pd.DataFrame(records).to_csv(o/"monthly_partial.csv",index=False);pd.DataFrame(audit).to_csv(o/"source_audit.csv",index=False);print(month,"pdf",pg,flush=True)
  for month,y in original.items():
-  if month in annual:cross.append(dict(month=month,source="original_pdf_vs_december",exact=bool(y==annual[month]),maxdiff=max(abs(a-b) for a,b in zip(y,annual[month]))))
+  if month in annual:cross.append(dict(month=month,source="original_pdf_vs_december",exact=bool(y==annual[month]),maxdiff=max(abs(a-b) for a,b in zip(y,annual[month])) if np.isfinite(y).all() else None))
  original={};annual={}
  for month in pd.period_range("2021-01","2026-11",freq="M").astype(str):
   s,v,url,h=api(o,month,"stock");b,_,u,k=api(o,month,"all")
@@ -59,13 +61,14 @@ def main():
    for a in v:
     if re.fullmatch(r"20\d\d\.\d\d",a["TERM"]):annual[a["TERM"].replace(".","-")]=[float(a[n]) for n in ("PERSON","ORG","A_PERSON","A_ORG","B_PERSON","B_ORG")]
   cross.append(dict(month=month,source="monthly_a_total_rounded_table",exact=abs(y[2]+y[3]-float(b["A_ACCT"]))<.02,maxdiff=abs(y[2]+y[3]-float(b["A_ACCT"]))))
-  records.append(dict(month=month,person=y[0],org=y[1],a_person=y[2],a_org=y[3],b_person=y[4],b_org=y[5],source="same_month_official_api"))
+  records.append(dict(month=month,person=y[0],org=y[1],a_person=y[2],a_org=y[3],b_person=y[4],b_org=y[5],source="same_month_official_api",status="valid"))
   audit.extend([dict(month=month,type="stock_api",url=url,sha256=h),dict(month=month,type="all_api",url=u,sha256=k)])
   pd.DataFrame(records).to_csv(o/"monthly_partial.csv",index=False);pd.DataFrame(audit).to_csv(o/"source_audit.csv",index=False);print(month,"api",flush=True)
  for month,y in original.items():
-  if month in annual:cross.append(dict(month=month,source="month_api_vs_year_end",exact=bool(y==annual[month]),maxdiff=max(abs(a-b) for a,b in zip(y,annual[month]))))
+  if month in annual:cross.append(dict(month=month,source="month_api_vs_year_end",exact=bool(y==annual[month]),maxdiff=max(abs(a-b) for a,b in zip(y,annual[month])) if np.isfinite(y).all() else None))
  t=pd.DataFrame(records);assert len(t)==167 and t.month.is_unique;t.to_csv(o/"monthly_accounts.csv",index=False);pd.DataFrame(audit).to_csv(o/"source_audit.csv",index=False);c=pd.DataFrame(cross);c.to_csv(o/"crosscheck.csv",index=False)
- proof=dict(months=len(t),original_pdf_months=96,same_month_api_months=71,crosscheck=c.groupby("source").exact.agg(["sum","count"]).to_dict("index"),maxdiff=c.groupby("source").maxdiff.max().to_dict(),source_sha=sha((o/"monthly_accounts.csv").read_bytes()),publication="SSE says monthly 15th; use conservative after next month end",definitions="new stock accounts not unique persons; 2015-04 and 2016-10 multi-account policy breaks",historical_revision_caveat=True)
+ proof=dict(months=len(t),valid_months=int(t.a_person.notna().sum()),original_pdf_months=96,same_month_api_months=71,crosscheck=c.groupby("source").exact.agg(["sum","count"]).to_dict("index"),maxdiff=c.groupby("source").maxdiff.max().to_dict(),source_sha=sha((o/"monthly_accounts.csv").read_bytes()),publication="SSE says monthly 15th; use conservative after next month end",definitions="new stock accounts not unique persons; 2015-04 and 2016-10 multi-account policy breaks",historical_revision_caveat=True)
  (o/"proof.json").write_text(json.dumps(proof,indent=2));print(proof)
 if __name__=="__main__":main()
+
 
