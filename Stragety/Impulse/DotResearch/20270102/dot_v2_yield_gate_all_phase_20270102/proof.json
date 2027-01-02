@@ -1,0 +1,12 @@
+{
+  "accounts": 400,
+  "days": 650600,
+  "fills": 7580,
+  "exact_old_rows": 26096,
+  "phases": 20,
+  "decisions": 3272,
+  "source_calendar_exact": true,
+  "maxerr": 1.4551915228366852e-11,
+  "prefix": true,
+  "phase_not_independent": true
+}
