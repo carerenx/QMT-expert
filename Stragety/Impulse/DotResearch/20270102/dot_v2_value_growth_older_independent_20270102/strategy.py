@@ -10,6 +10,7 @@ def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
  p=argparse.ArgumentParser();p.add_argument("--root",type=Path,required=True);p.add_argument("--out",type=Path,required=True);a=p.parse_args();r=a.root;o=a.out
  s=module(r/"dot_v2_relative_earnings_state_rotation_20270102"/"strategy.py");x=module(r/"dot_v2_global_vol_curve_regime_20270102"/"strategy.py");m=module(r/"dot_v2_regime_etf_strategy_20270102"/"strategy.py");style=module(r/"dot_v2_chinabond_credit_style_rotation_20270102"/"strategy.py");base=module(r/"dot_v2_m2_stable_rising_older_independent_20270102"/"strategy.py");z=module(r/"dot_v2_rates_gate_older_independent_20270102"/"strategy.py");older=module(r/"dot_v2_older_independent_source_20270102"/"daily_proxy.py")
+ exec(compile(inspect.getsource(s.schedule).replace('.pct_change(60).iloc[j].idxmax()','.pct_change(60).iloc[j].fillna(0).idxmax()'),"unused_momentum_warmup","exec"),s.__dict__)
  src=r/"dot_v2_older_relative_value_growth_source_20270102"/"relative_monthly.csv";V0=pd.read_csv(src);assert len(V0)==84 and V0.date.iloc[0].startswith("2013") and V0.date.iloc[-1]=="2019-12-31"
  # 498 starts relative growth after 12 elapsed source months; exactly reproduce two-year burn-in.
  V0.loc[:11,[k for k in V0.columns if k in ("profit_improve_gap","revenue_improve_gap","both_improve_gap","positive_profit_gap")]]=np.nan;V0.loc[:11,"valid_growth"]=False
@@ -59,3 +60,4 @@ def main():
  proof=dict(accounts=len(S[S.window=="all"]),daily=len(R),fills=len(O),maxerr=float(R.error.max()),prefix_future_mutation=True,exact_498_actual_rows=exact,exact_fixed_proxy_rows=proxy_exact,source_sha={p.name+str(i):sha(p) for i,p in enumerate((src,p1,p2))},old_proxy_not_actual=True,older_full_historical_finance_coverage_vs_recent_fixed_subset=True)
  (o/"proof.json").write_text(json.dumps(proof,indent=2));print(proof);print(T[(T.capital==50000)&(T.slip==.0015)&(T.window=="all")].round(4).to_string(index=False))
 if __name__=="__main__":main()
+
