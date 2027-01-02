@@ -1,0 +1,10 @@
+{
+  "source_sha": "2baa0f1d800b9c01a00b729a42231d77df5528adddba1924f59aa8140737f4db",
+  "accounts": 60,
+  "days": 101520,
+  "fills": 12179,
+  "intervals": 10170,
+  "unfinished": 24,
+  "prefix": true,
+  "future_mutation": true
+}
