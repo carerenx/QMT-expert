@@ -1,0 +1,9 @@
+# Study 374: liquidity/capitulation state at market breadth oversold
+
+Not accepted; small exploratory quiet-selloff signal. First 5-day positive-return breadth crosses below 20% across actual traded non-ST stock universe. Normalize per-active-stock turnover against prior60 median. Current >=1.5x and extreme-down share >=1% labels capitulation; <=0.8x labels quiet; otherwise ordinary. Fixed 10-session episode lock, five-session hold, next-session actual equity 5m entry. 510300/510500, 2/3/5w, stress, state-only/all baseline, no threshold tuning. Prefix mutation test passed. Hash cohort removal tests alternate breadth measurements, not selection.
+
+Run python strategy.py --root PATH/output/impulse --out PATH/output/study374 (Study357 adjacent loader). 48 accounts, 78,528 day ledgers, 2,376 fills, 2,400 event intervals. All cash, lots and signal-date checks pass. 24 incomplete intervals all 2026-12-28 quiet, kept marked in continuous NAV and excluded from settled statistics. 50 event dates, 49 completed in all arms, one capitulation, 8 completed quiet, 40 ordinary. Leave-one-cohort-out 45–48 matching state labels, 47–48 matching dates, 8–10 quiet, same rare capitulation count.
+
+5w pressure 510300 quiet 8 events mean +0.67%, log-return interval [-0.81,+2.05]%; 510500 +0.42%, [-1.96,+2.46]%; remove best3 both negative. Ordinary -0.49/-0.63%; sole capitulation +1.84/+2.46%, meaningless as inference. Quiet-only continuous annual +1.07/+0.75%, daily DD -5.36/-9.64%, including final marked event; 2024+ only three settled quiet dates, latest one positive. Contrast quiet vs ordinary potentially useful mechanism but not enough evidence, one rare tail state cannot be confidently traded. Small-sample bootstrap endpoints may be degenerate; do not treat as strong confidence. No deployment.
+
+Next: investigate more structural state indicators or independent older full-market breadth data if available. Don't lower the cutoff to manufacture observations.

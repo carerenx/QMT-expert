@@ -692,3 +692,6 @@ Study 372: Prior-close flight-state gate fails transfer from broad ETF to point-
 
 Study 373: PIT strong-stock quiet-pullback architecture fails daily-opening proxy screening across fixed offsets; targets frozen and missing exits disclosed. [Python, report and evidence](20270102/dot_v2_pit_quiet_pullback_stock_20270102/report.md).
 
+
+Study 374: Executable liquidity/capitulation and quiet-selloff state; small exploratory signal, no reliable acceptance evidence. [Python, report and evidence](20270102/dot_v2_liquidity_capitulation_strategy_20270102/report.md).
+
