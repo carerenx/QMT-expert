@@ -1,0 +1,10 @@
+{
+  "daily.csv": {
+    "bytes": 328516196,
+    "sha256": "217c2ea23a55740c78d5c1c89f02a67d69a4a963fa912c9d57fb963d119c0759"
+  },
+  "decisions.csv": {
+    "bytes": 14707753,
+    "sha256": "b56cc4ef8ea067e4a73c69a2e43e2230dc081498fbe4f33d077bb91e48c7328c"
+  }
+}

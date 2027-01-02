@@ -963,3 +963,5 @@ Study 518: IPO supply/market turnover rotation fails recent equal and both stati
 Study 519: 167 official tradable capitalization months; original/API total+float exact overlap. [Python and audit](20270102/dot_v2_sse_monthly_float_cap_source_20270102/report.md).
 
 Study 520: normalized turnover velocity improves old raw amount but loses to fixed/lag; recent fails equal and both static ETFs. [Python and report](20270102/dot_v2_float_turnover_velocity_rotation_20270102/report.md).
+
+Study 521: causal online state conditional premium learns only matured labels; does not beat pooled learner/static/risk parity robustly. [Python and report](20270102/dot_v2_online_conditional_style_premium_20270102/report.md).

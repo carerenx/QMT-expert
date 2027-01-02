@@ -906,3 +906,5 @@ Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candid
 519 4c83371 freeze,167 months, Dec2021 both total/float official source exact.
 
 520 4c83371 freeze,360 accounts511020 rows7474fills80400 exact fixed proxies, reject.
+
+521 f8655e6 freeze,1360 accounts1829640 rows24746fills757880 exact513 zero ledger error, reject.
