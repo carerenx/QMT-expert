@@ -505,3 +505,5 @@ Study 233: 99日原105+ETF真实5分钟质量及新4开轮原股池排名. [Repo
 Study 234: 2026年末真实5分钟四轮宽基脉冲16完整保守模拟. [Report and aggregate evidence](20270102/dot_native_late_true_5m_rounds_20270102/report.md).
 
 Study 235: 41原历史真实一分钟事件在同5分钟执行器上的粒度校准. [Report and aggregate evidence](20270102/dot_native_old_true_5m_calibration_20270102/report.md).
+
+Study 236: 两真正新窄宽度急跌5分钟风险预算及同风险对照. [Report and aggregate evidence](20270102/dot_native_late_5m_breadth_budget_20270102/report.md).
