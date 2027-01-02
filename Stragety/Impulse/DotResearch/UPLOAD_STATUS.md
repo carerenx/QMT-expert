@@ -722,3 +722,4 @@ Study 382: PIT beta-residual resilience alternative to high-vol dip ranking; pro
 Study 383: Actual minute residual dip fails proxy-to-execution validation. [Python, report and evidence](20270102/383_residual_dip_actual_minute/report.md).
 Study 384: All 25 matched residual dip dates recovered; dependency-scoped ETF gate proved exactly invariant, actual edge weak and not accepted. [Python, report and evidence](20270102/384_residual_dip_complete_coverage/report.md).
 Study 385: Prior stock synchronization distinguishes recent small-cap shock responses but fails all-period robustness; causal actual ETF Python. [Python, report and evidence](20270102/dot_v2_market_synchrony_state_20270102/report.md).
+Study 386: Four-state synchrony/trend low-turnover ETF rotation fails same-active controls across both clocks. [Python, report and evidence](20270102/dot_v2_synchrony_trend_rotation_20270102/report.md).

@@ -1,0 +1,9 @@
+{
+  "source_sha": "30bb3f52a81bff2cf46cdf27d904a04f51dfb8807b5938f96f1846c679fd0e78",
+  "accounts": 60,
+  "days": 85200,
+  "fills": 1887,
+  "prefix": true,
+  "future_mutation": true,
+  "decisions": 143
+}
