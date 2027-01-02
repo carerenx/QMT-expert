@@ -689,3 +689,5 @@ Study 353: 三排除股补全后61真实历史轮完整敏感性，急跌方向�
 Study 354: 十二小时阶段归档完整性核验：353报告、219压缩证据、3911路径均可复核. [Report and aggregate evidence](20270102/dot_12h_archive_final_integrity_20270102/report.md).
 
 Study 355: 原108复入敏感性后市场状态绝对收益日历区块复核：急跌仍正但区间不稳，急涨近年弱. [Report and aggregate evidence](20270102/dot_pulse_state_post_provenance_stability_20270102/report.md).
+
+Study 356: 12小时量化策略研究最终总报告：356份档案、历史交付验收清单与六份独立原始证据. [Report and aggregate evidence](20270102/dot_12h_final_acceptance_20270102/report.md).

@@ -1,0 +1,13 @@
+﻿验收项,状态,证据或限制,研究路径
+历史验收替代实盘等待,已确认,本地Trial_readiness只读：19:31:44停止旧观察，不等待新12日,native_readonly_handoff.json
+原始策略真实时间/旧连续账户,部分通过,60/60原历史开轮时钟与实际原分钟风险；非完整新期,../dot_historical_clock_uncertainty_coverage_20270102/report.md
+原固定105股池点时选择,未通过,108全期筛选到105，61轮反事实13日期改变；名单形成历史未认证,../dot_original_pool_exclusion_full_reset_sensitivity_20270102/report.md
+晚段原分钟源完整,部分通过,11/19实际完整原1m；9/22等仅真实5m/价格边界，非原1m,../dot_ths_v312_late_round_20270102/report.md
+动态池真实日资格及参考,研究通过,5703股票日ST活动全匹配、440冻结前收；源价格质量另核,../dot_dynamic_constituent_historical_status_transfer_20270102/report.md
+动态真实分钟及选股收益,未通过,58/96严格互补组，24双池日期均不支持替换；最新14/14资格一致另列,../dot_dynamic_constituent_strict_source_union_20270102/report.md
+模拟执行/款券核对,限定通过,原及独立动态真实路径账误0；未核实实际柜台/经纪商，非实际成交,../dot_dynamic_constituent_cross_source_execution_20270102/report.md
+原与新策略跨期风险收益,未通过,61轮三排除敏感性急跌均值仍正但区块含负，新机制均无稳健升级,../dot_pulse_state_post_provenance_stability_20270102/report.md
+小资金零席备用ETF/动态,未通过,2万6日期、3万2日期、5万0；去极值非正，延迟仅2独立日期,../dot_zero_seat_etf_all_events_20270102/report.md
+金债储备风险,候选未通过,风险改善有证据、黄金收益受2025影响，条件分钟上界非精确,../dot_reserve_tax_adjusted_paired_stability_20270102/report.md
+真实交易和账户,未授权,本任务纯历史验证，无交易账户连接、无委托；不得擅自启用,
+研究档案可复核与Git上传,最终核验中,355份已远程核验；最后汇总报告待同分支提交，实际交付消息确认,../dot_12h_archive_final_integrity_20270102/report.md
