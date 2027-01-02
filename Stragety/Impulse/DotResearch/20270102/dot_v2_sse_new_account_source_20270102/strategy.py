@@ -41,7 +41,7 @@ def main():
     month=f"20{m.group(1)}-{int(m.group(2)):02d}";assert month not in links or links[month]==BASE+link;links[month]=BASE+link
   print("index",i,len(links),flush=True)
  pd.DataFrame(sorted(links.items()),columns=["month","url"]).to_csv(o/"index.csv",index=False)
- dates=pd.period_range("2013-01","2020-12",freq="M").astype(str);assert set(dates)<=set(links),sorted(set(dates)-set(links))
+ dates=pd.period_range("2013-01","2021-12",freq="M").astype(str);assert set(dates)<=set(links),sorted(set(dates)-set(links))
  original={};annual={}
  for month in dates:
   url=links[month];b=fetch(o/"raw"/f"{month}.pdf",url,LIST)
@@ -53,7 +53,7 @@ def main():
  for month,y in original.items():
   if month in annual:cross.append(dict(month=month,source="original_pdf_vs_december",exact=bool(y==annual[month]),maxdiff=max(abs(a-b) for a,b in zip(y,annual[month])) if np.isfinite(y).all() else None))
  original={};annual={}
- for month in pd.period_range("2021-01","2026-11",freq="M").astype(str):
+ for month in pd.period_range("2022-01","2026-11",freq="M").astype(str):
   s,v,url,h=api(o,month,"stock");b,_,u,k=api(o,month,"all")
   y=[float(s[n]) for n in ("PERSON","ORG","A_PERSON","A_ORG","B_PERSON","B_ORG")];assert min(y)>=0 and y[2]>0 and abs(y[0]-y[2]-y[4])<.002 and abs(y[1]-y[3]-y[5])<.002
   original[month]=y
@@ -67,8 +67,9 @@ def main():
  for month,y in original.items():
   if month in annual:cross.append(dict(month=month,source="month_api_vs_year_end",exact=bool(y==annual[month]),maxdiff=max(abs(a-b) for a,b in zip(y,annual[month])) if np.isfinite(y).all() else None))
  t=pd.DataFrame(records);assert len(t)==167 and t.month.is_unique;t.to_csv(o/"monthly_accounts.csv",index=False);pd.DataFrame(audit).to_csv(o/"source_audit.csv",index=False);c=pd.DataFrame(cross);c.to_csv(o/"crosscheck.csv",index=False)
- proof=dict(months=len(t),valid_months=int(t.a_person.notna().sum()),original_pdf_months=96,same_month_api_months=71,crosscheck=c.groupby("source").exact.agg(["sum","count"]).to_dict("index"),maxdiff=c.groupby("source").maxdiff.max().to_dict(),source_sha=sha((o/"monthly_accounts.csv").read_bytes()),publication="SSE says monthly 15th; use conservative after next month end",definitions="new stock accounts not unique persons; 2015-04 and 2016-10 multi-account policy breaks",historical_revision_caveat=True)
+ proof=dict(months=len(t),valid_months=int(t.a_person.notna().sum()),original_pdf_months=108,same_month_api_months=59,crosscheck=c.groupby("source").exact.agg(["sum","count"]).to_dict("index"),maxdiff=c.groupby("source").maxdiff.max().to_dict(),source_sha=sha((o/"monthly_accounts.csv").read_bytes()),publication="SSE says monthly 15th; use conservative after next month end",definitions="new stock accounts not unique persons; 2015-04 and 2016-10 multi-account policy breaks",historical_revision_caveat=True)
  (o/"proof.json").write_text(json.dumps(proof,indent=2));print(proof)
 if __name__=="__main__":main()
+
 
 

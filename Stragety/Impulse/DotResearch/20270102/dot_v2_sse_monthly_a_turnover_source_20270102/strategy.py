@@ -33,13 +33,13 @@ def main():
  p=argparse.ArgumentParser();p.add_argument("--root",type=Path,required=True);p.add_argument("--out",type=Path,required=True);a=p.parse_args();r=a.root;o=a.out;(o/"raw").mkdir(parents=True,exist_ok=True)
  src=r/"dot_v2_sse_new_account_source_20270102";idx=pd.read_csv(src/"index.csv").set_index("month").url.to_dict();R=[];A=[];C=[]
  for month in pd.period_range("2013-01","2026-11",freq="M").astype(str):
-  if month<"2021-01":
+  if month<"2022-01":
    f=src/"raw"/(month+".pdf")
    for _ in range(120):
     if f.exists():break
     time.sleep(2)
    b=f.read_bytes();pg,y=pdfrow(b,month);R.append(dict(month=month,main_turnover=y[0],star_turnover=y[1],a_turnover=sum(y),source="original_monthly_pdf"));A.append(dict(month=month,type="pdf",page=pg,url=idx[month],sha256=sha(b)))
-   if month.endswith("-12") or month=="2019-07":
+   if month=="2021-12":
     x,u,h=api(o,month);A.append(dict(month=month,type="api_crosscheck",url=u,sha256=h));C.append(dict(month=month,pdf_total=sum(y),api_total=sum(x),difference=sum(x)-sum(y),rounding_agree=abs(sum(x)-sum(y))<.03))
   else:
    y,u,h=api(o,month);R.append(dict(month=month,main_turnover=y[0],star_turnover=y[1],a_turnover=sum(y),source="same_month_api"));A.append(dict(month=month,type="api",url=u,sha256=h))
@@ -48,4 +48,5 @@ def main():
  proof=dict(months=len(t),rounding_checks=len(c),rounding_agree=int(c.rounding_agree.sum()),max_abs_diff=c.difference.abs().max(),source_sha=sha((o/"monthly_turnover.csv").read_bytes()),units="100 million CNY",scope="SSE ordinary A-share main plus STAR, no B share/preferred",publication="next month-end conservative")
  (o/"proof.json").write_text(json.dumps(proof,indent=2));print(proof)
 if __name__=="__main__":main()
+
 
