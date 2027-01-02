@@ -1,0 +1,10 @@
+product,window,high,low,matches
+HO,all,27,12,7
+HO,early,3,1,1
+HO,late,24,11,6
+IO,all,40,33,21
+IO,early,23,15,14
+IO,late,17,18,7
+MO,all,15,29,11
+MO,early,4,5,2
+MO,late,11,24,9

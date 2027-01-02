@@ -962,3 +962,7 @@ Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candid
 547 prior usable forecasts exact with 167 quarantine; three official indices1697 exact cent overlap, stronger price HAR weakens option evidence.
 
 548 actual 2640 accounts2317480 rows17862 fills zero ledger, 11 annual fits; no standalone acceptance.
+
+549 official OI expiry state 892306 rows,156 events, raw risk compression only preliminary.
+
+551 strict matched expiry OI risk compression limited to few supported HO/MO late pairs, directional no edge.

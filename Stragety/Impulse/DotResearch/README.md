@@ -1019,3 +1019,7 @@ Study 546 actual joint option target 2160 accounts2161080 rows30803 fills zero l
 Study 547 prior usable forecasts exact with 167 quarantine; three official indices1697 exact cent overlap, stronger price HAR weakens option evidence. [Python and evidence](20270102/dot_v2_option_forecast_har_quarantine_20270102/report.md).
 
 Study 548: Actual matured annual HAR sizing, 18235 forecast overlaps exact, 2640 accounts2317480 rows17862 fills, fails stronger controls. [Python and evidence](20270102/dot_v2_har_risk_target_actual_20270102/report.md).
+
+Study 549 official OI expiry state 892306 rows,156 events, raw risk compression only preliminary. [Python and evidence](20270102/dot_v2_expiry_oi_concentration_state_20270102/report.md).
+
+Study 551 strict matched expiry OI risk compression limited to few supported HO/MO late pairs, directional no edge. [Python and evidence](20270102/dot_v2_expiry_oi_matched_risk_20270102/report.md).

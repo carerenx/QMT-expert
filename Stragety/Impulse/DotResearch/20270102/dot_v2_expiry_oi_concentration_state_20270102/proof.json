@@ -1,0 +1,12 @@
+{
+  "option_contract_rows": 892306,
+  "invalid_oi_rows": 0,
+  "candidate_dates": 528,
+  "valid_rows": 525,
+  "evaluated_events": 156,
+  "products": 3,
+  "prefix": true,
+  "source_quarantine": true,
+  "nominal_expiry_not_holiday_adjusted": true,
+  "not_signed_gamma": true
+}
