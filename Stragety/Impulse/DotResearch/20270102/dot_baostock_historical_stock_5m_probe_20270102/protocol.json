@@ -1,0 +1,4 @@
+{
+  "scope": "prior ETF 2020 minute source empty does not establish historical stock coverage. Narrow one-traded-day stock probes 2020/2021/2022/2024/2025 and known2026 control, normal documented public endpoint, no retry if unsupported/error. Validate actual 48 bars and daily actual open/close/volume/amount; only use real 5m, no 1m reconstruction.",
+  "document": "https://www.baostock.com/mainContent?file=stockKData.md"
+}

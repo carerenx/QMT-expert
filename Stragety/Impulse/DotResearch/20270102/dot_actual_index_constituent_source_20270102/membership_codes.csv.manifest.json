@@ -1,0 +1,12 @@
+{
+  "source": "membership_codes.csv",
+  "bytes": 2879692,
+  "sha256": "716d6d12a9120edfdccb2d26f308eb1eb6a3d3f339578c6e65bbbcd371e97e8d",
+  "parts": [
+    {
+      "name": "membership_codes.csv.xz.part000",
+      "bytes": 46472,
+      "sha256": "461481cab74abf7372cfd39feef559962be351e78a524d0d5f622a0d2dd53f8a"
+    }
+  ]
+}

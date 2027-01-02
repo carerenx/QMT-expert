@@ -1,0 +1,3 @@
+{
+  "scope": "public historical index membership snapshots, exact update and query dates from source. Verify cardinality, distinct constituents, no future updates, changes vs previous snapshot and current survivor membership; only prior monthly snapshot can be used for each decision, no interpolation or current-membership backfill. Use actual historical reference returns/trade/ST from full market. Index actual provider history is not independently official exchange-certified. One 2021-09-30 ZZ500 snapshot has 499 observed names: preserve actual list, do not invent missing member; omit all dates using this incomplete snapshot from strategy breadth comparison. Compare index internal breadth versus full and latest-membership hindsight diagnostic (not trade)."
+}

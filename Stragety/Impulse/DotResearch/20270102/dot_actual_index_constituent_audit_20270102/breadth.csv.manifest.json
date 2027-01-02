@@ -1,0 +1,32 @@
+{
+  "source": "breadth.csv",
+  "bytes": 2239707,
+  "sha256": "209a3e72dbbb0275e7f2d591a0c4994fb33aeed56bbfead9fea7dc30b6024541",
+  "parts": [
+    {
+      "name": "breadth.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "2f3f2d55e3f7a9d44420c9cadd7b49225406d1183918768988eb2a656adfa3bb"
+    },
+    {
+      "name": "breadth.csv.xz.part001",
+      "bytes": 110000,
+      "sha256": "160b0c6909aa0c95a0e89f8dff2a63f2f0ef8b88f98366f76a29099283997a8e"
+    },
+    {
+      "name": "breadth.csv.xz.part002",
+      "bytes": 110000,
+      "sha256": "57694812a781cc580c8e1e1028ba7925b9ccd4d0a985372e761fc0c7240d0ea7"
+    },
+    {
+      "name": "breadth.csv.xz.part003",
+      "bytes": 110000,
+      "sha256": "795bc4215a0a87beb8b6692855d10ba72136ce2878ac1a51cbfe92f274007782"
+    },
+    {
+      "name": "breadth.csv.xz.part004",
+      "bytes": 72800,
+      "sha256": "47954e3eb3191745ce897f2114b3626675022010b52e575bbb0ab9f8e8c0504a"
+    }
+  ]
+}

@@ -537,3 +537,19 @@ Study 249: Past-only uncertainty-aware market-state strategy ensembles. [Report 
 Study 250: Prior-close partial profit taking, trailing protection and calendar exit. [Report and aggregate evidence](20270102/dot_true_5m_dip_partial_exit_20270102/report.md).
 
 Study 251: Exact continuous native budget with rolling matured tail frequencies. [Report and aggregate evidence](20270102/dot_native_mature_tail_risk_budget_20270102/report.md).
+
+Study 252: Historical index constituent snapshot source and completeness. [Report and aggregate evidence](20270102/dot_actual_index_constituent_source_20270102/report.md).
+
+Study 253: Independent exchange check of 2026 historical constituent changes. [Report and aggregate evidence](20270102/dot_actual_constituent_official_crosscheck_20270102/report.md).
+
+Study 254: Historical constituent breadth versus latest-membership hindsight. [Report and aggregate evidence](20270102/dot_actual_index_constituent_audit_20270102/report.md).
+
+Study 255: ETF allocation by observed internal historical index breadth. [Report and aggregate evidence](20270102/dot_actual_constituent_breadth_etf_state_20270102/report.md).
+
+Study 256: Dynamic observed index stock pool versus native fixed105. [Report and aggregate evidence](20270102/dot_actual_constituent_pulse_stock_selection_20270102/report.md).
+
+Study 257: Index membership upgrades and downgrades with matched controls. [Report and aggregate evidence](20270102/dot_actual_constituent_membership_transition_state_20270102/report.md).
+
+Study 258: New public actual five-minute individual-stock coverage back to 2020. [Report and aggregate evidence](20270102/dot_baostock_historical_stock_5m_probe_20270102/report.md).
+
+Study 259: Official stale-membership counterexample and strict pre-outcome freshness gate. [Report and aggregate evidence](20270102/dot_actual_constituent_freshness_gate_20270102/report.md).

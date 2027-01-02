@@ -1,0 +1,12 @@
+{
+  "source": "freshness_daily.csv",
+  "bytes": 447937,
+  "sha256": "556e8fb38bad4bdac71e06596f1d8b3cc0713468288c6fa3b5d59dedfef5f045",
+  "parts": [
+    {
+      "name": "freshness_daily.csv.xz.part000",
+      "bytes": 9544,
+      "sha256": "286c92fd44ff505a75de7ad2372024e265c4a0914e930eb5dc82a0fa8e9b3ffb"
+    }
+  ]
+}

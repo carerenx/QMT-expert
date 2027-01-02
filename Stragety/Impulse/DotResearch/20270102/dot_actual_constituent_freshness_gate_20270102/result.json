@@ -1,0 +1,10 @@
+{
+  "day_rows": 3393,
+  "fresh_same_day": 1272,
+  "fresh_prior_day": 1254,
+  "official_changes": 20,
+  "official_matches": 0,
+  "dynamic_events": 61,
+  "fresh_dynamic_events": 48,
+  "gate_sha": "a86b493e8dab1aaaff55f204055b79bf244a67611b41a6e0ed97be8f2804e9b2"
+}

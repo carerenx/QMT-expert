@@ -1,0 +1,12 @@
+{
+  "snapshots": 261,
+  "valid": 260,
+  "rows": 73949,
+  "source_sha": "47ec496be80b3f78381ae83a18275a78b64a06eb7af65a5103ca5292e855357d",
+  "membership_codes_sha": "716d6d12a9120edfdccb2d26f308eb1eb6a3d3f339578c6e65bbbcd371e97e8d",
+  "incomplete": {
+    "index": "zz500",
+    "request": "2021-09-30",
+    "rows": 499
+  }
+}

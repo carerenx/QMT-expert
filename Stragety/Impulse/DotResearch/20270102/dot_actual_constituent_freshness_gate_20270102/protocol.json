@@ -1,0 +1,9 @@
+{
+  "scope": "historical provider snapshot archive audit discovered 211 calendar-day old updateDate and missing official 2021/2022 year-end rebalance. Previously observed lagged lists are valid observations but not necessarily actual current constituents. Strict pre-outcome gate: each of 3 indexes snapshot source updateDate at/before prior request, complete count, <=45 calendar days age at decision (one monthly interval + week buffer), and updateDate at or after most recent scheduled semiannual rebalance effective date (second Friday Jun/Dec next actual trading day), no fill through gap. Dynamic stock ranks use previous day snapshot; apply decision-date freshness and both pools. Freeze event gate before future raw stock5m fixtures. Re-evaluate already computed daily proxy cohorts separately; do not alter old files or replace missing names. Official sources cited.",
+  "sources": [
+    "https://www.sse.com.cn/market/sseindex/diclosure/c/c_20221125_5712726.shtml",
+    "https://big5.sse.com.cn/site/cht/www.sse.com.cn/market/sseindex/diclosure/c/c_20211126_5644497.shtml",
+    "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/indices/detail/files/zh_CN/000300_Index_Methodology_cn.pdf",
+    "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/indices/detail/files/zh_CN/000906_Index_Methodology_cn.pdf"
+  ]
+}

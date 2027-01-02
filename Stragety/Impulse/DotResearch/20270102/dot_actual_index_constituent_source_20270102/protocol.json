@@ -1,0 +1,4 @@
+{
+  "source": "https://baostock.com/mainContent?file=pythonAPI.md, historical date API query_sz50_stocks/query_hs300_stocks/query_zz500_stocks, updateDate retained, weekly snapshots. Query sparse monthly latest completed trading day of previous month; use prior snapshot only, no future membership; explicitly reject updateDate>request, duplicates or implausible counts; 2020 onward. Probe before full requests, 1.5s between successful calls, stop on denial or unexpected error. Distinguish public provider archive from official index provider independent proof.",
+  "reason": "point-in-time index constituent pools to replace fixed historical survivors; compare large/medium cap state strategy and membership effects."
+}

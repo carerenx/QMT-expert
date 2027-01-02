@@ -1,0 +1,44 @@
+[
+  {
+    "effective": "2026-06-15",
+    "before": "2026-05-29",
+    "after": "2026-06-30",
+    "index": "sz50",
+    "removed": [
+      "600104",
+      "600690",
+      "601225",
+      "601816",
+      "601985"
+    ],
+    "added": [
+      "600089",
+      "600183",
+      "601600",
+      "601688",
+      "603986"
+    ],
+    "source": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/market/sseindex/diclosure/c/10820183/files/eaebcb5e5ad343ce87ce9a55f8ba3cce.pdf"
+  },
+  {
+    "effective": "2026-12-14",
+    "before": "2026-11-30",
+    "after": "2026-12-31",
+    "index": "sz50",
+    "removed": [
+      "600050",
+      "600760",
+      "600809",
+      "600930",
+      "601658"
+    ],
+    "added": [
+      "600176",
+      "600989",
+      "601869",
+      "688072",
+      "688498"
+    ],
+    "source": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/market/sseindex/diclosure/c/10839235/files/46c24318d4344227ac30f09058e60992.pdf"
+  }
+]
