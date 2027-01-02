@@ -704,3 +704,6 @@ Study 376: Executable relative index-futures basis ETF rotation; contemporaneous
 
 Study 377: Ring-fenced cross-asset flight ETF sleeve plus pulse; modest return/drawdown improvement vs equal-cash baseline, confidence interval crosses zero. [Python, report and evidence](20270102/dot_v2_ringfenced_flight_sleeve_20270102/report.md).
 
+
+Study 378: Python reproducibility catalog, static syntax preflight of 34 files and actual exact selection smoke run. [Catalog, report and evidence](20270102/dot_v2_python_catalog_and_preflight_20270102/report.md).
+

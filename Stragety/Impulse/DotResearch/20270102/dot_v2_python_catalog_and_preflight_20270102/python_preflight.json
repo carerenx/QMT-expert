@@ -1,0 +1,308 @@
+[
+  {
+    "study": 357,
+    "folder": "dot_v2_regime_etf_strategy_20270102",
+    "file": "strategy.py",
+    "sha256": "1b59a9bb440cba976d507d1b53a0bda99a12d1df7d137d5593df9c4a9780fc74",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "rejected"
+  },
+  {
+    "study": 358,
+    "folder": "dot_v2_fractional_regime_strategy_20270102",
+    "file": "strategy.py",
+    "sha256": "c048196c48716616ae7df56d4c9d8e10e3250121668005f3489c9e2ddf24cd1c",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "rejected"
+  },
+  {
+    "study": 359,
+    "folder": "dot_v2_standardized_shock_repair_20270102",
+    "file": "event_audit.py",
+    "sha256": "0b5e3cf8ac76822cc5a0838c2cdcffa24581c28a23d434a29362856b6b074d49",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "exploratory; older contradiction 363"
+  },
+  {
+    "study": 359,
+    "folder": "dot_v2_standardized_shock_repair_20270102",
+    "file": "strategy.py",
+    "sha256": "76e0d9d3f2cda46da390451f5948d246141a10d61c148be0ec0fe40c0f755e40",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "exploratory; older contradiction 363"
+  },
+  {
+    "study": 360,
+    "folder": "dot_v2_range_reversion_strategy_20270102",
+    "file": "strategy.py",
+    "sha256": "43ca574e67f778effa664f977a55715a62d7b40d279b2997cad8b77ecad0001d",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "rejected"
+  },
+  {
+    "study": 361,
+    "folder": "dot_v2_shock_cross_instrument_20270102",
+    "file": "diagnostic.py",
+    "sha256": "b2b426b47b0c2b02809725c2b5b13022a7c1aa79560f3c0102244f1f55606ff3",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "exploratory; older contradiction 363"
+  },
+  {
+    "study": 361,
+    "folder": "dot_v2_shock_cross_instrument_20270102",
+    "file": "strategy.py",
+    "sha256": "5b72a3f7b90ee2d0ae5c793f2d85a3f1b79055852c92bf2ba21d36718cd016cc",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "exploratory; older contradiction 363"
+  },
+  {
+    "study": 362,
+    "folder": "dot_v2_compression_breakout_strategy_20270102",
+    "file": "strategy.py",
+    "sha256": "9a23507b79b031f9c5b1b2699c4b78d54d694f81294679a19fde39cc792de99f",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "rejected"
+  },
+  {
+    "study": 363,
+    "folder": "dot_v2_older_independent_source_20270102",
+    "file": "calibrate_proxy.py",
+    "sha256": "b4d8f24fc25e67d3f410bcb5cf87f599d9cdd829f2c451e17c2e9ce27478a4a3",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "proxy contradiction, no actual minute"
+  },
+  {
+    "study": 363,
+    "folder": "dot_v2_older_independent_source_20270102",
+    "file": "crosscheck.py",
+    "sha256": "96e40fb0baf7fd95dcd13d58dcb323e74b1c8dcdc1508c5f48fdb8b35fab09b2",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "proxy contradiction, no actual minute"
+  },
+  {
+    "study": 363,
+    "folder": "dot_v2_older_independent_source_20270102",
+    "file": "daily_proxy.py",
+    "sha256": "ff1c447e8c5a8c39d99b83909cbe9189324c4b0db4675243792cab9468b8b844",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "proxy contradiction, no actual minute"
+  },
+  {
+    "study": 363,
+    "folder": "dot_v2_older_independent_source_20270102",
+    "file": "download.py",
+    "sha256": "2d6e988492b01e62b0a91cbf2f872c312306b8cfe01ad4d2c4f734e08fc25f24",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "proxy contradiction, no actual minute"
+  },
+  {
+    "study": 363,
+    "folder": "dot_v2_older_independent_source_20270102",
+    "file": "probe.py",
+    "sha256": "435b1dd10a2cea69704881323f3fff36c03fc5c211632e7cca315a04ebe76011",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "proxy contradiction, no actual minute"
+  },
+  {
+    "study": 364,
+    "folder": "dot_v2_market_breadth_thrust_strategy_20270102",
+    "file": "strategy.py",
+    "sha256": "a37a6d545f0952622a8c7c9415feef1aae84bfe14752f3859621c751bdd31580",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "rejected"
+  },
+  {
+    "study": 365,
+    "folder": "dot_v2_rebound_price_path_attribution_20270102",
+    "file": "matched.py",
+    "sha256": "63bd960fe524be7d13e221541a888992d462af6011ffb809a253b268d0a16298",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "attribution only"
+  },
+  {
+    "study": 365,
+    "folder": "dot_v2_rebound_price_path_attribution_20270102",
+    "file": "study.py",
+    "sha256": "ea37241b1d7a93616342fccdd6cd700f3a412048670021ba9d59ac83dd7eff6e",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "attribution only"
+  },
+  {
+    "study": 366,
+    "folder": "dot_v2_intraday_gap_repair_strategy_20270102",
+    "file": "strategy.py",
+    "sha256": "19ad392657f4b902c9d5e69d02897ee6c5bf19b2ee371ad34d78d181929d8f71",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "rejected"
+  },
+  {
+    "study": 367,
+    "folder": "dot_v2_pit_impulse_selection_kernel_20270102",
+    "file": "strategy.py",
+    "sha256": "ac33236f6150e3e5a56864d4014af4db82fdf6415b244f0547289faf1d98123c",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "exact selection reproduction only"
+  },
+  {
+    "study": 368,
+    "folder": "dot_v2_pit_impulse_execution_kernel_20270102",
+    "file": "strategy.py",
+    "sha256": "91c026ae034c49d3950bda31964b673e3a65b3c9c6f68db279afa1cc9bd5fcf8",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "exact execution reproduction only"
+  },
+  {
+    "study": 368,
+    "folder": "dot_v2_pit_impulse_execution_kernel_20270102",
+    "file": "test_strategy.py",
+    "sha256": "affbd583e38ead291e6324661fe9b46d5fc4310cdb856f1950c4903bb29e3bf7",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "exact execution reproduction only"
+  },
+  {
+    "study": 369,
+    "folder": "dot_v2_dynamic_stock_risk_weights_20270102",
+    "file": "diagnostic.py",
+    "sha256": "cdcf9797fadc9d0be216e0839da78a4497764a944b984231a844766eb70a0dfc",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "rejected"
+  },
+  {
+    "study": 369,
+    "folder": "dot_v2_dynamic_stock_risk_weights_20270102",
+    "file": "strategy.py",
+    "sha256": "4949ea5fc7e3ae9e7d5e764ca74699c7b80ff8377c5e8082442bbdbeb03d4169",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "rejected"
+  },
+  {
+    "study": 369,
+    "folder": "dot_v2_dynamic_stock_risk_weights_20270102",
+    "file": "weighted_executor.py",
+    "sha256": "fcd0affa211eef75d5eb4a7cb20dddd2c7a073adb5b4e72b6c29e39111d246a1",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "rejected"
+  },
+  {
+    "study": 370,
+    "folder": "dot_v2_cross_asset_flight_state_strategy_20270102",
+    "file": "strategy.py",
+    "sha256": "f54211fa563594658e4f5f57bc1cccd163f1e9473121fc566547d4a637b181de",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "exploratory, not accepted"
+  },
+  {
+    "study": 371,
+    "folder": "dot_v2_cross_asset_older_independent_20270102",
+    "file": "diagnostic.py",
+    "sha256": "cdb22e7132cb860e1a34d9a805662996a848a77ad78ac638a39f00c55f4e1190",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "older daily proxy only"
+  },
+  {
+    "study": 371,
+    "folder": "dot_v2_cross_asset_older_independent_20270102",
+    "file": "download.py",
+    "sha256": "10f66aae5aff489fe02fec76a6212f08a65c822b2bbbb4b2086189a13a77eaac",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "older daily proxy only"
+  },
+  {
+    "study": 371,
+    "folder": "dot_v2_cross_asset_older_independent_20270102",
+    "file": "strategy.py",
+    "sha256": "1383937017de0904315349a159c812a8466a02711b3b53c15929009631dc0422",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "older daily proxy only"
+  },
+  {
+    "study": 372,
+    "folder": "dot_v2_cross_asset_pulse_transfer_20270102",
+    "file": "strategy.py",
+    "sha256": "19d48115464779a7966959277d08d041170c51c5524b4f8b11864bacec9e106b",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "rejected transfer"
+  },
+  {
+    "study": 373,
+    "folder": "dot_v2_pit_quiet_pullback_stock_20270102",
+    "file": "strategy.py",
+    "sha256": "417e5053da98f20f9cc1899c5efa941869db29491177dad4405f02cb272dac4e",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "daily proxy rejected"
+  },
+  {
+    "study": 374,
+    "folder": "dot_v2_liquidity_capitulation_strategy_20270102",
+    "file": "strategy.py",
+    "sha256": "63b80d2bfc5aec8df71e0f1b8dc281e7c83b81f8b5195c3c7499b3d98ba4125a",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "small sample, not accepted"
+  },
+  {
+    "study": 375,
+    "folder": "dot_v2_pit_dispersion_rotation_20270102",
+    "file": "diagnostic.py",
+    "sha256": "64a91cf1bf6a5fde90bcc2ad63602faf3812140644f2616218811a60a5740fb5",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "daily proxy rejected"
+  },
+  {
+    "study": 375,
+    "folder": "dot_v2_pit_dispersion_rotation_20270102",
+    "file": "strategy.py",
+    "sha256": "96571bb768e8321b6dc652d8440b4376f42db45698786940f5f74eb6891ac463",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "daily proxy rejected"
+  },
+  {
+    "study": 376,
+    "folder": "dot_v2_relative_basis_rotation_20270102",
+    "file": "strategy.py",
+    "sha256": "3e5d670cac1c1d975500b11ae105834b124c3c5f2b37c7882e69cf58d9e897e4",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "rejected"
+  },
+  {
+    "study": 377,
+    "folder": "dot_v2_ringfenced_flight_sleeve_20270102",
+    "file": "strategy.py",
+    "sha256": "9260fed8feb420fcb36d98d53392ebe71c639e78b2757f05f630e250ef1d0863",
+    "static_syntax": true,
+    "broker_imports": [],
+    "disposition": "exploratory architecture only"
+  }
+]
