@@ -6,7 +6,7 @@ def module(p):
  s=importlib.util.spec_from_file_location("base",p);m=importlib.util.module_from_spec(s);s.loader.exec_module(m);return m
 def main():
  p=argparse.ArgumentParser();p.add_argument("--root",type=Path,required=True);p.add_argument("--out",type=Path,required=True);a=p.parse_args();r=a.root;o=a.out
- d=r/"dot_v2_relative_earnings_state_rotation_20270102";E0=pd.read_csv(d/"decisions.csv",dtype={"value_growth":str});prior=pd.read_csv(d/"daily.csv",dtype={"target":str,"pos":str}).fillna({"target":"","pos":""})
+ d=r/"dot_v2_relative_earnings_state_rotation_20270102";E0=pd.read_csv(d/"decisions.csv",dtype={"value_growth":str,"passive300":str,"passive500":str});prior=pd.read_csv(d/"daily.csv",dtype={"target":str,"pos":str}).fillna({"target":"","pos":""})
  x=module(r/"dot_v2_global_vol_curve_regime_20270102"/"strategy.py");m=module(r/"dot_v2_regime_etf_strategy_20270102"/"strategy.py");z=module(r/"dot_v2_rates_gate_older_independent_20270102"/"strategy.py");base=module(r/"dot_v2_m2_stable_rising_older_independent_20270102"/"strategy.py");style=module(r/"dot_v2_chinabond_credit_style_rotation_20270102"/"strategy.py");s=module(d/"strategy.py");match=module(r/"dot_v2_ppi_contrarian_matched_20270102"/"strategy.py")
  cl,A,bars,ac,q,_=m.load(r);x.repair_sources(r,o,cl,bars,q)
  eng=inspect.getsource(x.execute).replace("step=10","schedule=None").replace("if (i-start)%step==0:","if (i-1) in schedule:");exec(compile(eng,"monthly_execution","exec"),dict(np=np,pd=pd,math=math,GRID=x.GRID),globals())
@@ -55,3 +55,4 @@ def main():
  proof=dict(accounts=R.groupby(["offset","capital","policy"]).ngroups,daily=len(R),fills=len(O),maxerr=float(R.error.max()),exact_498_candidate_rows=exact,retrospective_matched_controls=True,selected_comparator_not_independent=True)
  (o/"proof.json").write_text(json.dumps(proof,indent=2));print(proof);print(pd.DataFrame(U).to_string(index=False));print(T[(T.capital==50000)&(T.window=="all")].round(4).to_string(index=False))
 if __name__=="__main__":main()
+
