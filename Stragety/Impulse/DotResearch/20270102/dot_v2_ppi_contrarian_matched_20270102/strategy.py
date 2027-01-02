@@ -1,9 +1,10 @@
 """Study472: exact year/month exposure and switch-matched retrospective diagnostic for PPI contrarian."""
 from pathlib import Path
-import argparse,hashlib,importlib.util,inspect,json,itertools
+import argparse,hashlib,importlib.util,inspect,json,itertools,math
 import numpy as np,pandas as pd
 GRID=np.r_[575:691:5,785:901:5]
 CODES=("510300","510500","159915")
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def module(p):
  s=importlib.util.spec_from_file_location("base",p);m=importlib.util.module_from_spec(s);s.loader.exec_module(m);return m
 def match(E,index,adj,mode,seed=20270102):
