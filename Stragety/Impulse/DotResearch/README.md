@@ -875,3 +875,5 @@ Study 474: 84 monthly PBOC monetary original release values via contemporaneous 
 Study 475: Monetary activity M1-M2 gap, 168 actual accounts, primary fails; simpler predeclared M2 stable/rising comparator exploratory. [Python and report](20270102/dot_v2_pboc_money_activity_gate_20270102/report.md).
 
 Study 477: M2 stable/rising exact exposure and lag diagnostics, 240 actual accounts; later clock strong but earlier clock materially weaker. [Python and report](20270102/dot_v2_m2_stable_rising_matched_20270102/report.md).
+
+Study 476: 84 complete contemporaneous PBOC TSF stock/loan/government/corporate original data months, 143 verified pages; explicit structural and publication audit. [Source and Python](20270102/dot_v2_pboc_credit_stock_vintage_20270102/report.md).

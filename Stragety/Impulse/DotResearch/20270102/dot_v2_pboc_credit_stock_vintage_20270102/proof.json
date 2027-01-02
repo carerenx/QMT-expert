@@ -1,0 +1,16 @@
+{
+  "months": 84,
+  "pages": 143,
+  "full_structural_months": 84,
+  "old_82_all_existing_values_exact": true,
+  "source_class": {
+    "government": 81,
+    "attributed_original_report": 3
+  },
+  "multi_page_months": 46,
+  "vintage_sha": "57c45b78603dee31747dfa0fce3921b7a066960460f564de1c3aa6c61c86447a",
+  "explicit_rejection": {
+    "url": "https://www.bjsjs.gov.cn/ztzl/sjsxy/xyyj/202610/t20261015_765223.shtml",
+    "reason": "article internally contradicts corporate balance 36.71/9.7 and 36.62/9.3; contemporaneous full PBOC reproduction Shanghai and China News agree 36.62/9.3"
+  }
+}

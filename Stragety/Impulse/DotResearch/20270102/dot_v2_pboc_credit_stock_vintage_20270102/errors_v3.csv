@@ -1,0 +1,13 @@
+month,url,error
+2020-06,https://jrj.wuhan.gov.cn/ynzx_57/xwzx/202011/t20201119_1505838.shtml,TSF headline absent
+2021-01,https://jrj.wuhan.gov.cn/ztzl_57/gzjj/jrfwstjj/202102/t20210210_1634775.shtml,month-specific release title absent
+2021-04,https://jrj.sh.gov.cn/SCGK194/20210513/bcddda948f514412a0028abc0668062a.html,PBOC attribution absent
+2021-09,https://finance.sina.com.cn/money/bank/2021-10-13/doc-iktzqtyu1218662.shtml,TSF headline absent
+2021-09,https://www.fangchan.com/data/142/2021-10-14/6854246488164602553.html,"<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.fangchan.com'. (_ssl.c:1010)>"
+2021-09,https://sthj.changdu.gov.cn/hjbhj/c101253/202110/6ea83f3ac9b84b399e171c1f937afc5c.shtml,TSF headline absent
+2023-12,https://price.mofcom.gov.cn/article/yjzx/jmjx/202401/60993.html,published date absent
+2024-04,https://jrj.sh.gov.cn/SCGK194/20240513/12f38717f14048c494bf20acb7260b0e.html,TSF headline absent
+2024-07,https://jrj.wuhan.gov.cn/ztzl_57/xyrd/yxy/202408/t20240815_2442156.shtml,TSF headline absent
+2024-08,https://jrj.wuhan.gov.cn/ynzx_57/xwzx/202409/t20240918_2456365.shtml,TSF headline absent
+2024-09,https://jrj.wuhan.gov.cn/ynzx_57/xwzx/202410/t20241015_2468740.shtml,TSF headline absent
+2025-12,https://dfjrjgj.hubei.gov.cn/jrrz/zcfg/gj/202601/t20260127_5864738.shtml,TSF headline absent
