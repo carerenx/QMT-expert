@@ -835,3 +835,5 @@ Study 479: 2877f0f prereg,319200 actual days4903fills, fiscal divergence gate re
 Study 480: 032e9a1 prereg,341760 days5214fills,59850 prior exact. Independent old M2 severe adverse evidence.
 
 Study 482: complete Shibor official daily benchmark and quote verification; earlier roster caveat and no archival realtime vintage proof retained.
+
+Study 481: 4595239 freeze,9d51863 diagnostic missing marker fix; 387216 days5058 fills193608 baseline exact, reject adaptive mechanism.

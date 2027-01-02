@@ -1,0 +1,9 @@
+{
+  "accounts": 288,
+  "daily": 387216,
+  "fills": 5058,
+  "maxerr": 1.4551915228366852e-11,
+  "exact_480_baseline_rows": 193608,
+  "prefix_and_mutation": true,
+  "older_proxy_only": true
+}
