@@ -832,3 +832,4 @@ Study 442: Serial dependence market-state non-pulse rotation, 72 actual continuo
 Study 443: Preregistered asymmetric upside/downside capture ETF market-state rotation, 72 actual accounts, no robust edge. [Python and report](20270102/dot_v2_asymmetric_capture_rotation_20270102/report.md).
 Study 444: Relative asset drift-band allocation, 192 genuine historical continuous accounts, 20/50k lot infeasibility generates false state triggers. [Python and report](20270102/dot_v2_cross_asset_band_rebalance_20270102/report.md).
 Study 445: Lot-feasible state correction, 288 genuine historical accounts; eliminates false churn but not robust net alpha. [Python and report](20270102/dot_v2_lot_feasible_drift_band_20270102/report.md).
+Study 446: Independent US overnight shock plus China confirmation with 84 actual frozen events, no robust net alpha; explicit two unresolved source/receipt cases. [Python and report](20270102/dot_v2_global_overnight_shock_20270102/report.md).
