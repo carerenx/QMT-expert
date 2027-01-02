@@ -827,3 +827,5 @@ Study 475: ce24f16 prereg, 168 actual accounts, 279300 days; reject gap gate, M2
 Study 477: a6b4a51 prereg, 240 actual, 39900 prior exact rows, matched timing phase-sensitive, no acceptance.
 
 Study 476: complete 84 months and 143 verified pages, 82 previous source fields confirmed unchanged; no later data backfill.
+
+Study 478: complete 61 months, 85 local parsed reports plus2 verified factual web records; data sources and limitations archived.

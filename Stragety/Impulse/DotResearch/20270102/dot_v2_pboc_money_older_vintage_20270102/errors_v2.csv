@@ -1,0 +1,60 @@
+month,url,error
+2015-01,https://finance.people.com.cn/n/2015/0216/c1004-26573750.html,exact M2/month clause absent
+2015-07,https://fgw.hunan.gov.cn/fgw/xxgk_70899/gzdtf/gzdt/201508/t20150811_2056683.html,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>
+2015-08,https://money.people.com.cn/bank/n/2015/0911/c202331-27573753.html,"<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'money.people.com.cn'. (_ssl.c:1010)>"
+2015-10,https://fgw.hunan.gov.cn/xxgk_70899/gzdtf/gzdt/201511/t20151113_2058239.html,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>
+2015-10,https://politics.people.com.cn/n/2015/1112/c70731-27809401.html,"<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'politics.people.com.cn'. (_ssl.c:1010)>"
+2015-11,https://money.people.com.cn/bank/n/2015/1211/c202331-27917824.html,"<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'money.people.com.cn'. (_ssl.c:1010)>"
+2015-11,https://epaper.cs.com.cn/zgzqb/html/2015-12/12/nw.D110000zgzqb_20151212_12-A02.htm?div=-1,HTTP Error 403: Forbidden
+2015-11,https://www.chinanews.com/cj/2015/12-11/7667441.shtml,no readable Chinese financial article
+2015-12,https://dfjrjgj.hunan.gov.cn/tslm_71665/mtjj/201601/t20160115_2910710.html,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>
+2016-02,https://dfjrjgj.hunan.gov.cn/tslm_71665/jryw/201603/t20160314_2955626.html,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>
+2016-04,https://dfjrjgj.hunan.gov.cn/tslm_71665/mtjj/201605/t20160516_3057927.html,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>
+2016-04,https://www.chinanews.com/cj/2016/05-13/7869834.shtml,no readable Chinese financial article
+2016-05,https://www.cirea.org.cn/hyfz01/6005.html,HTTP Error 404: 
+2016-05,https://money.people.com.cn/bank/n1/2016/0615/c202331-28447962.html,"<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'money.people.com.cn'. (_ssl.c:1010)>"
+2016-06,https://dfjrjgj.hunan.gov.cn/tslm_71665/mtjj/201607/t20160715_3085646.html,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>
+2016-06,https://money.people.com.cn/bank/n1/2016/0715/c202331-28557487.html,"<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'money.people.com.cn'. (_ssl.c:1010)>"
+2016-07,https://dfjrjgj.hunan.gov.cn/tslm_71665/mtjj/201608/t20160815_3162284.html,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>
+2016-07,https://cirea.org.cn/hyfz01/6070.html,HTTP Error 404: 
+2016-08,https://cn.chinagate.cn/news/2016-09/14/content_39301749.htm,"<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'cn.chinagate.cn'. (_ssl.c:1010)>"
+2016-08,https://dfjrjgj.hunan.gov.cn/tslm_71665/jrzx/201609/t20160918_3263773.html,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>
+2016-09,https://public.zhengdong.gov.cn/02JA/1253906.jhtml,central bank attribution absent
+2016-10,https://public.zhengdong.gov.cn/02JA/1018661.jhtml,central bank attribution absent
+2016-10,https://www.cnfin.com/news-xh08/zt/jjsj/201611/,no readable Chinese financial article
+2016-11,https://news.sina.com.cn/o/2016-12-14/doc-ifxytkcf7623532.shtml,central bank attribution absent
+2016-12,https://www.cs.com.cn/xwzx/jr/201701/t20170112_5153635.html,"conflicting exact M2 clauses [(11.3, 12), (11.3, 244), (11.3, 305), (11.3, 4655)]"
+2016-12,https://money.people.com.cn/GB/n1/2017/0112/c42877-29019556.html,"<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'money.people.com.cn'. (_ssl.c:1010)>"
+2017-01,https://dfjrjgj.hunan.gov.cn/tslm_71665/mtjj/201702/t20170215_3991388.html,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>
+2017-04,https://dfjrjgj.hunan.gov.cn/tslm_71665/jryw/201705/t20170515_4220549.html,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>
+2017-05,https://news.sina.com.cn/o/2017-06-14/doc-ifyfzhpq7028671.shtml,central bank attribution absent
+2017-05,https://finance.sina.com.cn/roll/2017-06-14/doc-ifyfzhpq7028676.shtml,central bank attribution absent
+2017-06,https://jr.sz.gov.cn/sjrb/xxgk/sjtj/sjsd/content/post_3162967.html,<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1010)>
+2017-07,https://zjic.zj.gov.cn/zkdt/rdzx/202104/t20210401_6479981.shtml,HTTP Error 404: Not Found
+2017-07,https://money.people.com.cn/bank/n1/2017/0816/c202331-29473518.html,"<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'money.people.com.cn'. (_ssl.c:1010)>"
+2017-07,https://finance.sina.com.cn/money/forex/hbfx/2017-08-15/doc-ifyixcaw4991037.shtml,central bank attribution absent
+2017-07,https://dfjrjgj.hunan.gov.cn/tslm_71665/jryw/201708/t20170816_4395329.html,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>
+2017-08,https://www.safe.gov.cn/internet_app/search?COLLCC=1241328295&order=releasetime&p=7323,exact M2/month clause absent
+2017-08,https://www.safe.gov.cn/internet_app/search?COLLCC=1505859711&order=releasetime&p=7313,exact M2/month clause absent
+2017-09,https://jr.sz.gov.cn/gkmlpt/content/5/5545/post_5545994.html,<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1010)>
+2017-09,https://money.people.com.cn/n1/2017/1016/c42877-29589779.html,"<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'money.people.com.cn'. (_ssl.c:1010)>"
+2017-11,https://www.safe.gov.cn/shanghai/2017/1215/666.html,central bank attribution absent
+2017-11,https://finance.sina.com.cn/roll/2017-12-11/doc-ifypnqvn3085973.shtml,central bank attribution absent
+2017-11,https://jr.sz.gov.cn/gkmlpt/content/5/5545/post_5545978.html,<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1010)>
+2017-12,https://jr.sz.gov.cn/sjrb/xxgk/sjtj/sjsd/content/post_3162936.html,<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1010)>
+2017-12,https://www.cnfin.com/rmb-xh08/a/20180112/1744802.shtml,no readable Chinese financial article
+2017-12,https://www.chinanews.com/cj/2018/04-13/8490608.shtml,no readable Chinese financial article
+2017-12,https://cn.chinagate.cn/data/2018-01/15/content_50228188.htm,"<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'cn.chinagate.cn'. (_ssl.c:1010)>"
+2017-12,https://money.people.com.cn/n1/2018/0112/c42877-29762389.html,"<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'money.people.com.cn'. (_ssl.c:1010)>"
+2018-01,https://jr.sz.gov.cn/gkmlpt/content/5/5545/post_5545955.html,<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1010)>
+2018-01,https://money.people.com.cn/n1/2018/0213/c42877-29821983.html,"<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'money.people.com.cn'. (_ssl.c:1010)>"
+2018-03,https://www.chinanews.com/cj/2018/04-13/8490608.shtml,no readable Chinese financial article
+2018-05,https://jr.sz.gov.cn/sjrb/xxgk/sjtj/sjsd/content/post_3162899.html,<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1010)>
+2018-07,https://money.people.com.cn/n1/2018/0814/c42877-30226596.html,"<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'money.people.com.cn'. (_ssl.c:1010)>"
+2018-09,https://dfjrjgj.hunan.gov.cn/dfjrjgj/tslm_71665/mtjj/201810/t20181018_5131564.html,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>
+2018-10,https://jr.sz.gov.cn/sjrb/xxgk/sjtj/sjsd/content/post_3162882.html,<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1010)>
+2018-11,https://jr.sz.gov.cn/sjrb/xxgk/sjtj/sjsd/content/post_3162878.html,<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1010)>
+2019-01,https://jr.sz.gov.cn/sjrb/xxgk/sjtj/sjsd/content/post_6925756.html,<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1010)>
+2019-08,https://dfjrjgj.hunan.gov.cn/dfjrjgj/tslm_71665/mtjj/201909/t20190912_13365096.html,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>
+2019-09,https://jr.sz.gov.cn/sjrb/ydmh/isz/sjtj/content/post_6926413.html,<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1010)>
+2019-10,https://jr.sz.gov.cn/sjrb/ydmh/isz/sjtj/content/post_6926410.html,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>

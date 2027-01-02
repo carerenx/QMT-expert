@@ -1,0 +1,23 @@
+{
+  "months": 61,
+  "direct_pages": 85,
+  "direct_months": 59,
+  "web_verified_facts": 2,
+  "prior_months_exact": 23,
+  "source_class": {
+    "government": 28,
+    "state_news": 15,
+    "attributed_news": 12,
+    "industry_repost": 6
+  },
+  "parse_class": {
+    "original_report": 37,
+    "explicit_month_report": 22,
+    "web_verified_factual": 2
+  },
+  "vintage_sha": "93e80acd2e3a1057e2d75c152e37d6d010c0b7bf56fb1549890b41cf9417fe31",
+  "scope_breaks": [
+    "2018-01"
+  ],
+  "original_date_only": true
+}
