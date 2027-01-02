@@ -1,0 +1,34 @@
+{
+  "cny": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXCHUS&cosd=2019-09-01&coed=2026-12-25",
+    "sha": "17fc2dccdfb6fd9f14f5bb688129044a3e0d1bb7156837d6bd6f5f63b802298e"
+  },
+  "broad": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2019-09-01&coed=2026-12-25",
+    "sha": "9a306740064a40ae2cbb0784bda202aacad4c9470716a322ea32ff8d29764b93"
+  },
+  "afe": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXAFEGS&cosd=2019-09-01&coed=2026-12-25",
+    "sha": "bd63f9d36374c169978bf6ab5cb2e36c0ed44d75ea89dcff746b0c2da4c67172"
+  },
+  "eme": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXEMEGS&cosd=2019-09-01&coed=2026-12-25",
+    "sha": "63ac0a96cfcffb41e6f57e65decc1eb3731c9dbba79dfd69f31a74038c929f53"
+  },
+  "jpy": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS&cosd=2019-09-01&coed=2026-12-25",
+    "sha": "a4ed8dbc0775dd59872be28d39687563603baa1508dfce9c6b007d711c385883"
+  },
+  "krw": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXKOUS&cosd=2019-09-01&coed=2026-12-25",
+    "sha": "1428d156d884e64d87bd2d13e9e5fc3eb698d8dee9f2c2007235f431e7c0b800"
+  },
+  "twd": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2019-09-01&coed=2026-12-25",
+    "sha": "e1ce20c77924b7b0fea8043f694ac6d75e16fc0ff6951c9a424a4aae25933e4d"
+  },
+  "eur": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU&cosd=2019-09-01&coed=2026-12-25",
+    "sha": "9b120e51f4c93c33bdd9753e7b4546a99f510b4b9af622202f526f16894e76a1"
+  }
+}

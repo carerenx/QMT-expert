@@ -1,0 +1,11 @@
+{
+  "releases": 381,
+  "expected": 381,
+  "rows": 1905,
+  "release_dates_sha": "a91e6a42dabb3896db1efa1a53c7f56702054c20392399cee5b4b59ff1a3856d",
+  "missing": 0,
+  "unique_observations": 1890,
+  "duplicate_rows": 30,
+  "date_disagreement_pages": 6,
+  "vintage_csv_sha": "f6a468cee4af63f93dbe43c4c7652b75c0ea9f2e3178c9e6afe6ae79b0a68271"
+}
