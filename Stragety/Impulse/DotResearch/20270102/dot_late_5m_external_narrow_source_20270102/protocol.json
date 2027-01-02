@@ -1,0 +1,4 @@
+{
+  "scope": "three new historical 5m events 2026-09-22 jump, 10-09 dip, 10-27 dip; six disjoint previously fixed groups E,F,C,D,V84,peer72 (867 historical coverage-selected stocks). Compute frozen older10 of20 momentum for jump, prior20 vol for dip, using actual raw close/preclose, true prior turnover, current non-ST; no future price/return selection. Query actual 5m signal day in deterministic rank sequence until five actual 10am eligible per group. Freeze all 90 target assignments and record rejected higher ranks, then fetch future actual 5m bars only for targets within 3/12 day plus five-session exit buffer, 1.5s minimum pause; stop if source denial or unexpected error. No claim of true 1m.",
+  "source": "full actual BaoStock daily + documented public 5m endpoint, existing fixed historical universe not actual forward sample membership; actual signal dates not used in older research before 5m source discovery"
+}

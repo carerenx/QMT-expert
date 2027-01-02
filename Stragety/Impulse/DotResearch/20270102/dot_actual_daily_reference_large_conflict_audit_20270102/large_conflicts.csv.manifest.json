@@ -1,0 +1,12 @@
+{
+  "source": "large_conflicts.csv",
+  "bytes": 313675,
+  "sha256": "7c45556e912f2fd8f9a45827b17d75aa72a7bfefd9ed1598c626428821b162f7",
+  "parts": [
+    {
+      "name": "large_conflicts.csv.xz.part000",
+      "bytes": 60264,
+      "sha256": "716847d394fd2b6709fcbb16627ac42226bafd2612255380c3863b17f6e5c65e"
+    }
+  ]
+}

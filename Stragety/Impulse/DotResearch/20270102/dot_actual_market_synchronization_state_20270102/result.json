@@ -1,0 +1,14 @@
+{
+  "states": 8390,
+  "usable_states": 7490,
+  "paths": 2745,
+  "dates": 488,
+  "source_sha": "2baa0f1d800b9c01a00b729a42231d77df5528adddba1924f59aa8140737f4db",
+  "state_counts": {
+    "neutral": 3156,
+    "bear": 2129,
+    "fragmentation": 1595,
+    "expansion": 348,
+    "systemic_shock": 262
+  }
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "code": "002602",
+    "ex": "2026-09-24",
+    "payment": "2026-09-24",
+    "gross": 0.08,
+    "virtual": 0.0797012,
+    "net": 0.064,
+    "source": "https://static.cninfo.com.cn/finalpage/2026-09-16/1225565993.PDF"
+  },
+  {
+    "code": "603678",
+    "ex": "2026-10-13",
+    "payment": "2026-10-13",
+    "gross": 0.13,
+    "virtual": 0.13,
+    "net": 0.104,
+    "source": "https://static.cninfo.com.cn/finalpage/2026-09-30/1225587920.PDF"
+  },
+  {
+    "code": "603012",
+    "ex": "2026-09-29",
+    "payment": "2026-09-29",
+    "gross": 0.1,
+    "virtual": 0.1,
+    "net": 0.08,
+    "source": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12613681&stockid=603012"
+  }
+]

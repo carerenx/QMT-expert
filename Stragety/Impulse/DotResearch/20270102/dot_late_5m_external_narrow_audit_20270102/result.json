@@ -1,0 +1,15 @@
+{
+  "target_groups": 18,
+  "target_seats": 90,
+  "unique_stock_codes": 68,
+  "source_sha": "5a446ab39e91c53467d35145b6c17b1b4fd7af5ecdbf9a4532bfd0ab28c2ab97",
+  "stock_days": 1274,
+  "actual_traded": 1274,
+  "regular": 1274,
+  "strict": 812,
+  "missing": 0,
+  "invalid": 0,
+  "reference_events": 3,
+  "gbbq_events": 3,
+  "matrix_sha": "cecbe4c6bb429f03cb2bba62a7b1c3d2cf8c5799949b55ca0633fd8d0a20ebf3"
+}

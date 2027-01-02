@@ -457,3 +457,21 @@ Study 234: 2026年末真实5分钟四轮宽基脉冲16完整保守模拟. [Repor
 Study 235: 41原历史真实一分钟事件在同5分钟执行器上的粒度校准. [Report and aggregate evidence](20270102/dot_native_old_true_5m_calibration_20270102/report.md).
 
 Study 236: 两真正新窄宽度急跌5分钟风险预算及同风险对照. [Report and aggregate evidence](20270102/dot_native_late_5m_breadth_budget_20270102/report.md).
+
+Study 237: 原19急跌真实5分钟同执行器宽度预算历史校准. [Report and aggregate evidence](20270102/dot_native_old_5m_breadth_budget_20270102/report.md).
+
+Study 238: Actual historical valuation and quality state strategies fail robustness. [Report and aggregate evidence](20270102/dot_actual_daily_value_quality_state_20270102/report.md).
+
+Study 239: Expanding out-of-time market-state forecasts. [Report and aggregate evidence](20270102/dot_actual_daily_state_transition_forecast_20270102/report.md).
+
+Study 240: Mature-label rolling frequencies versus complicated tail models. [Report and aggregate evidence](20270102/dot_actual_state_transition_prior_calibration_20270102/report.md).
+
+Study 241: True cross-stock correlation state and matched policy. [Report and aggregate evidence](20270102/dot_actual_market_synchronization_state_20270102/report.md).
+
+Study 242: Independent cross-pool actual five-minute source and frozen targets. [Report and aggregate evidence](20270102/dot_late_5m_external_narrow_source_20270102/report.md).
+
+Study 243: Actual cross-pool five-minute source audit and corporate events. [Report and aggregate evidence](20270102/dot_late_5m_external_narrow_audit_20270102/report.md).
+
+Study 244: External cross-pool confirmation of narrow-acute downside budget. [Report and aggregate evidence](20270102/dot_late_5m_external_breadth_budget_20270102/report.md).
+
+Study 245: Large official reference differences predominantly first observed listing session. [Report and aggregate evidence](20270102/dot_actual_daily_reference_large_conflict_audit_20270102/report.md).

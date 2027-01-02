@@ -1,0 +1,2 @@
+# 239 — Can breadth forecast state transitions?
+Expanding year-by-year logistic models trained with only matured labels. 8649 predicted target-date rows across 1449 dates, horizons 5/20. Price vs price+breadth vs full vs climate. Full-period log loss of added breadth/full deteriorates vs price for all six target-horizon pairs. 5-day broad-up last94 dates price .5882 vs full .53386 but 20-day late worse. The market-state classifier is a contemporaneous observation, not a confirmed prediction of the next state. Do not use estimated regime switches as trading certainty.

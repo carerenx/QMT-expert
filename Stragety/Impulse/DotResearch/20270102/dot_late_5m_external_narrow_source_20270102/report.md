@@ -1,0 +1,2 @@
+# 242 — New external true 5m fixture
+Six disjoint pools frozen from 867 older stocks, actual historical eligibility/ST and prior returns, three previously selected late2026 5m clock events. 95 one-day rank queries, 90 future fixtures, total 185 files and 65040 source rows. 18 groups ×5 targets frozen before exposure to their future quotes, SHA recorded. Five rank candidates rejected for actual quote eligibility. This is genuine 5m, not a recreated 1m path.

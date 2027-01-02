@@ -1,0 +1,4 @@
+{
+  "scope": "prior prequential OOT probabilities from report state transition. Fixed 60/120 prior matured daily windows, add intercept shift to each prior price/breadth/full logistic, matched baseline rolling empirical event frequency; no model reoptimizing, no future label. Respect horizon, same evaluation dates, early/recent/late and calendar block uncertainty. Dynamic base rates might correct drift but not necessarily improve returns.",
+  "method": "for each target day use only earlier predicted days with calendar index+h<current and truth complete. Beta(1,1) smoothing empirical, current rolling logit adjustment = logit(empirical rate)-logit(mean prior probabilities); clamp after logit to finite. Min full window otherwise keep original model/annual climate. No trading."
+}

@@ -1,0 +1,5 @@
+{
+  "scope": "true 1697 market-wide daily state source and verified 510300 raw-adjusted ETF; supervised annual walk-forward transition forecast, compare past-only climatology, simple price logistic, price + actual point-in-time market breadth, and price + breadth + dispersion/liquidity. No price or label after decision enters features; only labels whose horizon fully matured before each annual test fit, fixed L2 ridge (10 on raw training sum loss) no hyperparameter search.",
+  "labels": "h=5/20: future market breadth_h at t+h >=60% (broad upside) and <=40% (broad downside), plus future ETF adjusted close return<\u22123% (5d) or \u22126% (20d) as risk tail. Predict state transition not actual portfolio return. Train on 2020 and prior years, all 2021\u201326 OOT, separate late after Aug6. Overlapping labels use 20/60-day block confidence, not independent daily count.",
+  "features": "ETF prior5/20/60 log returns, past20/60 daily volatility ratio, drawdown20; true breadth1/5/20 and 5-day change; median daily cross section, dispersion, extreme down and log market amount vs prior20 median. All known at current close. Standardize each year only on prior training."
+}

@@ -1,0 +1,2 @@
+# 243 — External 5m quality audit
+90 target seats, 68 unique stock codes, 1274 stock-days. Every stock-day actual traded, 48 regular bars and daily close/volume/amount pass; 812 strict high/low comparisons. No missing or invalid days. Three cash corporate actions (603012 Sep29, 002602 Sep24, 603678 Oct13), local TDX recorded as cross-check; issuer proofs in execution study244. Source matrix SHA cecbe4c6... . No fill inside unknown 5m path.

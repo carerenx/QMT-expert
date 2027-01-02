@@ -1,0 +1,2 @@
+# 241 — Systemic correlation and breadth regimes
+Exact mean pairwise 20d correlation identity for actual peer stocks ≥1000, verified on sampled rows; rolling prior252 quantiles. 7490 valid states, 2745 paired paths, 488 dates. Shock/highvol, expansion and fragmentation momentum, neutral lowvol, bear cash. Fixed 5d clocks mean −.36/−.16%; 12d +.04/−.63%; 20d −.68/−.53%. Same-state lowvol alpha −.07/+.04, −.11/−.21, −.39/−.49pp, trimmed all negative. Shock state sparse (1–7 events per clock). Not promote.

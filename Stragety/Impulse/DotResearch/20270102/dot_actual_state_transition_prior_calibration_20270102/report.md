@@ -1,0 +1,2 @@
+# 240 — Prior frequency calibration
+17298 rows. Rolling 60/120 entirely matured past labels, no unresolved forward outcomes. Rolling120 20d price tail log loss .32156 vs price logistic .48471, Brier .07728 vs .08203; 5d downside .67932 vs .68994, 5d tail .31276 vs .32756. 20d broad-up rolling worse; recalibrated complex predictions frequently worse. Useful baseline for tail probability, not validated trading alpha. Preserve proper chronological maturity.

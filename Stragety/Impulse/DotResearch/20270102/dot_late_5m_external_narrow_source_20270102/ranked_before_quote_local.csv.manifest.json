@@ -1,0 +1,12 @@
+{
+  "source": "ranked_before_quote_local.csv",
+  "bytes": 153493,
+  "sha256": "933980cd65fdd872207a630c2ba6109af522061e9fd949d16aed5b28444255be",
+  "parts": [
+    {
+      "name": "ranked_before_quote_local.csv.xz.part000",
+      "bytes": 38808,
+      "sha256": "f041dfdc7c0bbb982d71afbd1ae3bb33d1fcb414229fe8baa501b22a9601ed5b"
+    }
+  ]
+}

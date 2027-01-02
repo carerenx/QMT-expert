@@ -1,0 +1,12 @@
+{
+  "source": "summary.csv",
+  "bytes": 736226,
+  "sha256": "a0056b9de6cec585aec2a6989be42442e16fd531fa4fffea281f858e3ca6a645",
+  "parts": [
+    {
+      "name": "summary.csv.xz.part000",
+      "bytes": 103300,
+      "sha256": "aae7a40930c50228d1d559217e05bb8fb0cd1e0deacd09c8fbbcc59359695899"
+    }
+  ]
+}
