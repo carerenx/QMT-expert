@@ -911,3 +911,5 @@ Study 492: credit widening full equity size rotation loses to equal static alloc
 Study 493: domestic bull flattening growth rotation failed all20 recent phases vs static equal. [Python and report](20270102/dot_v2_chinabond_duration_style_rotation_20270102/report.md).
 
 Study 494: prior-membership matched valuation 78/84 months at80%, zero at90%; fixed-list coverage inadequate. [Python and audit](20270102/dot_v2_relative_index_valuation_source_20270102/report.md).
+
+Study 495: full 5571-code source restores 83/84 months >=90%, median CSI300100% CSI50099.8%, 6758 additional member-months. [Python and audit](20270102/dot_v2_full_index_valuation_source_20270102/report.md).

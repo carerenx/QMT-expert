@@ -1,0 +1,21 @@
+{
+  "months": 84,
+  "both_valid90": 83,
+  "coverage_median": {
+    "hs300": 1.0,
+    "zz500": 0.998
+  },
+  "coverage_min": {
+    "hs300": 0.9933333333333333,
+    "zz500": 0.994
+  },
+  "extra_member_months": 6758,
+  "same_provider_monthly_ratios_agree": true,
+  "source_sha": {
+    "membership_safe.npz": "e880586228db9f75cc47c886c455b8bf860f87e91977b95f5e008d8143854124",
+    "monthly_actual.npz": "03bc7f0322e4317a242444d00ee8f06880d0748c59c6506c029f77d7ee3c3cc8",
+    "official_daily_safe.npz": "2baa0f1d800b9c01a00b729a42231d77df5528adddba1924f59aa8140737f4db"
+  },
+  "not_official_index_valuation": true,
+  "not_realtime_archive_vintage": true
+}
