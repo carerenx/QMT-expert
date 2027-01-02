@@ -952,3 +952,7 @@ Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candid
 543 actual 1920 accounts2343360 rows17149 fills zero ledger, no standalone acceptance; IO/MO option forecast mechanism documented.
 
 540 actual cloud daily proxy 1440 accounts1998000 rows49546 fills zero ledger, SHA verified transfer, no actual-minute acceptance.
+
+544 actual option-risk parity size allocation, joint 1068/1079 strict,1040 accounts1111240 rows6090 fills; no strategy acceptance.
+
+545 joint portfolio risk error improves 14.2/11.2/10.6% across three pairs, relative ratio weak; forecast only.

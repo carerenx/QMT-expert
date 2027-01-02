@@ -1,0 +1,66 @@
+def simulate(A,F,data,cl,bars,q,acts,off,cap,slip,p):
+ dates=A.index.tolist();first=int(np.flatnonzero(F.valid)[0])+off;valid=F.valid.to_numpy();des=targets(F,p)
+ if data is None:
+  C=cl[list(CODES)].loc[dates].to_numpy(float);M=np.stack([bars[c] for c in CODES],axis=1);Q=np.stack([q[c] for c in CODES],axis=1)
+ else:
+  d={c:data[c].loc[dates] for c in CODES};C=np.stack([d[c].close.to_numpy(float) for c in CODES],axis=1);OP=np.stack([d[c].open.to_numpy(float) for c in CODES],axis=1);VOL=np.stack([d[c].volume.to_numpy(float) for c in CODES],axis=1)
+ qty=np.zeros(2,np.int64);cash=float(cap);due={};last=float(cap);rows=[];orders=[];dec=[];pending=-1;target=None;signal="";desired=None;initialized=False
+ for i in range(first+1,len(dates)):
+  dt=dates[i];trigger=False
+  if (i-first-1)%STEP==0:
+   nav0=cash+sum(due.values())+qty@C[i-1];w=qty*C[i-1]/nav0
+   desired0=des[i-1];assert np.isfinite(desired0).all() and abs(desired0.sum()-1)<1e-12
+   trigger=not initialized or (not p.endswith("_hold") and (p.endswith("_monthly") or np.max(abs(w-desired0))>BAND))
+   if trigger:desired=desired0.copy();signal=dates[i-1];pending=i+2;target=None
+   dec.append(dict(date=dt,signal_date=dates[i-1],common_state=bool(F.common.iloc[i-1]),corr=float(F["corr"].iloc[i-1]),desired300=desired0[0],prior300=w[0],prior500=w[1],trigger=trigger))
+  for k,c in enumerate(CODES):
+   if dt in acts[c] and qty[k]:
+    div,split,pay=acts[c][dt]
+    if div:due[pay]=due.get(pay,0.)+int(qty[k])*div
+    if split!=1:
+     qty[k]=math.ceil(qty[k]*split-1e-8)
+     if target is not None and i<=pending:target[k]=int(math.floor(target[k]*split/100))*100
+  for pay in list(due):
+   if pay<=dt:cash+=due.pop(pay)
+  before_cash=cash;before_qty=qty.copy();sellable=qty.copy();today=[]
+  if i<=pending:
+   if data is None:
+    ok=np.array([Q[i,k] and good(M[i,k,0]) for k in range(2)])
+    marks=M[i,:,0,3].copy()
+   else:
+    ok=(VOL[i]>0)&(VOL[i-1]>0)&(OP[i]>0);marks=OP[i]
+   if target is None and ok.all():
+    target=np.floor((cash+sum(due.values())+qty@marks)*desired/(marks*100)).astype(np.int64)*100
+   if target is not None:
+    for bar in (range(1,8) if data is None else range(1)):
+     for side in (-1,1):
+      seq=range(2) if side<0 else sorted(range(2),key=lambda k:-(target[k]-qty[k])*C[i-1,k])
+      for k in seq:
+       delta=int(target[k]-qty[k])
+       if side*delta<=0 or not ok[k]:continue
+       if data is None:
+        a,b=M[i,k,bar-1],M[i,k,bar]
+        if not good(a) or not good(b):continue
+        capacity=int(min(a[4],b[4])*.005);px=round(float(b[2] if side<0 else b[1]),3)
+       else:
+        capacity=int(VOL[i-1,k]*.005);px=max(.001,math.floor(OP[i,k]*(1-slip)*1000+1e-8)/1000) if side<0 else math.ceil(OP[i,k]*(1+slip)*1000-1e-8)/1000
+       if side<0:
+        n=min(-delta,int(sellable[k]),capacity)
+        if n!=qty[k]:n=n//100*100
+       else:
+        n=min(delta,capacity//100*100,int(cash/(px*100))*100);n=n//100*100
+        while n>0 and n*px+fee(n,px)>cash+1e-8:n-=100
+       if n<=0:continue
+       f=fee(n,px);qty[k]+=side*n;cash-=side*n*px+f
+       if side<0:sellable[k]-=n
+       assert cash>=-1e-6 and qty[k]>=0 and sellable[k]>=0 and n<=capacity and signal<dt and (side<0 or n%100==0)
+       b=dict(date=dt,signal_date=signal,code=CODES[k],side=side,qty=n,price=px,fee=f,cash=cash,capacity=capacity);today.append(b);orders.append(b)
+    if np.array_equal(qty,target):pending=-1
+  if not initialized and desired is not None and (qty[desired>0]>0).all():initialized=True
+  checkq=before_qty.copy();checkc=before_cash
+  for b in today:
+   k=CODES.index(b["code"]);checkq[k]+=b["side"]*b["qty"];checkc-=b["side"]*b["qty"]*b["price"]+b["fee"]
+  err=max(abs(cash-checkc),float(abs(qty-checkq).max()));assert err<1e-6
+  nav=cash+sum(due.values())+qty@C[i];assert nav>0
+  weight=qty*C[i]/nav;rows.append(dict(date=dt,nav=nav,ret=nav/last-1,cash=cash,receivable=sum(due.values()),qty=int(qty.sum()),qty300=int(qty[0]),qty500=int(qty[1]),w300=weight[0],w500=weight[1],error=err,gross_turn=sum(x["qty"]*x["price"] for x in today),fees=sum(x["fee"] for x in today),trigger=trigger));last=nav
+ return pd.DataFrame(rows),pd.DataFrame(orders),pd.DataFrame(dec)

@@ -1,0 +1,37 @@
+[
+  {
+    "file": "decisions.csv",
+    "bytes": 11465105,
+    "sha256": "E3BD63A28ECE86609FD429DF18E4CD64B774A1BBF04FB893EF5420B395364A8E"
+  },
+  {
+    "file": "phase_results.csv",
+    "bytes": 534523,
+    "sha256": "AC9292507BBE6401D72836726DE6C75BE7560E1FDC485FD9BD5A8723D0FCA432"
+  },
+  {
+    "file": "proof.json",
+    "bytes": 307,
+    "sha256": "C61AD21AE4E999D6220386F77EBB3A2AAC44AEF138025307E7B21D1D64D9933D"
+  },
+  {
+    "file": "protocol.md",
+    "bytes": 1163,
+    "sha256": "A08E9BB5121AEF5A40D75EA286FCBDF6C72189232143474BA21E6811852781D9"
+  },
+  {
+    "file": "report.md",
+    "bytes": 1686,
+    "sha256": "4DAFBC80F5FEB66D70E113152616F79B2F2DBB42AAF58647CAFA6A645EC68A52"
+  },
+  {
+    "file": "strategy.py",
+    "bytes": 4299,
+    "sha256": "98AA7B181CC7520EE1B101C62B8667C6AF3678B729D16E720215BCEFCFD4F3EE"
+  },
+  {
+    "file": "summary.csv",
+    "bytes": 20842,
+    "sha256": "45F7F88EF9DC5EDA58EB49112B243EB9A870AA935B22C758C7A7588561638C8E"
+  }
+]

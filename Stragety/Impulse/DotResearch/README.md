@@ -1009,3 +1009,7 @@ Study 542: Official IO/MO option IV plus close EWMA reduces risk forecast loss; 
 Study 543: Actual option-blended risk ETF target improves MO vs EWMA, but fails simpler passive/matched/close60/static alternatives. [Python and evidence](20270102/dot_v2_option_blend_risk_target_actual_20270102/report.md).
 
 Study 540: Nearest risk-band boundary saves turnover compared to same trigger center but fails simpler risk/hold controls; scalar projection virtually identical. [Python and report](20270102/dot_v2_covariance_risk_band_proxy_20270102/report.md).
+
+Study 544 actual option-risk parity size allocation, joint 1068/1079 strict,1040 accounts1111240 rows6090 fills; no strategy acceptance. [Python and evidence](20270102/dot_v2_option_risk_parity_size_actual_20270102/report.md).
+
+Study 545 joint portfolio risk error improves 14.2/11.2/10.6% across three pairs, relative ratio weak; forecast only. [Python and evidence](20270102/dot_v2_joint_option_risk_forecast_20270102/report.md).
