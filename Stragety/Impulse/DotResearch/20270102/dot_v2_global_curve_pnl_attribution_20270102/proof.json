@@ -1,0 +1,9 @@
+{
+  "ledger_rows": 130680,
+  "fills": 4991,
+  "max_error": 2.7398527890909463e-11,
+  "daily_sha": "9135a2fa6995e6c9e9184556d4f0130c735360ffd32543fa75168238c8a180f5",
+  "orders_sha": "ccf7ffaab76f2f76d4d0306a1e584febc2bc72df74a967040a1b7217b908c56d",
+  "recovered_source_exact": true,
+  "counterfactual_fixed_lots_not_compounding": true
+}
