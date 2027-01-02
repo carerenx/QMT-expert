@@ -883,3 +883,6 @@ Study 506: 62dba25 freeze130 accounts154570 rows1513fills59450 exact unaffected;
 Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candidate actual5.61 proxy5.93/5.37%.
 
 500 935eda8 freeze;85 months255 requests finished; 503 3e276b9 freeze84 months78/73 adequate; 508 a9c93df freeze145 dates290 values15 checks. All source only.
+
+504 c98c0f1 freeze bd95c98 unused momentum mechanical;320 accounts381600 rows1720 fills59450 actual71620 proxy exact, reject independent old.
+509 61c53d5 freeze400 accounts567800 rows12022 fills80400 proxy exact, reject.

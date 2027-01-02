@@ -937,3 +937,7 @@ Study 500: 85 months255 source requests170 exact historical membership lists. [P
 Study 503: earlier relative valuation/growth source84 months, 78 valuation and73 growth valid. [Python and report](20270102/dot_v2_older_relative_value_growth_source_20270102/report.md).
 
 Study 508: 145 official SSE month-end dates290 ETF shares observations,15 checks exact. [Python and source](20270102/dot_v2_sse_etf_monthly_share_flow_source_20270102/report.md).
+
+Study 504: independent 2015–19 value-growth candidate fails equal/large/inverse all20 old comparisons; 59450 recent actual rows exact. [Python and report](20270102/dot_v2_value_growth_older_independent_20270102/report.md).
+
+Study 509: ETF net-creation absorption style strategy fails independent old and recent static/lag comparisons. [Python and report](20270102/dot_v2_etf_share_creation_absorption_rotation_20270102/report.md).

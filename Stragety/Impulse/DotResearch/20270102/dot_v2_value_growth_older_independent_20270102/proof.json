@@ -1,0 +1,16 @@
+{
+  "accounts": 320,
+  "daily": 381600,
+  "fills": 1720,
+  "maxerr": 3.637978807091713e-12,
+  "prefix_future_mutation": true,
+  "exact_498_actual_rows": 59450,
+  "exact_fixed_proxy_rows": 71620,
+  "source_sha": {
+    "relative_monthly.csv0": "53a52d34333ab34e3fede467981832f8040cdd8d5fd5b235df2634ca789c2f3c",
+    "relative_monthly.csv1": "e61b910f059d752466a447bbf921f6fb139352aa993abf44abdd26e55ddfd7ca",
+    "relative_monthly.csv2": "c8e5dfb537fc53acba0afaba5b2c681f40c4d937c7fad205e71812ffb9fb8e06"
+  },
+  "old_proxy_not_actual": true,
+  "older_full_historical_finance_coverage_vs_recent_fixed_subset": true
+}
