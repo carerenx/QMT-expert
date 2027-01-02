@@ -1,0 +1,10 @@
+{
+  "codes": 3,
+  "dates": 1697,
+  "rows": 5091,
+  "vendor_conflicts": 0,
+  "nav_return_conflicts": 0,
+  "year_end_crosschecks": 6,
+  "source_sha": "ff59ec92af9e510efa4268e25e707dea2fe803774c23722998620cb83d44f2d0",
+  "matrix_sha": "50b605b2474c738eca54425364c759d7f5b3e747a5384b53c7b8b4ab7e7718b6"
+}

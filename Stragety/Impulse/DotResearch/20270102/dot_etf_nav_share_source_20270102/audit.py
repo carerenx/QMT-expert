@@ -1,0 +1,44 @@
+from pathlib import Path
+import sys,io,json,re,hashlib
+import pandas as pd,numpy as np,openpyxl
+R=Path(r'C:\01MyProject\QMT-expert\output\impulse');O=R/'dot_etf_nav_share_source_20270102';S=R/'dot_etf_expansion_20270102'
+protocol=dict(scope='Official issuer daily per-unit NAV for 510300,510500,159915; 2020-2026 actual trading calendar. Huatai official chart, Nanfang official history xls (verified stops 2025-12-31) + official 2026 paginated data, Efund official xlsx export. Cross-check each date with public Eastmoney graph; use official units over vendor. Actual independently verified raw ETF market close. Compare NAV vs market price; IOPV not identical to closing NAV. NAV publication time not assumed intraday; all research uses lag1 and conservative lag2. Issuer 510500 split takes effect after close 2022-08-26 (new NAV) and trading unit changes 2022-08-29; align market-compatible unit and separately apply split to NAV return at Aug26. Fund NAV growth uses (todayNAV*split + cash)/priorNAV, not stock ex-reference ratio.',official_urls={'510300':'https://www.huatai-pb.com/common-web/chart/fundnetchart/getFundNetChartJson?fundcode=510300&charttype=2&siteId=9496d23c648f4a72a79150c3f2ac669b&from=2020-01-01&to=2026-12-31','510500_xls':'https://www.nffund.com/nfwebApi/fund/historyNewValue?startDate=2020-01-01&endDate=2026-12-31&fundCode=510500','510500_pages':'https://www.nffund.com/nfwebApi/fund/newValueList (POST fundCode=510500, curPage=1..3, pageSize=100; public issuer page)','159915':'https://api.efunds.com.cn/xcowch/front/fund/nav/export?fundCode=159915&startDate=2020-01-01&endDate=2026-12-31'},issuer_note='2024-10-08 Efund issuer IOPV risk notice https://disc.static.szse.cn/disc/disk03/finalpage/2024-10-08/9d52a763-a7b9-44e6-883e-9b58b60d4e40.PDF disclosed market close 2.678 and IOPV premium 6.93%; closing NAV premium independently computed, not same metric.')
+(O/'protocol.json').write_text(json.dumps(protocol,indent=2))
+nav={};src=[]
+def sha(n):return hashlib.sha256((O/n).read_bytes()).hexdigest()
+z=json.loads((O/'huatai_510300_chart.json').read_bytes());Q=pd.DataFrame(dict(date=pd.to_datetime(z['xAxisData']).strftime('%Y-%m-%d'),nav=np.array(z['seriesData0'],float),cumulative=np.array(z['seriesData1'],float)));assert Q.date.is_unique;nav['510300']=Q;src.append(dict(code='510300',file='huatai_510300_chart.json',rows=len(Q),first=Q.date.min(),last=Q.date.max(),sha=sha('huatai_510300_chart.json')))
+sys.path.insert(0,str(O/'lib'));import xlrd
+w=xlrd.open_workbook(file_contents=(O/'nffund_510500_history.bin').read_bytes());s=w.sheet_by_index(0);A=s.row_values(0);assert A[1]=='份额净值(元)';Q=pd.DataFrame([s.row_values(i) for i in range(1,s.nrows)],columns=['date','nav','cumulative','growth']);Q['date']=pd.to_datetime(Q.date,format='%Y%m%d').dt.strftime('%Y-%m-%d');Q['nav']=Q.nav.astype(float);Q['cumulative']=Q.cumulative.astype(float);Q['source']='official_download';src.append(dict(code='510500',file='nffund_510500_history.bin',rows=len(Q),first=Q.date.min(),last=Q.date.max(),sha=sha('nffund_510500_history.bin')))
+parts=[Q]
+for p in [1,2,3]:
+ n=f'nffund_510500_page{p}.json';y=json.loads((O/n).read_bytes());assert y['code']=='ETS-5BP00000';L=y['data']['jjjzList'];assert L['pageNum']==p;U=pd.DataFrame(L['list'])[['fdate_ex','fundNav','ljfundNav','upRatio']];U.columns=['date','nav','cumulative','growth'];U['nav']=U.nav.astype(float);U['cumulative']=U.cumulative.astype(float);U['source']='official_page';parts.append(U);src.append(dict(code='510500',file=n,rows=len(U),first=U.date.min(),last=U.date.max(),sha=sha(n)))
+Q=pd.concat(parts);du=Q[Q.duplicated('date',False)].groupby('date').nav.agg(['min','max']);assert (du['max']-du['min']<1e-8).all();nav['510500']=Q.drop_duplicates('date')
+w=openpyxl.load_workbook(io.BytesIO((O/'efund_159915_nav_export.bin').read_bytes()),read_only=True,data_only=True);s=list(w.active.values);assert s[0][3]=='单位净值(元)';Q=pd.DataFrame(s[1:],columns=['code','name','date','nav','growth','cumulative','assets']);assert Q.code.eq('159915').all();Q['nav']=Q.nav.astype(float);Q['cumulative']=Q.cumulative.astype(float);assert Q.date.is_unique;nav['159915']=Q;src.append(dict(code='159915',file='efund_159915_nav_export.bin',rows=len(Q),first=Q.date.min(),last=Q.date.max(),sha=sha('efund_159915_nav_export.bin')))
+D=np.load(R/'dot_full_daily_actual_market_20270102/official_daily_safe.npz')['dates'].tolist();d=pd.to_datetime(D);ns={};s=(R/'dot_etf_new_time_20270102/study.py').read_text(encoding='utf8').split('common=pd.DatetimeIndex')[0];s=s.replace("pd.DataFrame(audit).to_csv(O/'audit.csv',index=False)","");exec(compile(s,'verified_etf_daily','exec'),ns)
+out=[];audit=[];conflict=[];ref_rows=[]
+for c,n in [('510300','em300.js'),('510500','em500.js'),('159915','emgrowth.js')]:
+ T=nav[c].set_index('date').sort_index();V=T.reindex(D);assert V.nav.notna().all() and (V.nav>0).all(),(c,V[V.nav.isna()])
+ text=(O/n).read_text(encoding='utf-8-sig');m=re.search(r'var Data_netWorthTrend\s*=\s*(\[.*?\]);',text,re.S);a=pd.DataFrame(json.loads(m.group(1)));a['date']=pd.to_datetime(a.x,unit='ms',utc=True).dt.tz_convert('Asia/Shanghai').dt.strftime('%Y-%m-%d');a=a.set_index('date');assert a.index.is_unique
+ Q=a.reindex(D);assert Q.y.notna().all();delta=V.nav.to_numpy()-Q.y.to_numpy();F=ns['F'][c].reindex(d);cl=F.close.to_numpy();rawprem=cl/V.nav.to_numpy()-1.;unit=V.nav.to_numpy(copy=True);unit_ratio=np.ones(len(D));
+ if c=='510500':unit_ratio[D.index('2022-08-26')]=1.14539
+ unit*=unit_ratio;prem=cl/unit-1.;assert np.isfinite(prem).all();src.append(dict(code=c,file=n,rows=len(a),first=a.index.min(),last=a.index.max(),sha=sha(n)))
+ ca=np.zeros(len(D));sp=np.ones(len(D));ix={day:j for j,day in enumerate(D)};AC=ns['AC'];AP=ns['AP']
+ for x in AC[AC.code==c].itertuples():
+  if x.effective in ix:ca[ix[x.effective]]=x.cash;sp[ix[x.effective]]=x.split
+ for x in AP[(AP.code==c)&(AP.date>'2026-08-20')&(AP.date<='2026-12-31')].itertuples():ca[ix[x.date]]=x.cash;sp[ix[x.date]]=x.split
+ fv=V.nav.to_numpy();navsp=sp.copy();
+ if c=='510500':assert navsp[ix['2022-08-29']]==1.14539;navsp[ix['2022-08-29']]=1.;navsp[ix['2022-08-26']]=1.14539
+ gr=(fv*navsp+ca)/np.r_[fv[0],fv[:-1]];adj=np.cumprod(gr);nr=np.r_[np.nan,gr[1:]-1];reported=Q.equityReturn.to_numpy()/100;er=abs(nr-reported);diff=np.abs(delta)
+ for j,day in enumerate(D):
+  row=dict(code=c,date=day,official_nav=fv[j],vendor_nav=Q.y.iloc[j],nav_diff=delta[j],raw_close=cl[j],nav_market_unit=unit[j],raw_premium=rawprem[j],premium=prem[j],unit_ratio=unit_ratio[j],market_adj=F.adj.iloc[j],market_adj_open=F.adj_open.iloc[j],nav_adj=adj[j],nav_return=nr[j],reported_nav_return=reported[j],return_error=er[j],cash=ca[j],market_split=sp[j],nav_split=navsp[j]);out.append(row)
+  if diff[j]>.000051:conflict.append(row)
+  if np.isfinite(er[j]) and er[j]>.0003:ref_rows.append(row)
+ audit.append(dict(code=c,calendar_days=len(D),official_total_records=len(T),official_nontrade=len(T)-len(D),vendor_match=int((diff<=.000051).sum()),max_vendor_error=diff.max(),nav_return_error_gt3bp=int((er>.0003).sum()),premium_median=np.median(prem),premium_p01=np.quantile(prem,.01),premium_p99=np.quantile(prem,.99),premium_abs_gt025=int((abs(prem)>.0025).sum()),premium_abs_gt1pct=int((abs(prem)>.01).sum()),premium_max=float(prem.max()),premium_min=float(prem.min())))
+Q=pd.DataFrame(out);Q.to_csv(O/'nav_daily.csv',index=False);pd.DataFrame(audit).to_csv(O/'nav_audit.csv',index=False);pd.DataFrame(src).to_csv(O/'source_audit.csv',index=False);pd.DataFrame(conflict,columns=Q.columns).to_csv(O/'vendor_conflicts.csv',index=False);pd.DataFrame(ref_rows,columns=Q.columns).to_csv(O/'nav_return_conflicts.csv',index=False);Q[(Q.premium.abs()>=.01)|(Q.raw_premium.abs()>=.01)].to_csv(O/'premium_extremes.csv',index=False)
+# Independent official report year-end NAV (last trading date or the issuer extra calendar date if year-end holiday).
+proof=[('510300','2023-12-31',3.5009),('510300','2024-12-31',4.0233),('510300','2025-12-31',4.7536),('159915','2023-12-31',1.8424),('159915','2024-12-31',2.1000),('159915','2025-12-31',3.1880)]
+pr=[]
+for c,dt,v in proof:
+ T=nav[c];W=T[T.date<=dt].sort_values('date').iloc[-1];pr.append(dict(code=c,report_date=dt,source_date=W.date,official_report_nav=v,source_nav=W.nav,difference=W.nav-v));assert abs(W.nav-v)<.000051,(c,dt,v,W.nav)
+pd.DataFrame(pr).to_csv(O/'issuer_report_crosscheck.csv',index=False);(O/'result.json').write_text(json.dumps(dict(codes=3,dates=len(D),rows=len(Q),vendor_conflicts=len(conflict),nav_return_conflicts=len(ref_rows),year_end_crosschecks=len(pr),source_sha=hashlib.sha256((O/'source_audit.csv').read_bytes()).hexdigest(),matrix_sha=hashlib.sha256((O/'nav_daily.csv').read_bytes()).hexdigest()),indent=2));print(pd.DataFrame(audit).round(6).to_string(index=False),flush=True);print(Q[Q.date=='2024-10-08'][['code','official_nav','raw_close','premium']].to_string(index=False),flush=True)
+

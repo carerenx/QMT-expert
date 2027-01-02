@@ -1,0 +1,118 @@
+[
+  {
+    "name": "sse_page",
+    "url": "https://www.sse.com.cn/market/funddata/volumn/etfvolumn/",
+    "bytes": 27425,
+    "status": 200,
+    "sha": "b777be83916bc46bd6bb8b8686cd2533456deb6545f498a8eca3588ef066a55b",
+    "nav": false,
+    "source_scripts": [
+      "/js/common/ssesuggestdata.js?v=",
+      "/js/common/ssesuggestfunddata.js?v=",
+      "/js/common/ssesuggestEbonddata.js?v=",
+      "/js/common/ssesuggestTbonddata.js?v=",
+      "/js/common/ssesuggestdataAll.js?v=",
+      "/js/common/ssesuggestreitsdata.js?v=",
+      "/js/common/systemDate_global.js?v=",
+      "/js/lib/gdp-full.js?v=20250916",
+      "/xhtml/js/sse_full.js?v=3.8.4_20261019",
+      "/xhtml/js/app/sse_menufun_2021.js",
+      "/xhtml/js/common/table_config.js?v=V3.8.1_20260819",
+      "/xhtml/js/lib/jquery.min.js",
+      "/xhtml/js/common/common_table.js?v=V3.6.1_20250626",
+      "/xhtml/js/lib/require.js"
+    ]
+  },
+  {
+    "name": "sse_300_info",
+    "url": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=510300",
+    "bytes": 31481,
+    "status": 200,
+    "sha": "98f093cc08209d46c6f9ce676eca53ad936d4f8a4ee20e544df326874955a25b",
+    "nav": false,
+    "source_scripts": [
+      "/js/common/ssesuggestdata.js?v=",
+      "/js/common/ssesuggestfunddata.js?v=",
+      "/js/common/ssesuggestEbonddata.js?v=",
+      "/js/common/ssesuggestTbonddata.js?v=",
+      "/js/common/ssesuggestdataAll.js?v=",
+      "/js/common/ssesuggestreitsdata.js?v=",
+      "/js/common/systemDate_global.js?v=",
+      "/js/lib/gdp-full.js?v=20250916",
+      "/xhtml/js/sse_full.js?v=3.8.4_20261019",
+      "/xhtml/js/app/sse_menufun_2021.js",
+      "/xhtml/js/lib/require.js"
+    ]
+  },
+  {
+    "name": "nffund",
+    "url": "https://www.nffund.com/main/nffund/personal-financing/detail.shtml?fundCode=510500",
+    "bytes": 61322,
+    "status": 200,
+    "sha": "63a337ccfe29060c1911c5c7a74649ba21192b738a3fcffd744f34bd3bcae386",
+    "nav": false,
+    "source_scripts": [
+      "/main/nffund/js/lib/device.min.js",
+      "/main/nffund/js/lib/go2MobileLink.js",
+      "/main/nffund/js/lib/jquery-3.7.1.min.js",
+      "/main/nffund/thirdparty/bootstrap-3.4.1/js/bootstrap.min.js",
+      "/main/nffund/thirdparty/bootstrap-3.4.1/js/bootstrap-select.js",
+      "/main/nffund/thirdparty/bootstrap-3.4.1/js/bootstrap-table.js",
+      "/main/nffund/thirdparty/bootstrap-3.4.1/js/bootstrap-table-zh-CN.js",
+      "/main/nffund/thirdparty/bootstrap-3.4.1/js/bootstrap-datetimepicker.js",
+      "/main/nffund/thirdparty/bootstrap-3.4.1/js/bootstrap-datetimepicker.zh-CN.js",
+      "/main/nffund/thirdparty/jquery-confirm-v3.3.4/js/jquery-confirm.js",
+      "/main/nffund/js/lib/lodash.js",
+      "/main/nffund/js/lib/moment.js",
+      "/main/nffund/js/lib/bignumber.js",
+      "/main/nffund/js/lib/intersection-observer.js",
+      "/main/nffund/js/lib/documentWrite.js",
+      "/main/nffund/js/lib/ie.js",
+      "/main/nffund/js/lib/bdhm.js",
+      "/main/nffund/js/templates/footer.js"
+    ]
+  },
+  {
+    "name": "efund",
+    "url": "https://static.efunds.com.cn/html/fund/159915_fundinfo.htm",
+    "bytes": 209461,
+    "status": 200,
+    "sha": "c5f88f18432bddbef8e1e6792b5cda4c3aafd2cb1bb8b50dd70bdf2e7582b982",
+    "nav": false,
+    "source_scripts": [
+      "http://www.efunds.com.cn/cfg/s1/js/jquery.js?t=202304110604v10.34.0",
+      "http://www.efunds.com.cn/cfg/s1/js/site.js?t=202304110604v10.34.0",
+      "/static/js/DD_belatedPNG_0.0.8a-min.js?t=202304110604v10.34.0",
+      "/cfg/s1/js/menu.js",
+      "/script/My97DatePicker/WdatePicker.js",
+      "/script/www.js"
+    ]
+  },
+  {
+    "name": "em300",
+    "url": "https://fund.eastmoney.com/pingzhongdata/510300.js",
+    "bytes": 553579,
+    "status": 200,
+    "sha": "1e5976152188fee76f4823497614fcc5c3ba3684ec1fc79396030eefdc8fbd78",
+    "nav": true,
+    "source_scripts": []
+  },
+  {
+    "name": "em500",
+    "url": "https://fund.eastmoney.com/pingzhongdata/510500.js",
+    "bytes": 531506,
+    "status": 200,
+    "sha": "152620cc0f2b374d5d77165d3c9a59b69ad70972349e8f98440d88ec143157ee",
+    "nav": true,
+    "source_scripts": []
+  },
+  {
+    "name": "emgrowth",
+    "url": "https://fund.eastmoney.com/pingzhongdata/159915.js",
+    "bytes": 564904,
+    "status": 200,
+    "sha": "81590e9bb9982f354ad8d05bf24d43b7dfa5facbaa7cc50a6a652342901ea940",
+    "nav": true,
+    "source_scripts": []
+  }
+]

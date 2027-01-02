@@ -1,0 +1,10 @@
+{
+  "scope": "Official issuer daily per-unit NAV for 510300,510500,159915; 2020-2026 actual trading calendar. Huatai official chart, Nanfang official history xls (verified stops 2025-12-31) + official 2026 paginated data, Efund official xlsx export. Cross-check each date with public Eastmoney graph; use official units over vendor. Actual independently verified raw ETF market close. Compare NAV vs market price; IOPV not identical to closing NAV. NAV publication time not assumed intraday; all research uses lag1 and conservative lag2. Issuer 510500 split takes effect after close 2022-08-26 (new NAV) and trading unit changes 2022-08-29; align market-compatible unit and separately apply split to NAV return at Aug26. Fund NAV growth uses (todayNAV*split + cash)/priorNAV, not stock ex-reference ratio.",
+  "official_urls": {
+    "510300": "https://www.huatai-pb.com/common-web/chart/fundnetchart/getFundNetChartJson?fundcode=510300&charttype=2&siteId=9496d23c648f4a72a79150c3f2ac669b&from=2020-01-01&to=2026-12-31",
+    "510500_xls": "https://www.nffund.com/nfwebApi/fund/historyNewValue?startDate=2020-01-01&endDate=2026-12-31&fundCode=510500",
+    "510500_pages": "https://www.nffund.com/nfwebApi/fund/newValueList (POST fundCode=510500, curPage=1..3, pageSize=100; public issuer page)",
+    "159915": "https://api.efunds.com.cn/xcowch/front/fund/nav/export?fundCode=159915&startDate=2020-01-01&endDate=2026-12-31"
+  },
+  "issuer_note": "2024-10-08 Efund issuer IOPV risk notice https://disc.static.szse.cn/disc/disk03/finalpage/2024-10-08/9d52a763-a7b9-44e6-883e-9b58b60d4e40.PDF disclosed market close 2.678 and IOPV premium 6.93%; closing NAV premium independently computed, not same metric."
+}
