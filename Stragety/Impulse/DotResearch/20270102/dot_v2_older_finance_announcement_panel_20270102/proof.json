@@ -1,0 +1,12 @@
+{
+  "raw_files": 36,
+  "valid_reports": 95651,
+  "codes": 3575,
+  "dates": 96,
+  "known_earnings": 254708,
+  "known_revenue": 254708,
+  "strict_announcement_before_month_end": true,
+  "archive_revision_risk": true,
+  "raw_source_manifest_sha": "b5cf98393ddf24e6fbf0c99a69a07480d848cb0336dd2c3728c1866c703d3d8c",
+  "matrix_sha": "5703d83d4b4fbf4e51fe2a5a41cb833c72d8384f66d7ba174e5d95416bef8bd8"
+}

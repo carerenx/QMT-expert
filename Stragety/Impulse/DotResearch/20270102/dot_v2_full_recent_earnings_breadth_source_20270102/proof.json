@@ -1,0 +1,24 @@
+{
+  "files": 31,
+  "valid_reports": 145065,
+  "all_codes": 5564,
+  "common_fixed_exact_values": {
+    "earnings": 312299,
+    "revenue": 312299,
+    "book": 312299,
+    "shares": 312299
+  },
+  "months": 72,
+  "both_valid80": 67,
+  "coverage_median": {
+    "hs300": 0.9733333333333334,
+    "zz500": 0.986
+  },
+  "coverage_min": {
+    "hs300": 0.75,
+    "zz500": 0.7
+  },
+  "strict_announcement_before_month_end": true,
+  "archive_revision_risk": true,
+  "source_manifest_sha": "d8d5934e3d4fa2a9b7d84316fa192c853f2e704c8545c1f29a9199f163f1e64a"
+}

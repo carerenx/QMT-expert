@@ -873,3 +873,7 @@ Study 498: 7df07f2 freeze;130 accounts154570 days1833fills; primary rejected, fo
 Study 499: db25d1d freeze6991c27 dtype;30 accounts35670 rows180 fills11890 exact; no nonidentity controls; independent older required.
 
 Study 501: 935eda8 freeze d925103 refreshed archive length; all36 quarterly CRC exact and 2019 overlap4/4 SHA identical.
+
+Study 502: 0713bb0 freeze,36 files95651 reports,96 month-ends,254708 known values per field.
+
+Study 505: 9420dae freeze,145065 valid raw rows,5564 codes,1249196 exact existing values,67/72 valid80% both.
