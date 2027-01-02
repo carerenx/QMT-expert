@@ -9,7 +9,7 @@ def pdfrow(b):
  d=pdf.PdfDocument(b);found=[]
  for i in range(15,min(50,len(d))):
   p=d[i];t=p.get_textpage().get_text_range();p.close()
-  if "Capital Raising" not in t or "Type of Securities" not in t:continue
+  if "Capital Raising" not in t or "\u5e02\u573a\u7b79\u8d44\u989d\u7edf\u8ba1" not in t:continue
   for line in t.splitlines():
    line=re.sub(r"(?<=\d)\.\s+(?=\d{2}\b)",".",line)
    if "\u9996\u6b21\u53d1\u884c" in line or "\u516c\u5f00\u53d1\u884c" in line:
@@ -53,3 +53,4 @@ def main():
  proof=dict(months=len(t),pdf_months=96,api_months=71,overlap=len(c),rounding_agree=int(c.rounding_agree.sum()),max_abs_diff=c.difference.abs().max(),source_sha=sha((o/"monthly_ipo.csv").read_bytes()),units="100 million CNY",definition="IPO public offering (stock A or ordinary stock), exclude preferred, bond, convertibles, allotment and oversell modern API",scope_SSE_not_all_China=True,publication="conservative next month-end",archive_revision_caveat=True)
  (o/"proof.json").write_text(json.dumps(proof,indent=2));print(proof)
 if __name__=="__main__":main()
+
