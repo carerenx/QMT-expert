@@ -1,0 +1,66 @@
+[
+  {
+    "name": "sp500_fred",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2019-01-01&coed=2026-12-31",
+    "status": 200,
+    "bytes": 39125,
+    "sha256": "382cac12b02c7cc52e5a7bdf491ab83a7303cb785b970bc48a8ff754b943a51f",
+    "rows": 2086,
+    "columns": [
+      "observation_date",
+      "SP500"
+    ],
+    "first": "2019-01-02",
+    "last": "2026-12-30"
+  },
+  {
+    "name": "vix_fred",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2019-01-01&coed=2026-12-31",
+    "status": 200,
+    "bytes": 35264,
+    "sha256": "975342b42dfae62be54b909e0ac22cb7079e08d5c102229426aca7733614ca40",
+    "rows": 2085,
+    "columns": [
+      "observation_date",
+      "VIXCLS"
+    ],
+    "first": "2019-01-02",
+    "last": "2026-12-30"
+  },
+  {
+    "name": "vix_cboe",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+    "status": 200,
+    "bytes": 476542,
+    "sha256": "4214d5c81cdb473f1f01977fedd82fe3f1e74555c1f8721322efe31d87697576",
+    "rows": 9349,
+    "columns": [
+      "DATE",
+      "OPEN",
+      "HIGH",
+      "LOW",
+      "CLOSE"
+    ],
+    "first": "01/02/1990",
+    "last": "12/31/2026"
+  },
+  {
+    "name": "spx_stooq",
+    "url": "https://stooq.com/q/d/l/?s=%5Espx&i=d&d1=20190101&d2=20261231",
+    "error": "b'<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></he'"
+  },
+  {
+    "name": "nasdaq_fred",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2019-01-01&coed=2026-12-31",
+    "status": 200,
+    "bytes": 42770,
+    "sha256": "e0d39e85be1a2f8938308a3256243257ebdac0da78cc3f3f55027e895c341453",
+    "rows": 2084,
+    "columns": [
+      "observation_date",
+      "NASDAQCOM"
+    ],
+    "first": "2019-01-02",
+    "last": "2026-12-31"
+  }
+]

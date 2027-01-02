@@ -1,0 +1,25 @@
+{
+  "sp_sessions": 2010,
+  "vix_paired": 2010,
+  "vix_agree": 2010,
+  "vix_disagree": 0,
+  "nas_sessions": 2012,
+  "sp_first": "2019-01-02",
+  "sp_last": "2026-12-30",
+  "source_sha": {
+    "sp500_fred": "382cac12b02c7cc52e5a7bdf491ab83a7303cb785b970bc48a8ff754b943a51f",
+    "nasdaq_fred": "e0d39e85be1a2f8938308a3256243257ebdac0da78cc3f3f55027e895c341453",
+    "vix_fred": "975342b42dfae62be54b909e0ac22cb7079e08d5c102229426aca7733614ca40",
+    "vix_cboe": "4214d5c81cdb473f1f01977fedd82fe3f1e74555c1f8721322efe31d87697576"
+  },
+  "states": 1488,
+  "shock_events": 84,
+  "matched_controls": 38,
+  "disjoint": 14,
+  "strict_macro": 84,
+  "nas_confirmation": 82,
+  "calendar_sha": "1ad61bb27f62790ba786e35ea9c9e2bb5154a2f05d98b28269f38a414a9d6077",
+  "events_sha": "6450359307cec40eaf5a9b95c958d6b90c7d4392a35cc7d2be39276dd5bdd6c4",
+  "controls_sha": "bc26bafe882527c004262dbd7900657462d59bb284788522b0db1babed9295fa",
+  "prefix": true
+}
