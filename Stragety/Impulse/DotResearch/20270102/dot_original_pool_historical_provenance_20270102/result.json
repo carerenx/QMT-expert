@@ -1,0 +1,11 @@
+{
+  "original_list": 108,
+  "accepted": 105,
+  "excluded": 3,
+  "events": 80,
+  "original_rank_monotone_dates": 79,
+  "prior_rank_above_fifth": 19,
+  "possible_disruption": 14,
+  "disruption_dates": 13,
+  "unverified_high_rank": 5
+}

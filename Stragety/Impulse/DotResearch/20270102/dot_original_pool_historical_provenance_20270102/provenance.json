@@ -1,0 +1,15 @@
+{
+  "source": "Stragety/Impulse/main_data.py",
+  "source_sha": "bd84ff0937f0398cb139b03e42ad297019fe9d7fa7f744546742397fceb3fa6d",
+  "first_git_introduction": "f027079c5125cf82679ed032b0e003ddf370daa4 2026-12-21T00:22:42+08:00 feat: 保存主板脉冲策略与原105股研究至V89",
+  "original_list_sha": "bd84ff0937f0398cb139b03e42ad297019fe9d7fa7f744546742397fceb3fa6d",
+  "listed": 108,
+  "accepted": 105,
+  "excluded": [
+    "000977",
+    "600745",
+    "600837"
+  ],
+  "full_period": "2020-01-01–2026-08-06",
+  "preperiod_list_evidence": "not found in Git history of this file; no claim nobody had earlier private list"
+}

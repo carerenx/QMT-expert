@@ -1,0 +1,3 @@
+{
+  "scope": "Repair five 2020 potential excluded stock signal dates whose independent actual minute daily high-low/amount quality was insufficient. Same pre-frozen score candidates, original date/hold, actual BaoStock public raw 5m without synthetic 1m, single normal request each interval, stop on failure/denial, no retries. Compare actual day OHLC/amount/vol/ST/preclose and 10am price/volume eligibility. Do not assert original exact order at 2020-02-07 (prior order proxy nonmonotone). No selection based on outcomes."
+}

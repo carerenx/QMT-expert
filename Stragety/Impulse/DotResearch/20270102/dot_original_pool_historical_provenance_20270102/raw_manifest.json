@@ -1,0 +1,20 @@
+[
+  {
+    "code": "000977",
+    "bytes": 14581925,
+    "sha": "76ac8036ffaf53b736d2167b26555d454364bb8bad4fb85bf52466935591d75f",
+    "observed_dates": 76
+  },
+  {
+    "code": "600745",
+    "bytes": 12745293,
+    "sha": "acee87b5359fdfb110f565cdb8e8658fbbb26f250078270cd9a86abb0d1effcd",
+    "observed_dates": 76
+  },
+  {
+    "code": "600837",
+    "bytes": 11422530,
+    "sha": "97fb6981b738a63edfdff93a1ebbbda3d341749aa1436ec30c5586320b49d518",
+    "observed_dates": 60
+  }
+]

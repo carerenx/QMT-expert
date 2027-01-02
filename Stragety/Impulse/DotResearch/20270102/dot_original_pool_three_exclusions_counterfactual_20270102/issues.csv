@@ -1,0 +1,5 @@
+date,day,code,capital,scenario,reason
+2025-01-06,2025-01-17,000977,30000,normal,unverified_reference_event
+2025-01-06,2025-01-17,000977,30000,joint,unverified_reference_event
+2025-01-06,2025-01-17,000977,50000,normal,unverified_reference_event
+2025-01-06,2025-01-17,000977,50000,joint,unverified_reference_event

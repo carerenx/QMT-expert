@@ -673,3 +673,15 @@ Study 345: 纯零原席ETF备用规则覆盖61个真实事件：2万6触发、3�
 Study 346: 零整手席状态预测精确金额与报价噪声审计：61真实重置日期无零席错判. [Report and aggregate evidence](20270102/dot_zero_seat_quote_robustness_20270102/report.md).
 
 Study 347: 延迟至第四日且原无成交无恢复的ETF备用候选：两个时间，原确认组保留. [Report and aggregate evidence](20270102/dot_zero_seat_deferred_etf_fallback_20270102/report.md).
+
+Study 348: 原105股的历史来源审计：108预设名单按全历史资料过滤，三排除股13日期可能改变选股. [Report and aggregate evidence](20270102/dot_original_pool_historical_provenance_20270102/report.md).
+
+Study 349: 三排除股票真实历史复入敏感性：44基线精确，10可结算日期5万平均收益下降. [Report and aggregate evidence](20270102/dot_original_pool_three_exclusions_counterfactual_20270102/report.md).
+
+Study 350: 补全000977发行人实际分红，三排除股11事件88路径全结算，原股池后验敏感性明确. [Report and aggregate evidence](20270102/dot_original_pool_exclusion_issuer_completion_20270102/report.md).
+
+Study 351: 五个2020潜在排除股独立真实BaoStock五分钟补件：两入选、两价格拒绝、一停牌. [Report and aggregate evidence](20270102/dot_original_pool_exclusion_2020_source_20270102/report.md).
+
+Study 352: 两2020源补齐排除股实际复入：16完整路径，5万联合均相对原下降. [Report and aggregate evidence](20270102/dot_original_pool_exclusion_2020_counterfactual_20270102/report.md).
+
+Study 353: 三排除股补全后61真实历史轮完整敏感性，急跌方向保持但固定池历史收益有偏差. [Report and aggregate evidence](20270102/dot_original_pool_exclusion_full_reset_sensitivity_20270102/report.md).

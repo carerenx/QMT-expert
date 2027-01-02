@@ -1,0 +1,5 @@
+{
+  "scope": "Resolve sole blocked issuer actual cash dividend explicitly verified via issuer disclosure/CNINFO and exact reference, same frozen ranks and executor. No other rule changes, verify prior settled paths identical.",
+  "original_sha": "cca0c512c12c34a1b4f45bb6296843dd0254461b082fe5a16cec8e80b6f0584a",
+  "new_sha": "6b11022d6318fb2bef4e574f1f4f15e712f5e315fd017af398750b6dfff03106"
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "code": "510300",
+    "source": "510300.parquet",
+    "bytes": 10007802,
+    "sha": "a1503d8f91ef6f47524799b7126f30a7e3cbf3f2622cd813429cb7680eb112ec",
+    "window_rows": 6507
+  },
+  {
+    "code": "000938",
+    "source": "000938.pq",
+    "bytes": 8598273,
+    "sha": "6fb539628d92b41bf08b6ac6bbb947c9bae152a3ff97ecd586b34024ba1f6b1a",
+    "window_rows": 6507
+  },
+  {
+    "code": "000977",
+    "source": "000977.pq",
+    "bytes": 14581925,
+    "sha": "76ac8036ffaf53b736d2167b26555d454364bb8bad4fb85bf52466935591d75f",
+    "window_rows": 6507
+  },
+  {
+    "code": "002074",
+    "source": "002074.pq",
+    "bytes": 8622210,
+    "sha": "653ac424294a117b106210e4b90d2a254e53ec95c9e564ad2bfe95ad5d207fef",
+    "window_rows": 6507
+  },
+  {
+    "code": "002460",
+    "source": "002460.pq",
+    "bytes": 9518956,
+    "sha": "c9e1628af2036439c1b489cc057d218d61615b6e24f79ebb848a0eb6ef4f8ae4",
+    "window_rows": 6507
+  },
+  {
+    "code": "002475",
+    "source": "002475.pq",
+    "bytes": 8965558,
+    "sha": "9f8ca6aa3d3c2cf89c36973a6e675e11476fc22519dbcf8d10c3b88ef880b1cc",
+    "window_rows": 6507
+  },
+  {
+    "code": "002709",
+    "source": "002709.pq",
+    "bytes": 9050195,
+    "sha": "539d6a5883243f386a89897465bcede08f8708fd1785b7849fe08271c99a7e56",
+    "window_rows": 6507
+  },
+  {
+    "code": "600438",
+    "source": "600438.pq",
+    "bytes": 8734452,
+    "sha": "b6c7f7a432b8f0b2acdb8124a59536f5984b596bf6629ebe74a2f5a586f73fde",
+    "window_rows": 6507
+  },
+  {
+    "code": "600588",
+    "source": "600588.pq",
+    "bytes": 8471311,
+    "sha": "ef92234ba6eb9d133b8a3cc0259a1d9859199631e2f5ddc7ed32e789f8aa868a",
+    "window_rows": 6507
+  },
+  {
+    "code": "603019",
+    "source": "603019.pq",
+    "bytes": 8821508,
+    "sha": "21e77cd32771f67326ee85f5b8d2385f11b1359ba083115127e0399f2e9bad9c",
+    "window_rows": 6507
+  },
+  {
+    "code": "603993",
+    "source": "603993.pq",
+    "bytes": 7675494,
+    "sha": "4442ae499e718dfe65354d1e33fe29066d1f9423c5c752ce4bafb5ab944b05e2",
+    "window_rows": 6507
+  }
+]

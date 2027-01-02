@@ -1,0 +1,9 @@
+{
+  "date": "2020-03-16",
+  "symbol": "sh.600745",
+  "official_trade": 0,
+  "official_volume": 0.0,
+  "daily_low": 120.30000305175781,
+  "daily_high": 120.30000305175781,
+  "reason": "no actual trading that date, impossible eligible 10am positive-volume quote; not zero strategy return"
+}

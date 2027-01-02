@@ -1,0 +1,6 @@
+date,mode,cohort,excluded_code,original_min_score,original_order_monotone,prior_eligible,candidate_score,above_fifth_proxy,minute_rows,actual_daily_verified,quote_known,price,volume,ref,quote_eligible,possible_rank_disruption,price_error,volume_error,amount_error
+2020-02-07,dip,2020_extra,000977,0.0439057548762465,False,True,0.0440311813736505,True,241,False,False,42.7400016784668,3905997.0,39.79,False,False,0.3699989318847656,0.0,4.6983246182463745e-09
+2020-02-07,dip,2020_extra,600745,0.0439057548762465,False,True,0.0518283227396962,True,241,False,False,122.5,1450208.0,118.3,False,False,0.0500030517578125,0.0,0.0
+2020-03-04,jump,2020_extra,000977,0.3285040745408797,True,True,0.334027300438785,True,241,False,False,44.41999816894531,1392100.0,44.26,False,False,0.0400009155273437,0.0,5.4723114928378884e-11
+2020-03-16,dip,2020_extra,600745,0.0522194463888234,True,True,0.0538561003673242,True,241,False,False,,,120.3,False,False,,,
+2020-07-20,dip,2020_extra,600745,0.044944211667034,True,True,0.0506339243005279,True,241,False,False,142.0,1163200.0,133.71,False,False,0.1800079345703125,0.0,1.909097102625878e-09

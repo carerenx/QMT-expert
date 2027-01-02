@@ -1,0 +1,5 @@
+{
+  "scope": "Use 2 actual independently verified 2020 excluded signals from study351, mixed original actual 1m aggregate with true BaoStock5m. Preserve 2020 prior rank proxy caveat for Feb7. Original 2020 baseline exact 8 path reconciliation; no new rule, actual 3/5w, known entitlement or fail closed.",
+  "source_sha": "cca0c512c12c34a1b4f45bb6296843dd0254461b082fe5a16cec8e80b6f0584a",
+  "new_sha": "40ede87f2617489ba6121003051759fa9d79769bd5af6fe9015b8fdedde2c156"
+}

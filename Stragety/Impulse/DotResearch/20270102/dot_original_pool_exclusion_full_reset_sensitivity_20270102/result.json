@@ -1,0 +1,9 @@
+{
+  "original_dates": 61,
+  "changed_dates": 13,
+  "unchanged_dates": 48,
+  "unknown_dates": 0,
+  "proxy_order_dates": 1,
+  "paths": 244,
+  "new_counterfactual_paths": 52
+}

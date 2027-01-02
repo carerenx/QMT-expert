@@ -1,0 +1,8 @@
+{
+  "requests": 5,
+  "responses": 5,
+  "failures": [],
+  "strict_signal": 4,
+  "eligible_signal": 2,
+  "strict_scheduled": 4
+}

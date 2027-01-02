@@ -1,0 +1,18 @@
+{
+  "code": "000977",
+  "issuer": "浪潮电子信息产业股份有限公司",
+  "announcement": "2025-001",
+  "announced": "2025-01-09",
+  "record": "2025-01-16",
+  "ex": "2025-01-17",
+  "payment": "2025-01-17",
+  "gross": 0.045,
+  "split": 1.0,
+  "prior_close": 49.85,
+  "reference": 49.81,
+  "net_model": 0.036,
+  "conservative_available": "2025-01-20",
+  "issuer_page": "https://www.ieisystem.com/investor-relations/temporary-announcement/19844.html",
+  "official_cninfo": "https://www.cninfo.com.cn/new/snapshot/companyDetailCn?code=000977",
+  "published_issuer_disclosure": "https://finance.sina.com.cn/roll/2025-01-09/doc-ineehwip6923773.shtml"
+}

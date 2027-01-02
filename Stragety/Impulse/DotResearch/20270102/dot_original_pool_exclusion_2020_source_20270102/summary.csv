@@ -1,0 +1,6 @@
+date,code,mode,signal_eligible,signal_verified,signal_price,quote_volume,strict_scheduled,strict_all,original_rank_monotone
+2020-02-07,000977,dip,True,True,42.83,3928629.0,True,True,False
+2020-02-07,600745,dip,False,True,122.5,1450208.0,True,True,False
+2020-03-04,000977,jump,True,True,44.48,1436600.0,True,False,True
+2020-03-16,600745,dip,False,False,,,False,False,True
+2020-07-20,600745,dip,False,True,142.0,1163200.0,True,True,True

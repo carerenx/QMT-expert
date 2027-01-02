@@ -1,0 +1,10 @@
+{
+  "paths": 16,
+  "settled": 16,
+  "fully_marked": 16,
+  "orders": 184,
+  "base_paths": 8,
+  "base_max_ret_error": 8.326672684688674e-17,
+  "base_max_dd_error": 7.632783294297951e-17,
+  "base_seats_equal": 8
+}
