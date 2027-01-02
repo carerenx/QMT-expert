@@ -965,3 +965,5 @@ Study 519: 167 official tradable capitalization months; original/API total+float
 Study 520: normalized turnover velocity improves old raw amount but loses to fixed/lag; recent fails equal and both static ETFs. [Python and report](20270102/dot_v2_float_turnover_velocity_rotation_20270102/report.md).
 
 Study 521: causal online state conditional premium learns only matured labels; does not beat pooled learner/static/risk parity robustly. [Python and report](20270102/dot_v2_online_conditional_style_premium_20270102/report.md).
+
+Study 522: exact option activity source, relative PCR rotation fails simple equal/static across disjoint pair/time transfer. [Python and report](20270102/dot_v2_relative_option_pressure_rotation_20270102/report.md).

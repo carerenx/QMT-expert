@@ -1,0 +1,26 @@
+{
+  "510050": {
+    "ths_sha": "43edf81d312fed6fe93df2370f587ee9b1abda98faf6703664572d77d8ac2021",
+    "daily_sha": "4889899b4fe9ef543951e86e376a641a483da5c6d176eb3e75b65283aa9ba577",
+    "recovered": 5,
+    "old_strict": 1689,
+    "new_strict": 1694,
+    "recovered_matrix_sha": "6174633f8e13a7f5f8561c12460df7124fd8e7bfa8b63685b0605af2432ca021"
+  },
+  "510300": {
+    "ths_sha": "3ddf1134f7f3064edcedaae54087988fbd84ede8f9ae1fa8115342ab229dce43",
+    "daily_sha": "31f54b2d0a953406d6b8c5be5b66bd22683b4bcfbab26a04770601e82a382022",
+    "recovered": 7,
+    "old_strict": 1687,
+    "new_strict": 1694,
+    "recovered_matrix_sha": "50f029f7ce84fdc281528ff41095b1017a1699496c99b9f0e91835730f6733aa"
+  },
+  "510500": {
+    "ths_sha": "b42b0fe9a67ad799e9713823cb924a7a440b77dc5e9ddedca8c5d24d2939b621",
+    "daily_sha": "bf16c56de089e66b40b88f08d4009d9d6442b361e3c1bca3d8727648759feae6",
+    "recovered": 24,
+    "old_strict": 1654,
+    "new_strict": 1678,
+    "recovered_matrix_sha": "ceea840d727ef73740b857bdc5f6a3ffa53578cc9b4707bd797d75b48c6111b4"
+  }
+}

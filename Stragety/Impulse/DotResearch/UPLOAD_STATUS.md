@@ -908,3 +908,5 @@ Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candid
 520 4c83371 freeze,360 accounts511020 rows7474fills80400 exact fixed proxies, reject.
 
 521 f8655e6 freeze,1360 accounts1829640 rows24746fills757880 exact513 zero ledger error, reject.
+
+522 1313289 freeze,1697 official dates6171 exact rows,1440 accounts1113120 rows27825fills, reject.
