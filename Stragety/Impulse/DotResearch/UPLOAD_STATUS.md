@@ -849,3 +849,5 @@ Study 486: official FX source complete, 2760 dates, 24 alias checks; Excel 403 n
 Study 487: 59819e3 freeze; 690 accounts 880320 rows 34778 fills; independent old and actual recent all 18 primary vs passive medians negative, reject.
 
 Study 488: 9b06b2b freeze, 690 accounts 700980 rows 15614 fills, 360 prior summary exact; reject calendar-adjusted funding gate.
+
+Study 489: source audit and fetch code only, no raw redistribution. 3249 dates, 13 exact overlaps, Shibor dates complete.

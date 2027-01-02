@@ -1,0 +1,11 @@
+{
+  "rows": 9747,
+  "dates": 3249,
+  "first": "2014-01-02",
+  "last": "2026-12-31",
+  "all_december_overlap_exact": 13,
+  "source_sha": "c62e32ac4b2511935bb0370bb3a094f0ab78d88ac51b0dab900245eafc9fed73",
+  "known": "17:30 Beijing same-day CCDC, not equity-close; usable next equity session",
+  "vintage": "current official historical, not archived real-time release",
+  "license_notice": "research only; no raw data or derived product publication, no benchmark use"
+}
