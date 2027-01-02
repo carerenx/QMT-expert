@@ -736,3 +736,4 @@ Study 396: Pre-outcome frozen actual-quote affordable selection resolves 92/96 g
 Study 397: All 92 affordability groups recovered; matched real-minute replay 492 paths, no robust general gain. [Code, report and evidence](20270102/dot_v2_pulse_affordable_actual_replay_20270102/report.md).
 Study 398: Independent 279-day warmup restores all eight unknown early actual ETF events; unchanged synchrony rule remains unvalidated. [Code and report](20270102/dot_v2_market_synchrony_warmup_actual_replay_20270102/report.md).
 Study 399: Actual planned exposure cap tests narrow 30k jump affordability effect; small positive direction, not robust. [Code and report](20270102/dot_v2_affordable_jump_exposure_control_20270102/report.md).
+Study 400: PIT asymmetric up/down beta ranks fail matched daily proxy and exposure control; not promoted to minute replay. [Code and report](20270102/dot_v2_pulse_asymmetric_beta_rank_20270102/report.md).

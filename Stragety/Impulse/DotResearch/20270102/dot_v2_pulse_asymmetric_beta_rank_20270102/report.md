@@ -1,0 +1,6 @@
+# Study 400: frozen asymmetric market-participation rank
+
+**Negative proxy screen, not a verified actual-minute result.** Prior 60 actual adjusted returns, within-up/down-market regressions separately, shrink each to pooled beta with fixed n/(n+20) coefficient. Dip rank up-minus-down beta, jump rank up beta. Same eligible PIT constituent fresh state pool and 60-session availability; original volatility/early10-return control on same universe. 12,342 rank rows frozen before results, 90 targets/45 dates (21 dip,24 jump), 3/5w lot and equal fractional notional proxy, original next-session 12/3 hold and five retries, same half dip/full jump no refill, 720 proxy paths priced. No actual minute fills, tax/action ledger or strategy acceptance claimed.
+
+5w pressure fractional matched proxy dip delta -.108pp, 95% block CI[-1.376,+1.321], trim -1.286pp. Jump delta -1.163pp CI[-2.530,+.052], trim -2.036pp; 2024+ -1.846pp. Lot mode dip +.122pp CI[-1.054,+1.059], trim -.867pp, fewer seats -.381 and exposure -2.618pp. 30k lot dip +.332pp similarly weak, while jump -.613pp and 5w -.861pp. Not robust; not worth acquiring actual new quotes on basis of these results. No rank/window tuning or selecting subset winners. 
+Reproduce strategy.py --root PATH/output/impulse --out study directory. Frozen rank and target hashes, explicit daily proxy vs real price distinction.
