@@ -1,0 +1,9 @@
+{
+  "rows": 270,
+  "max_diff": {
+    "net": 3.6012859361278515e-15,
+    "fees": 0.0,
+    "turnover": 0.0
+  },
+  "not_daily_ledger_reconciliation": true
+}

@@ -1,0 +1,10 @@
+{
+  "accounts": 360,
+  "rows": 511020,
+  "fills": 7064,
+  "maxerr": 7.275957614183426e-12,
+  "actual_minute": false,
+  "one_vendor_proxy_only": true,
+  "source_sha": "069ac467c4c9f34bc8fab725213184d250fe30ce70d23f42064fdca7e25c0a31",
+  "prefix_mutation": true
+}

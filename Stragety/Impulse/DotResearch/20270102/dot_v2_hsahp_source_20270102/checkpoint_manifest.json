@@ -1,0 +1,16 @@
+{
+  "checkpoint": "dot_study525_ah_premium_checkpoint.zip",
+  "sha256": "b680dda300d61d2ff9ba54777a39d6feea00fb279ab947c3382c0de0b37a3b0a",
+  "local_only": [
+    {
+      "name": "government_partial.csv",
+      "sha256": "73d851551a765505dfb31897e69dab44ad2452546258f0b4a9e492cf740e469e",
+      "bytes": 3669
+    },
+    {
+      "name": "monthly_premium_local.csv",
+      "sha256": "069ac467c4c9f34bc8fab725213184d250fe30ce70d23f42064fdca7e25c0a31",
+      "bytes": 5552
+    }
+  ]
+}

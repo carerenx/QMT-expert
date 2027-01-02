@@ -1,0 +1,12 @@
+{
+  "accounts": 360,
+  "rows": 349560,
+  "fills": 3672,
+  "maxerr": 3.637978807091713e-12,
+  "actual_minute": false,
+  "one_vendor_proxy_only": true,
+  "source_sha": "6fe067c3ee3035260c92486fefd87efb3dfab2d13a87f692870b1e1ab5071b18",
+  "prefix_mutation": true,
+  "quarterly_lag": 1,
+  "proxy_reason": "quarterly retrospective source, one vendor daily proxy not actual"
+}

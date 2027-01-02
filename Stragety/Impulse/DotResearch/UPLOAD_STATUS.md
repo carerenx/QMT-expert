@@ -914,3 +914,13 @@ Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candid
 523 b96cc0a freeze,1440 accounts1111680 rows26077fills6171 exact source rows, reject.
 
 524 3e903ff freeze,3320 pairs3635380 relative daily observations exact prior, error6.94e-18;680 equal comparisons,96 fee rescue,7 addback CI positive,31 trim positive.
+
+525 cloud checkpoint SHA verified on Windows, Official HSAHP source 167 monthly closes, government year-end exact, chart overlap exact, vintage caveat.
+
+526 cloud checkpoint SHA verified on Windows, HSAHP relative style one-vendor opening proxy preliminary rejection; 360 accounts511020 days7064 fills270 static summary checks exact, not minute.
+
+527 cloud checkpoint SHA verified on Windows, Official Northbound quarterly activity 48 quarters and 12 public recent months, 6 quarter sums match government RMB0.05bn rounding; no signed flow.
+
+528 cloud checkpoint SHA verified on Windows, Quarterly Northbound share style preliminary proxy,360 accounts349560 days3672 fills, recent adverse, no actual minute.
+
+533 cloud checkpoint SHA verified on Windows, Downside volatility target preview1600 accounts2220000 days27176 fills zero ledger error,360 prior fixed summaries exact, recent fails full/standard controls.

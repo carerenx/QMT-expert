@@ -1,0 +1,14 @@
+{
+  "quarters": 48,
+  "valid_both": 40,
+  "first": "2016Q4",
+  "last": "2026Q3",
+  "monthly": 12,
+  "checks": 6,
+  "max_total_diff": 0.049549999999726424,
+  "max_ex_etf_diff": 190.87147000000186,
+  "source_sha": "f4e107adee5e8e7e6ac1d98a3bc53ed637aad242b5122c47a54470d174e4df4f",
+  "quarters_sha": "6fe067c3ee3035260c92486fefd87efb3dfab2d13a87f692870b1e1ab5071b18",
+  "publication_vintage_caveat": true,
+  "activity_not_net_flow": true
+}

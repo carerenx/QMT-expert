@@ -1,0 +1,11 @@
+{
+  "accounts": 1600,
+  "rows": 2220000,
+  "fills": 27176,
+  "maxerr": 0.0,
+  "target_vol": 0.2,
+  "prefix_mutation": true,
+  "oracle_not_executable": true,
+  "actual_minute": false,
+  "one_vendor_proxy_only": true
+}

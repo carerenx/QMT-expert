@@ -1,0 +1,16 @@
+{
+  "checkpoint": "dot_study533_downside_target_checkpoint.zip",
+  "sha256": "ca40428df82d60782da87699341fb1ce809082ca4fa499bcb1ce4641c6b24629",
+  "local_only": [
+    {
+      "name": "decisions.csv",
+      "sha256": "ed439df635ed8d325597e20589cbb9e67ab887d26b60f1474f2216555ea78c87",
+      "bytes": 17703605
+    },
+    {
+      "name": "orders.csv",
+      "sha256": "24db7c82c442981f857c065934f77b76bb4bcc15faa69aeaa924514ad87b242b",
+      "bytes": 3155887
+    }
+  ]
+}

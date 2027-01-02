@@ -971,3 +971,13 @@ Study 522: exact option activity source, relative PCR rotation fails simple equa
 Study 523: option trading intensity with price confirmation reduces cost but fails simple allocations across pair/time transfer. [Python and report](20270102/dot_v2_option_turnover_price_pressure_20270102/report.md).
 
 Study 524: exact 8-study attribution; 680 equal-control sensitivity paths, paid fees rescue only96, no robust cross-period alpha. [Python and report](20270102/dot_v2_style_rotation_failure_attribution_20270102/report.md).
+
+Study 525: Official HSAHP source 167 monthly closes, government year-end exact, chart overlap exact, vintage caveat. [Python and report](20270102/dot_v2_hsahp_source_20270102/report.md).
+
+Study 526: HSAHP relative style one-vendor opening proxy preliminary rejection; 360 accounts511020 days7064 fills270 static summary checks exact, not minute. [Python and report](20270102/dot_v2_hsahp_style_proxy_20270102/report.md).
+
+Study 527: Official Northbound quarterly activity 48 quarters and 12 public recent months, 6 quarter sums match government RMB0.05bn rounding; no signed flow. [Python and report](20270102/dot_v2_stock_connect_activity_source_20270102/report.md).
+
+Study 528: Quarterly Northbound share style preliminary proxy,360 accounts349560 days3672 fills, recent adverse, no actual minute. [Python and report](20270102/dot_v2_stock_connect_activity_proxy_20270102/report.md).
+
+Study 533: Downside volatility target preview1600 accounts2220000 days27176 fills zero ledger error,360 prior fixed summaries exact, recent fails full/standard controls. [Python and report](20270102/dot_v2_downside_vol_target_proxy_20270102/report.md).

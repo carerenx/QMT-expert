@@ -1,0 +1,14 @@
+{
+  "months": 167,
+  "government_months": 108,
+  "chart_days": 1266,
+  "chart_first": "2021-12-30",
+  "chart_last": "2026-12-31",
+  "chart_sha": "6fd43b5ab5ab1956f20e457d4a1e06dfd01d7f1f922fd18adc07726448f2aba4",
+  "public_chart_url": "https://www.hsi.com.hk/api/wsit-hsi-ddoc-ea-public-website-proxy/v1/product-data/pub/indexes/metadata/v2?data=valueHistoryPub&indexCodes=01044.00&language=eng",
+  "overlap": 1,
+  "max_abs_diff": 0.0,
+  "monthly_sha": "069ac467c4c9f34bc8fab725213184d250fe30ce70d23f42064fdca7e25c0a31",
+  "government_vintage_caveat": true,
+  "no_paid_data": true
+}

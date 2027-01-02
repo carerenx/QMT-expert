@@ -1,0 +1,3 @@
+# Study525: verified A/H premium source
+
+167 monthly closes 2013-01 to 2026-11; 108 old monthly values verified from nine official January government monthly digest issues and 59 direct official HSI public chart month ends. Each December matches year-end and final daily close within government issue; government Dec2021=official chart147.00. Official public chart1266 daily 2021-12-30 through2026-12-31. Historic monthly government tables retrospective, not individual contemporaneous vintages. Raw vendor daily and numeric monthly series local only; reproduction Python and hashes included. No trades.
