@@ -1,0 +1,10 @@
+{
+  "sha": "c383aa428925e36a0a1da015f97b5d1b53ed000edca5444858d2fe82f7c71a64",
+  "rank_sha": "53c257488b7bbe85e13a0dd20bdfbe15cf4ef6f3cdb6febb31055d23a9633e6a",
+  "quote_sha": "770d0fefeddb392dbff3824d0686014a75bb0713b6833fc4fbba091fd97334fd",
+  "blocked_sha": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+  "pairs": 19,
+  "arms": 19,
+  "initial_exact": 3,
+  "all_19": true
+}

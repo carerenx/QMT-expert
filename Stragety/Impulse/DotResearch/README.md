@@ -814,3 +814,4 @@ Study 424: Continuous 64 state-specific hybrid accounts and same-calendar ETF co
 Study 425: Pre-outcome 19 independent fresh dip events and 5,833 PIT ranks frozen; actual source recovery pending. [Protocol and Python](20270102/dot_v2_novel_dip_asset_validation_20270102/report.md).
 Study 426: Full 79-event continuous ETF benchmark, 48 actual accounts; broader calendar rejects apparent pure-ETF restricted sample gain. [Code and report](20270102/dot_v2_full_state_etf_continuous_20270102/report.md).
 Study 427: Full jump-catalog exact-fresh matched continuous account, 30 regular/18 strict, strong stock relative loss, ETF absolute trim negative. [Code and report](20270102/dot_v2_full_jump_exact_fresh_continuous_20270102/report.md).
+Study 428: 19/19 independent novel dip portfolios, 95 seats and verified signal quotes frozen, holding evaluation pending. [Target freeze and Python](20270102/dot_v2_novel_dip_targets_frozen_20270102/report.md).
