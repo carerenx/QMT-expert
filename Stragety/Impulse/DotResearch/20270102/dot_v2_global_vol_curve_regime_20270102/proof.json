@@ -1,0 +1,46 @@
+{
+  "source": {
+    "sessions": 2011,
+    "vix30_match": 2044,
+    "vix30_pairs": 2044,
+    "vix90_match": 2010,
+    "vix90_pairs": 2010,
+    "source_sha": {
+      "vix9d_cboe.csv": "e9d0eb87137409f52666d66e5c412e34b5d533f7f8e207de4cc2e2fba73415ba",
+      "vix_cboe.csv": "4214d5c81cdb473f1f01977fedd82fe3f1e74555c1f8721322efe31d87697576",
+      "vix3m_cboe.csv": "9f0e419d402b110a6ef7c52c86c80eabbf707469df61c5921aca4461aae14f16",
+      "vix_fred.csv": "975342b42dfae62be54b909e0ac22cb7079e08d5c102229426aca7733614ca40",
+      "vix3m_fred.csv": "07a2814d8484529f797457e5d52348665a77efd3742e6f0d8962ad88bc1af540"
+    }
+  },
+  "states": {
+    "calm": 1331,
+    "front_spike": 262,
+    "systemic": 104
+  },
+  "accounts": 80,
+  "days": 130680,
+  "fills": 4991,
+  "max_cash_err": 7.275957614183426e-12,
+  "decisions": 328,
+  "prefix": true,
+  "source_recovery": {
+    "510300": {
+      "ths_sha": "3ddf1134f7f3064edcedaae54087988fbd84ede8f9ae1fa8115342ab229dce43",
+      "daily_sha": "31f54b2d0a953406d6b8c5be5b66bd22683b4bcfbab26a04770601e82a382022",
+      "recovered": 7,
+      "old_strict": 1687,
+      "new_strict": 1694,
+      "recovered_matrix_sha": "50f029f7ce84fdc281528ff41095b1017a1699496c99b9f0e91835730f6733aa"
+    },
+    "510500": {
+      "ths_sha": "b42b0fe9a67ad799e9713823cb924a7a440b77dc5e9ddedca8c5d24d2939b621",
+      "daily_sha": "bf16c56de089e66b40b88f08d4009d9d6442b361e3c1bca3d8727648759feae6",
+      "recovered": 24,
+      "old_strict": 1654,
+      "new_strict": 1678,
+      "recovered_matrix_sha": "ceea840d727ef73740b857bdc5f6a3ffa53578cc9b4707bd797d75b48c6111b4"
+    }
+  },
+  "exact_decision_clock": true
+}
