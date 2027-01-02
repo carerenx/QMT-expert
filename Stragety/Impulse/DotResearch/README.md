@@ -817,3 +817,4 @@ Study 427: Full jump-catalog exact-fresh matched continuous account, 30 regular/
 Study 428: 19/19 independent novel dip portfolios, 95 seats and verified signal quotes frozen, holding evaluation pending. [Target freeze and Python](20270102/dot_v2_novel_dip_targets_frozen_20270102/report.md).
 Study 429: Prior trend excluding shock window, 79 actual continuous ETF events, countertrend not robust versus same-active or best3. [Python and report](20270102/dot_v2_pre_shock_trend_pulse_20270102/report.md).
 Study 430: Predeclared full 79-event hybrid transfer, novel-only common coverage controls; no outcome yet. [Protocol and Python](20270102/dot_v2_full_state_exact_fresh_hybrid_20270102/report.md).
+Study 431: Two-ETF actual continuous sleeve diversification and cross-index allocation, 24 accounts, no robust improvement. [Python and report](20270102/dot_v2_pulse_two_etf_sleeves_20270102/report.md).
