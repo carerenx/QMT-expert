@@ -742,3 +742,4 @@ Study 402: Freeze nine distinct fresh isolated-mid-cap jump dates and 2,937 PIT 
 Study 403: Actual frozen-order fee and observed VWAP price-drag attribution, not a claim of executable improved fills. [Code and report](20270102/dot_v2_affordable_execution_cost_attribution_20270102/report.md).
 Study 404: Causal staged order limits on 3,420 actual historical execution paths, no robust improvement. [Code and report](20270102/dot_v2_pulse_staged_execution_limit_20270102/report.md).
 Study 405: Independent nine-date isolated-mid jump affordability falsifies in-sample benefit; 68 actual-bar settled paths, all four changed dates worsen. [Code, proof and report](20270102/dot_v2_novel_mid_jump_affordable_actual_replay_20270102/report.md).
+Study 406: Causal 10am overnight-gap and opening-morning pulse state, 149 family events, 1,278 settled paths; no robust transferable gate. [Code and report](20270102/dot_v2_pulse_gap_morning_state_20270102/report.md).
