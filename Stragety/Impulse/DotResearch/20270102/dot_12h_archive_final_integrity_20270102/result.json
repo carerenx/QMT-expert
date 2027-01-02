@@ -1,0 +1,11 @@
+{
+  "report_links": 353,
+  "unique": 353,
+  "tracked_reports": 353,
+  "verified_compressed_manifests": 219,
+  "uncompressed_bytes": 247553836,
+  "manifest_failures": [],
+  "missing_final_draft_references": [],
+  "git_head": "2194e5ce02fc7e7d27bb44490b35aeb4df1cc7fa",
+  "tracked_research_paths": 3911
+}

@@ -635,3 +635,7 @@ Study 351: 五个2020潜在排除股独立真实BaoStock五分钟补件：两入
 Study 352: 两2020源补齐排除股实际复入：16完整路径，5万联合均相对原下降. [Report and aggregate evidence](20270102/dot_original_pool_exclusion_2020_counterfactual_20270102/report.md).
 
 Study 353: 三排除股补全后61真实历史轮完整敏感性，急跌方向保持但固定池历史收益有偏差. [Report and aggregate evidence](20270102/dot_original_pool_exclusion_full_reset_sensitivity_20270102/report.md).
+
+Study 354: 十二小时阶段归档完整性核验：353报告、219压缩证据、3911路径均可复核. [Report and aggregate evidence](20270102/dot_12h_archive_final_integrity_20270102/report.md).
+
+Study 355: 原108复入敏感性后市场状态绝对收益日历区块复核：急跌仍正但区间不稳，急涨近年弱. [Report and aggregate evidence](20270102/dot_pulse_state_post_provenance_stability_20270102/report.md).
