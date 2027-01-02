@@ -829,3 +829,5 @@ Study 477: a6b4a51 prereg, 240 actual, 39900 prior exact rows, matched timing ph
 Study 476: complete 84 months and 143 verified pages, 82 previous source fields confirmed unchanged; no later data backfill.
 
 Study 478: complete 61 months, 85 local parsed reports plus2 verified factual web records; data sources and limitations archived.
+
+Study 479: 2877f0f prereg,319200 actual days4903fills, fiscal divergence gate rejected.

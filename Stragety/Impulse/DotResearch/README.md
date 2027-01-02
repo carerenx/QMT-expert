@@ -879,3 +879,5 @@ Study 477: M2 stable/rising exact exposure and lag diagnostics, 240 actual accou
 Study 476: 84 complete contemporaneous PBOC TSF stock/loan/government/corporate original data months, 143 verified pages; explicit structural and publication audit. [Source and Python](20270102/dot_v2_pboc_credit_stock_vintage_20270102/report.md).
 
 Study 478: 61 consecutive independent earlier PBOC M2 original-release months, 59 local parse plus two dated factual web verifications, no future-backfilled series. [Source and Python](20270102/dot_v2_pboc_money_older_vintage_20270102/report.md).
+
+Study 479: 192 actual accounts fiscal-led real-economy lending slowdown gate, all primary CI and trimmed robustness fail. [Python and report](20270102/dot_v2_tsf_credit_composition_gate_20270102/report.md).

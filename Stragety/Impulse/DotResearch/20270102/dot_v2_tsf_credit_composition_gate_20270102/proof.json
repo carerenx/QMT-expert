@@ -1,0 +1,17 @@
+{
+  "accounts": 192,
+  "daily": 319200,
+  "fills": 4903,
+  "maxerr": 1.4551915228366852e-11,
+  "decision_rows": 166,
+  "states": {
+    "broad_loan_slowing": 32,
+    "fiscal_led_loan_slowing": 21,
+    "joint_acceleration": 17,
+    "loan_stable_gov_not_rising": 12,
+    "unknown_definition_transition": 1
+  },
+  "vintage_sha": "57c45b78603dee31747dfa0fce3921b7a066960460f564de1c3aa6c61c86447a",
+  "prefix_future_tests": true,
+  "strict_after_publication": true
+}
