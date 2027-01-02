@@ -762,3 +762,4 @@ Study 423: Continuous 41-event actual trigger ETF accounts and strictly prequent
 Study 420: 2 remaining fresh recent-cross jumps, actual source complete and 24 pairs, sparse; full exact-fresh coverage 30/41. [Code and report](20270102/dot_v2_recent_cross_jump_coverage_20270102/report.md).
 Study 424: Continuous 64 state-specific hybrid accounts and same-calendar ETF comparison; gains promising but sensitive to coverage and best-three events. [Code and report](20270102/dot_v2_continuous_state_hybrid_pulse_20270102/report.md).
 Study 425: Pre-outcome 19 independent fresh dip events and 5,833 PIT ranks frozen; actual source recovery pending. [Protocol and Python](20270102/dot_v2_novel_dip_asset_validation_20270102/report.md).
+Study 426: Full 79-event continuous ETF benchmark, 48 actual accounts; broader calendar rejects apparent pure-ETF restricted sample gain. [Code and report](20270102/dot_v2_full_state_etf_continuous_20270102/report.md).
