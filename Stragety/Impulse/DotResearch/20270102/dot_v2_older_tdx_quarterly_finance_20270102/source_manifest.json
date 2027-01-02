@@ -1,0 +1,367 @@
+{
+  "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+  "archive_bytes": 562685801,
+  "archive_etag": "\"6b383e0c-2189e769\"",
+  "files": [
+    {
+      "name": "gpcw20110331.dat",
+      "method": 8,
+      "crc": 636252532,
+      "compressed": 1609968,
+      "size": 5312450,
+      "offset": 78860780,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "eb5e198e1eb8c1c0e5b35b797b03ef939f5d1909f26c756536c511658f425e8a"
+    },
+    {
+      "name": "gpcw20110630.dat",
+      "method": 8,
+      "crc": 2145046296,
+      "compressed": 1903313,
+      "size": 5637539,
+      "offset": 82052299,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "eded2a50fe2ed3b683758882aca0a8262d8aff8633599b6ca2aa761831f4fed4"
+    },
+    {
+      "name": "gpcw20110930.dat",
+      "method": 8,
+      "crc": 2031883249,
+      "compressed": 1829347,
+      "size": 5619038,
+      "offset": 85842723,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "e179a2a742c801fc8c5a2af6b580754e81db4f75a6f91b9d804c1311cd48b59e"
+    },
+    {
+      "name": "gpcw20111231.dat",
+      "method": 8,
+      "crc": 3501201952,
+      "compressed": 2201900,
+      "size": 6409295,
+      "offset": 89489611,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "7649dc1e1c7b563ec1575bd762767aa986073e67f8bfe78582edcbde825a7cb7"
+    },
+    {
+      "name": "gpcw20120331.dat",
+      "method": 8,
+      "crc": 3326022679,
+      "compressed": 1817758,
+      "size": 5835764,
+      "offset": 93874251,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "ea46d90a1d15428d4dd096162ce068802136109dc6ba4b2df07ae489d5ba08b2"
+    },
+    {
+      "name": "gpcw20120630.dat",
+      "method": 8,
+      "crc": 2272748554,
+      "compressed": 2121214,
+      "size": 5967914,
+      "offset": 97476968,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "18aedd71db005f3ba0379d8693a3d417b95bd6a4723b9369a7eec5e6eb6d50aa"
+    },
+    {
+      "name": "gpcw20120930.dat",
+      "method": 8,
+      "crc": 3603662861,
+      "compressed": 2017180,
+      "size": 5962628,
+      "offset": 101702841,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "a7284f362b8c749658ce87762dcbc1853ec528bf21b9601b66a57877d5d93343"
+    },
+    {
+      "name": "gpcw20121231.dat",
+      "method": 8,
+      "crc": 4204944629,
+      "compressed": 2437047,
+      "size": 6890321,
+      "offset": 105722262,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "4a086d83771120381e885cb98b64b386258a2bfdb2cdd42af95320a6cc7b0be7"
+    },
+    {
+      "name": "gpcw20130331.dat",
+      "method": 8,
+      "crc": 3237971392,
+      "compressed": 1910284,
+      "size": 5962628,
+      "offset": 110577268,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "d8ecbac5dc60dd248a91d15abfd6e90a6243d0b7b727687c9707211a59b3d6ed"
+    },
+    {
+      "name": "gpcw20130630.dat",
+      "method": 8,
+      "crc": 20086209,
+      "compressed": 2188460,
+      "size": 6076277,
+      "offset": 114364342,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "7c72549762e0f238d2d919c459a9d5fa1e535f3b2eebd3dbee6172490cee632a"
+    },
+    {
+      "name": "gpcw20130930.dat",
+      "method": 8,
+      "crc": 1909859248,
+      "compressed": 2062984,
+      "size": 6012845,
+      "offset": 118726294,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "00e696c63b8b642d3ef208f563515907a705cba96aef3fa485fd0c3ae365beaf"
+    },
+    {
+      "name": "gpcw20131231.dat",
+      "method": 8,
+      "crc": 1928529546,
+      "compressed": 2711547,
+      "size": 7672649,
+      "offset": 122837481,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "1d6caee103a84fdfceb7f14b4a6d246501aae8cce1e8048f1a937ab3d4112e70"
+    },
+    {
+      "name": "gpcw20140331.dat",
+      "method": 8,
+      "crc": 1610792934,
+      "compressed": 1983607,
+      "size": 6150281,
+      "offset": 128239285,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "8c1a53b6742e68dfc29b68eea80adb6df65d7ebec3ec914329e5c9ca0df80505"
+    },
+    {
+      "name": "gpcw20140630.dat",
+      "method": 8,
+      "crc": 1514103503,
+      "compressed": 2287565,
+      "size": 6306218,
+      "offset": 132171056,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "3086ff969a816297d2f8c1cbc80cb99e511f95579656190f5761f1fdeee42c52"
+    },
+    {
+      "name": "gpcw20140930.dat",
+      "method": 8,
+      "crc": 1504443971,
+      "compressed": 2215390,
+      "size": 6374936,
+      "offset": 136732103,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "6dc5f066f0df6c6258fcf4a9b41893264f01c82b256fd26c1331cf3d3f8ebbbd"
+    },
+    {
+      "name": "gpcw20141231.dat",
+      "method": 8,
+      "crc": 3542906057,
+      "compressed": 3079060,
+      "size": 8647916,
+      "offset": 141147929,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "9fbec27bd7d15fff8181b00ed4182dcc0c1d9dbc2bd0151afd5c76e3c3cd99c9"
+    },
+    {
+      "name": "gpcw20150331.dat",
+      "method": 8,
+      "crc": 445072612,
+      "compressed": 2214712,
+      "size": 6808388,
+      "offset": 147284651,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "b1c108d4245d6bcd2a02fa0b5dfa2e408becb789a41fc7af88def1bfe83ff705"
+    },
+    {
+      "name": "gpcw20150630.dat",
+      "method": 8,
+      "crc": 669135366,
+      "compressed": 2525534,
+      "size": 6848033,
+      "offset": 151677441,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "d77e88a68d7b52815e7c3107e3d7630a0004850422ec0d22adcfc39a0e1b492f"
+    },
+    {
+      "name": "gpcw20150930.dat",
+      "method": 8,
+      "crc": 149967242,
+      "compressed": 2427731,
+      "size": 6871820,
+      "offset": 156714694,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "b2a10a182d9b7446792a2c65150ff736b8e9e683fa5fa77039ea1d7d01fd11e7"
+    },
+    {
+      "name": "gpcw20151231.dat",
+      "method": 8,
+      "crc": 686134422,
+      "compressed": 3256122,
+      "size": 8933360,
+      "offset": 161554267,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "0d4db5c7727df24cd9e1019fc8d465cd440c6dd820f720b30d714847b7e4b45f"
+    },
+    {
+      "name": "gpcw20160331.dat",
+      "method": 8,
+      "crc": 4015450421,
+      "compressed": 2352154,
+      "size": 7099118,
+      "offset": 168046988,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "6eeb56e221fe32111217519feed27ba6863153f05a9b26c351563de8464f2808"
+    },
+    {
+      "name": "gpcw20160630.dat",
+      "method": 8,
+      "crc": 1240239982,
+      "compressed": 2810395,
+      "size": 7622432,
+      "offset": 172714233,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "8ce29e79046cc8ba7f09cd7c77b2e5ddf024a2cd0e4702da294c69c699c02fba"
+    },
+    {
+      "name": "gpcw20160930.dat",
+      "method": 8,
+      "crc": 999849704,
+      "compressed": 2700142,
+      "size": 7662077,
+      "offset": 178318467,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "2d62b17dd87062c4e8e3790df25cd7885f00a63da21a732d952a32395925a51a"
+    },
+    {
+      "name": "gpcw20161231.dat",
+      "method": 8,
+      "crc": 176504252,
+      "compressed": 3655063,
+      "size": 10127996,
+      "offset": 183701181,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "76b7361cccdf3de53e4d1a70b23f4e06d98e40542411eecb819a5cf724225dd7"
+    },
+    {
+      "name": "gpcw20170331.dat",
+      "method": 8,
+      "crc": 4082151621,
+      "compressed": 2753442,
+      "size": 8222393,
+      "offset": 190986952,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "c1cf293ed1d9ceb7bb34b173182127d2f3283f2e149000fe9d112487c96c1925"
+    },
+    {
+      "name": "gpcw20170630.dat",
+      "method": 8,
+      "crc": 1370905411,
+      "compressed": 3201162,
+      "size": 8621486,
+      "offset": 196457950,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "1366edc5b03adcd3fe670937b55d154a0bace5620bd6e9089d3063c09891182a"
+    },
+    {
+      "name": "gpcw20170930.dat",
+      "method": 8,
+      "crc": 2845976708,
+      "compressed": 3122124,
+      "size": 8629415,
+      "offset": 202841698,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "fb017302dc56b52d72f674721aa92b5b48267a75173583728eeadd4420d6b02a"
+    },
+    {
+      "name": "gpcw20171231.dat",
+      "method": 8,
+      "crc": 1526601192,
+      "compressed": 4414623,
+      "size": 12160463,
+      "offset": 209067378,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "217558692a7349ce67724164c6a6bef49d0391523db401d4cce87e82feeefa1e"
+    },
+    {
+      "name": "gpcw20180331.dat",
+      "method": 8,
+      "crc": 879542390,
+      "compressed": 3081337,
+      "size": 8769494,
+      "offset": 217866587,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "149cc99b859a0a3e0d362596598ff2d0c0d663cb4f6c4cc57b539335a363cfff"
+    },
+    {
+      "name": "gpcw20180630.dat",
+      "method": 8,
+      "crc": 1696394222,
+      "compressed": 3474450,
+      "size": 8906930,
+      "offset": 223989065,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "3d0d4b35b599b85d603b15a1e36e6242eb78ec7b27b4eaeaa4fc35fafbdfdd1a"
+    },
+    {
+      "name": "gpcw20180930.dat",
+      "method": 8,
+      "crc": 1343739536,
+      "compressed": 3307364,
+      "size": 8899001,
+      "offset": 230915734,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "1f4961e5fda2942ba0ba98144d3c7d531bd263172306e1c70cdf5927439eda23"
+    },
+    {
+      "name": "gpcw20181231.dat",
+      "method": 8,
+      "crc": 44310098,
+      "compressed": 4929230,
+      "size": 13259951,
+      "offset": 237509010,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "577789eb5888f0e969a09a5ff54008106de7888d84d3c599711a20127cadf19e"
+    },
+    {
+      "name": "gpcw20190331.dat",
+      "method": 8,
+      "crc": 3021105760,
+      "compressed": 3216915,
+      "size": 9224090,
+      "offset": 247333655,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "e31e0dbec20eca3642d5ce2b5957f7cda6d2155a7e3588d5453bfeb64b4b5736"
+    },
+    {
+      "name": "gpcw20190630.dat",
+      "method": 8,
+      "crc": 3300871532,
+      "compressed": 3813856,
+      "size": 9890126,
+      "offset": 253723219,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "a315648a2e8f5ec2ee4ec4ec80849e647602094b2ad23050fb94e5da43c1ab8a"
+    },
+    {
+      "name": "gpcw20190930.dat",
+      "method": 8,
+      "crc": 1109767439,
+      "compressed": 3592323,
+      "size": 9554465,
+      "offset": 261326941,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "f44d5ae733bfb1bf3068824cf004d23ae66ce2b0eda06022ce601d712b4daf93"
+    },
+    {
+      "name": "gpcw20191231.dat",
+      "method": 8,
+      "crc": 764374386,
+      "compressed": 5353744,
+      "size": 14227289,
+      "offset": 268489358,
+      "url": "https://data.tdx.com.cn/vipdoc/tdxfin.zip",
+      "sha256": "db5bd41473676d92296cf287050be4a279304017de21440a11c7dd3ba1449959"
+    }
+  ]
+}

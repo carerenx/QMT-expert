@@ -871,3 +871,5 @@ Study 497: 4439fde freeze, 66/72 adequately covered relative growth breadth mont
 Study 498: 7df07f2 freeze;130 accounts154570 days1833fills; primary rejected, four-vote comparator not accepted.
 
 Study 499: db25d1d freeze6991c27 dtype;30 accounts35670 rows180 fills11890 exact; no nonidentity controls; independent older required.
+
+Study 501: 935eda8 freeze d925103 refreshed archive length; all36 quarterly CRC exact and 2019 overlap4/4 SHA identical.

@@ -1,0 +1,16 @@
+{
+  "files": 36,
+  "first": "gpcw20110331.dat",
+  "last": "gpcw20191231.dat",
+  "archive_bytes": 562685801,
+  "archive_etag": "\"6b383e0c-2189e769\"",
+  "official_page": "https://www.tdx.com.cn/article/stockfin.html",
+  "field_doc": "https://help.tdx.com.cn/quant/docs/markdown/TdxQuant.md/mindoc-1h10m001ic888.html",
+  "current_archive_not_original_vintage": true,
+  "overlap2019": {
+    "gpcw20190331.dat": true,
+    "gpcw20190630.dat": true,
+    "gpcw20190930.dat": true,
+    "gpcw20191231.dat": true
+  }
+}

@@ -921,3 +921,5 @@ Study 497: relative profit/revenue growth source on prior historical membership;
 Study 498: primary earnings breadth fails; predeclared value-growth four-vote persistence shows provisional lead. [Python and report](20270102/dot_v2_relative_earnings_state_rotation_20270102/report.md).
 
 Study 499: strict paired comparator audit; no exact matched alternatives, no CI/trim robustness vs static benchmark. [Python and report](20270102/dot_v2_value_growth_matched_controls_20270102/report.md).
+
+Study 501: all36 official earlier TDX quarterly raw files verified, 2019 overlap4/4 hash exact. [Python and source audit](20270102/dot_v2_older_tdx_quarterly_finance_20270102/report.md).
