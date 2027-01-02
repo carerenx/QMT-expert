@@ -863,3 +863,5 @@ Study 493: d2f065c freeze a91a079 mechanical grid; 1360 accounts1911240 days5612
 Study 494: dcbe8cd freeze 4b42163 date conversion; matched valuation source coverage, no strategy promotion.
 
 Study 495: 0874ed7 freeze, 6758 extra observed membership-months, no latest membership or incomplete snapshot imputation.
+
+Study 496: 0be630f freeze,110 accounts157410 days1403 fills; equal overall +12.75logpp CI/trim0, late all5 negative. Not accepted.

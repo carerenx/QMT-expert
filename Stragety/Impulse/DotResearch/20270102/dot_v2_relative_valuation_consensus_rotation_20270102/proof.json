@@ -1,0 +1,14 @@
+{
+  "accounts": 110,
+  "daily": 157410,
+  "fills": 1403,
+  "maxerr": 7.275957614183426e-12,
+  "prefix_future_mutation": true,
+  "source_sha": {
+    "relative_monthly.csv0": "e61b910f059d752466a447bbf921f6fb139352aa993abf44abdd26e55ddfd7ca",
+    "relative_monthly.csv1": "b534aaabc935831f47692de9c74d7907d001a4db85fce00dcf6794ca610af1c7"
+  },
+  "offsets": 5,
+  "actual_only_2021_onward": true,
+  "independent_pre2020_not_available": true
+}
