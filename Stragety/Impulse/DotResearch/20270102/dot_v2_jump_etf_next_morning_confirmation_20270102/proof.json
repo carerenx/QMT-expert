@@ -1,0 +1,11 @@
+{
+  "events": 76,
+  "confirmed": 38,
+  "known": 76,
+  "paths": 1824,
+  "settled": 1824,
+  "fills": 3128,
+  "baseline_exact": 100,
+  "ledger_error": 7.275957614183426e-12,
+  "freeze_sha": "32f73ef735de615d93123c17ef60890672001cfb32bac93425d63aed8e9d3c9d"
+}

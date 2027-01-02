@@ -803,3 +803,4 @@ Study 414: Executable minimum-commission-aware order pacing, 3,420 settled histo
 Study 408: 487 pre-2020 actual stock snapshots fully verified; separate 2019 daily-open proxy only 5 known events, no validated strategy. [Code and report](20270102/dot_v2_market_synchrony_2019_proxy_20270102/report.md).
 Study 415: Causal relative intraday/overnight dispersion stock-vs-ETF map fails; 592 genuine matched paths, direct ETF jump clue. [Code and report](20270102/dot_v2_intraday_dispersion_asset_choice_20270102/report.md).
 Study 416: Independent nine-date mid-cap jump, direct ETF improves relative to original stock basket even matched cost, but negative absolute return; no promotion. [Code and report](20270102/dot_v2_novel_jump_etf_substitution_20270102/report.md).
+Study 418: t+1 actual morning continuation gate for ETF jump; 1,824 settled paths, no robust gain under matched delay. [Code and report](20270102/dot_v2_jump_etf_next_morning_confirmation_20270102/report.md).
