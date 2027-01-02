@@ -909,3 +909,5 @@ Study 491: exact accounting attribution of six macro cash gates, 576 pairs 74653
 Study 492: credit widening full equity size rotation loses to equal static allocation, all20 recent phases; 328280 fixed proxy comparator rows exact. [Python and report](20270102/dot_v2_chinabond_credit_style_rotation_20270102/report.md).
 
 Study 493: domestic bull flattening growth rotation failed all20 recent phases vs static equal. [Python and report](20270102/dot_v2_chinabond_duration_style_rotation_20270102/report.md).
+
+Study 494: prior-membership matched valuation 78/84 months at80%, zero at90%; fixed-list coverage inadequate. [Python and audit](20270102/dot_v2_relative_index_valuation_source_20270102/report.md).

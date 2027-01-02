@@ -859,3 +859,5 @@ Study 491: bd16e77 freeze, 576 pairs 746532 matched rows; exact log reconciliati
 Study 492: 243b047 freeze,1120 accounts1582960 days44652fills,328280 exact fixed proxy rows; reject.
 
 Study 493: d2f065c freeze a91a079 mechanical grid; 1360 accounts1911240 days56128 fills328280 exact proxy baseline rows; reject.
+
+Study 494: dcbe8cd freeze 4b42163 date conversion; matched valuation source coverage, no strategy promotion.
