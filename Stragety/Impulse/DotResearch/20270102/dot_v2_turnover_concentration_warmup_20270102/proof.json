@@ -1,0 +1,7 @@
+{
+  "warmup": 279,
+  "known_exact": 8646,
+  "restored": 1536,
+  "source_manifest_sha": "e0f0aaa111653f6bcd408752ad5b41970c7fec1bb0fbdc94d701fe4a890e9eeb",
+  "state_sha": "09db139aaa2bcccc0bc327bebbdb756c3ebc4a809ff025a74d77b03b5bb1aee7"
+}

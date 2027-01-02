@@ -796,3 +796,4 @@ Study 406: Causal 10am overnight-gap and opening-morning pulse state, 149 family
 Study 407: Executable price-path efficiency adaptive momentum/reversal ETF rotation, 72 accounts and 102,168 marked days; inferior to same-active mid-cap. [Code and report](20270102/dot_v2_path_efficiency_rotation_20270102/report.md).
 Study 409: Full-market actual traded-value concentration state, 60 real historical ETF accounts, fails same-active controls. [Code and report](20270102/dot_v2_turnover_concentration_state_20270102/report.md).
 Study 410: Prior-close concentration rule transfer to genuine stock and ETF pulse paths, 544 matched pairs, no robust improvement. [Code and report](20270102/dot_v2_pulse_turnover_concentration_transfer_20270102/report.md).
+Study 411: 279 verified warmup days restore 1,536 early labels, 742 actual matched pulse pairs, no robust concentration rule. [Code and report](20270102/dot_v2_turnover_concentration_warmup_20270102/report.md).

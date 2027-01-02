@@ -1,0 +1,2 @@
+# Study 411: pre-2020 concentration state warmup restoration
+Use already pinned 279 actual pre-2020 full-market daily snapshots. Recompute identical top-decile traded amount shares and 5-day/252 preceding median. No modification of 409 or 410. All previously known labels invariant. Newly restored 2020 provide previously unavailable historical states to then apply strictly same rule; no timing re-anchoring of 409 comparisons or tuning.
