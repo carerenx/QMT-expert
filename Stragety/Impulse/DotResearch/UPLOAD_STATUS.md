@@ -823,3 +823,5 @@ Study 473: 9cc73fa prereg, 150 episode rows/450 leave-one checks; concentration 
 Study 474: Complete 84 monthly M1/M2 government publication vintages, value checks and publication-date limits documented.
 
 Study 475: ce24f16 prereg, 168 actual accounts, 279300 days; reject gap gate, M2 comparator pending strict independent verification.
+
+Study 477: a6b4a51 prereg, 240 actual, 39900 prior exact rows, matched timing phase-sensitive, no acceptance.
