@@ -1,0 +1,20 @@
+{
+  "months": 72,
+  "both_valid80": 66,
+  "coverage_median": {
+    "hs300": 0.9166666666666666,
+    "zz500": 0.871
+  },
+  "coverage_min": {
+    "hs300": 0.7066666666666667,
+    "zz500": 0.62
+  },
+  "membership_strict_prior_request": true,
+  "financial_asof_announcement_lag": true,
+  "archive_revision_risk": true,
+  "source_sha": {
+    "membership_safe.npz": "e880586228db9f75cc47c886c455b8bf860f87e91977b95f5e008d8143854124",
+    "monthly_actual.npz": "03bc7f0322e4317a242444d00ee8f06880d0748c59c6506c029f77d7ee3c3cc8",
+    "monthly_financial_matched.npz": "7b1943f4d6499cabeca9c58409e210d4226e747ac8ffa5999cf54a6c3306de92"
+  }
+}
