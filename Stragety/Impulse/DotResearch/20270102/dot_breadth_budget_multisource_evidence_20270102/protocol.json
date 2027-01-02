@@ -1,0 +1,3 @@
+{
+  "scope": "paired actual1m reset studies121/124 and actual5m calibration/new-time studies236/237/244. Never count same event across sources as independent dates. 2020 extension 1m, old 2022-26 1m, same old times 5m calibration separate, late true5m fresh two narrow events not exact1m. Compare half-narrow vs full, uniform-half when available, matched 75% 1m; original and external pools separated. For 1m all equal arms on same clean, settled intersection, exclude abnormal quotes. 5m source group counts not independent date n. Report date-level means, calendar 60 trading day block ci/leave-year, best3 deletion. No strategy parameter change."
+}

@@ -475,3 +475,9 @@ Study 243: Actual cross-pool five-minute source audit and corporate events. [Rep
 Study 244: External cross-pool confirmation of narrow-acute downside budget. [Report and aggregate evidence](20270102/dot_late_5m_external_breadth_budget_20270102/report.md).
 
 Study 245: Large official reference differences predominantly first observed listing session. [Report and aggregate evidence](20270102/dot_actual_daily_reference_large_conflict_audit_20270102/report.md).
+
+Study 246: Actual daily close-location and liquidity absorption state strategy. [Report and aggregate evidence](20270102/dot_actual_liquidity_absorption_state_20270102/report.md).
+
+Study 247: Nonduplicated cross-resolution and external narrow-dip evidence ledger. [Report and aggregate evidence](20270102/dot_breadth_budget_multisource_evidence_20270102/report.md).
+
+Study 248: Listing-age and continuity sensitivity of real market breadth. [Report and aggregate evidence](20270102/dot_actual_listing_age_breadth_stability_20270102/report.md).

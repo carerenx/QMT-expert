@@ -1,0 +1,12 @@
+{
+  "clean_paired_rows": 2280,
+  "unique_dates": 26,
+  "source_sha": {
+    "dot_actual_breadth_2020_minute_budget_20270102": "cab93e6bf630622f8426b810761f1a73205b84befc2d31c1c60cd87907d02538",
+    "dot_actual_breadth_minute_budget_20270102": "0ffd506258ad522129e6aca91b4fe05f8dd077a5ef7d853b1ba14e47e5518807",
+    "dot_native_old_5m_breadth_budget_20270102": "7bc7ed8b3b1e18868d42a804737add7feae02bb0f275d1a261e38f317d88e149",
+    "dot_native_late_5m_breadth_budget_20270102": "acdc16b41fd10f9ece5947cbe89c605717ee8668a526bc235ad2a2e014eb7d41",
+    "dot_late_5m_external_breadth_budget_20270102": "678b07ff703fd5645d10ee98dd40ace8ee4c970413833039413e423ccf353fe8",
+    "dot_late_breadth_native_validation_20270102": "8849488f9a58923a9593c14109b91402cb76bab97ff9410d54a6d11defabf7b9"
+  }
+}

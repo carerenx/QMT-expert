@@ -1,0 +1,3 @@
+{
+  "scope": "actual full daily source; report245 shows 1889 first known positive trade reference conflicts, predominantly IPO first day. Quantify breadth/market-state sensitivity if requiring 20/60 past observed traded sessions, or 20/60 uninterrupted known closes through flat suspension. First sample Jan2 is not necessarily IPO, warmup60. True current trade and nonST only; do not use future listing info. Compare actual native prior5 dates and late proxy dates, market state threshold flips. No change to native rules."
+}

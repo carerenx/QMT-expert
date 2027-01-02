@@ -1,0 +1,5 @@
+{
+  "scope": "actual market-wide daily prices 2020-26, peer state plus liquidity absorption rather than pure momentum/vol. All features known at decision close; actual historical status and reference return. Daily open proxy not minute execution.",
+  "features": "CLV=(2C-H-L)/(H-L), zero on zero range; volume-weighted 10d CLV with actual turnover share fraction (not quote flow). Absorption: previous5 sum<0 and most recent two-session positive close location/relative amount; score rank 10d turnover-weighted CLV minus prior5 loss standardized. Expansion: 20d momentum plus 10d CLV rank. Range: low-vol plus 10d CLV rank. Matched controls within cap bins on identical dates and eligibility: raw reversal, momentum, lowvol and same state/number seats. Not genuine buy/sell order flow.",
+  "state": "same peer breadth six states as study220; acute/bear cash, narrow ETF, repair absorption, bull accumulation momentum, range accumulation lowvol. Independent fixed 5/12/20 clocks two offsets plus fresh lock, .6/1% stock friction, .2/.4% ETF. No sweep; date-level aggregation, early/recent/late, trim best3 and block uncertainty."
+}
