@@ -665,3 +665,6 @@ Study 363: Independent 2015-2019 daily proxy stress contradicts the prior-uptren
 
 Study 364: Executable full-market breadth-thrust strategy; breadth measurement stable under cohort omission, but rebound chase fails historical validation. [Python, report and evidence](20270102/dot_v2_market_breadth_thrust_strategy_20270102/report.md).
 
+
+Study 365: Rebound price-path attribution and matched execution drag; stricter path coverage censors the worst repair dates. [Python, report and evidence](20270102/dot_v2_rebound_price_path_attribution_20270102/report.md).
+
