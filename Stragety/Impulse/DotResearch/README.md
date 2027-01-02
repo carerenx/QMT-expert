@@ -788,3 +788,4 @@ Study 398: Independent 279-day warmup restores all eight unknown early actual ET
 Study 399: Actual planned exposure cap tests narrow 30k jump affordability effect; small positive direction, not robust. [Code and report](20270102/dot_v2_affordable_jump_exposure_control_20270102/report.md).
 Study 400: PIT asymmetric up/down beta ranks fail matched daily proxy and exposure control; not promoted to minute replay. [Code and report](20270102/dot_v2_pulse_asymmetric_beta_rank_20270102/report.md).
 Study 401: Causally isolated size-index pulses, 79 actual 10am events and 948 settled ETF paths, no robust direct ETF advantage. [Code and report](20270102/dot_v2_isolated_index_pulse_state_20270102/report.md).
+Study 402: Freeze nine distinct fresh isolated-mid-cap jump dates and 2,937 PIT ranks for affordability validation; source acquisition pending. [Code and protocol](20270102/dot_v2_novel_mid_jump_affordable_20270102/report.md).
