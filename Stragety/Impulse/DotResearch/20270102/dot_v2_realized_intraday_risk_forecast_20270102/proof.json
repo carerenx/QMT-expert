@@ -1,0 +1,13 @@
+{
+  "days": 1697,
+  "joint_strict_days": 1663,
+  "quality_days": 1549,
+  "common_eval_days": 1543,
+  "phases": 20,
+  "phase_results": 360,
+  "forecast_comparisons": 18516,
+  "prior535_exact_rows": 1697,
+  "prefix_mutation": true,
+  "actual_5min": true,
+  "forecast_not_trade": true
+}

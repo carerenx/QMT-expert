@@ -944,3 +944,5 @@ Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candid
 538 matured-label calibration worsens loss all120 sensitivity paths despite lower bias. Cloud checkpoint verified exact SHA after transfer. Proxy not actual where applicable.
 
 539 cloud repair-state floor proxy rejected. SHA verified transfer, 26 old and two recent effective dates, no robust gain. Actual-minute not validated.
+
+541 1697 actual dates, 1543 common eval, 18516 forecast comparisons; prior535 all rows exact. No strategy promotion.

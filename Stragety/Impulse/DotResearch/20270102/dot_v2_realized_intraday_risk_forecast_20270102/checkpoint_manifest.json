@@ -1,0 +1,67 @@
+[
+  {
+    "file": "510300_repair_matrix.npz",
+    "bytes": 6645,
+    "sha256": "50F029F7CE84FDC281528FF41095B1017A1699496C99B9F0E91835730F6733AA"
+  },
+  {
+    "file": "510500_repair_matrix.npz",
+    "bytes": 22267,
+    "sha256": "CEEA840D727EF73740B857BDC5F6A3FFA53578CC9B4707BD797D75B48C6111B4"
+  },
+  {
+    "file": "decisions.csv",
+    "bytes": 1191201,
+    "sha256": "E9D9C3F0C6D57CEC1ADCAE713307860C5DBF97C1E517C33E06744F6204AD546D"
+  },
+  {
+    "file": "forecasts_local.csv",
+    "bytes": 207417,
+    "sha256": "A02A892ED05B14E35E536D12CF0AA5A15813E8E9E8337AED81626D05688224DC"
+  },
+  {
+    "file": "phase_results.csv",
+    "bytes": 40092,
+    "sha256": "CD2D817B128D963862E4744A4E4E7435BB481646A939286B1D28143B1A97D20D"
+  },
+  {
+    "file": "proof.json",
+    "bytes": 295,
+    "sha256": "256E481D8E3A9E395E4951BD67D180929DB443DC61B6882052992E626D33374B"
+  },
+  {
+    "file": "protocol.md",
+    "bytes": 1285,
+    "sha256": "63BE5D141E07E900C8893DCDFBAB23EB1FCA5745D3B480C9F050D9041A5766B0"
+  },
+  {
+    "file": "quality_local.csv",
+    "bytes": 120473,
+    "sha256": "AE7E8291C4F3332692B2A3007BB15BC2A9551005049347F13D0581544959E02C"
+  },
+  {
+    "file": "report.md",
+    "bytes": 1339,
+    "sha256": "F92258CA44238A94EDE4C331215E9FF6D8CBDA9069CBF7509E8AABD1A3D021AF"
+  },
+  {
+    "file": "source_recovery_proof.json",
+    "bytes": 720,
+    "sha256": "8D5EE0DEA07D2564CCDDDF6B7F35F5613494F9F5B6B167AF2778BB0922F29145"
+  },
+  {
+    "file": "source_recovery.csv",
+    "bytes": 7149,
+    "sha256": "7AE29D8E37A984DBA9ACA64D2D8D2E806E31805FFBB515AADCC68FAF0BA693EB"
+  },
+  {
+    "file": "strategy.py",
+    "bytes": 5437,
+    "sha256": "788D80EB0C4C1FDE3FFF80739FA8AD141D89A048FFE4161CDA6FD3FD303720FC"
+  },
+  {
+    "file": "summary.csv",
+    "bytes": 1523,
+    "sha256": "592C6DC39B515CB8486FEF84A99146ECDD94CD622519C543CB2763FC3BF10A20"
+  }
+]

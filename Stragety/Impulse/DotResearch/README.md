@@ -1001,3 +1001,5 @@ Study 537 range/standard/EWMA risk target proxy1120 accounts1554000 rows29962 fi
 Study 538 matured-label calibration worsens loss all120 sensitivity paths despite lower bias. [Python and report](20270102/dot_v2_matured_risk_calibration_proxy_20270102/report.md).
 
 Study 539: Repair-state EWMA floor rare and unsuccessful, 1440 accounts1998000 rows34468 fills. [Python and report](20270102/dot_v2_repair_state_risk_floor_proxy_20270102/report.md).
+
+Study 541: Actual 5/15min realized risk forecast improves late but fails full robust incremental tests vs EWMA. [Python and evidence](20270102/dot_v2_realized_intraday_risk_forecast_20270102/report.md).
