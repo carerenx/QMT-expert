@@ -888,3 +888,5 @@ Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candid
 509 61c53d5 freeze400 accounts567800 rows12022 fills80400 proxy exact, reject.
 
 510 0cb7faf freeze,6 funds145 dates,141 valid groups,126 complete both;290 prior shares exact.
+
+511 df81975 freeze520 accounts738140 rows13870fills80400/56780 exact baselines, reject.
