@@ -871,3 +871,5 @@ Study 472: PPI contrarian exact risk-day/switch/year and local-trend matched con
 Study 473: PPI state contiguous episode attribution, 12 groups; only 3 earlier/9 recent events, advantage primarily cash-off intervals. [Python and report](20270102/dot_v2_ppi_contrarian_episode_20270102/report.md).
 
 Study 474: 84 monthly PBOC monetary original release values via contemporaneous government pages, conservative dated availability, M1 definition guard. [Source and Python](20270102/dot_v2_pboc_money_vintage_20270102/report.md).
+
+Study 475: Monetary activity M1-M2 gap, 168 actual accounts, primary fails; simpler predeclared M2 stable/rising comparator exploratory. [Python and report](20270102/dot_v2_pboc_money_activity_gate_20270102/report.md).

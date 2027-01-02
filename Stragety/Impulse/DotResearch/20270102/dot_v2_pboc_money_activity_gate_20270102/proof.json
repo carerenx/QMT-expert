@@ -1,0 +1,16 @@
+{
+  "accounts": 168,
+  "daily": 279300,
+  "fills": 4758,
+  "maxerr": 5.4569682106375694e-12,
+  "decision_rows": 166,
+  "states": {
+    "negative_deteriorating": 43,
+    "negative_recovering": 37,
+    "unknown_definition_transition": 2,
+    "positive_recovering": 1
+  },
+  "vintage_sha": "7c363d657bafd477c9bb808511ddebdc1854134f7a0024118ee7c96a9135acb6",
+  "prefix_future_tests": true,
+  "strict_after_publication": true
+}
