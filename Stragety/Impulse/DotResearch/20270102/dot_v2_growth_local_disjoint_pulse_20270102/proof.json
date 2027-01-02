@@ -1,0 +1,12 @@
+{
+  "all_local": 71,
+  "disjoint": 13,
+  "disjoint_modes": {
+    "jump": 8,
+    "dip": 5
+  },
+  "accounts": 24,
+  "fills": 2232,
+  "all_settled": true,
+  "freeze_sha": "4eafea88b556c83a4f97dcb5b26da3c141ee1d8e3e1e0533c752c9c7c2b92912"
+}

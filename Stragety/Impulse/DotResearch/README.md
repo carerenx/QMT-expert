@@ -827,3 +827,4 @@ Study 437: Exact novel dip FIFO/Beta attribution, regular residual loss and stri
 Study 438: 10am beta-residual ranking 37 event alternatives pre-outcome frozen, 74 actual regular/38 strict holding matrices. [Protocol, Python, source proof](20270102/dot_v2_signal_beta_residual_rank_frozen_20270102/report.md).
 Study 439: Fixed 10:30 fully disjoint external sample limited to three fresh jumps; no outcomes opened. [Code and freeze](20270102/dot_v2_1030_disjoint_external_calendar_20270102/report.md).
 Study 440: Actual 10am beta-residual selection 432 settled paths, 224 baseline and 60 unchanged exact; no robust absolute edge or ETF outperformance. [Python and report](20270102/dot_v2_signal_beta_residual_rank_actual_20270102/report.md).
+Study 441: Isolated growth ETF 71 local /13 disjoint actual events, 24 continuous accounts, no robust edge. [Python and report](20270102/dot_v2_growth_local_disjoint_pulse_20270102/report.md).
