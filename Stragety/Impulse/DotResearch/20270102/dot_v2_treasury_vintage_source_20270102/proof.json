@@ -1,0 +1,14 @@
+{
+  "xml_rows": 499,
+  "xml_fred_pairs": 498,
+  "xml_fred_exact": 498,
+  "xml_fred_conflicts": 0,
+  "target_vintages": 535,
+  "observed_vintages": 535,
+  "missing_vintages": 0,
+  "available": 530,
+  "four_values_same": 530,
+  "state_same": 530,
+  "time_of_day_not_proven": true,
+  "scope": "union exact 0/10 decisions and all observed state transitions; not all20-phase dates"
+}

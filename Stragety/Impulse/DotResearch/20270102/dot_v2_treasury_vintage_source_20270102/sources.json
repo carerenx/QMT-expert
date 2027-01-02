@@ -1,0 +1,34 @@
+[
+  {
+    "key": "treasury_2025",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2025",
+    "final": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2025",
+    "status": 200,
+    "sha256": "cc5379ee3ddf6f0abc6af82804a67a1d0a85f9b9b5c2fcc9d6755615c2e56972",
+    "bytes": 345104
+  },
+  {
+    "key": "treasury_2026",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+    "final": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+    "status": 200,
+    "sha256": "911dfbdbb5c15a120b31ab59abd388b86256d79a8a251182b53b2ef3c36cdea6",
+    "bytes": 386897
+  },
+  {
+    "key": "alfred_page",
+    "url": "https://alfred.stlouisfed.org/series/downloaddata?seid=DGS2",
+    "final": "https://alfred.stlouisfed.org/series/downloaddata?seid=DGS2",
+    "status": 200,
+    "sha256": "d42941a4b514601bc9a5c682b0493c6c08fc3ba3de2bd29d1a2deea396e4bdeb",
+    "bytes": 441461
+  },
+  {
+    "key": "alfred_graph_probe",
+    "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DGS2&cosd=2020-01-01&coed=2020-02-10&vintage_date=2020-02-01",
+    "final": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DGS2&cosd=2020-01-01&coed=2020-02-10&vintage_date=2020-02-01",
+    "status": 200,
+    "sha256": "8d2b77f4532c7ff90f4a86576d21af27af21320b90511da512bab33c878c6686",
+    "bytes": 363
+  }
+]

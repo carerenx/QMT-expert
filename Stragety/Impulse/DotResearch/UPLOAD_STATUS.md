@@ -798,3 +798,4 @@ Study 459: b32eb91 prereg, 168 accounts, 284508 actual daily, rejected joint gat
 Study 458: 5609902/6f58151 prereg, 2240 controls, 3108000 actual/proxy path rows, matched exposure lead provisional.
 Study 460: ff5e401 prereg, 1120 actual and 560 proxy accounts, retain cash control.
 Study 461: 3bf3403 prereg, 2560 controls/3552000 rows, stronger timing attribution not robust.
+Study 462: Treasury XML 498 matched, ALFRED 535 snapshot checks, 5 missing asof dates disclosed.
