@@ -724,3 +724,4 @@ Study 384: All 25 matched residual dip dates recovered; dependency-scoped ETF ga
 Study 385: Prior stock synchronization distinguishes recent small-cap shock responses but fails all-period robustness; causal actual ETF Python. [Python, report and evidence](20270102/dot_v2_market_synchrony_state_20270102/report.md).
 Study 386: Four-state synchrony/trend low-turnover ETF rotation fails same-active controls across both clocks. [Python, report and evidence](20270102/dot_v2_synchrony_trend_rotation_20270102/report.md).
 Study 387: Overnight/intraday accumulation versus distribution four-state strategy fails both execution clocks and same-active controls. [Python, report and evidence](20270102/dot_v2_overnight_intraday_pressure_state_20270102/report.md).
+Study 388: Causal walk-forward learned market state and action underperform same-active simple controls. [Python, report and evidence](20270102/dot_v2_walkforward_cluster_regime_20270102/report.md).

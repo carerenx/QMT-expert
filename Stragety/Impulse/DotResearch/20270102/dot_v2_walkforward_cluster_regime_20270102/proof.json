@@ -1,0 +1,10 @@
+{
+  "accounts": 72,
+  "days": 81432,
+  "fills": 1704,
+  "decisions": 454,
+  "prefix": true,
+  "future_mutation": true,
+  "feature_sha": "652c1d17527c1265645a9c293d5fc0e4760604949794352800f82517b1ae3871",
+  "decision_sha": "2bbb2c96e1f5813a7dc9fbb3833efbd63e0eebe46a8c6f327966533fe890b432"
+}
