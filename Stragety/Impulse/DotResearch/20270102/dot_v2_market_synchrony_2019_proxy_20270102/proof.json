@@ -1,0 +1,9 @@
+{
+  "accounts": 36,
+  "days": 43128,
+  "fills": 240,
+  "known_2019_events": 5,
+  "not_flat": 0,
+  "source_sha": "449be3f9ecd7bac61b0f2fe303362274614be89e7e1be41d134a5d5651054076",
+  "execution": "daily_open_proxy_only"
+}
