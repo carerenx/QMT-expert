@@ -1,0 +1,40 @@
+from pathlib import Path
+import pandas as pd,numpy as np,sys,hashlib,json,time
+R=Path(r'C:\01MyProject\QMT-expert\output\impulse');O=R/'dot_historical_constituent_true_5m_audit_20270102';O.mkdir(exist_ok=True);matdir=O/'matrices';matdir.mkdir(exist_ok=True);P=R/'dot_historical_constituent_true_5m_source_20270102';U=R/'dot_full_daily_actual_market_20270102'
+protocol=dict(scope='actual source files per frozen group stock on signal and future sessions; verify file SHA, complete 48 true 5m clock for each active stock-day, actual raw close and volume/amount 1%, strict high-low within tick, invalid bar average explicit. Suspended stock no synthetic bars; known flat daily close for mark only. Active missing or conflict quarantines entire group path (no target replacement). ETF old1m actual aggregate5m + late independent real5m, same preceding actual reference, full daily close/volume audit. Per-event/pool compact source matrices, preserves actual signal date and all future bars. No data fabricated, no native source changed.')
+(O/'protocol.json').write_text(json.dumps(protocol,indent=2))
+while not (P/'result.json').exists():time.sleep(30)
+meta=json.loads((P/'result.json').read_text());T=pd.read_csv(P/'frozen_targets.csv');assert len(T)==meta['target_groups'] and hashlib.sha256((P/'frozen_targets.csv').read_bytes()).hexdigest()==json.loads((P/'freeze.json').read_text())['sha'];gate=pd.read_csv(R/'dot_actual_constituent_freshness_gate_20270102/frozen_event_freshness_gate.csv').set_index('date')
+man=json.loads((P/'source_manifest.json').read_text());assert len(man)==meta['files'];files={}
+for v in man:
+ p=P/'raw'/v['file'];assert hashlib.sha256(p.read_bytes()).hexdigest()==v['sha'];files[v['symbol'],v['start'],v['end']]=p
+A=np.load(U/'official_daily_safe.npz');D=A['dates'].tolist();C=A['codes'].tolist();ci={c:k for k,c in enumerate(C)};di={d:j for j,d in enumerate(D)};vals={k:A[k] for k in ['open','high','low','close','preclose','volume','amount','trade','st']};g0=np.r_[575:691:5,785:901:5];assert len(g0)==48
+ns={};src=R/'dot_etf_new_time_20270102/study.py';exec(compile(src.read_text(encoding='utf8').split('common=pd.DatetimeIndex')[0],'verified_etf','exec'),ns);F=ns['F']['510300'].reindex(pd.to_datetime(D));refE=F.close/(F.adj/F.adj.shift(1));refE.iloc[0]=F.close.iloc[0];sys.path.insert(0,str(R/'lib'));import pyarrow.parquet as pq
+V=pq.ParquetFile(R/'dot_etf_expansion_20270102/510300.parquet').read(columns=['timestamp','open','high','low','close','volume','turnover']).to_pandas();V=V[(V.timestamp>='2020-01-01')&(V.timestamp<'2026-08-07')].copy();V['date']=V.timestamp.dt.strftime('%Y-%m-%d');m=V.timestamp.dt.hour*60+V.timestamp.dt.minute;V['tick']=np.where(m<=690,np.maximum(575,570+((m-570+4)//5)*5),780+((m-780+4)//5)*5);L=V.groupby(['date','tick'],sort=True).agg(open=('open','first'),high=('high','max'),low=('low','min'),close=('close','last'),volume=('volume','sum'),amount=('turnover','sum')).reset_index()
+Q=pd.read_csv(R/'dot_baostock_5m_etf_full_20270102/sh.510300_local.csv',dtype={'time':str});Q=Q[Q.date>='2026-08-07'].copy();Q['tick']=Q.time.str[8:10].astype(int)*60+Q.time.str[10:12].astype(int);L=pd.concat([L,Q[L.columns]]).sort_values(['date','tick']);assert L.date.drop_duplicates().tolist()==D and len(L)==len(D)*48 and all(np.array_equal(v,g0) for v in L.tick.to_numpy().reshape(-1,48));E0=L[['open','high','low','close','volume','amount']].to_numpy(float).reshape(-1,48,6);eq=(abs(E0[:,-1,3]-F.close.to_numpy())<=.0011)&(abs(E0[:,:,4].sum(1)/F.volume.to_numpy()-1)<=.01)&(abs(E0[:,:,5].sum(1)/F.amount.to_numpy()-1)<=.01)
+rows=[];plans=[];matrix=[];invalid=[];refrows=[]
+for t in T.itertuples():
+ j0=di[t.date];days=D[j0:j0+t.hold+6];end=days[-1];n=len(days);names=t.picks.split();codes=['510300']+names;z=np.full((n,48,6,6),np.nan,np.float32);price=np.full((n,6),np.nan);ref=price.copy();active=np.zeros((n,6),bool);st=active.copy();obs=active.copy();qual=active.copy();strict=active.copy();J=np.arange(j0,j0+n)
+ z[:,:,0,:]=E0[J];price[:,0]=F.close.iloc[J];ref[:,0]=refE.iloc[J];active[:,0]=True;obs[:,0]=True;qual[:,0]=eq[J];strict[:,0]=eq[J]
+ for k,c0 in enumerate(names,1):
+  c=('sh.' if c0.startswith('6') else 'sz.')+c0;kk=ci[c];a=files[c,t.date,t.date];b=files[c,days[1],end];Q=pd.concat([pd.read_csv(a,dtype={'time':str}),pd.read_csv(b,dtype={'time':str})],ignore_index=True);assert not Q.duplicated(['date','time']).any();assert set(Q.date).issubset(set(days))
+  price[:,k]=vals['close'][J,kk];ref[:,k]=vals['preclose'][J,kk];active[:,k]=vals['trade'][J,kk]==1;st[:,k]=vals['st'][J,kk]==1
+  for i,dt in enumerate(days):
+   W=Q[Q.date==dt];valid=False;strict0=False;reason='';errc=errv=erra=errhl=np.nan;invalidbars=0
+   if len(W)==48:
+    clk=W.time.str[8:10].astype(int)*60+W.time.str[10:12].astype(int);assert np.array_equal(clk,g0);q=W[['open','high','low','close','volume','amount']].to_numpy(float);z[i,:,k,:]=q;obs[i,k]=True
+    jj=J[i];v=vals['volume'][jj,kk];amt=vals['amount'][jj,kk];errc=abs(q[-1,3]-price[i,k]);errv=abs(q[:,4].sum()/max(v,1)-1);erra=abs(q[:,5].sum()/max(amt,1)-1);errhl=max(abs(q[:,1].max()-vals['high'][jj,kk]),abs(q[:,2].min()-vals['low'][jj,kk]));vwap=np.divide(q[:,5],q[:,4],out=np.full(48,np.nan),where=q[:,4]>0);invalidbars=int((~np.isfinite(q).all(1)|(q[:,4]<0)|(q[:,1]<q[:,2])|((q[:,4]>0)&((vwap<q[:,2]-.011)|(vwap>q[:,1]+.011)))).sum())
+    if active[i,k]:
+     valid=bool(errc<=.0051 and errv<=.01 and erra<=.01);strict0=valid and errhl<=.0051;reason='active_regular' if valid else 'active_daily_conflict'
+    else:reason='nontraded_bars'
+   elif len(W)==0:reason='missing_active' if active[i,k] else 'known_nontraded_empty'
+   else:reason='incomplete_grid'
+   qual[i,k]=valid;strict[i,k]=strict0;rows.append(dict(event=t.date,group=t.group,code=c0,date=dt,active=bool(active[i,k]),st=bool(st[i,k]),observed=bool(obs[i,k]),bars=len(W),regular=valid,strict=strict0,close_error=errc,volume_error=errv,amount_error=erra,hl_error=errhl,invalid_bars=invalidbars,reason=reason))
+   if (active[i,k] and not valid) or reason=='incomplete_grid':invalid.append(rows[-1])
+   if i>0 and np.isfinite(price[i-1,k]) and np.isfinite(ref[i,k]) and abs(price[i-1,k]-ref[i,k])>.0051:refrows.append(dict(event=t.date,group=t.group,code=c0,date=dt,prior_close=price[i-1,k],reference=ref[i,k]))
+ clean=bool((qual[:,1:]|~active[:,1:]).all() and qual[:,0].all());first_ok=bool(qual[0,1:].all());assert first_ok or not clean
+ out=matdir/(t.date+'_'+t.group+'.npz');np.savez_compressed(out,dates=np.array(days,dtype='U10'),codes=np.array(codes,dtype='U6'),bars=z,price=price,reference=ref,active=active,st=st,observed=obs,quality=qual,strict=strict)
+ matrix.append(dict(date=t.date,group=t.group,file=out.name,sha=hashlib.sha256(out.read_bytes()).hexdigest(),clean=clean,first_ok=first_ok,active_days=int(active[:,1:].sum()),quality_days=int(qual[:,1:].sum()),strict_days=int(strict[:,1:].sum()),fresh=bool(gate.loc[t.date,'fresh_stock_pools'])))
+ if len(matrix)%10==0:print('audited',len(matrix),'of',len(T),flush=True)
+pd.DataFrame(rows).to_csv(O/'daily_audit.csv',index=False);pd.DataFrame(invalid,columns=pd.DataFrame(rows).columns).to_csv(O/'invalid_daily.csv',index=False);pd.DataFrame(refrows,columns=['event','group','code','date','prior_close','reference']).to_csv(O/'reference_events.csv',index=False);pd.DataFrame(matrix).to_csv(O/'matrix_manifest.csv',index=False);Q=pd.DataFrame(rows);M0=pd.DataFrame(matrix);(O/'result.json').write_text(json.dumps(dict(groups=len(M0),clean=int(M0.clean.sum()),fresh_clean=int((M0.clean&M0.fresh).sum()),stock_days=len(Q),active_days=int(Q.active.sum()),regular=int(Q.regular.sum()),strict=int(Q.strict.sum()),invalid_daily=len(invalid),invalid_bars=int(Q.invalid_bars.sum()),reference_events=len(refrows),source_sha=meta['source_sha'],matrix_manifest_sha=hashlib.sha256((O/'matrix_manifest.csv').read_bytes()).hexdigest()),indent=2));print(M0.groupby('fresh')[['clean','first_ok']].sum().to_string(),flush=True);print(pd.DataFrame(invalid).to_string(index=False),flush=True)
+

@@ -1,0 +1,10 @@
+{
+  "paths": 1640,
+  "settled": 1640,
+  "fills": 16319,
+  "issues": 0,
+  "source_skipped_groups": 40,
+  "strict_index_dates": 29,
+  "source_sha": "e0029e164452aa71a0df9ce9a6bb611cb80733f62c07248af6c281e8383e24f4",
+  "issuer_proof_sha": "a856419f6241a0e3df987e537e85f2a2260f31e63d7428948e02bbd471e7f15b"
+}

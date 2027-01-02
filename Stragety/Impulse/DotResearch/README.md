@@ -643,3 +643,9 @@ Study 323: 晚段动态历史股池严格可用15分组真实区间整手反证�
 Study 324: 1694实际10点宽基时钟分价格刻度精度：4个原事件仅一刻度差，最佳急跌不可随意滤掉. [Report and aggregate evidence](20270102/dot_pulse_clock_tick_robustness_20270102/report.md).
 Study 325: 原空仓时钟状态机历史验证60/60精确复现，1660启动窗口不等于独立开轮. [Report and aggregate evidence](20270102/dot_historical_clock_uncertainty_coverage_20270102/report.md).
 Study 326: 离线待上传归档：6份分包逐项校验、恢复和幂等验证. [Report and aggregate evidence](20270102/dot_pending_git_transfer_integrity_20270102/report.md).
+
+Study 327: 本地历史动态股池五分钟数据完整性与真实日线审计. [Report and aggregate evidence](20270102/dot_historical_constituent_true_5m_audit_20270102/report.md).
+
+Study 328: 本地历史动态真实五分钟历史成交：1640路径全结算，严格时效双池29日. [Report and aggregate evidence](20270102/dot_historical_constituent_true_5m_execution_20270102/report.md).
+
+Study 329: 本地动态股池严格高低及异常报价分层：状态选池优势消失. [Report and aggregate evidence](20270102/dot_historical_constituent_true_5m_strict_evaluation_20270102/report.md).

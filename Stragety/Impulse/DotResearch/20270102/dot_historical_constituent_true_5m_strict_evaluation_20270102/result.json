@@ -1,0 +1,13 @@
+{
+  "groups": 122,
+  "regular": 82,
+  "strict": 60,
+  "no_invalid": 48,
+  "fresh_regular": 60,
+  "fresh_strict": 38,
+  "fresh_no_invalid": 34,
+  "strict_pair_dates": 19,
+  "no_invalid_pair_dates": 16,
+  "fully_marked": 1640,
+  "paths": 1640
+}

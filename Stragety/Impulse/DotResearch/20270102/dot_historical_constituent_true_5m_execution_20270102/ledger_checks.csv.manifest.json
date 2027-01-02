@@ -1,0 +1,12 @@
+{
+  "source": "ledger_checks.csv",
+  "bytes": 138052,
+  "sha256": "95c72f776b7feb49ab4d13fda6ff623fbff3264a3a4decc2fe701974b7f10a15",
+  "parts": [
+    {
+      "name": "ledger_checks.csv.xz.part000",
+      "bytes": 9648,
+      "sha256": "7faf39ca2eacadc2b5de02c0eb178582ed9cb3b5b0ad5dc5afb35ba5d2143ea0"
+    }
+  ]
+}

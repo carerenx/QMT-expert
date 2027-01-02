@@ -1,0 +1,14 @@
+{
+  "groups": 122,
+  "clean": 82,
+  "fresh_clean": 60,
+  "stock_days": 7830,
+  "active_days": 7830,
+  "regular": 7459,
+  "strict": 4400,
+  "invalid_daily": 371,
+  "invalid_bars": 249,
+  "reference_events": 24,
+  "source_sha": "2a8b92681218f019990e3883846b4acdbbdbd9acb3926f8cb2c408efd751d16f",
+  "matrix_manifest_sha": "e0029e164452aa71a0df9ce9a6bb611cb80733f62c07248af6c281e8383e24f4"
+}

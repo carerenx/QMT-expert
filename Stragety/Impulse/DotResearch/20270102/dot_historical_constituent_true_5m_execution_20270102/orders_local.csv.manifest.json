@@ -1,0 +1,17 @@
+{
+  "source": "orders_local.csv",
+  "bytes": 2195363,
+  "sha256": "f7062990bdef4d9b9e9bbbb69957e3160ac56cd8acac8aaf4c3953bee6ed6160",
+  "parts": [
+    {
+      "name": "orders_local.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "ec7bd11516c6bb0f6093b2289160110b99843a4a5c785ea80b44612da8435da6"
+    },
+    {
+      "name": "orders_local.csv.xz.part001",
+      "bytes": 32352,
+      "sha256": "bc6a98ddc2f28f76fcc4175d34676f359e8ff729423cd01d0ca8dde2b0a8a05d"
+    }
+  ]
+}

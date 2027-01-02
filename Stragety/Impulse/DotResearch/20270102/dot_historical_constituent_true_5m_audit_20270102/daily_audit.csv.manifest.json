@@ -1,0 +1,17 @@
+{
+  "source": "daily_audit.csv",
+  "bytes": 1227487,
+  "sha256": "b23c7c39b2d5fdf54cf4d34dd7c01bdba729736cb27b764103845be77843bff4",
+  "parts": [
+    {
+      "name": "daily_audit.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "2d3a61919ac82ed8dff15db26e94d2e0654e2bb4733c8ba04844307e9bd70ed8"
+    },
+    {
+      "name": "daily_audit.csv.xz.part001",
+      "bytes": 32180,
+      "sha256": "16d2139b267e83ba2c21ac12ae10942dab7f71564947c38f7059fd922aa72526"
+    }
+  ]
+}
