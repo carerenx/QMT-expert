@@ -1,0 +1,15 @@
+{
+  "accounts": 144,
+  "daily": 243864,
+  "fills": 3727,
+  "maxerr": 7.275957614183426e-12,
+  "decision_rows": 168,
+  "states": {
+    "squeeze_easing": 42,
+    "squeeze_widening": 40,
+    "nonpositive_narrowing": 2
+  },
+  "vintage_sha": "310e81efaa77bed43b56568c015d26454fdcd13422785b966b98d97fd9116487",
+  "prefix_future_tests": true,
+  "strict_after_publication": true
+}
