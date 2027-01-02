@@ -543,3 +543,5 @@ Study 277: 事前60/120日市场风格暴露与原持仓残差归因. [Report an
 Study 278: 同原脉冲市场时钟真实整手ETF控制组. [Report and aggregate evidence](20270102/dot_native_pulse_integer_etf_control_20270102/report.md).
 
 Study 279: 三宽基ETF基金管理人正式净值与市场溢折价口径核查. [Report and aggregate evidence](20270102/dot_etf_nav_share_source_20270102/report.md).
+
+Study 280: 官方ETF净值溢折价拥挤状态的独立跨时钟研究. [Report and aggregate evidence](20270102/dot_etf_premium_market_state_20270102/report.md).
