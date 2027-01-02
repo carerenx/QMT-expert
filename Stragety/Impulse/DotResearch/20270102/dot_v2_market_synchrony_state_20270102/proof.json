@@ -1,0 +1,17 @@
+{
+  "source_sha": "2baa0f1d800b9c01a00b729a42231d77df5528adddba1924f59aa8140737f4db",
+  "prefix_pass": true,
+  "future_mutation_pass": true,
+  "accounts": 36,
+  "daily": 60336,
+  "fills": 1824,
+  "events": 1656,
+  "unsettled": 0,
+  "calendar_dates": 46,
+  "state_counts": {
+    "high": 20,
+    "low": 18,
+    "unknown": 8
+  },
+  "state_sha": "30bb3f52a81bff2cf46cdf27d904a04f51dfb8807b5938f96f1846c679fd0e78"
+}
