@@ -1,0 +1,13 @@
+{
+  "accounts": 6,
+  "lots": 2140,
+  "episodes": 339,
+  "max_ledger_error": 1.7462298274040222e-10,
+  "max_position_error": 0.0,
+  "benchmarks": [
+    "510300",
+    "510500",
+    "159915"
+  ],
+  "placebo_rows": 36
+}

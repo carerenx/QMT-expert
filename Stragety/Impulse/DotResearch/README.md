@@ -585,3 +585,5 @@ Study 273: Past-only percentile calibrated afternoon states. [Report and aggrega
 Study 274: Exact native continuous comparison of full-market and size cohort risk states. [Report and aggregate evidence](20270102/dot_native_size_cohort_breadth_budget_20270102/report.md).
 
 Study 275: 最低三席可交易性门槛的独立真实分钟检验. [Report and aggregate evidence](20270102/dot_narrow_budget_minimum_seat_gate_20270102/report.md).
+
+Study 276: 原策略逐笔同金额同时间宽基市场收益归因. [Report and aggregate evidence](20270102/dot_native_matched_market_attribution_20270102/report.md).

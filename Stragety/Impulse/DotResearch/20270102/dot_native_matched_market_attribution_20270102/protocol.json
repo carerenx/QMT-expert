@@ -1,0 +1,5 @@
+{
+  "scope": "Offline attribution of six corrected native accounts, 2/3/5w base and strict 2.6. Every actual simulated stock fill FIFO uses same-dollar market ETF shadow at identical observed 1m clock, 510300/510500/159915. Fractional shares and corporate-action total-return index are diagnostic, not executable alternative. Separate stock fees, stock cash dividends, original selection/market contribution. Last open lot marked actual close; no future liquidation claimed. No production changes.",
+  "clock": "native minute integer 0=09:30, 120=11:30, 121=13:01, 240=15:00; compare close-to-close and conservative ETF buy high/sell low range. Same stock commission and net ETF 20bp diagnostic separately.",
+  "statistics": "episode aggregation, whole-period and time split, remove best 3 episodes based separately on residual; conditional timing placebo via same year common date shifts, truncated at complete data, no claim of independent statistical significance."
+}
