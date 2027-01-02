@@ -1,0 +1,22 @@
+{
+  "months": 84,
+  "both_valid_valuation90": 78,
+  "both_valid_growth80": 73,
+  "coverage_median": {
+    "valuation_coverage": {
+      "hs300": 0.9633333333333334,
+      "zz500": 0.95
+    },
+    "growth_coverage": {
+      "hs300": 0.8933333333333333,
+      "zz500": 0.864
+    }
+  },
+  "partial": false,
+  "source_sha": "5703d83d4b4fbf4e51fe2a5a41cb833c72d8384f66d7ba174e5d95416bef8bd8",
+  "historical_request_strict_prior": true,
+  "financial_announcement_strict_prior": true,
+  "historical_provider_not_original_vintage": true,
+  "all_historical_names": true,
+  "no_independent_old_stock_price_crosscheck": true
+}

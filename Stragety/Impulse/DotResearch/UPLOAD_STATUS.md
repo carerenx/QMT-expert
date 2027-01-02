@@ -881,3 +881,5 @@ Study 505: 9420dae freeze,145065 valid raw rows,5564 codes,1249196 exact existin
 Study 506: 62dba25 freeze130 accounts154570 rows1513fills59450 exact unaffected; full coverage comparison adverse.
 
 Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candidate actual5.61 proxy5.93/5.37%.
+
+500 935eda8 freeze;85 months255 requests finished; 503 3e276b9 freeze84 months78/73 adequate; 508 a9c93df freeze145 dates290 values15 checks. All source only.

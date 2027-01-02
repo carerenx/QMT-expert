@@ -931,3 +931,9 @@ Study 505: full recent historical earnings coverage, 1249196 exact prior fixed-s
 Study 506: complete historical earnings coverage weakens value-growth comparator (+5.61% vs9.14%), late effectively static300, no promotion. [Python and report](20270102/dot_v2_full_recent_value_growth_sensitivity_20270102/report.md).
 
 Study 507: recent full-source candidate proxy closely calibrated, 47560 fixed proxy rows exact; not independent return evidence. [Python and report](20270102/dot_v2_full_recent_value_growth_proxy_calibration_20270102/report.md).
+
+Study 500: 85 months255 source requests170 exact historical membership lists. [Python and audit](20270102/dot_v2_older_index_valuation_history_20270102/report.md).
+
+Study 503: earlier relative valuation/growth source84 months, 78 valuation and73 growth valid. [Python and report](20270102/dot_v2_older_relative_value_growth_source_20270102/report.md).
+
+Study 508: 145 official SSE month-end dates290 ETF shares observations,15 checks exact. [Python and source](20270102/dot_v2_sse_etf_monthly_share_flow_source_20270102/report.md).

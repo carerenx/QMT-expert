@@ -1,0 +1,11 @@
+{
+  "dates": 145,
+  "rows": 290,
+  "first": "2014-12-31",
+  "last": "2026-12-31",
+  "checks": 15,
+  "shares_units": "10,000 fund units",
+  "known": "after asof date; intraday publication unproven, conservatively signal following equity day",
+  "source_sha": "2439522e496c556ec4c6577d4dd6519092ec903dd8f053a688f2b1e34933e3f0",
+  "same_provider_repeated_not_original_vintage": true
+}
