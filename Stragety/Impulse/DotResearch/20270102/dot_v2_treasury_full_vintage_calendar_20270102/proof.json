@@ -1,0 +1,13 @@
+{
+  "target_vintages": 1629,
+  "observed_vintages": 1629,
+  "reused": 534,
+  "missing_vintages": 0,
+  "dates_same": 1613,
+  "four_values_same": 1612,
+  "state_same": 1622,
+  "china_rows": 1697,
+  "changed_rows": 8,
+  "time_of_day_not_proven": true,
+  "scope": "all eligible calendar vintages, actual date-level snapshots with earlier-known fallback; no future values"
+}

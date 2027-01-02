@@ -800,3 +800,4 @@ Study 460: ff5e401 prereg, 1120 actual and 560 proxy accounts, retain cash contr
 Study 461: 3bf3403 prereg, 2560 controls/3552000 rows, stronger timing attribution not robust.
 Study 462: Treasury XML 498 matched, ALFRED 535 snapshot checks, 5 missing asof dates disclosed.
 Study 463: d935a9f prereg, 144 accounts, 243864 actual rows, rejected price pressure gate.
+Study 464: a46fd78 prereg, 1629 dated source vintages all reconstructed, 2 pure gate days corrected, actual replay pending.
