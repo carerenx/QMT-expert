@@ -1,0 +1,75 @@
+[
+  {
+    "code": "000933",
+    "ex": "2024-05-16",
+    "payment": "2024-05-16",
+    "gross": 0.8,
+    "virtual": 0.8,
+    "split": 1.0,
+    "virtual_split": 1.0,
+    "bonus_tax": 0.0,
+    "source": "https://static.cninfo.com.cn/finalpage/2024-05-09/1220009606.PDF",
+    "proof": "Issuer 2024-031 0.8/share, cash paid May16"
+  },
+  {
+    "code": "002271",
+    "ex": "2024-09-26",
+    "payment": "2024-09-26",
+    "gross": 0.6,
+    "virtual": 0.5999924,
+    "split": 1.0,
+    "virtual_split": 1.0,
+    "bonus_tax": 0.0,
+    "source": "https://static.cninfo.com.cn/finalpage/2024-09-19/1221235016.PDF",
+    "proof": "Issuer 2024-097 differential dividend 0.6 gross, 0.5999924 virtual; payment confirmed issuer copy https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=10488540&stockid=002271"
+  },
+  {
+    "code": "600066",
+    "ex": "2024-05-16",
+    "payment": "2024-05-16",
+    "gross": 1.5,
+    "virtual": 1.5,
+    "split": 1.0,
+    "virtual_split": 1.0,
+    "bonus_tax": 0.0,
+    "source": "https://static.cninfo.com.cn/finalpage/2024-05-10/1220020857.PDF",
+    "proof": "Issuer 2024-027 actual payment and ex-date May16, no differential"
+  },
+  {
+    "code": "600383",
+    "ex": "2023-08-29",
+    "payment": "2023-08-29",
+    "gross": 0.136,
+    "virtual": 0.136,
+    "split": 1.0,
+    "virtual_split": 1.0,
+    "bonus_tax": 0.0,
+    "source": "https://epaper.cs.com.cn/zgzqb/images/2023-08/23/B001/zqB00123.pdf",
+    "proof": "Issuer 2023-029 published official disclosure, .136/share, ex and cash payment Aug29, no differential"
+  },
+  {
+    "code": "600392",
+    "ex": "2026-07-17",
+    "payment": "2026-07-17",
+    "gross": 0.3,
+    "virtual": 0.3,
+    "split": 1.0,
+    "virtual_split": 1.0,
+    "bonus_tax": 0.0,
+    "source": "https://static.cninfo.com.cn/finalpage/2026-07-11/1225418600.PDF",
+    "proof": "Issuer 2026-031 .30/share, ex and payment Jul17, no differential"
+  },
+  {
+    "code": "600143",
+    "ex": "2020-06-24",
+    "payment": "2020-06-24",
+    "gross": 0.1,
+    "virtual": 0.1,
+    "split": 1.0,
+    "virtual_split": 1.0,
+    "bonus_tax": 0.0,
+    "source": "https://static.cninfo.com.cn/finalpage/2020-06-17/1207931396.PDF",
+    "pdf_sha256": "b4647bacd096b313c5da787d179d846ff752716f4ad91e9c326fecb9f2c32f45",
+    "proof": "Issuer 2020-041; gross .1; 2020-06-24 ex and cash payment; no differential distribution; official CNINFO announcementId 1207931396"
+  }
+]

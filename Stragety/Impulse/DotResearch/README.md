@@ -783,3 +783,4 @@ Study 393: Causal roundtrip-cost hurdle suppresses negative idle bond trades; no
 Study 394: Fixed state-specific stock buy authorization expiry; 3420 actual paths, slight risk reduction but no robust returns. [Python, report and evidence](20270102/dot_v2_pulse_entry_deadline_20270102/report.md).
 Study 395: Ranked lot-aware initial budget increases feasible actual seats but not robust returns. [Python, report and evidence](20270102/dot_v2_pulse_lot_coverage_budget_20270102/report.md).
 Study 396: Pre-outcome frozen actual-quote affordable selection resolves 92/96 groups; forward validation pending. [Python, report and frozen evidence](20270102/dot_v2_pulse_affordable_rank_selection_20270102/report.md).
+Study 397: All 92 affordability groups recovered; matched real-minute replay 492 paths, no robust general gain. [Code, report and evidence](20270102/dot_v2_pulse_affordable_actual_replay_20270102/report.md).

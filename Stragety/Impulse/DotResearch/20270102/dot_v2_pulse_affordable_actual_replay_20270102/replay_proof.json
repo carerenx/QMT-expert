@@ -1,0 +1,14 @@
+{
+  "target_groups": 92,
+  "paths": 492,
+  "settled": 492,
+  "fills": 5546,
+  "issues": 0,
+  "max_error": 0.0,
+  "baseline_exact": 242,
+  "unchanged_exact": 182,
+  "unchanged_total": 182,
+  "pairs": 242,
+  "all_source_sha": "040712948ff78d36ab6b2782b38478a44f023df243b6b6f4e54d1e04433fff62",
+  "target_sha": "272ea1cde6e55151d35219c50b51a7797defb26dcaf152412cebe43c06f9287f"
+}
