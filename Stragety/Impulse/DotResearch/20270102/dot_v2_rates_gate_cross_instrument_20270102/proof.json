@@ -1,0 +1,10 @@
+{
+  "accounts": 320,
+  "daily": 520480,
+  "fills": 7043,
+  "maxerr": 1.4551915228366852e-11,
+  "source_calendar_exact": true,
+  "old453_daily_sha": "f327e7b5dc6e5aef49f0ea2ee2a7dd725bf0c21483847e296717d172393b51e0",
+  "prefix": true,
+  "all20_phases": true
+}
