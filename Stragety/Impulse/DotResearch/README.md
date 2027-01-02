@@ -953,3 +953,5 @@ Study 513: exact initial-fill repair1441460 rows unchanged; adaptive risk switch
 Study 514: 167 official months, 166 valid, 59/59 modern crosschecks; one historical printed malformed row withheld. [Python and audit](20270102/dot_v2_sse_new_account_source_20270102/report.md).
 
 Study 517: 167 official monthly turnover observations; original/modern overlap agrees within 0.0006 CNY100m. [Python and audit](20270102/dot_v2_sse_monthly_a_turnover_source_20270102/report.md).
+
+Study 515: investor-account sentiment style rotation rejected all old/recent equal, large and inverse comparisons. [Python and report](20270102/dot_v2_account_opening_sentiment_style_rotation_20270102/report.md).

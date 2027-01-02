@@ -1,0 +1,7 @@
+# Study 515: monthly investor account sentiment, rejected
+
+Rule frozen in 62cb024: individual YoY positive and greater than institutional -> fully hold CSI500 ETF; opposite institutional-led -> CSI300; otherwise persist. New accounts are not unique investors or cash flow. Structural breaks April 2015 and October 2016 unknown across YoY pairs, published source known strictly after next month-end. Five execution offsets; 30/50k; independent 2015–19 proxy (both 0.15/0.30% slips) and 2020–26 actual minute executions plus calibrated proxy.
+
+50k old 0.15/0.30% slip candidate -0.55/-2.14%, equal +8.21/+8.05%, CSI300 +24.42/+24.27%, inverse +7.84/+6.13%. Recent actual candidate -15.86%, equal +17.76%, CSI500 +26.17%, inverse +38.47%. Max drawdown -39.74% vs equal -35.61% and turnover fees 5.29% of capital vs 0.18%. All 20 independent old and all 10 recent actual comparisons versus equal, large and inverse negative, zero positive bootstrap/trim3. The reverse is not accepted simply because it looks better in this sample: old reverse still trails static CSI300 and equal at both slips. Reject the causal idea as tested, no retuning.
+
+400 accounts, 567800 daily ledger rows, 7559 fills, max cash/identity error 7.28e-12, 80400 fixed-proxy rows exact; prefix mutation test passes. Raw daily ledger retained locally. Source study514 and earlier study509 reproduce shared inputs. No brokerage or real orders.

@@ -896,3 +896,5 @@ Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candid
 514 a6e901d freeze + mechanical fixes;167 months 166 valid, 107/108 originals, 59/59 modern crosschecks.
 
 517 13cb5d8 frozen, 167 months, 2021Dec API crosscheck 0.0006 within rounding.
+
+515 62cb024 freeze,400 accounts567800 rows7559fills80400 exact fixed proxies, reject.
