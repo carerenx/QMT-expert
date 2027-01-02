@@ -851,3 +851,5 @@ Study 487: 59819e3 freeze; 690 accounts 880320 rows 34778 fills; independent old
 Study 488: 9b06b2b freeze, 690 accounts 700980 rows 15614 fills, 360 prior summary exact; reject calendar-adjusted funding gate.
 
 Study 489: source audit and fetch code only, no raw redistribution. 3249 dates, 13 exact overlaps, Shibor dates complete.
+
+Study 490: 2fde0dd freeze; 690 accounts, 968100 rows, 34525 fills; all 18 old/recent primary vs passive paired medians negative, no CI/trim passes.

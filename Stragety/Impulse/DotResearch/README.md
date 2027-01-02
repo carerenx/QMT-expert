@@ -901,3 +901,5 @@ Study 487: FX spot/fix premium and intraday weakness exit fails across old and r
 Study 488: calendar-adjusted segmented funding stress fails all 18 old/recent paired median comparisons; 360 raw baseline summary rows exact. [Python and report](20270102/dot_v2_repo_calendar_segmentation_20270102/report.md).
 
 Study 489: verified official CCDC 3249 dates, 9747 curve rows, 888 exact overlapping rows; 17:30 publication clock. [Fetch Python and audit](20270102/dot_v2_chinabond_curve_official_20270102/report.md).
+
+Study 490: domestic credit flight to quality cash gate fails all 18 old/recent relative comparisons. [Python and report](20270102/dot_v2_chinabond_credit_flight_20270102/report.md).
