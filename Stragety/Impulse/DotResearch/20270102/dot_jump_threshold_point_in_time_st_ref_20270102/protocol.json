@@ -1,0 +1,4 @@
+{
+  "scope": "50 actual historical jump dates, 7 fixed historical groups 972, same real minute execution and 3/5w/normal-half. Now point-in-time actual non-ST at entry, actual source trade vs minute status match and prior20 clean windows, verified raw close/reference replacement for matched actual sessions. Use true older10-of20 rank and no original override after correction. Frozen original/strict event clock labels, not new time. Compare all original prior plans, record changes and invalid pathways.",
+  "caveat": "Historical fixed pool still coverage-selected; this repairs actual trading status and reference not survivor selection. Source provider not assumed infallible; mismatched dates excluded, no artificial bars. Actual gross dividend vs exchange price reference distinct."
+}

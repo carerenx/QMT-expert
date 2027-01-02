@@ -1,0 +1,4 @@
+scope,days,actual_trade,actual_48,valid_regular,valid_strict,close_exact,vol1pct,amount1pct,invalid_avg
+all,10494,10484,10484,10484,6274,10364,10484,10484,55
+ETF,99,99,99,99,89,99,99,99,0
+stock,10395,10385,10385,10385,6185,10265,10385,10385,55

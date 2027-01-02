@@ -1,0 +1,1919 @@
+[
+  {
+    "code": "sz.000001",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000001_2026-08-07.csv",
+    "sha": "f7ede115e0ab9f45b8b0f81077527802d48c85e1d05859b1a205b03eb7a23a1e"
+  },
+  {
+    "code": "sz.000001",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000001_2026-11-12.csv",
+    "sha": "83e45fd205b4585fcbe2d67eac3590061ec5cb8f1587e4b6b368bef160b2271a"
+  },
+  {
+    "code": "sz.000063",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000063_2026-08-07.csv",
+    "sha": "e590aeacbbe415a12131d3672ab0ed609575fdffacd03c3138334be8ad74db0d"
+  },
+  {
+    "code": "sz.000063",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000063_2026-11-12.csv",
+    "sha": "05ae40686f076257ed461ec6f627998c5fea8c9e0f5ede7e2ee2e90b6ba9221f"
+  },
+  {
+    "code": "sz.000157",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000157_2026-08-07.csv",
+    "sha": "d64e5c1f50f255afe5991d644634d984f3300c1c79fe128a92ed4d06596bc12f"
+  },
+  {
+    "code": "sz.000157",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000157_2026-11-12.csv",
+    "sha": "3d5f7e78d89f8bdc2641a2dee3b1b25c2288ef6bdd2ad6e5c1bb34e8265d71a2"
+  },
+  {
+    "code": "sz.000333",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000333_2026-08-07.csv",
+    "sha": "42f7760f9fe58a7333b2b6fb203b2a6315e8883613b5de92b5a713db4f30d5c1"
+  },
+  {
+    "code": "sz.000333",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000333_2026-11-12.csv",
+    "sha": "de2769573a824761e0df0bfba38d39aa1fe6268f36f9c8e098d995f4f4001317"
+  },
+  {
+    "code": "sz.000538",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000538_2026-08-07.csv",
+    "sha": "e0b71d4cfd6af70ab5c2c2a66055bad277907f7c9d49911529c594998f56261d"
+  },
+  {
+    "code": "sz.000538",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000538_2026-11-12.csv",
+    "sha": "fd96adc4de92976a619ce70740336a344b8c47e6be768fd24ec3127d870a2743"
+  },
+  {
+    "code": "sz.000568",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000568_2026-08-07.csv",
+    "sha": "1d243e2b6df781fda415827dd4d00d32bf50217ee2dd6202218e2a8bc89582bc"
+  },
+  {
+    "code": "sz.000568",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000568_2026-11-12.csv",
+    "sha": "8073af476c97cc9e6e003826a03a21f325fd8f4403c575fa147af21f378ad5be"
+  },
+  {
+    "code": "sz.000625",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000625_2026-08-07.csv",
+    "sha": "5562f7aa711a21e77f0ccb3f202810c36569a62c3c8fcaca44c8e8f5f2977e39"
+  },
+  {
+    "code": "sz.000625",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000625_2026-11-12.csv",
+    "sha": "38722daaa7c6de64742118ff2089abaf96ecfe7c6fbd4d66b3afcd48f00e69e4"
+  },
+  {
+    "code": "sz.000630",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000630_2026-08-07.csv",
+    "sha": "b62abb4ee2add9efae15ece02aa283a295a92f28e24e422e87a51a12bac190c6"
+  },
+  {
+    "code": "sz.000630",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000630_2026-11-12.csv",
+    "sha": "173f1f0aba8d90a2c19c82a6325836959452f5e287bd1584aed14ed952218605"
+  },
+  {
+    "code": "sz.000651",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000651_2026-08-07.csv",
+    "sha": "56217dae7f1edee595c4c3d0d9665de8521f605df181c07f1af5a05490496410"
+  },
+  {
+    "code": "sz.000651",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000651_2026-11-12.csv",
+    "sha": "217e4d1c6cf508e519622834e5efccd10ac749e7f6fef04ef5a49d8139188524"
+  },
+  {
+    "code": "sz.000661",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000661_2026-08-07.csv",
+    "sha": "f9502d2ad9a23ddcbd312e466e226d28a0171ca4c1f480bcdf5d6c70e471c264"
+  },
+  {
+    "code": "sz.000661",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000661_2026-11-12.csv",
+    "sha": "267e066969240132bfa9576d502956783d0b1efe407bcc7d0d081e4812e7c923"
+  },
+  {
+    "code": "sz.000725",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000725_2026-08-07.csv",
+    "sha": "68a46d721e72dbaa06d45b49094587647aaf154ee9921035f2390e71b85092eb"
+  },
+  {
+    "code": "sz.000725",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000725_2026-11-12.csv",
+    "sha": "a01ee911ae8ff40ee2c4891e11099ef99ffd31aff020eea26f0191561bef8603"
+  },
+  {
+    "code": "sz.000768",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000768_2026-08-07.csv",
+    "sha": "3a19f3452f662ce31510f5dbfe2e11945658e13e998d0dfcb5495d7d641040ce"
+  },
+  {
+    "code": "sz.000768",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000768_2026-11-12.csv",
+    "sha": "3b5eeb06fa791a47075f676ad1ae438099532315037fba3d28e354f6ae248519"
+  },
+  {
+    "code": "sz.000858",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000858_2026-08-07.csv",
+    "sha": "47314711b252df4af490dbcaf254fbbf4b3045df28702ef3d7be55e651f9a063"
+  },
+  {
+    "code": "sz.000858",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000858_2026-11-12.csv",
+    "sha": "243315e7357abc9b8f5ca4c8d35eb41a876d1e69f906ee6da2e658cdf9e72417"
+  },
+  {
+    "code": "sz.000895",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000895_2026-08-07.csv",
+    "sha": "d5f31c4f167e17b201c3934872cad650b58b9a05c9d0dfdbea80cc9b09241384"
+  },
+  {
+    "code": "sz.000895",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000895_2026-11-12.csv",
+    "sha": "8e5507c21b9e5062bcf5f328ea7f4f67808766e451bbb12c1a9beba2f2470826"
+  },
+  {
+    "code": "sz.000938",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000938_2026-08-07.csv",
+    "sha": "c4299207040f28cb43b5da28ecaf559ba331516b0f7a50bc6cb15cbb52a9342e"
+  },
+  {
+    "code": "sz.000938",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000938_2026-11-12.csv",
+    "sha": "dc66435c2e6d4e0c8e0af82b6cbe7bdcc37bfcb5ed36701aa6479b19517b5638"
+  },
+  {
+    "code": "sz.000960",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000960_2026-08-07.csv",
+    "sha": "4d1714d358018017c93bfc08f335e8b5bed70e81148f5a2a3640ab1487733fc4"
+  },
+  {
+    "code": "sz.000960",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000960_2026-11-12.csv",
+    "sha": "ef9401774c7b3c5ab2b00b848bb9ae14745dd81133897ae5ef9cbc36963c5bd6"
+  },
+  {
+    "code": "sz.000963",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000963_2026-08-07.csv",
+    "sha": "28bd00570f9cba90d7537ecb488e0f9da80c9799a68974f2aec8b332afa70895"
+  },
+  {
+    "code": "sz.000963",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.000963_2026-11-12.csv",
+    "sha": "eb31ca0869239fab0f1d6b5d11da46d7818bab4782469c0697463909d8223f3d"
+  },
+  {
+    "code": "sz.002001",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002001_2026-08-07.csv",
+    "sha": "4348b1c6c0e651fc75590139315f2fa9a27aeb0000bd705e4b094cbbc87af17d"
+  },
+  {
+    "code": "sz.002001",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002001_2026-11-12.csv",
+    "sha": "a3f9b785e4918658c9f0942229828a2dcb2a53d75ff1ed4f80b0d807ed024b0a"
+  },
+  {
+    "code": "sz.002007",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002007_2026-08-07.csv",
+    "sha": "1709ac66a0e58a2481cbd1501310fc55d58b6c961941d0a30112ebe5665c4efc"
+  },
+  {
+    "code": "sz.002007",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002007_2026-11-12.csv",
+    "sha": "3b55db483b02ec1199688cab2c641e8bcc74ef8a89cec9640f8b2764b77ac8ee"
+  },
+  {
+    "code": "sz.002008",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002008_2026-08-07.csv",
+    "sha": "109072966249c5b0d0c4e2bd8655671011752e80821b17d8143c7c88ac1d2508"
+  },
+  {
+    "code": "sz.002008",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002008_2026-11-12.csv",
+    "sha": "dcdfbc29ab5f8e7e3d45c2d64544f49a76bdca1eaa9049ce09e24ac45dccbfcd"
+  },
+  {
+    "code": "sz.002044",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002044_2026-08-07.csv",
+    "sha": "23ed86d91c10ff9162fd3b0a412c711506d1bafb43d03c8a4b3de04c1808348e"
+  },
+  {
+    "code": "sz.002044",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002044_2026-11-12.csv",
+    "sha": "bfa0cf14a31b5c1ffb37544b6f0e1d8bee8db2f13fa359592bbc1ddba07c4254"
+  },
+  {
+    "code": "sz.002049",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002049_2026-08-07.csv",
+    "sha": "751d558fcaed024bba1617340b5dec6bf1a19720bdf6386265b98e55f5372643"
+  },
+  {
+    "code": "sz.002049",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002049_2026-11-12.csv",
+    "sha": "8131cd34a0afaad2d4cdc3cde29db1b967883d4a6004976d28c594489282565a"
+  },
+  {
+    "code": "sz.002050",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002050_2026-08-07.csv",
+    "sha": "4a7a5935bf0c198d2f56b0811c3e05233ccf75dcfb2b6219c9143717501860d4"
+  },
+  {
+    "code": "sz.002050",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002050_2026-11-12.csv",
+    "sha": "a1a02e9439aa9876274ca0950fed7766058aa8035aaafb1566c6b68667fb5e00"
+  },
+  {
+    "code": "sz.002074",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002074_2026-08-07.csv",
+    "sha": "f1494a8de2e93d395081e1cbfa052c5c84d31745487045663b120857de69c1e3"
+  },
+  {
+    "code": "sz.002074",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002074_2026-11-12.csv",
+    "sha": "cbd0e25aba1766703faed406dd95edd7f076e6e27b2efd222fefb675974027b8"
+  },
+  {
+    "code": "sz.002129",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 2832,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002129_2026-08-07.csv",
+    "sha": "c6cabe7c9e50d88f9ed7f32b26f66f091bf701cca3c4966621f22994ef39a052"
+  },
+  {
+    "code": "sz.002129",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002129_2026-11-12.csv",
+    "sha": "3fd2ede4e32d5068662b4966428e66588a2b84c9e0d7256fbd5c6097ac48344e"
+  },
+  {
+    "code": "sz.002179",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002179_2026-08-07.csv",
+    "sha": "af2f120dc61f23349acf2cc2931de96ace38f1505ce9ea172163b17f4bddf790"
+  },
+  {
+    "code": "sz.002179",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002179_2026-11-12.csv",
+    "sha": "4cee58b65feb543a01d8be9606e910a86b341b4e7be6a6fcf3c3960636effe24"
+  },
+  {
+    "code": "sz.002230",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002230_2026-08-07.csv",
+    "sha": "eca4d3bdfdb8b39421d6ca8e2a33406396da45a5c32f2d6634e55f3acd820898"
+  },
+  {
+    "code": "sz.002230",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002230_2026-11-12.csv",
+    "sha": "5fe0fa1ffbcee670bf7687d3f3fa31a2600df00ca7da08669e0c61b1e6f0da88"
+  },
+  {
+    "code": "sz.002236",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002236_2026-08-07.csv",
+    "sha": "0d20f5d42bb7e9fec5bd6f064bdc038b29140c950746de0ffc6245598f8f759c"
+  },
+  {
+    "code": "sz.002236",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002236_2026-11-12.csv",
+    "sha": "f83b4717a40c2e5814008b05d5848e842fae560205a0ba1e4d9dde19175a7600"
+  },
+  {
+    "code": "sz.002241",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002241_2026-08-07.csv",
+    "sha": "c35ec3f7f37d3b6171a90079db47a576dcd218ab63e4c6d53c48a73a278ffa7b"
+  },
+  {
+    "code": "sz.002241",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002241_2026-11-12.csv",
+    "sha": "e6a0725db58b104e8202c58e34f2add0e541b00b1b46cda113a4422926ca631b"
+  },
+  {
+    "code": "sz.002371",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002371_2026-08-07.csv",
+    "sha": "48fc7f5cdd6ec4fba9513ccb6c0cb3f20b4a11c3ffbd4e0f87526663f180cf42"
+  },
+  {
+    "code": "sz.002371",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002371_2026-11-12.csv",
+    "sha": "6055d8188e1d4681411dd8fa198c040ce1281db7828abde74dd032a5308a240b"
+  },
+  {
+    "code": "sz.002415",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002415_2026-08-07.csv",
+    "sha": "bb7bb197df34f2fd3eeaf85473b1ec8b9c53d2a3d8f07a24f71cfb9a8da39855"
+  },
+  {
+    "code": "sz.002415",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002415_2026-11-12.csv",
+    "sha": "9aeb2f60c9cffbd30e599b33bfd1bd404e1b648edc8825225fd44ee1c72c166d"
+  },
+  {
+    "code": "sz.002422",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002422_2026-08-07.csv",
+    "sha": "3e70e38af13ff75f74d3dc49a10704406c3ed661cec06982fc865697471e6a75"
+  },
+  {
+    "code": "sz.002422",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002422_2026-11-12.csv",
+    "sha": "4a4f6d053e5b5fd6072d5e7f64f578859f549ad839bfc06cb3b7e8673ce17a84"
+  },
+  {
+    "code": "sz.002456",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002456_2026-08-07.csv",
+    "sha": "dcb9718aff8003b28858f76197a1d9094af0976293db31437b7b6e1c33ae22fc"
+  },
+  {
+    "code": "sz.002456",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002456_2026-11-12.csv",
+    "sha": "5c04d2df6e8779095b02af319b03fa90b3152ec7a09df8e848c33b53be59749e"
+  },
+  {
+    "code": "sz.002460",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002460_2026-08-07.csv",
+    "sha": "5e9bf10927900a157e6c97e9590c55c660fbecdb982a79424e9c44a16fcd87e0"
+  },
+  {
+    "code": "sz.002460",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002460_2026-11-12.csv",
+    "sha": "945e0d5b4e4948a0b63314e94e553ab6b3f5e87e1131cbcb515581c4ed44c263"
+  },
+  {
+    "code": "sz.002466",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002466_2026-08-07.csv",
+    "sha": "f1392219bdf966d4240bb43a16078ac2eaed9691297322457245d5fef3827f74"
+  },
+  {
+    "code": "sz.002466",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002466_2026-11-12.csv",
+    "sha": "cbeffe3703d17220e5c15be262490372858d70be356fd8c3db3dd8cb90353dcf"
+  },
+  {
+    "code": "sz.002475",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002475_2026-08-07.csv",
+    "sha": "4e2ea2c7be142055438414d17eb5c48c763b17e354c18708bc921245da7f77c2"
+  },
+  {
+    "code": "sz.002475",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002475_2026-11-12.csv",
+    "sha": "c1eee834c9191d2df6fe4c61a0b3a7628232519b62ede4082788ec8158be1c8e"
+  },
+  {
+    "code": "sz.002594",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002594_2026-08-07.csv",
+    "sha": "2df9b509f654e0d9158cb72e3550a1a648cdc5d1cd7b3ff349b8a7c4d7f785ba"
+  },
+  {
+    "code": "sz.002594",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002594_2026-11-12.csv",
+    "sha": "37f1a6697aee03fe570c3c5ec48769466241e5a9de64b620dec113ca3a6dcdfe"
+  },
+  {
+    "code": "sz.002601",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002601_2026-08-07.csv",
+    "sha": "877de8b0cf29860e512e4b05a777272128ec4e3df36429fefb5a68ff73eb50ac"
+  },
+  {
+    "code": "sz.002601",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002601_2026-11-12.csv",
+    "sha": "52e99d5409e7096a4aa1d6b5e5b727da02567ddbf35307c5a54f3a7c27568bc3"
+  },
+  {
+    "code": "sz.002709",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002709_2026-08-07.csv",
+    "sha": "57ebd3987ef9c4a583b96a3c5509df4f0e8af1ef10740cc628ad3b3be5991db7"
+  },
+  {
+    "code": "sz.002709",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002709_2026-11-12.csv",
+    "sha": "db7bd4203454b27accac4eb09f864409f1766f8384699b9f48aee8d1d2027cd5"
+  },
+  {
+    "code": "sz.002714",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002714_2026-08-07.csv",
+    "sha": "519ac4da103a2a3d86657d4cd38b69ed16064a05b06909c25d26d602893dc1b5"
+  },
+  {
+    "code": "sz.002714",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002714_2026-11-12.csv",
+    "sha": "25878fd09d13fd970e0388687abc9a41f8024f31de09cc2debbb0fed836df581"
+  },
+  {
+    "code": "sz.002812",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002812_2026-08-07.csv",
+    "sha": "2c5a8e7a19b16960e7ef0111116f027b9aa94ecec574a6e0945f142fe2d43a25"
+  },
+  {
+    "code": "sz.002812",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002812_2026-11-12.csv",
+    "sha": "46d5e5b0cfc35547d0c0cb8810d8f586769df105c72ee91e75bff491cfa18513"
+  },
+  {
+    "code": "sz.002916",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002916_2026-08-07.csv",
+    "sha": "b7bc90b6c02affaf114229fc1a2112af043a420eff14459019e11bf4a16a6b54"
+  },
+  {
+    "code": "sz.002916",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sz.002916_2026-11-12.csv",
+    "sha": "933374c34acf4453e979020df86a48c2b340667f2114ea85e8e6fa167dbad325"
+  },
+  {
+    "code": "sh.600000",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600000_2026-08-07.csv",
+    "sha": "95e81b0087296967a6f696b6d8d23bdaec034fed81bc35714ed4bf427e03cfa6"
+  },
+  {
+    "code": "sh.600000",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600000_2026-11-12.csv",
+    "sha": "eedfd0b52ad8c6b6298bdacb9ccd421f085104a017bace4d03d24369a83d46cc"
+  },
+  {
+    "code": "sh.600016",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600016_2026-08-07.csv",
+    "sha": "c5ded5ad8c0b7ab054e8b13c5ece5312158d552442f2f42b2956cdd8e05254a7"
+  },
+  {
+    "code": "sh.600016",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600016_2026-11-12.csv",
+    "sha": "59448cf35f65d70a64fd5d7e560afc3c4d10e8f807165c84226039079d4e6079"
+  },
+  {
+    "code": "sh.600019",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600019_2026-08-07.csv",
+    "sha": "4109a094500a6d60f8a5aa233791a0f0fbbb69d39fb2b2717716400975f67ce0"
+  },
+  {
+    "code": "sh.600019",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600019_2026-11-12.csv",
+    "sha": "bce24eeb09549ddf1c56d14474aa97a5d3c4b6cde340bdc18815d53a9ffd5b2b"
+  },
+  {
+    "code": "sh.600025",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600025_2026-08-07.csv",
+    "sha": "d294daf53a03ed0db68966088621f333576ff91f0660b1fc185429d122ddd31d"
+  },
+  {
+    "code": "sh.600025",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600025_2026-11-12.csv",
+    "sha": "0672d614c9e906a6cf771af59450c036402b6b8c531ef26d0f79ee558fdb5b97"
+  },
+  {
+    "code": "sh.600028",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600028_2026-08-07.csv",
+    "sha": "1355e1058fc000e3f940f3d6ada75864eccd0ce3a559df843048243313165dd6"
+  },
+  {
+    "code": "sh.600028",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600028_2026-11-12.csv",
+    "sha": "28142a966d9ced1d102846fe92a88b02764e743cda7548ce2738ef4cb78ecae1"
+  },
+  {
+    "code": "sh.600030",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600030_2026-08-07.csv",
+    "sha": "6cc83dc683f533c90dca72f466c45f2841516773d192b8ba75aaef4df91f5b38"
+  },
+  {
+    "code": "sh.600030",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600030_2026-11-12.csv",
+    "sha": "631b02a5efcea8673a6ebf8bd0fe837189d6c23d45d7571d505f71227d3c0421"
+  },
+  {
+    "code": "sh.600031",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600031_2026-08-07.csv",
+    "sha": "31f632daa3fd0ff8a3b77551318d25400458371d852a028176f121332e895975"
+  },
+  {
+    "code": "sh.600031",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600031_2026-11-12.csv",
+    "sha": "7d31c8fd428e3ed92e4079778139041b0f96670a9a495f14d2e2126476ec87a3"
+  },
+  {
+    "code": "sh.600036",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600036_2026-08-07.csv",
+    "sha": "46a0f535ae3d6f96674e30d98dcb443666521006e0252f00008a326dbed87a87"
+  },
+  {
+    "code": "sh.600036",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600036_2026-11-12.csv",
+    "sha": "df70deb1428da54b331b78529da84a12eae47a8e4647483910c03bc7c4226604"
+  },
+  {
+    "code": "sh.600050",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600050_2026-08-07.csv",
+    "sha": "70c2ac8f79fb4fad0852c73b0181acbee56686582919800471aea2231e099c1e"
+  },
+  {
+    "code": "sh.600050",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600050_2026-11-12.csv",
+    "sha": "07e757abb61a148edcffa16d658273caf2fb2cce719db2acc2a3bfdf2c8ad0aa"
+  },
+  {
+    "code": "sh.600085",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600085_2026-08-07.csv",
+    "sha": "6d9fd1c63107829bce11fa3302c8944cb3a42347b333e69f7570d5d7841d9277"
+  },
+  {
+    "code": "sh.600085",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600085_2026-11-12.csv",
+    "sha": "3e193853896ac40c7f1b7d8605188f0cd90c1faf5dcf84fadc226fd57e55fabf"
+  },
+  {
+    "code": "sh.600104",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600104_2026-08-07.csv",
+    "sha": "cbef96efa4e81afac27f0fcf037fc41f0d7e4c872da1d81611b47cd6b5bd42da"
+  },
+  {
+    "code": "sh.600104",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600104_2026-11-12.csv",
+    "sha": "85918fb7e3a2ea5a14eae19b964cdb3765dc2743175d2af4b490183d6b7386b6"
+  },
+  {
+    "code": "sh.600111",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600111_2026-08-07.csv",
+    "sha": "c926dfe86edc8f086a1389b189989735dca6124d0bfa907f4860442ba0b33f24"
+  },
+  {
+    "code": "sh.600111",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600111_2026-11-12.csv",
+    "sha": "8f5e5bc6b5c5008b6bc6fb706edc35d8f33684a0a26028541e6ba3260f89d22f"
+  },
+  {
+    "code": "sh.600150",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600150_2026-08-07.csv",
+    "sha": "0286fd6021de1d492b442d6c718ec4b055addd18660e820392bb0ac0d646d499"
+  },
+  {
+    "code": "sh.600150",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600150_2026-11-12.csv",
+    "sha": "4ad2854521eaa8c4f4a6115758a7703177a7816562600cf9baf26447be418524"
+  },
+  {
+    "code": "sh.600183",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600183_2026-08-07.csv",
+    "sha": "c6909c38bbda95a26964ef2ac25702cef8ef5bd20526fdc2460502d3dd8196c9"
+  },
+  {
+    "code": "sh.600183",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600183_2026-11-12.csv",
+    "sha": "1222140ff56a0658f81090b8ca41ae4f7ba2ae7cc915dc1e443a524aa9a6c4ee"
+  },
+  {
+    "code": "sh.600196",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600196_2026-08-07.csv",
+    "sha": "b0f32d5d6e833b553fa6527bc557e47fd1938bfedc0915b3e2c135cdde4caba1"
+  },
+  {
+    "code": "sh.600196",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600196_2026-11-12.csv",
+    "sha": "5da5fb0c913e539ab4e6aa76e7e656fb0d909ad34b44fc57a908449b6fec365f"
+  },
+  {
+    "code": "sh.600276",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600276_2026-08-07.csv",
+    "sha": "4e1175c63ca826fd8a759aade3f956b56c2e6a91eb2268bfb5ee70a8758f744f"
+  },
+  {
+    "code": "sh.600276",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600276_2026-11-12.csv",
+    "sha": "65869f889b328a84f6fb5e8f83f9d267881ebd86033cbc7ff0d6de26cb572097"
+  },
+  {
+    "code": "sh.600309",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600309_2026-08-07.csv",
+    "sha": "198605915ab211e0306032ff236542cd4df9cd0d3cce7223922e77b6bd1aac07"
+  },
+  {
+    "code": "sh.600309",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600309_2026-11-12.csv",
+    "sha": "5323172e863ea7587047169ad5d814e294ba0feebbf958c4f84e3fe1b01e12a3"
+  },
+  {
+    "code": "sh.600362",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600362_2026-08-07.csv",
+    "sha": "04776c7f01907b2984d680eb5c363650b24dc5bf696a86a00251d99e6be4cedc"
+  },
+  {
+    "code": "sh.600362",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600362_2026-11-12.csv",
+    "sha": "e92365cdad6e91f5fea352db0165fee041c6712c42489cee2d54a02c24c9d919"
+  },
+  {
+    "code": "sh.600392",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600392_2026-08-07.csv",
+    "sha": "9deb313b0ce5625b0272605b637005308b6c3f008e7c371ad81479bf06a44cbe"
+  },
+  {
+    "code": "sh.600392",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600392_2026-11-12.csv",
+    "sha": "f12c36ebc3eac1ee1416c0fd018365f65e13b6edddddeb247a5bb7b184d3f007"
+  },
+  {
+    "code": "sh.600406",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600406_2026-08-07.csv",
+    "sha": "29a0441f05b28c1699814912e39c99ca483872660cb5cd9c90ae10e8ba140554"
+  },
+  {
+    "code": "sh.600406",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600406_2026-11-12.csv",
+    "sha": "dff8ec821350f34ada988ec9df9c4bfc40ddbb531452957945fe51f7b5098046"
+  },
+  {
+    "code": "sh.600436",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600436_2026-08-07.csv",
+    "sha": "0b24d125341a40bb9c1287aee8fef997d91cb54585a53a697f2c0b859fcc6b57"
+  },
+  {
+    "code": "sh.600436",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600436_2026-11-12.csv",
+    "sha": "cd108976e0fdde8f99814dc85cb83af8eb77670b3a504a806d3697d096f944e2"
+  },
+  {
+    "code": "sh.600438",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600438_2026-08-07.csv",
+    "sha": "e12691dc5180b1d73560d6904e4cd08cb4496f3974ccfdfa20f9d0578d9df8d1"
+  },
+  {
+    "code": "sh.600438",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600438_2026-11-12.csv",
+    "sha": "f16b014490ad93e52f3ab0067d64ca6913de0d4bc282ded9170fbeecbc4030da"
+  },
+  {
+    "code": "sh.600487",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600487_2026-08-07.csv",
+    "sha": "f246b394a5e25bb1b5d54f89057fbec32604959e6be7b3180e16ee11b8f991cb"
+  },
+  {
+    "code": "sh.600487",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600487_2026-11-12.csv",
+    "sha": "2b25aa8028e40feedf4e5fc8d925cf252dfdd4b6f07bed51ab233eb46b5ba171"
+  },
+  {
+    "code": "sh.600489",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600489_2026-08-07.csv",
+    "sha": "d5475ff9bf9d3fe06dfca9f6caa083febc03058cfe56f17e0de44c6cd3832f1a"
+  },
+  {
+    "code": "sh.600489",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600489_2026-11-12.csv",
+    "sha": "6ecbee28e922ac224d64f069ef3abdbae7d855191b787d5958835a8d72fb5f8d"
+  },
+  {
+    "code": "sh.600519",
+    "start": "2026-09-21",
+    "end": "2026-09-24",
+    "rows": 192,
+    "source": "verified_probe_cache",
+    "path": "dot_baostock_5m_gap_probe_20270102/raw/sh.600519_2026-09-21.csv",
+    "sha": "c715a3737844b92265a46fd90a57edf2e38914be83c747ea8f0faaf8b65182e7"
+  },
+  {
+    "code": "sh.600519",
+    "start": "2026-11-19",
+    "end": "2026-11-23",
+    "rows": 144,
+    "source": "verified_probe_cache",
+    "path": "dot_baostock_5m_gap_probe_20270102/raw/sh.600519_2026-11-19.csv",
+    "sha": "0bfb9728223fe609674f3d8ffa5b69432c19ce34e5d7e43aacfec52bab66ffa4"
+  },
+  {
+    "code": "sh.600519",
+    "start": "2026-08-07",
+    "end": "2026-09-18",
+    "rows": 1488,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600519_2026-08-07.csv",
+    "sha": "64b9aa950134510790aa073a7a1012a72b3a1a54f10ab4b0b47dc8f2be158a49"
+  },
+  {
+    "code": "sh.600519",
+    "start": "2026-09-28",
+    "end": "2026-11-18",
+    "rows": 1584,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600519_2026-09-28.csv",
+    "sha": "4a05a1f14fa37e340ce9222d8fba0fc0489d0c15d059b27a745c57531b741fa1"
+  },
+  {
+    "code": "sh.600519",
+    "start": "2026-11-24",
+    "end": "2026-12-31",
+    "rows": 1344,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600519_2026-11-24.csv",
+    "sha": "a6a3e805badb5185e786b381780b92f8b8cf11da2f022a71bb4ce332e4793159"
+  },
+  {
+    "code": "sh.600522",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600522_2026-08-07.csv",
+    "sha": "e5884af5ca75170473d89162efedd580d084942808ff2245a8aa333467b4a9c4"
+  },
+  {
+    "code": "sh.600522",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600522_2026-11-12.csv",
+    "sha": "f3f889f73ec84e304a355106b3c6dd3dc12a41d32817e722c46abff2b435b7e0"
+  },
+  {
+    "code": "sh.600536",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600536_2026-08-07.csv",
+    "sha": "eab9e26bafe3ba6111e842bc16ed6e1b1f327c39e2ea66981656f330a3d180b5"
+  },
+  {
+    "code": "sh.600536",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600536_2026-11-12.csv",
+    "sha": "8984cdaef0dbfdfe214f38e2ec0823575f50a43120a5b7e3659d5c07fcc60c6b"
+  },
+  {
+    "code": "sh.600547",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600547_2026-08-07.csv",
+    "sha": "1a80f8ae965cb5e8c68a219cd4f4f7032e270ac48d1a795d7d8c7e589174b19f"
+  },
+  {
+    "code": "sh.600547",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600547_2026-11-12.csv",
+    "sha": "281d436632bbbb0f139226066475d5df24de76eb6a06b32937e58e743919a3ef"
+  },
+  {
+    "code": "sh.600570",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600570_2026-08-07.csv",
+    "sha": "f7f6213e0becaf50f80a3146bb4f313242a5994403a06ea5f342858b0e83c046"
+  },
+  {
+    "code": "sh.600570",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600570_2026-11-12.csv",
+    "sha": "aecadb6a71c793243e87c70332818b20b4a4fa84304b00e2e61dca83f3570368"
+  },
+  {
+    "code": "sh.600584",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600584_2026-08-07.csv",
+    "sha": "d5375019314f09c6a793790e6ab865334ff63bda89086669dfd3e9a06ba43c00"
+  },
+  {
+    "code": "sh.600584",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600584_2026-11-12.csv",
+    "sha": "57aa0d821e8caaef03ec51010fd09cd38cf6cbc0cdbc776c3164387f7206bffa"
+  },
+  {
+    "code": "sh.600585",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600585_2026-08-07.csv",
+    "sha": "0863b972a96c073a52d9f83d98e35a982841183a89bddeecfc14de5a2d847e64"
+  },
+  {
+    "code": "sh.600585",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600585_2026-11-12.csv",
+    "sha": "788a303dfb53b2323a60ae493a52c061b842c4182fee8d9cae10fa152780b5a3"
+  },
+  {
+    "code": "sh.600588",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600588_2026-08-07.csv",
+    "sha": "c6de87b6daf785d5e9fc842c554901cad3f4e5ec1f1308d8074049368c4f57a0"
+  },
+  {
+    "code": "sh.600588",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600588_2026-11-12.csv",
+    "sha": "b92ed848c8b9fe5088b2e961985fb52858a6e11c6ee54fed7eb702baf8f37bd8"
+  },
+  {
+    "code": "sh.600600",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600600_2026-08-07.csv",
+    "sha": "54d7b6d62427300b14603f3544e08a694650883e618fa31acc9af0f569168340"
+  },
+  {
+    "code": "sh.600600",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600600_2026-11-12.csv",
+    "sha": "b6ac953e4bc52d6cb5852b66e82512c82c3d8354d5e97e66fa8db68c23e898d1"
+  },
+  {
+    "code": "sh.600660",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600660_2026-08-07.csv",
+    "sha": "817cc4aea907773e8e958a95438a910d0f577b06cf0b4ea1578fe05fd8efb063"
+  },
+  {
+    "code": "sh.600660",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600660_2026-11-12.csv",
+    "sha": "d132f8b1cdbec8539728f8d47fb877def0cb86c3a88b6c175b066079bad2235d"
+  },
+  {
+    "code": "sh.600690",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600690_2026-08-07.csv",
+    "sha": "5999c8622fcb75e77426d4e160dd2569b275cd64436167871450b5c23cfd60ed"
+  },
+  {
+    "code": "sh.600690",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600690_2026-11-12.csv",
+    "sha": "020948751e851c4f7b34be4719d9becd30beddf099a86ef5a739e240ac29fde5"
+  },
+  {
+    "code": "sh.600703",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600703_2026-08-07.csv",
+    "sha": "4c55a4ac5cafc209346adf412294078e5705a33427d32f83aeddc8ca97a9bd19"
+  },
+  {
+    "code": "sh.600703",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600703_2026-11-12.csv",
+    "sha": "5b19a4229b4f96e9c4180c72a6e481b6bcce9ea0b9d432278dff17d80df77310"
+  },
+  {
+    "code": "sh.600760",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600760_2026-08-07.csv",
+    "sha": "aa99d5f03117693f8de017434a4eaa014b8806c4d9f36b550f080e1af10837ea"
+  },
+  {
+    "code": "sh.600760",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600760_2026-11-12.csv",
+    "sha": "3c05c75806a5cb836ee07ebe9875a298d52ddfc7fbc122e3d99534cca9e66541"
+  },
+  {
+    "code": "sh.600809",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600809_2026-08-07.csv",
+    "sha": "884182452e2316292bd37e7a67039061b1b8abd7bd49f4231566ece235eb18a2"
+  },
+  {
+    "code": "sh.600809",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600809_2026-11-12.csv",
+    "sha": "e7a9bca89fcd5e698e31d89b2e8b296ca95762ba3b5c72657b08e7dbb63d4e29"
+  },
+  {
+    "code": "sh.600887",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600887_2026-08-07.csv",
+    "sha": "7a004ce55dd9c7d5320f4b1b185b178f019c47621a78bc0a770ec93d3a16096a"
+  },
+  {
+    "code": "sh.600887",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600887_2026-11-12.csv",
+    "sha": "b845d5f1756e8f24e4fea771dffc6da9ad64735092c13283c505d2e7757ae76e"
+  },
+  {
+    "code": "sh.600900",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600900_2026-08-07.csv",
+    "sha": "96bfd5738c3ce6b170a96770f0fab325c9920d037bd8c5393d506bd8c2e4af08"
+  },
+  {
+    "code": "sh.600900",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.600900_2026-11-12.csv",
+    "sha": "9832106d8825f920731d9b39d6e7acef83f89c3fd8e563d929f34a7deacdbc6d"
+  },
+  {
+    "code": "sh.601012",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601012_2026-08-07.csv",
+    "sha": "7280166ba9c50668e6f6b2d3b5682f0af3a2165697d9181baee27a7765bbff0b"
+  },
+  {
+    "code": "sh.601012",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601012_2026-11-12.csv",
+    "sha": "8b3bc8f705e1e6e844288144d6de385d54b7c88688205ffb1f417cfa3e39f162"
+  },
+  {
+    "code": "sh.601088",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601088_2026-08-07.csv",
+    "sha": "51c381870b7b87feb345e902a28009783794f4ba813e2d82958eef21a058449b"
+  },
+  {
+    "code": "sh.601088",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601088_2026-11-12.csv",
+    "sha": "b84bd923fc21a28d13bd499bc84febdf5536fa84f3ac14ef87c498fb8919bb29"
+  },
+  {
+    "code": "sh.601100",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601100_2026-08-07.csv",
+    "sha": "aa2d533cf54365542f26661676a4cc81da851812bbaa75591e6367ebaeca7fac"
+  },
+  {
+    "code": "sh.601100",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601100_2026-11-12.csv",
+    "sha": "7524fb46752ffb725b9694671df5eb7184107722d6238ab8e2a3032c29552e48"
+  },
+  {
+    "code": "sh.601138",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601138_2026-08-07.csv",
+    "sha": "4d9f292d9d6f7e7ebb565b4cd6bcde21bef0903a1a84c5f0fce2e775f11956c6"
+  },
+  {
+    "code": "sh.601138",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601138_2026-11-12.csv",
+    "sha": "5f93e2108d827708ae0869fee1cdd2ceb49fd6b5361aecf31130c5c9cc9a1d60"
+  },
+  {
+    "code": "sh.601166",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601166_2026-08-07.csv",
+    "sha": "38cb1c0a77e78145f10ef1f600c08acbbfd41c3dc03c1a0b6ef694619eab5521"
+  },
+  {
+    "code": "sh.601166",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601166_2026-11-12.csv",
+    "sha": "6063d65718c690039c76e62fc1eb767232e7eeda8b63fcb6c3cfb83b4bf7cf09"
+  },
+  {
+    "code": "sh.601288",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601288_2026-08-07.csv",
+    "sha": "6f22da43ee2f95619b6c959dab36926632d23842d40f890e3f3811d9e80cc472"
+  },
+  {
+    "code": "sh.601288",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601288_2026-11-12.csv",
+    "sha": "1ddd1af1198ad53d7cabd2b6021e4f1933eb7d5171436138f85f9be983139656"
+  },
+  {
+    "code": "sh.601318",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601318_2026-08-07.csv",
+    "sha": "3cbe9924b5fe4de7b862d7fdd48ee24c4cf63f4236b5914f8f36a83be6095074"
+  },
+  {
+    "code": "sh.601318",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601318_2026-11-12.csv",
+    "sha": "9f62268277fd9c0b1e3ad8a5a3f64080a00a729fe906e16c90ab4bf9d5f13cd7"
+  },
+  {
+    "code": "sh.601398",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601398_2026-08-07.csv",
+    "sha": "ddaef138a20b055e7ccbcff40a2c696efed343e0fcc56685a4c8513b9a7cbcd5"
+  },
+  {
+    "code": "sh.601398",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601398_2026-11-12.csv",
+    "sha": "784063b59cfb059fc8d139f98af5829ebdd7a79ee63c92af7627f8061269f2d9"
+  },
+  {
+    "code": "sh.601600",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601600_2026-08-07.csv",
+    "sha": "d23e123e75a828d44f193495e3f809501635e77b54d6bdb691eec6e4bf3fefcc"
+  },
+  {
+    "code": "sh.601600",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601600_2026-11-12.csv",
+    "sha": "a9d880d2d626be52cd6e47d4891eabd18b0d9766173b160229439fdb1768ccc9"
+  },
+  {
+    "code": "sh.601601",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601601_2026-08-07.csv",
+    "sha": "9367e0b0f94142ecc99f6b083c3f324ddc94df59dd8a99c178793df842c3e7a1"
+  },
+  {
+    "code": "sh.601601",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601601_2026-11-12.csv",
+    "sha": "e6cd81f49f840aa45e70ec5b0ab99a16c7c7385edfdd7a606683106ae107d637"
+  },
+  {
+    "code": "sh.601633",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601633_2026-08-07.csv",
+    "sha": "cc9437ff8f8687aa75ddc336cf12f9d54a2bf8f78d44e3a8724954d67e648af6"
+  },
+  {
+    "code": "sh.601633",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601633_2026-11-12.csv",
+    "sha": "668fa1bb749db99ceb4589923a944275e378c0bf33a85741a39fbe093e8c5aa7"
+  },
+  {
+    "code": "sh.601668",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601668_2026-08-07.csv",
+    "sha": "9c235eb1784c62c99834057196a423920dd14826a3aff411de59e984d3fb20f0"
+  },
+  {
+    "code": "sh.601668",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601668_2026-11-12.csv",
+    "sha": "7b9c6120ff313a160acc08d9e69769c0956073d6c112625319f85623e77498c6"
+  },
+  {
+    "code": "sh.601688",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601688_2026-08-07.csv",
+    "sha": "80d5f59a0d1e8a30d631d92a750d042ba7fd08a76d7cf531e129f7b6c3c2cbe5"
+  },
+  {
+    "code": "sh.601688",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601688_2026-11-12.csv",
+    "sha": "a00d5c2340121f5adf42a6993b6d3766db3f8559da1702e2660f28997d9f0490"
+  },
+  {
+    "code": "sh.601766",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601766_2026-08-07.csv",
+    "sha": "9fd6d2067b40e97e44808e5c88d373df2d24dedaa57a13582ab1e8ae40495651"
+  },
+  {
+    "code": "sh.601766",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601766_2026-11-12.csv",
+    "sha": "87770b7dae247fe32706116a1f6104a6adf0841eecb93ad4ae3f68b716e21dae"
+  },
+  {
+    "code": "sh.601857",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601857_2026-08-07.csv",
+    "sha": "4ba83435ef375819c31c6e4e48b40bc97798c715b728f97a0b69bf8a81d351f8"
+  },
+  {
+    "code": "sh.601857",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601857_2026-11-12.csv",
+    "sha": "8d8dd35763a7f40e63231c40561fe16834cf373faf2bb3b0452a2e508b1057d5"
+  },
+  {
+    "code": "sh.601899",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601899_2026-08-07.csv",
+    "sha": "491ee9bb51931bafb03ea4050b89dba9500721e563fb2868c6739fbbe76abe5b"
+  },
+  {
+    "code": "sh.601899",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.601899_2026-11-12.csv",
+    "sha": "7dcdf31f8186f3e81948ff348bfec1208f7bc6dc69b23499f1c48775d64c5c36"
+  },
+  {
+    "code": "sh.603019",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.603019_2026-08-07.csv",
+    "sha": "ad561ecba61bf285ea3e54f6886c3383e00b59bca37939be443bbfbb3671c539"
+  },
+  {
+    "code": "sh.603019",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.603019_2026-11-12.csv",
+    "sha": "b321d213445569492ef7a8bdbb8e6c93df0258cd7d4ea2e503221a7be6128be3"
+  },
+  {
+    "code": "sh.603259",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.603259_2026-08-07.csv",
+    "sha": "3893139b661f48e9f65bf00fcf150366cbc93693598c67a10b303773f250790d"
+  },
+  {
+    "code": "sh.603259",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.603259_2026-11-12.csv",
+    "sha": "4fff4c8ed31b0da41f8046a2efa79a73838b28021748a6f14e8140e09ca2fa8f"
+  },
+  {
+    "code": "sh.603288",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.603288_2026-08-07.csv",
+    "sha": "68b762df8a91dde5183f80a4ec7605fa15f6dc49e9fa7249b65ed8cf7bf6195e"
+  },
+  {
+    "code": "sh.603288",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.603288_2026-11-12.csv",
+    "sha": "8220778d996f1cc5c1447c3e4e26734a3303400de46f683520b8e57bbfdc6a50"
+  },
+  {
+    "code": "sh.603501",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.603501_2026-08-07.csv",
+    "sha": "806f1c312ad42dd3b9c3168a5600c01da04095dd8f01e97268b494285f5ae974"
+  },
+  {
+    "code": "sh.603501",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.603501_2026-11-12.csv",
+    "sha": "d08fe9f61293fbcf1f0d5ea75ad83e69a31250425a7e3dd0f5c34b4aa996fe57"
+  },
+  {
+    "code": "sh.603799",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.603799_2026-08-07.csv",
+    "sha": "3b1af4c256b9ca0dce77537b7371fef5fab1b768a8aea0cf014a40af6414c8f0"
+  },
+  {
+    "code": "sh.603799",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.603799_2026-11-12.csv",
+    "sha": "3c707683fc0ccb04c88239246a9ca61912107476b1c2971b0344ebb8a662d64e"
+  },
+  {
+    "code": "sh.603986",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.603986_2026-08-07.csv",
+    "sha": "791c0160ffb15dd5363c160d61f34933fb7c5e92c5f82f49a925daaaf3940512"
+  },
+  {
+    "code": "sh.603986",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.603986_2026-11-12.csv",
+    "sha": "dc165426295805c34f1c73743aad1fe7a942972d446e1bcfda8bb240c1751b2c"
+  },
+  {
+    "code": "sh.603993",
+    "start": "2026-08-07",
+    "end": "2026-11-11",
+    "rows": 3024,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.603993_2026-08-07.csv",
+    "sha": "17807ed76e9cae09ac66ff125909b914f625e203a8ed2a6911d0a969046e00ba"
+  },
+  {
+    "code": "sh.603993",
+    "start": "2026-11-12",
+    "end": "2026-12-31",
+    "rows": 1728,
+    "source": "actual",
+    "path": "dot_baostock_5m_native_stock_gap_20270102/raw/sh.603993_2026-11-12.csv",
+    "sha": "2dcd88883ca1fa1a8aa7ff75ecc4b782372105691b6a9429cf253429d7cd97e9"
+  }
+]

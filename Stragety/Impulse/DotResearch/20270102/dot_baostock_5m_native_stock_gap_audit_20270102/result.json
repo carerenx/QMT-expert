@@ -1,0 +1,10 @@
+{
+  "days": 99,
+  "codes": 106,
+  "source_sha": "0d98c4a062fa027837c4f89f55af797f33ca397778a0aeff81617b537f15e627",
+  "actual_5m_observed": 10490,
+  "valid_regular": 10484,
+  "valid_strict": 6274,
+  "matrix_sha": "4c6632d478ee8383cb2777452a79f6bca797dcc0f58e3f333e340374a89b00cb",
+  "fresh_events": 4
+}

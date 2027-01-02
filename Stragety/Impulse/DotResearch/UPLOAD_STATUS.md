@@ -439,3 +439,19 @@ Study 225: 完整真实ST与停牌状态核查原生选股/成交/持股. [Repor
 Study 226: 105原生股池1437日真实参考价完整复核及4账户重放. [Report and aggregate evidence](20270102/dot_native_actual_reference_repair_20270102/report.md).
 
 Study 227: 真实市场宽度与上午确认解释10个边缘急涨日. [Report and aggregate evidence](20270102/dot_jump_margin_market_confirmation_20270102/report.md).
+
+Study 228: 50日期七股池以真实非ST及实际前收修正后完整分钟再验证. [Report and aggregate evidence](20270102/dot_jump_threshold_point_in_time_st_ref_20270102/report.md).
+
+Study 229: 整合实际参考价和发行人现金红股税后的2.6候选六账户. [Report and aggregate evidence](20270102/dot_native_jump_threshold_actual_reference_tax_20270102/report.md).
+
+Study 230: 真实5分钟悲观成交下大中盘ETF状态轮换160账户反证. [Report and aggregate evidence](20270102/dot_etf_size_rotation_true_5m_execution_20270102/report.md).
+
+Study 231: 真实5分钟低换手20/40日及连续状态确认ETF轮换. [Report and aggregate evidence](20270102/dot_etf_state_persistent_low_turnover_20270102/report.md).
+
+Study 232: 原105股2026年8月7日至年末99日真实5分钟源完整采集. [Report and aggregate evidence](20270102/dot_baostock_5m_native_stock_gap_20270102/report.md).
+
+Study 233: 99日原105+ETF真实5分钟质量及新4开轮原股池排名. [Report and aggregate evidence](20270102/dot_baostock_5m_native_stock_gap_audit_20270102/report.md).
+
+Study 234: 2026年末真实5分钟四轮宽基脉冲16完整保守模拟. [Report and aggregate evidence](20270102/dot_native_late_true_5m_rounds_20270102/report.md).
+
+Study 235: 41原历史真实一分钟事件在同5分钟执行器上的粒度校准. [Report and aggregate evidence](20270102/dot_native_old_true_5m_calibration_20270102/report.md).
