@@ -905,3 +905,5 @@ Study 489: verified official CCDC 3249 dates, 9747 curve rows, 888 exact overlap
 Study 490: domestic credit flight to quality cash gate fails all 18 old/recent relative comparisons. [Python and report](20270102/dot_v2_chinabond_credit_flight_20270102/report.md).
 
 Study 491: exact accounting attribution of six macro cash gates, 576 pairs 746532 days; failed stress gates mostly miss returns even after fee addback. [Python and report](20270102/dot_v2_macro_gate_failure_attribution_20270102/report.md).
+
+Study 492: credit widening full equity size rotation loses to equal static allocation, all20 recent phases; 328280 fixed proxy comparator rows exact. [Python and report](20270102/dot_v2_chinabond_credit_style_rotation_20270102/report.md).

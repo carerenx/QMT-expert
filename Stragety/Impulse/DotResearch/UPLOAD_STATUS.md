@@ -855,3 +855,5 @@ Study 489: source audit and fetch code only, no raw redistribution. 3249 dates, 
 Study 490: 2fde0dd freeze; 690 accounts, 968100 rows, 34525 fills; all 18 old/recent primary vs passive paired medians negative, no CI/trim passes.
 
 Study 491: bd16e77 freeze, 576 pairs 746532 matched rows; exact log reconciliation max 7.36e-15. Archive diagnostic, not new strategy.
+
+Study 492: 243b047 freeze,1120 accounts1582960 days44652fills,328280 exact fixed proxy rows; reject.
