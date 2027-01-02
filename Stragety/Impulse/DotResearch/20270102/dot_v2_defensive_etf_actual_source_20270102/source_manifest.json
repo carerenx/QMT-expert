@@ -1,0 +1,378 @@
+[
+  {
+    "code": "sh.511010",
+    "start": "2026-12-01",
+    "end": "2026-12-04",
+    "rows": 192,
+    "days": 4,
+    "error": "0",
+    "message": "success",
+    "file": "sh.511010_2026-12-01_2026-12-04.csv",
+    "sha": "65a62b54f3f177440cff717c76cbac1eb9ca11201a4f47065140b267980d2b53",
+    "source": "probe"
+  },
+  {
+    "code": "sh.511010",
+    "start": "2026-08-07",
+    "end": "2026-08-14",
+    "rows": 288,
+    "days": 6,
+    "error": "0",
+    "message": "success",
+    "file": "sh.511010_2026-08-07_2026-08-14.csv",
+    "sha": "ed2b2de1ef97eb6cd038f20828d923bc4f7e153905a9ed6ab4235ee0fe21caae",
+    "source": "probe"
+  },
+  {
+    "code": "sh.511010",
+    "start": "2026-01-05",
+    "end": "2026-03-16",
+    "rows": 2160,
+    "days": 45,
+    "file": "sh.511010_2026-01-05_2026-03-16.csv",
+    "sha": "aa4a82af2e51ade2a6c6ca230eef8929cd56d5af792c724d232b58f7bc6c9365",
+    "source": "download"
+  },
+  {
+    "code": "sh.511010",
+    "start": "2026-03-17",
+    "end": "2026-05-22",
+    "rows": 2160,
+    "days": 45,
+    "file": "sh.511010_2026-03-17_2026-05-22.csv",
+    "sha": "f5594111fa225debd43c69b2a7c1bb4f80cda25005415a87ba7f436137d07520",
+    "source": "download"
+  },
+  {
+    "code": "sh.511010",
+    "start": "2026-05-25",
+    "end": "2026-07-27",
+    "rows": 2160,
+    "days": 45,
+    "file": "sh.511010_2026-05-25_2026-07-27.csv",
+    "sha": "df14e98d885354d7826d58262d23c03dffe67e042247ae78169a4b79d50abc72",
+    "source": "download"
+  },
+  {
+    "code": "sh.511010",
+    "start": "2026-07-28",
+    "end": "2026-08-06",
+    "rows": 384,
+    "days": 8,
+    "file": "sh.511010_2026-07-28_2026-08-06.csv",
+    "sha": "38fb745813a98ce079a7c4037d36b18eb074ca0cace47e55028d3502be8e2f53",
+    "source": "download"
+  },
+  {
+    "code": "sh.511010",
+    "start": "2026-08-17",
+    "end": "2026-10-26",
+    "rows": 2160,
+    "days": 45,
+    "file": "sh.511010_2026-08-17_2026-10-26.csv",
+    "sha": "db255604edadf1ac59e8e879613f1738af37b009fd563c43788404fd92f5c42e",
+    "source": "download"
+  },
+  {
+    "code": "sh.511010",
+    "start": "2026-10-27",
+    "end": "2026-11-30",
+    "rows": 1200,
+    "days": 25,
+    "file": "sh.511010_2026-10-27_2026-11-30.csv",
+    "sha": "4fdbb3bc4558c38f166a80c9cc065e9f7a7bcfd7dc528a3c657bdaff3eb4a0df",
+    "source": "download"
+  },
+  {
+    "code": "sh.511010",
+    "start": "2026-12-07",
+    "end": "2026-12-31",
+    "rows": 912,
+    "days": 19,
+    "file": "sh.511010_2026-12-07_2026-12-31.csv",
+    "sha": "a442ca22b426c2b6ce053955b6cb7ab16584507c5e290aa661f64ff53a23050b",
+    "source": "download"
+  },
+  {
+    "code": "sh.511260",
+    "start": "2026-12-01",
+    "end": "2026-12-04",
+    "rows": 192,
+    "days": 4,
+    "error": "0",
+    "message": "success",
+    "file": "sh.511260_2026-12-01_2026-12-04.csv",
+    "sha": "ea071c6cd48403b4d7d925a34e09ad717bd1b353036e5f3beb5de9ef5d87092c",
+    "source": "probe"
+  },
+  {
+    "code": "sh.511260",
+    "start": "2026-08-07",
+    "end": "2026-08-14",
+    "rows": 288,
+    "days": 6,
+    "error": "0",
+    "message": "success",
+    "file": "sh.511260_2026-08-07_2026-08-14.csv",
+    "sha": "4bc58720b6a2c20a47a033c8f8c771685774c6686f750d9f889bc4cbed65e476",
+    "source": "probe"
+  },
+  {
+    "code": "sh.511260",
+    "start": "2026-01-05",
+    "end": "2026-03-16",
+    "rows": 2160,
+    "days": 45,
+    "file": "sh.511260_2026-01-05_2026-03-16.csv",
+    "sha": "b94d0d603a973ba610c6769501baf7cc29885c476983ee420e787287ff578f3b",
+    "source": "download"
+  },
+  {
+    "code": "sh.511260",
+    "start": "2026-03-17",
+    "end": "2026-05-22",
+    "rows": 2160,
+    "days": 45,
+    "file": "sh.511260_2026-03-17_2026-05-22.csv",
+    "sha": "da7cecc11ad114afcede2cdfd8894848d6b4284565f7f27c04178d9cf51ff594",
+    "source": "download"
+  },
+  {
+    "code": "sh.511260",
+    "start": "2026-05-25",
+    "end": "2026-07-27",
+    "rows": 2160,
+    "days": 45,
+    "file": "sh.511260_2026-05-25_2026-07-27.csv",
+    "sha": "397a8483392c85d716ad8cb43aaa787d45bd67cc73175652838c16ec5dfcb1a9",
+    "source": "download"
+  },
+  {
+    "code": "sh.511260",
+    "start": "2026-07-28",
+    "end": "2026-08-06",
+    "rows": 384,
+    "days": 8,
+    "file": "sh.511260_2026-07-28_2026-08-06.csv",
+    "sha": "bdde1c86c902d2ad58640a59ccc84cdb3d3389e7b665b177451aa55a3e599221",
+    "source": "download"
+  },
+  {
+    "code": "sh.511260",
+    "start": "2026-08-17",
+    "end": "2026-10-26",
+    "rows": 2160,
+    "days": 45,
+    "file": "sh.511260_2026-08-17_2026-10-26.csv",
+    "sha": "947a5169ad483d608665fba333fa5f26659a91871577346e7b29ab7cf9ab4b80",
+    "source": "download"
+  },
+  {
+    "code": "sh.511260",
+    "start": "2026-10-27",
+    "end": "2026-11-30",
+    "rows": 1200,
+    "days": 25,
+    "file": "sh.511260_2026-10-27_2026-11-30.csv",
+    "sha": "77f029e464e42eb70b64eac2aa1e93cb5a5b3d581a28546b06fc95bb912149d5",
+    "source": "download"
+  },
+  {
+    "code": "sh.511260",
+    "start": "2026-12-07",
+    "end": "2026-12-31",
+    "rows": 912,
+    "days": 19,
+    "file": "sh.511260_2026-12-07_2026-12-31.csv",
+    "sha": "867e868179c7fcd3ea348e410f6b666a4cf8233a043774ea1af7c12ab237f2bd",
+    "source": "download"
+  },
+  {
+    "code": "sh.518880",
+    "start": "2026-12-01",
+    "end": "2026-12-04",
+    "rows": 192,
+    "days": 4,
+    "error": "0",
+    "message": "success",
+    "file": "sh.518880_2026-12-01_2026-12-04.csv",
+    "sha": "7416f25509fe08180792e4e7b56a99c2bbc0e709a50355a4ee68b4517c54d0da",
+    "source": "probe"
+  },
+  {
+    "code": "sh.518880",
+    "start": "2026-08-07",
+    "end": "2026-08-14",
+    "rows": 288,
+    "days": 6,
+    "error": "0",
+    "message": "success",
+    "file": "sh.518880_2026-08-07_2026-08-14.csv",
+    "sha": "360f6d53d8c17444f9c0221810f3e70aff6063dba66753434271b32664960480",
+    "source": "probe"
+  },
+  {
+    "code": "sh.518880",
+    "start": "2026-01-05",
+    "end": "2026-03-16",
+    "rows": 2160,
+    "days": 45,
+    "file": "sh.518880_2026-01-05_2026-03-16.csv",
+    "sha": "cdfb60d216e66fcb69d1a2ee3db08cf412e857c66c512b01fea638f52f61a0e6",
+    "source": "download"
+  },
+  {
+    "code": "sh.518880",
+    "start": "2026-03-17",
+    "end": "2026-05-22",
+    "rows": 2160,
+    "days": 45,
+    "file": "sh.518880_2026-03-17_2026-05-22.csv",
+    "sha": "0f217f95120f1f226702306c11455897674643efd788c144e6e6903a2e7ad1d3",
+    "source": "download"
+  },
+  {
+    "code": "sh.518880",
+    "start": "2026-05-25",
+    "end": "2026-07-27",
+    "rows": 2160,
+    "days": 45,
+    "file": "sh.518880_2026-05-25_2026-07-27.csv",
+    "sha": "5f201a21ed9d12fcc2be8318e7c72f402f71ad74ef6c8fd28d0b3b1e7fca28eb",
+    "source": "download"
+  },
+  {
+    "code": "sh.518880",
+    "start": "2026-07-28",
+    "end": "2026-08-06",
+    "rows": 384,
+    "days": 8,
+    "file": "sh.518880_2026-07-28_2026-08-06.csv",
+    "sha": "79756f1605e5347b20f9c0dcdf8a623d9a8343aec732b6ced836fd19d0e09219",
+    "source": "download"
+  },
+  {
+    "code": "sh.518880",
+    "start": "2026-08-17",
+    "end": "2026-10-26",
+    "rows": 2160,
+    "days": 45,
+    "file": "sh.518880_2026-08-17_2026-10-26.csv",
+    "sha": "06f7fde5bc1ace7f22278076304225c2717e7955e0a52b551a2ca1e9d2bbca9e",
+    "source": "download"
+  },
+  {
+    "code": "sh.518880",
+    "start": "2026-10-27",
+    "end": "2026-11-30",
+    "rows": 1200,
+    "days": 25,
+    "file": "sh.518880_2026-10-27_2026-11-30.csv",
+    "sha": "a4e381607e58459eff333e3575863e9b0c108738823975b1fd14406bb0432f1a",
+    "source": "download"
+  },
+  {
+    "code": "sh.518880",
+    "start": "2026-12-07",
+    "end": "2026-12-31",
+    "rows": 912,
+    "days": 19,
+    "file": "sh.518880_2026-12-07_2026-12-31.csv",
+    "sha": "10f2f67ac3088fcd3594a2700fb88066bbe410c4bb30e0e81789e1749706f57a",
+    "source": "download"
+  },
+  {
+    "code": "sz.159934",
+    "start": "2026-12-01",
+    "end": "2026-12-04",
+    "rows": 192,
+    "days": 4,
+    "error": "0",
+    "message": "success",
+    "file": "sz.159934_2026-12-01_2026-12-04.csv",
+    "sha": "14a750067d746202d2893a5238a40370d5f044d36e1c2dd29bc9d403ba5a9ea8",
+    "source": "probe"
+  },
+  {
+    "code": "sz.159934",
+    "start": "2026-08-07",
+    "end": "2026-08-14",
+    "rows": 288,
+    "days": 6,
+    "error": "0",
+    "message": "success",
+    "file": "sz.159934_2026-08-07_2026-08-14.csv",
+    "sha": "53714b8502fdb842cb95410e6895e1f3610c3f9f382f089251ae88d197aa02d8",
+    "source": "probe"
+  },
+  {
+    "code": "sz.159934",
+    "start": "2026-01-05",
+    "end": "2026-03-16",
+    "rows": 2160,
+    "days": 45,
+    "file": "sz.159934_2026-01-05_2026-03-16.csv",
+    "sha": "d40bf465cf253250c89a212179d2b86452ec91b8836a00e039b32c1df79ee7cc",
+    "source": "download"
+  },
+  {
+    "code": "sz.159934",
+    "start": "2026-03-17",
+    "end": "2026-05-22",
+    "rows": 2160,
+    "days": 45,
+    "file": "sz.159934_2026-03-17_2026-05-22.csv",
+    "sha": "4e1ae4aa729db64f8e13d0256122d8b070c89a5884c1474cf60c892f49d346a1",
+    "source": "download"
+  },
+  {
+    "code": "sz.159934",
+    "start": "2026-05-25",
+    "end": "2026-07-27",
+    "rows": 2160,
+    "days": 45,
+    "file": "sz.159934_2026-05-25_2026-07-27.csv",
+    "sha": "907633db6a353fd9c00d60056bf8d3e74373c04ecd272709061ac98ce0b02907",
+    "source": "download"
+  },
+  {
+    "code": "sz.159934",
+    "start": "2026-07-28",
+    "end": "2026-08-06",
+    "rows": 384,
+    "days": 8,
+    "file": "sz.159934_2026-07-28_2026-08-06.csv",
+    "sha": "3c46ec2ebc6bef1cf8e69b2cf13115e633a23cefe86491e80225cb47e09930d8",
+    "source": "download"
+  },
+  {
+    "code": "sz.159934",
+    "start": "2026-08-17",
+    "end": "2026-10-26",
+    "rows": 2160,
+    "days": 45,
+    "file": "sz.159934_2026-08-17_2026-10-26.csv",
+    "sha": "6e1085f6f8f9ffc2b0806e8bb6fe58539c580658f2712a3563f8db0762fc1b70",
+    "source": "download"
+  },
+  {
+    "code": "sz.159934",
+    "start": "2026-10-27",
+    "end": "2026-11-30",
+    "rows": 1200,
+    "days": 25,
+    "file": "sz.159934_2026-10-27_2026-11-30.csv",
+    "sha": "2b6790fd97fa16274bce0b7568b483566a74bd7d25965c867837a78c552cc95c",
+    "source": "download"
+  },
+  {
+    "code": "sz.159934",
+    "start": "2026-12-07",
+    "end": "2026-12-31",
+    "rows": 912,
+    "days": 19,
+    "file": "sz.159934_2026-12-07_2026-12-31.csv",
+    "sha": "8f17468133c825d08479435c796cbe9900f3710e4a47a833b7a780db7a38c0fb",
+    "source": "download"
+  }
+]

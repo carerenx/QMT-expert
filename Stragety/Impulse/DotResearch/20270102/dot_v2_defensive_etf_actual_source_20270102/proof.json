@@ -1,0 +1,10 @@
+{
+  "dates": 242,
+  "all_four_regular": 160,
+  "all_four_strict": 91,
+  "source_sha": "c4a73c43f2ac2667a0ab8120bdd97a2f29f7918d360b2c5cee5cfa7eb6554c57",
+  "matrix_sha": "f41a34fe58c595c9ab0580cf4c3c3fac1fd5ec8d7d90d5fa3be3e16716e68364",
+  "overlap_days": 192,
+  "overlap_close_match": 8942,
+  "overlap_ohlc_match": 8010
+}

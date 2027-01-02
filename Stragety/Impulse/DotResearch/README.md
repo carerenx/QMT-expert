@@ -775,3 +775,4 @@ Study 385: Prior stock synchronization distinguishes recent small-cap shock resp
 Study 386: Four-state synchrony/trend low-turnover ETF rotation fails same-active controls across both clocks. [Python, report and evidence](20270102/dot_v2_synchrony_trend_rotation_20270102/report.md).
 Study 387: Overnight/intraday accumulation versus distribution four-state strategy fails both execution clocks and same-active controls. [Python, report and evidence](20270102/dot_v2_overnight_intraday_pressure_state_20270102/report.md).
 Study 388: Causal walk-forward learned market state and action underperform same-active simple controls. [Python, report and evidence](20270102/dot_v2_walkforward_cluster_regime_20270102/report.md).
+Study 389: Real 2026 gold/bond ETF 5m source and exchange closing convention recover all 242 dates, preserving strict masks. [Python, report and evidence](20270102/dot_v2_defensive_etf_actual_source_20270102/report.md).

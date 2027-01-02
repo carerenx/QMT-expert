@@ -1,0 +1,18 @@
+{
+  "original_matrix_sha": "f41a34fe58c595c9ab0580cf4c3c3fac1fd5ec8d7d90d5fa3be3e16716e68364",
+  "matrix_sha": "6f7a84f4916a37a38e7e80ab081331d78ce7f7ceb68b66fd1f362ad2203dafd8",
+  "rule_sources": [
+    "https://www.sse.com.cn/lawandrules/sselawsrules2025/repeal/rules/c/c_20250612_10824490.shtml",
+    "https://big5.sse.com.cn/site/cht/www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20260424_10816474.shtml",
+    "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/exchange/c/c_20260424_10816482.shtml"
+  ],
+  "recovered": 109,
+  "original_regular": 859,
+  "regular": 968,
+  "all_four_regular": 242,
+  "all_four_strict": 91,
+  "old_values_identical": true,
+  "strict_unchanged": true,
+  "rule_change": "2026-07-06",
+  "official_close_not_reconstructed": true
+}
