@@ -892,3 +892,7 @@ Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candid
 511 df81975 freeze520 accounts738140 rows13870fills80400/56780 exact baselines, reject.
 
 512 8e1d7ae freeze b748285 accessor,1080 accounts;8 initial no-fill static bug. 513 bc7a7c8 operational fix,1450700 days29405 fills1441460 exact, reject adaptive risk switching.
+
+514 a6e901d freeze + mechanical fixes;167 months 166 valid, 107/108 originals, 59/59 modern crosschecks.
+
+517 13cb5d8 frozen, 167 months, 2021Dec API crosscheck 0.0006 within rounding.

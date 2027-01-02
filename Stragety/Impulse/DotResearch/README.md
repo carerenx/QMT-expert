@@ -949,3 +949,7 @@ Study 511: multi-issuer creation confirmation worsens single-issuer state, all o
 Study 512: multi-asset correlation risk budget initialization defect in eight old static controls; corrected in513. [Python and diagnostic](20270102/dot_v2_equity_common_risk_budget_20270102/report.md).
 
 Study 513: exact initial-fill repair1441460 rows unchanged; adaptive risk switch does not beat static or unconditional comparators robustness. [Python and report](20270102/dot_v2_equity_common_risk_budget_init_repair_20270102/report.md).
+
+Study 514: 167 official months, 166 valid, 59/59 modern crosschecks; one historical printed malformed row withheld. [Python and audit](20270102/dot_v2_sse_new_account_source_20270102/report.md).
+
+Study 517: 167 official monthly turnover observations; original/modern overlap agrees within 0.0006 CNY100m. [Python and audit](20270102/dot_v2_sse_monthly_a_turnover_source_20270102/report.md).

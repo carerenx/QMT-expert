@@ -1,0 +1,10 @@
+{
+  "months": 167,
+  "rounding_checks": 1,
+  "rounding_agree": 1,
+  "max_abs_diff": 0.0005999999993946403,
+  "source_sha": "71b28966a8b2a10c8acbd0fab9ff309fcb5c77fc26481e2f306de1be3984cdce",
+  "units": "100 million CNY",
+  "scope": "SSE ordinary A-share main plus STAR, no B share/preferred",
+  "publication": "next month-end conservative"
+}

@@ -1,0 +1,29 @@
+{
+  "months": 167,
+  "valid_months": 166,
+  "original_pdf_months": 108,
+  "same_month_api_months": 59,
+  "crosscheck": {
+    "month_api_vs_year_end": {
+      "sum": 59,
+      "count": 59
+    },
+    "monthly_a_total_rounded_table": {
+      "sum": 59,
+      "count": 59
+    },
+    "original_pdf_vs_december": {
+      "sum": 107,
+      "count": 108
+    }
+  },
+  "maxdiff": {
+    "month_api_vs_year_end": 0.0,
+    "monthly_a_total_rounded_table": 0.004699999999957072,
+    "original_pdf_vs_december": 0.0
+  },
+  "source_sha": "13d45b3469043abea13e7353994cdbfc8f4e582f90fa2faa56a0763c478c548a",
+  "publication": "SSE says monthly 15th; use conservative after next month end",
+  "definitions": "new stock accounts not unique persons; 2015-04 and 2016-10 multi-account policy breaks",
+  "historical_revision_caveat": true
+}
