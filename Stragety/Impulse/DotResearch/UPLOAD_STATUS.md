@@ -734,3 +734,4 @@ Study 394: Fixed state-specific stock buy authorization expiry; 3420 actual path
 Study 395: Ranked lot-aware initial budget increases feasible actual seats but not robust returns. [Python, report and evidence](20270102/dot_v2_pulse_lot_coverage_budget_20270102/report.md).
 Study 396: Pre-outcome frozen actual-quote affordable selection resolves 92/96 groups; forward validation pending. [Python, report and frozen evidence](20270102/dot_v2_pulse_affordable_rank_selection_20270102/report.md).
 Study 397: All 92 affordability groups recovered; matched real-minute replay 492 paths, no robust general gain. [Code, report and evidence](20270102/dot_v2_pulse_affordable_actual_replay_20270102/report.md).
+Study 398: Independent 279-day warmup restores all eight unknown early actual ETF events; unchanged synchrony rule remains unvalidated. [Code and report](20270102/dot_v2_market_synchrony_warmup_actual_replay_20270102/report.md).

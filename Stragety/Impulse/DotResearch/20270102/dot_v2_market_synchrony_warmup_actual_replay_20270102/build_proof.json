@@ -1,0 +1,12 @@
+{
+  "old_dates": 279,
+  "old_first": "2018-11-12",
+  "old_last": "2019-12-31",
+  "current_codes": 5571,
+  "union_codes": 5571,
+  "historic_only": 0,
+  "known_state_invariant": 8556,
+  "recovered_2020_state": 1512,
+  "source_manifest_sha": "e0f0aaa111653f6bcd408752ad5b41970c7fec1bb0fbdc94d701fe4a890e9eeb",
+  "state_sha": "9c0aeb9c0411c57a164a25561caee09906830dd0760791e9dd8c5ccaf398df10"
+}
