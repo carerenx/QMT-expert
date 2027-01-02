@@ -1,0 +1,11 @@
+{
+  "accounts": 240,
+  "daily": 343200,
+  "fills": 1800,
+  "exact_467_complement_passive_rows": 40116,
+  "calibration": 60,
+  "older_daily_proxy_only": true,
+  "vintage_sha_old": "5b834a6a0a15d1240d0ca21f6666b08a30be1d14e5a2826b4ecf9c317f26103c",
+  "vintage_sha_new": "d512c0ed1e5c9a672930dd5b306995a4bbc165263b93d67c9a37bcaf4ea09be8",
+  "maxerr": 1.4551915228366852e-11
+}

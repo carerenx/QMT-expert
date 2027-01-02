@@ -861,3 +861,5 @@ Study 467: NBS CPI/PPI inflation cycle, 168 actual accounts, contraction cash ga
 Study 468: 381 official H10 weekly release vintages, 1890 unique dates, original-vs-current broad USD revisions extensive. [Source and Python](20270102/dot_v2_h10_currency_vintage_20270102/report.md).
 
 Study 469: Older 61 original monthly PPI release vintages, 35 direct table matches, dedicated independent historical source. [Source and Python](20270102/dot_v2_nbs_ppi_older_vintage_20270102/report.md).
+
+Study 470: Sample-discovered negative/falling PPI contrarian rule, independent 2015-19 proxy and actual 2020-26, 240 accounts; compelling recent contrast but timing/trim fail. [Python and report](20270102/dot_v2_ppi_contrarian_independent_20270102/report.md).
