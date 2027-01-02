@@ -677,3 +677,6 @@ Study 367: Reusable point-in-time pulse stock-selection Python kernel exactly re
 
 Study 368: Standalone point-in-time dynamic pulse execution Python kernel reproduces 1640 paths/16319 fills with causal confirmation and T+1 regression tests. [Python, report and evidence](20270102/dot_v2_pit_impulse_execution_kernel_20270102/report.md).
 
+
+Study 369: Executable point-in-time inverse-vol/ bounded ERC stock weights; mixed capital effects, no robust alpha. [Python, report and evidence](20270102/dot_v2_dynamic_stock_risk_weights_20270102/report.md).
+
