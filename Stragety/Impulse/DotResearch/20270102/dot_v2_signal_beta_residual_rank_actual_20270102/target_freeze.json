@@ -1,0 +1,10 @@
+{
+  "sha": "f9f1bb3e53050f2aa18c2cdb4c7cbaeb7e73d70818ae6775572296c17c202796",
+  "signal_sha": "a16ab8d0de7ae45d245c23fce828b742d41d006c1be47c301b210b46df11dc79",
+  "candidate_sha": "eee8ba64a951add5913b0a933a3b9ffd33b1402f0265069fc1fb3a0d23b42b56",
+  "event_sha": "7aca2ee8358acca99f8821da894ed3528c5102b9b112afc82cd6e837007454fa",
+  "dates": 37,
+  "arms": 74,
+  "blocked": 3,
+  "original_order_for_execution": true
+}

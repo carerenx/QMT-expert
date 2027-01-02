@@ -1,0 +1,12 @@
+{
+  "paths": 432,
+  "settled": 432,
+  "fills": 4618,
+  "pairs": 432,
+  "baseline_exact": 224,
+  "unchanged_exact": 60,
+  "issues": 0,
+  "max_error": 0.0,
+  "target_sha": "f9f1bb3e53050f2aa18c2cdb4c7cbaeb7e73d70818ae6775572296c17c202796",
+  "matrix_sha": "d92cb8f45479056070489d01e414162a93f57395de1c9718ef1dec643621dcae"
+}

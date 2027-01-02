@@ -1,0 +1,8 @@
+{
+  "matrix_sha": "d92cb8f45479056070489d01e414162a93f57395de1c9718ef1dec643621dcae",
+  "coverage_sha": "c659c189c15b59a392507a8407650e4dfdd35c19a552a28f5df2d7377d1408a4",
+  "issuer_sha": "ce1fd18074431ee630390d03bfdcb794755ebbfc3c2cc46bcaae37b4c1d2d79a",
+  "targets_sha": "f9f1bb3e53050f2aa18c2cdb4c7cbaeb7e73d70818ae6775572296c17c202796",
+  "regular": 74,
+  "strict": 38
+}

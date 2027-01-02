@@ -1,0 +1,17 @@
+date,arm,gate,capital,scenario,reason
+2020-03-17,strong_residual,strict,30000,normal,coverage
+2020-03-17,weak_residual,strict,30000,normal,coverage
+2020-03-17,strong_residual,strict,30000,joint,coverage
+2020-03-17,weak_residual,strict,30000,joint,coverage
+2020-03-17,strong_residual,strict,50000,normal,coverage
+2020-03-17,weak_residual,strict,50000,normal,coverage
+2020-03-17,strong_residual,strict,50000,joint,coverage
+2020-03-17,weak_residual,strict,50000,joint,coverage
+2021-08-25,strong_residual,strict,30000,normal,coverage
+2021-08-25,weak_residual,strict,30000,normal,coverage
+2021-08-25,strong_residual,strict,30000,joint,coverage
+2021-08-25,weak_residual,strict,30000,joint,coverage
+2021-08-25,strong_residual,strict,50000,normal,coverage
+2021-08-25,weak_residual,strict,50000,normal,coverage
+2021-08-25,strong_residual,strict,50000,joint,coverage
+2021-08-25,weak_residual,strict,50000,joint,coverage
