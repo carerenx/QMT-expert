@@ -1,0 +1,4 @@
+group,days,threshold_changed,state_changed
+A,130,0,0
+B,130,124,9
+six,130,124,12

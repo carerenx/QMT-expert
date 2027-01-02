@@ -1,0 +1,12 @@
+{
+  "source": "prior_clock_states.csv",
+  "bytes": 192745,
+  "sha256": "cd64bc67e583b88934545d69d39660247666ac3a958c69c864abee5c5246a0cd",
+  "parts": [
+    {
+      "name": "prior_clock_states.csv.xz.part000",
+      "bytes": 7976,
+      "sha256": "127c4860785a1a529629cbb6853f71456e3b2cd8831dc8a3e9024647773c8a2a"
+    }
+  ]
+}

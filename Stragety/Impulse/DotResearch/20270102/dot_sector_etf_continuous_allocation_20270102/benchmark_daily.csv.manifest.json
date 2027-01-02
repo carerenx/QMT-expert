@@ -1,0 +1,12 @@
+{
+  "source": "benchmark_daily.csv",
+  "bytes": 156626,
+  "sha256": "41faf1afaf9ccf366dfcb2a9953ab19ece759df353b568c75f612c9ecedb1690",
+  "parts": [
+    {
+      "name": "benchmark_daily.csv.xz.part000",
+      "bytes": 41876,
+      "sha256": "876090ba7279659df624543af4a542b00674eb7b81437e4d56731c3b9775999c"
+    }
+  ]
+}

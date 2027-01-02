@@ -1,0 +1,4 @@
+{
+  "scope": "Exact direct official SSE post-clearing fund shares from existing cloud source 126 dated first-page snapshots; 510300/510330 and 510500/512500 same underlying index different issuers, plus exact SZSE159915 growth. Complete endpoint pairs only, no estimated shares or imputed missing. Coverage subset determined by source availability (2023-25), before inspecting outcomes; not a truly independent new time sample. No splits in covered dates for these four. Fixed share5>0.5% and share20>1% or symmetric outflow, lag1/2; compare primary one-fund index signs vs both issuers agree; growth single exact source. Test original same-date actual5m reset events only, proportional half-redemption or only-creation diagnostics, not exact lot simulation. Different issuers are related underlying and not independent time samples.",
+  "source": "https://www.sse.com.cn/market/funddata/volumn/etfvolumn/ ; https://www.szse.cn/market/fund/volume/etf/index.html"
+}

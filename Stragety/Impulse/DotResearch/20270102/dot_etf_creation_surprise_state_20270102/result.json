@@ -1,0 +1,8 @@
+{
+  "daily_flow_fit_rows": 4548,
+  "oos_residual_rows": 3633,
+  "oos_residual_dates": 1211,
+  "rank_paths": 15606,
+  "return_forecast_dates": 949,
+  "return_forecast_rows": 5694
+}

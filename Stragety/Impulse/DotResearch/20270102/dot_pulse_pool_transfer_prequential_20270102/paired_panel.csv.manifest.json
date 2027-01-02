@@ -1,0 +1,12 @@
+{
+  "source": "paired_panel.csv",
+  "bytes": 651658,
+  "sha256": "4bded08c2874f89bb7a1b4ec2d7d401e36dece02b52a304c5eeb11b6e15da236",
+  "parts": [
+    {
+      "name": "paired_panel.csv.xz.part000",
+      "bytes": 55260,
+      "sha256": "5e051c00755da036d7504aeba93b039bf8a42de010cd56cc07ae0900ee3c4b72"
+    }
+  ]
+}

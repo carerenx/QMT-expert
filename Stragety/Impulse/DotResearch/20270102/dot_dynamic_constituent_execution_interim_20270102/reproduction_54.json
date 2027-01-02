@@ -1,0 +1,7 @@
+{
+  "prior_rows": 162,
+  "matched": 162,
+  "max_ret_diff": 0,
+  "max_marked_dd_diff": 0,
+  "note": "actual first54 source-stage results reproduced exactly in127 stage; not independent time validation"
+}

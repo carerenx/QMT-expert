@@ -1,0 +1,17 @@
+{
+  "source": "flow_residual_daily.csv",
+  "bytes": 408387,
+  "sha256": "c19cfe906f4a6b003f74e59a3dc2de068df93c62a41c53649b39ffab39be2b6f",
+  "parts": [
+    {
+      "name": "flow_residual_daily.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "379a5ab58fca9ae15556f1b12c2ee032ff6449b7363b74c5d1d5c46f63c53dc3"
+    },
+    {
+      "name": "flow_residual_daily.csv.xz.part001",
+      "bytes": 27728,
+      "sha256": "b935070f86480fb447e3a4ca327b7169bebcc479062fe342eec8472db3d5e40f"
+    }
+  ]
+}

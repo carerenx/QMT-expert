@@ -1,0 +1,10 @@
+{
+  "days": 1353,
+  "accounts": 36,
+  "matched_native_episodes": 60,
+  "daily_paths": 48708,
+  "native_minute_actual": -0.1603637256094267,
+  "native_daily": -0.1508889305338249,
+  "max_boundary_error": 1.6007106751203537e-10,
+  "pair_count": 917335
+}

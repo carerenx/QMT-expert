@@ -1,0 +1,20 @@
+{
+  "codes": 6,
+  "rows": 10179,
+  "coverage": {
+    "512000": 1697,
+    "512170": 1696,
+    "512480": 1696,
+    "512660": 1697,
+    "512690": 1696,
+    "512800": 1697
+  },
+  "pages": 18,
+  "action_pages": 6,
+  "accepted_actions": 7,
+  "rejected_vendor": 1,
+  "missing_sessions": 3,
+  "turnover_range_pass": 10179,
+  "price_gaps_resolved": 7,
+  "adjusted_open_gap_disputes": 0
+}

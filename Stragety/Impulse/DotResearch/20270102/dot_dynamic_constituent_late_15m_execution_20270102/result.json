@@ -1,0 +1,10 @@
+{
+  "available_groups": 8,
+  "strict_eligible": 1,
+  "tick_eligible": 3,
+  "paths": 24,
+  "settled": 24,
+  "fully_marked": 24,
+  "orders": 222,
+  "max_ledger_error": 0.0
+}

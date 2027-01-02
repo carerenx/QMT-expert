@@ -1,0 +1,12 @@
+{
+  "source": "one_fen_edge_tests.csv",
+  "bytes": 141942,
+  "sha256": "2646889617a69a08c90cb27ff95ff4f451ffd9f98f46122e1684abdecc45ae81",
+  "parts": [
+    {
+      "name": "one_fen_edge_tests.csv.xz.part000",
+      "bytes": 14484,
+      "sha256": "778650efb9c8e0cfad9f3d8d417b71d5dac1e6c20a7af8b2f8187eb69dca3920"
+    }
+  ]
+}

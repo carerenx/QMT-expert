@@ -1,0 +1,12 @@
+{
+  "source": "verified_raw_pages.tar",
+  "bytes": 1689600,
+  "sha256": "74e4bd7ae790f7b9b6ce0a9820d5439bf9496df3b0227444e59ef2d79d44d23e",
+  "parts": [
+    {
+      "name": "verified_raw_pages.tar.xz.part000",
+      "bytes": 33664,
+      "sha256": "c6d5bd05842a7d4baf4f6502854a0b237430872c59f8baf4fb4b60db94a6640a"
+    }
+  ]
+}

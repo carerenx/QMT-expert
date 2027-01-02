@@ -1,0 +1,17 @@
+{
+  "source": "estimated_shares.csv",
+  "bytes": 445981,
+  "sha256": "1f5d6e58b3ffadc610eaaa53fececbc17c58919f7ce120a3adfb047601730bc3",
+  "parts": [
+    {
+      "name": "estimated_shares.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "0b2adc4220b9d5d13538cb8ed15e0867bb7ad003d26109bd59f628f870c03756"
+    },
+    {
+      "name": "estimated_shares.csv.xz.part001",
+      "bytes": 5940,
+      "sha256": "cafe2542e9ed078738025875d77770a319c23d12782c92b296aed0ea4c251728"
+    }
+  ]
+}

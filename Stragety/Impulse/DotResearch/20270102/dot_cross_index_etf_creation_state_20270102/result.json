@@ -1,0 +1,13 @@
+{
+  "panels": [
+    "primary_mix"
+  ],
+  "daily_state_rows": 2845,
+  "paths": 54824,
+  "pulse_paths": 360,
+  "pulse_dates": {
+    "primary_mix": 45
+  },
+  "family_tests": 1512,
+  "positive_sim_ci": 12
+}

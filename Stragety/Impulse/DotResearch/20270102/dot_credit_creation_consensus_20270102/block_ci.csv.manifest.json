@@ -1,0 +1,12 @@
+{
+  "source": "block_ci.csv",
+  "bytes": 242645,
+  "sha256": "8a892c5f808b155d14e823ea9c26c88bcd9f642776782ad3a61cd56981446010",
+  "parts": [
+    {
+      "name": "block_ci.csv.xz.part000",
+      "bytes": 29752,
+      "sha256": "e2da55b236fda2c4926401a9f10f0c825eb32aa4a0392429376b13852e1ee8dc"
+    }
+  ]
+}

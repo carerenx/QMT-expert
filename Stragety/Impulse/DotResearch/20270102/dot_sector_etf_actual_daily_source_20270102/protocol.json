@@ -1,0 +1,13 @@
+{
+  "codes": [
+    "512000",
+    "512480",
+    "512170",
+    "512660",
+    "512690",
+    "512800"
+  ],
+  "definition": "Six overlapping 2020-era sector ETFs: brokers, semiconductors, healthcare, defense, liquor, banks; no outcome-driven substitutions. Use the same publicly accessible Tencent raw daily quote endpoint and 640 rows per page as prior research 284. Raw day only, not adjusted or guessed. 3 pages per code, exact date and OHLC/volume validation. Vendor corporate action summary from fundf10 publicly accessible, quarantine until verified. No direct broker or native Codex use. Stop provider on source error or denial, no retry or workarounds.",
+  "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get",
+  "action_source": "https://fundf10.eastmoney.com/fhsp_CODE.html"
+}

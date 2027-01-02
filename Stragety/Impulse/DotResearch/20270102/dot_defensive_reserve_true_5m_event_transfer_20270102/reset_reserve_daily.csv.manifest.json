@@ -1,0 +1,17 @@
+{
+  "source": "reset_reserve_daily.csv",
+  "bytes": 945339,
+  "sha256": "5f76a69e46caa334a849ca0214434d6fa94f5caa3525aec8bdd607eb641a72d3",
+  "parts": [
+    {
+      "name": "reset_reserve_daily.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "48d084113d0bb35ff8d1bfb44ce35705faace1193b26a0c3f335c7c9e4e15504"
+    },
+    {
+      "name": "reset_reserve_daily.csv.xz.part001",
+      "bytes": 28300,
+      "sha256": "ad72c5d80635c76249290260a03a7e81879f491256760ca427bfa2891717cd85"
+    }
+  ]
+}

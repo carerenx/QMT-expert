@@ -1,0 +1,12 @@
+{
+  "source": "power_scenarios.csv",
+  "bytes": 196647,
+  "sha256": "6fc4521888005cfa097448705cebd4d2346a1ab541d662ec1a2b904bdcbb7017",
+  "parts": [
+    {
+      "name": "power_scenarios.csv.xz.part000",
+      "bytes": 18280,
+      "sha256": "6b6ead2cd67d3ee15babf4d43ade098f3eee7483044b1b0aa55b7d7e99c659b3"
+    }
+  ]
+}

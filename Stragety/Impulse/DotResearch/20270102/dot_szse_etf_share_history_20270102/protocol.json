@@ -1,0 +1,6 @@
+{
+  "scope": "Official SZSE ETF historical total shares public report scsj_fund_jjgm (unit 10000 shares). Page metadata explicitly allows code and one-month date range; obey calendar month range and page size20 server result, every page checked exact reported recordcount, date, code. Predeclared 159915 growth, 159919 large HS300 and 159922 mid CSI500, 2020-01-01 to 2026-12-31. Latest post-clearing data date, do not assume intraday or exact release time; use one/two day lags; two day primary. Share split/merge must align trading versus accounting date before using changes. No external paid resource, no live orders. 2.5 seconds minimum per response after one 7-minute network timeout cooldown; stop on any subsequent server/network error, preserve cached pages.",
+  "official": "https://www.szse.cn/market/fund/volume/etf/index.html",
+  "api": "https://www.szse.cn/api/report/ShowReport/data?SHOWTYPE=JSON&CATALOGID=scsj_fund_jjgm&jjlb=ETF",
+  "limit": "metadata clientvalidate dateRange(all,txtEnd,1m); server pagesize20"
+}

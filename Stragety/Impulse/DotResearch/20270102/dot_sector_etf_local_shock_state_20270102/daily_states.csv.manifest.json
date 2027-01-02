@@ -1,0 +1,12 @@
+{
+  "source": "daily_states.csv",
+  "bytes": 474262,
+  "sha256": "2a8fa8641751994cdf1b6dc91139dfdf02d1df034e46d575e601b644b18e64a3",
+  "parts": [
+    {
+      "name": "daily_states.csv.xz.part000",
+      "bytes": 85996,
+      "sha256": "5165d2e282cfb471e0923cffe548c00bb39b18b2ed5c428cfd0e3299e20599b5"
+    }
+  ]
+}

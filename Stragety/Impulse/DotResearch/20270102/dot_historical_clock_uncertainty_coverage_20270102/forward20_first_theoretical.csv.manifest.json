@@ -1,0 +1,12 @@
+{
+  "source": "forward20_first_theoretical.csv",
+  "bytes": 234014,
+  "sha256": "d2cc29d02e85db2c98b87ddc0c79a934083cb29c84ffc748873ebdd530769c49",
+  "parts": [
+    {
+      "name": "forward20_first_theoretical.csv.xz.part000",
+      "bytes": 6388,
+      "sha256": "1ce02aa272ec7f7324c184a152b4374834683b38bf68d399e1b6d9cae780de32"
+    }
+  ]
+}

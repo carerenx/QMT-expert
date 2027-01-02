@@ -1,0 +1,9 @@
+source,period,dates,singleton11,singleton20,singleton40,full_prior_single,median_minimum_suffix,forward20_starts,unique_first_signal,distinct_first_signal,all_possible_holds_fit,unique_no_signal
+actual,all,1657,1114,1461,1646,1646,11.0,1638,1136,78,870,482
+actual,2020,203,126,180,203,203,11.0,203,183,14,168,20
+actual,native_history,1353,941,1212,1353,1353,11.0,1353,901,60,660,451
+actual,late,99,47,67,88,88,11.0,80,50,4,40,11
+tick1_uncertainty,all,1657,1108,1432,1615,1615,11.0,1638,1038,73,846,480
+tick1_uncertainty,2020,203,126,180,203,203,11.0,203,183,14,168,20
+tick1_uncertainty,native_history,1353,939,1187,1322,1322,11.0,1353,803,55,636,449
+tick1_uncertainty,late,99,43,63,88,88,12.0,80,50,4,40,11

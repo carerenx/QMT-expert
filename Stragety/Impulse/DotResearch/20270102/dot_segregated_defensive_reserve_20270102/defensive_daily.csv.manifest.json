@@ -1,0 +1,17 @@
+{
+  "source": "defensive_daily.csv",
+  "bytes": 455439,
+  "sha256": "472096748cf80f85d634fc082058163e16acb86d314814fe1666115ea6d38792",
+  "parts": [
+    {
+      "name": "defensive_daily.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "1f412b2ef3ecca6c7981b40c15fbb5a6228b3e41a35e04387a763ff11c04729c"
+    },
+    {
+      "name": "defensive_daily.csv.xz.part001",
+      "bytes": 816,
+      "sha256": "e857ffc712548ff9002c61e8d00f64d3965896d487536425e223a48a0880ab86"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "panels": [
+    "primary_mix",
+    "szse_direct",
+    "paired_confirmation"
+  ],
+  "daily_state_rows": 8914,
+  "paths": 168410,
+  "pulse_paths": 1208,
+  "pulse_dates": {
+    "paired_confirmation": 45,
+    "primary_mix": 45,
+    "szse_direct": 61
+  },
+  "family_tests": 4536,
+  "positive_sim_ci": 22
+}

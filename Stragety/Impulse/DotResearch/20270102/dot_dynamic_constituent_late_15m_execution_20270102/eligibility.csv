@@ -1,0 +1,9 @@
+date,group,scale,mode,strict_seats,tick_seats,strict,tick,vendor_all,vendor_seats,scheduled_verified,scheduled_tick_verified,downloaded_seats,picks,prior_b5,state_pool,cohort,hold,status_scheduled,primary_eligible,tick_eligible
+2026-09-22,hs300,15,jump,4,5,False,True,True,5,False,True,5,002837 002602 601136 600150 002714,0.7624750499001997,zz500,late_5m,3,True,False,True
+2026-09-22,zz500,15,jump,5,5,True,True,False,4,True,True,5,600095 600967 600601 603596 002670,0.7624750499001997,zz500,late_5m,3,False,False,False
+2026-10-09,hs300,15,dip,2,4,False,False,True,5,False,False,5,601872 000002 000988 600026 600176,0.2647117494514263,zz500,late_5m,12,True,False,False
+2026-10-09,zz500,15,dip,5,5,True,True,True,5,True,True,5,601118 600737 600105 000737 600699,0.2647117494514263,zz500,late_5m,12,True,True,True
+2026-10-27,hs300,15,dip,4,5,False,True,True,5,False,True,5,601872 600026 000002 002074 601127,0.3748009554140127,zz500,late_5m,12,True,False,True
+2026-10-27,zz500,15,dip,4,5,False,True,False,4,False,True,5,002487 601118 600663 600699 600707,0.3748009554140127,zz500,late_5m,12,False,False,False
+2026-11-19,hs300,15,dip,3,5,False,True,False,0,False,True,5,002463 002384 600183 002938 002837,0.1106027451760493,zz500,late_5m,12,False,False,False
+2026-11-19,zz500,15,dip,2,3,False,False,False,0,False,False,5,002436 603920 001389 003021 002281,0.1106027451760493,zz500,late_5m,12,False,False,False

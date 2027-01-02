@@ -1,0 +1,12 @@
+{
+  "paths": 15456,
+  "settled": 15456,
+  "clean": 15048,
+  "orders": 18869,
+  "max_ledger_error": 0.0,
+  "distinct_dates": {
+    "5": 7,
+    "15": 34
+  },
+  "cross_scale_paths": 2672
+}

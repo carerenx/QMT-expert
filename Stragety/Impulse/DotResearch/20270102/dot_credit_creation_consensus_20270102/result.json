@@ -1,0 +1,36 @@
+{
+  "sse_dates": 1697,
+  "szse_dates": 1696,
+  "source_sha": "d4908a9c1935d0deedb6945d2dd3ceb1b360c55dca692b1bc8a537ac81a4b3a2",
+  "states": 4456,
+  "paths": 27410,
+  "forecast_rows": 71400,
+  "pulse_paths": 1122,
+  "joint_states": {
+    "absorption": {
+      "paired_confirmation": 203,
+      "primary_mix": 246,
+      "szse_direct": 234
+    },
+    "contraction": {
+      "paired_confirmation": 78,
+      "primary_mix": 101,
+      "szse_direct": 103
+    },
+    "distribution": {
+      "paired_confirmation": 212,
+      "primary_mix": 305,
+      "szse_direct": 333
+    },
+    "expansion": {
+      "paired_confirmation": 83,
+      "primary_mix": 113,
+      "szse_direct": 139
+    },
+    "mixed": {
+      "paired_confirmation": 846,
+      "primary_mix": 657,
+      "szse_direct": 803
+    }
+  }
+}

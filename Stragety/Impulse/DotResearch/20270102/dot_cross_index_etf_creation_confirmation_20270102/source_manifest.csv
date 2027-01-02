@@ -1,0 +1,6 @@
+code,file,field,days,sha,first,last
+159915,research/dot_szse_etf_share_history_20270102/159915_daily.csv,shares,1697,5c49f960f362ebf366fd9f2eeee32eca0d3b74f98aea035ec99344e2e7bd6e58,2020-01-02,2026-12-31
+510300,research/dot_sse_etf_size_history_alt_20270102/estimated_shares.csv,estimated_shares,1464,1f5d6e58b3ffadc610eaaa53fececbc17c58919f7ce120a3adfb047601730bc3,2020-12-18,2026-12-31
+510500,research/dot_sse_etf_size_history_alt_20270102/estimated_shares.csv,estimated_shares,1464,1f5d6e58b3ffadc610eaaa53fececbc17c58919f7ce120a3adfb047601730bc3,2020-12-18,2026-12-31
+159919,research/dot_szse_etf_share_history_20270102/159919_daily.csv,shares,1697,80a6be361adbd4416c9c4e8ac4610ce84d8779803bfb6b51fba2dbe7be9300de,2020-01-02,2026-12-31
+159922,research/dot_szse_etf_share_history_20270102/159922_daily.csv,shares,1697,aecfc17c37727c0597f26b6f3b8b3db53444ea274829ff0062555681cdc9c7a4,2020-01-02,2026-12-31

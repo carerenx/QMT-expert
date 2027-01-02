@@ -1,0 +1,17 @@
+{
+  "source": "close_proxy.csv",
+  "bytes": 648359,
+  "sha256": "30d29ca5578285ab23dba62bd30087ccc10f6c31604bbc494592fd1027e71704",
+  "parts": [
+    {
+      "name": "close_proxy.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "cdb56c2e68f24c0ae76d5a8e47daf3e12d4f27db8799495432d203c4fa0cc038"
+    },
+    {
+      "name": "close_proxy.csv.xz.part001",
+      "bytes": 32492,
+      "sha256": "22bc568b33bfde445332955343acfefd893eea189affec13aea751783fb0e6dd"
+    }
+  ]
+}

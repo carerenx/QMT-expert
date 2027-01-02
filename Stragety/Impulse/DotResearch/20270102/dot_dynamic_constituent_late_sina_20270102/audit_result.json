@@ -1,0 +1,11 @@
+{
+  "files": 44,
+  "daily_rows": 780,
+  "quality": 780,
+  "signal_rows": 50,
+  "signal_quality": 33,
+  "group_rows": 10,
+  "strict_groups": 2,
+  "tick_groups": 6,
+  "vendor_all": 4
+}

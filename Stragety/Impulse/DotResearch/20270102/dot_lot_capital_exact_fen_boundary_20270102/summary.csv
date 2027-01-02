@@ -1,0 +1,4 @@
+group,seats,limit_changed,cost_changed,max_cost_abs_fen,separate_fee_diff,fixed_capital_checks,fixed_capital_changed,edge_checks,edge_changed
+hs300,305,0,0,0,0,609,0,783,227
+original,400,0,0,0,0,770,0,990,283
+zz500,305,0,0,0,0,609,0,783,226

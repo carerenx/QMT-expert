@@ -1,0 +1,12 @@
+{
+  "source": "pulse_pairs.csv",
+  "bytes": 144899,
+  "sha256": "4a8fbb4dd4a48d7963dc5a22cc64374634063e3b1be739c49d874beb938a4cbd",
+  "parts": [
+    {
+      "name": "pulse_pairs.csv.xz.part000",
+      "bytes": 11524,
+      "sha256": "a89f2a52c9bf96c48665711dd2a0f5bc90736b9c67a431eeb32fd32a87605a95"
+    }
+  ]
+}

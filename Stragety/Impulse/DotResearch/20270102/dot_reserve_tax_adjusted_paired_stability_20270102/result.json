@@ -1,0 +1,8 @@
+{
+  "accounts": 36,
+  "days": 1353,
+  "rolling_windows": 39672,
+  "bootstrap_rows": 108,
+  "tax_summary_match": 3,
+  "peak_trough_pairs": 917335
+}

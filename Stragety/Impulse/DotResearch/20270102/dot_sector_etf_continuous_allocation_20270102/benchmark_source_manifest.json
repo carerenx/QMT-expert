@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh510300%2Cday%2C%2C2026-12-31%2C640%2C&r=0.751892490072597",
+    "sha": "af3f7e796f285c5f30603f6cc67f88fb68c4f45c1e78ae7d822ca58d417056a1",
+    "rows": 640,
+    "first": "2024-05-17",
+    "last": "2026-12-31"
+  },
+  {
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh510300%2Cday%2C%2C2024-05-16%2C640%2C&r=0.751892490072597",
+    "sha": "7b2bbed6c266a27066aa48427a75036bcf369d691cce0930251ae15a93033c51",
+    "rows": 640,
+    "first": "2021-09-17",
+    "last": "2024-05-16"
+  },
+  {
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh510300%2Cday%2C%2C2021-09-16%2C640%2C&r=0.751892490072597",
+    "sha": "6b7aceb531fd10bfe91b2cdf9bd2fb0b30d8b7a8fffa9f04394a0dcc3ee5ebb7",
+    "rows": 640,
+    "first": "2019-01-31",
+    "last": "2021-09-16"
+  }
+]

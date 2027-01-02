@@ -1,0 +1,17 @@
+{
+  "window_rows": 5703,
+  "present": 5249,
+  "raw_match": 5249,
+  "ref_match": 5249,
+  "known_nonst_trade": 5249,
+  "known_ST": 0,
+  "frozen_seats": 440,
+  "frozen_present": 407,
+  "frozen_nonst": 407,
+  "fully_covered_groups": 58,
+  "historical_pit_certified": {
+    "False": 5249,
+    "nan": 454
+  },
+  "note": "qtrade status advisory not independent BaoStock exact; retain this distinction"
+}

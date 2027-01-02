@@ -1,0 +1,12 @@
+{
+  "source": "rounds.csv",
+  "bytes": 2558356,
+  "sha256": "d1bdc1c03cc27e1c6c1f971af05a4197ac4dc9659381ec44af74943c2a2be721",
+  "parts": [
+    {
+      "name": "rounds.csv.xz.part000",
+      "bytes": 105748,
+      "sha256": "7e717d8e7423c8fb27949a4aabc4a18322b051cf29055284a814d3025e0450ae"
+    }
+  ]
+}

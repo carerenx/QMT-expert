@@ -1,0 +1,10 @@
+{
+  "native_fresh": 60,
+  "theoretical_native_window": 60,
+  "exact_native_match": 60,
+  "only_native": 0,
+  "only_theoretical": 0,
+  "source_code_sha": "447e402973f96d0c5b50961e256cc876c2c0f38537c0836ce167ca04f3ecd2f3",
+  "rows": 3314,
+  "forward_rows": 3276
+}

@@ -1,0 +1,12 @@
+{
+  "source": "daily_sector_systemic.csv",
+  "bytes": 230397,
+  "sha256": "5f299444a69de92318c8cb79191b38e46b51d3085884cc9bb3b5993820ad0192",
+  "parts": [
+    {
+      "name": "daily_sector_systemic.csv.xz.part000",
+      "bytes": 74040,
+      "sha256": "f8220886887c8e59222aa11dabe0e2af1971d42d507bad2a24d1794ee946337a"
+    }
+  ]
+}

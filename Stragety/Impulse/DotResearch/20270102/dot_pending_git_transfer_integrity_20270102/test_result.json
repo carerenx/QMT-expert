@@ -1,0 +1,204 @@
+{
+  "remote_base": "42ca5db218f597719afc65279dc0b606bf5720e4",
+  "bundles": [
+    {
+      "initial": {
+        "archive": "DotResearch_20270102_pending_282-286.zip",
+        "validated_files": 66,
+        "new_files": 66,
+        "index_changes": 2,
+        "non_git_support": [
+          "support/reserve_daily.csv",
+          "README_TRANSFER.md"
+        ],
+        "applied": false
+      },
+      "applied": {
+        "archive": "DotResearch_20270102_pending_282-286.zip",
+        "validated_files": 66,
+        "new_files": 66,
+        "index_changes": 2,
+        "non_git_support": [
+          "support/reserve_daily.csv",
+          "README_TRANSFER.md"
+        ],
+        "applied": true
+      },
+      "idempotent": {
+        "archive": "DotResearch_20270102_pending_282-286.zip",
+        "validated_files": 66,
+        "new_files": 0,
+        "index_changes": 0,
+        "non_git_support": [
+          "support/reserve_daily.csv",
+          "README_TRANSFER.md"
+        ],
+        "applied": false
+      }
+    },
+    {
+      "initial": {
+        "archive": "DotResearch_20270102_pending_287-293.zip",
+        "validated_files": 86,
+        "new_files": 86,
+        "index_changes": 3,
+        "non_git_support": [
+          "README_TRANSFER.md"
+        ],
+        "applied": false
+      },
+      "applied": {
+        "archive": "DotResearch_20270102_pending_287-293.zip",
+        "validated_files": 86,
+        "new_files": 86,
+        "index_changes": 3,
+        "non_git_support": [
+          "README_TRANSFER.md"
+        ],
+        "applied": true
+      },
+      "idempotent": {
+        "archive": "DotResearch_20270102_pending_287-293.zip",
+        "validated_files": 86,
+        "new_files": 0,
+        "index_changes": 0,
+        "non_git_support": [
+          "README_TRANSFER.md"
+        ],
+        "applied": false
+      }
+    },
+    {
+      "initial": {
+        "archive": "DotResearch_20270102_pending_294-300.zip",
+        "validated_files": 148,
+        "new_files": 148,
+        "index_changes": 2,
+        "non_git_support": [
+          "README_TRANSFER.md"
+        ],
+        "applied": false
+      },
+      "applied": {
+        "archive": "DotResearch_20270102_pending_294-300.zip",
+        "validated_files": 148,
+        "new_files": 148,
+        "index_changes": 2,
+        "non_git_support": [
+          "README_TRANSFER.md"
+        ],
+        "applied": true
+      },
+      "idempotent": {
+        "archive": "DotResearch_20270102_pending_294-300.zip",
+        "validated_files": 148,
+        "new_files": 0,
+        "index_changes": 0,
+        "non_git_support": [
+          "README_TRANSFER.md"
+        ],
+        "applied": false
+      }
+    },
+    {
+      "initial": {
+        "archive": "DotResearch_20270102_pending_301-306.zip",
+        "validated_files": 109,
+        "new_files": 109,
+        "index_changes": 2,
+        "non_git_support": [
+          "README_TRANSFER.md"
+        ],
+        "applied": false
+      },
+      "applied": {
+        "archive": "DotResearch_20270102_pending_301-306.zip",
+        "validated_files": 109,
+        "new_files": 109,
+        "index_changes": 2,
+        "non_git_support": [
+          "README_TRANSFER.md"
+        ],
+        "applied": true
+      },
+      "idempotent": {
+        "archive": "DotResearch_20270102_pending_301-306.zip",
+        "validated_files": 109,
+        "new_files": 0,
+        "index_changes": 0,
+        "non_git_support": [
+          "README_TRANSFER.md"
+        ],
+        "applied": false
+      }
+    },
+    {
+      "initial": {
+        "archive": "DotResearch_20270102_pending_307-313.zip",
+        "validated_files": 101,
+        "new_files": 101,
+        "index_changes": 3,
+        "non_git_support": [
+          "README_TRANSFER.md"
+        ],
+        "applied": false
+      },
+      "applied": {
+        "archive": "DotResearch_20270102_pending_307-313.zip",
+        "validated_files": 101,
+        "new_files": 101,
+        "index_changes": 3,
+        "non_git_support": [
+          "README_TRANSFER.md"
+        ],
+        "applied": true
+      },
+      "idempotent": {
+        "archive": "DotResearch_20270102_pending_307-313.zip",
+        "validated_files": 101,
+        "new_files": 0,
+        "index_changes": 0,
+        "non_git_support": [
+          "README_TRANSFER.md"
+        ],
+        "applied": false
+      }
+    },
+    {
+      "initial": {
+        "archive": "DotResearch_20270102_pending_314-321.zip",
+        "validated_files": 112,
+        "new_files": 112,
+        "index_changes": 3,
+        "non_git_support": [
+          "README_TRANSFER.md"
+        ],
+        "applied": false
+      },
+      "applied": {
+        "archive": "DotResearch_20270102_pending_314-321.zip",
+        "validated_files": 112,
+        "new_files": 112,
+        "index_changes": 3,
+        "non_git_support": [
+          "README_TRANSFER.md"
+        ],
+        "applied": true
+      },
+      "idempotent": {
+        "archive": "DotResearch_20270102_pending_314-321.zip",
+        "validated_files": 112,
+        "new_files": 0,
+        "index_changes": 0,
+        "non_git_support": [
+          "README_TRANSFER.md"
+        ],
+        "applied": false
+      }
+    }
+  ],
+  "expected_reports": 321,
+  "index_links": 321,
+  "new_report_dirs": 40,
+  "git_writes": false
+}

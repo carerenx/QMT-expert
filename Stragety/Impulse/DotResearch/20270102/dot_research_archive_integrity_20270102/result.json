@@ -1,0 +1,18 @@
+{
+  "all_report_links": 303,
+  "unique_report_links": 303,
+  "all_missing_paths": [],
+  "physical_report_folders": 303,
+  "remote_verified_commit": "42ca5db218f597719afc65279dc0b606bf5720e4",
+  "remote_report_count": 281,
+  "numbered_entries": 218,
+  "min_number": 86,
+  "max_number": 303,
+  "duplicate_numbers": [],
+  "missing_numbered_within_span": [],
+  "missing_report_paths": [],
+  "compressed_manifest_count": 144,
+  "compressed_manifest_failures": [],
+  "transfer_packages": 3,
+  "transfer_bad": 0
+}

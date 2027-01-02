@@ -1,0 +1,12 @@
+{
+  "source": "sse_summary_raw.json",
+  "bytes": 952539,
+  "sha256": "d4908a9c1935d0deedb6945d2dd3ceb1b360c55dca692b1bc8a537ac81a4b3a2",
+  "parts": [
+    {
+      "name": "sse_summary_raw.json.xz.part000",
+      "bytes": 82004,
+      "sha256": "7ed9e3982b0128158e1281094865ea94b147e144b7c2a35291696306b835b6d1"
+    }
+  ]
+}

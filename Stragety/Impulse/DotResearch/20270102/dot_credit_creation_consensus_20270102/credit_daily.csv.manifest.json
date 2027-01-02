@@ -1,0 +1,12 @@
+{
+  "source": "credit_daily.csv",
+  "bytes": 232211,
+  "sha256": "66e98511ccadd688e22e8c5f53860f6a7925d706727198f026749ca4ac8e112b",
+  "parts": [
+    {
+      "name": "credit_daily.csv.xz.part000",
+      "bytes": 72148,
+      "sha256": "42b733c480946ef141c364ae0137695bc72acd525bdc6d8c485a0478a16902ba"
+    }
+  ]
+}

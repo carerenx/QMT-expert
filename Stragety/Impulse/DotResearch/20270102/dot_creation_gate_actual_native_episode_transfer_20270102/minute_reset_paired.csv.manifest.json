@@ -1,0 +1,12 @@
+{
+  "source": "minute_reset_paired.csv",
+  "bytes": 248695,
+  "sha256": "a6dc515dc55141717ba01754a92391373e8154c71fd13b20ac50adef72eb090c",
+  "parts": [
+    {
+      "name": "minute_reset_paired.csv.xz.part000",
+      "bytes": 20584,
+      "sha256": "6721139b2e1844654b5fe7d5adaa8321bb18f5cfe3a9294e41c5ea667fa4cf38"
+    }
+  ]
+}

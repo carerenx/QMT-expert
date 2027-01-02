@@ -1,0 +1,7 @@
+{
+  "scope": "Official SSE fund detail historical market scale export (\u4ebf\u5143, rounded two decimals) for 510300 and 510500, coverage precisely 2020-12-18 to 2026-12-31. Divide actual daily raw close by official market scale in proper units to estimate shares; no assertion exact original share count. Rounding interval +/-0.005\u4ebf\u5143; independently compare available official exact share snapshots from alternative direct post-clearing report. Source raw exact daily share request stopped after service timeout; alternative explicitly documented bulk export does not bypass access. Use conservative 0.5% share creation thresholds robust to rounding, keep exact vs estimated provenance. On share split, scale-derived shares align market trade unit observed source; verify official Aug26 accounting/Aug29 trading effect separately.",
+  "official_page": "https://etf.sse.com.cn/fundlist/scalelist/index.shtml?code=510300",
+  "official_script": "https://etf.sse.com.cn/xhtml/js/funddetail_new.js",
+  "download": "https://query.sse.com.cn/security/fund/downloadFundScaleList.do?isPagination=true&isPagination=false&fundCode={code}&startDate=20200101&endDate=20261231&type=inParams",
+  "split": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2022-08-23/510500_20220823_1_aMMa3ZNB.pdf"
+}

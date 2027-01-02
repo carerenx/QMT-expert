@@ -1,0 +1,12 @@
+{
+  "source": "orders.csv",
+  "bytes": 216482,
+  "sha256": "71ac4e8052ba86c3911fe605eeeb8e31731d7e957cc5e25be5da0d85f90f00f5",
+  "parts": [
+    {
+      "name": "orders.csv.xz.part000",
+      "bytes": 38976,
+      "sha256": "e8745d37d87b0d7ec67c8a4e8070a5ee46bd677b9bcb444619324b7f26e15e4d"
+    }
+  ]
+}

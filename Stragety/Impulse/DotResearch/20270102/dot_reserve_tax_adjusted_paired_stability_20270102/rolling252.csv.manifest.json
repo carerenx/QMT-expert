@@ -1,0 +1,42 @@
+{
+  "source": "rolling252.csv",
+  "bytes": 6198453,
+  "sha256": "5f3d67f4ad545cf8966fbe3045584dd8f8c6edf2429236dc9f9fa369e753da35",
+  "parts": [
+    {
+      "name": "rolling252.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "8d02afd7c6f8bc1e0b3b5b2713452dc38ab911fb6c3934c48d31b288e5eb0be9"
+    },
+    {
+      "name": "rolling252.csv.xz.part001",
+      "bytes": 110000,
+      "sha256": "60eda38c398ae6c4a63f41e44d06f12d137f63045ee8b0580e64dad17ae00644"
+    },
+    {
+      "name": "rolling252.csv.xz.part002",
+      "bytes": 110000,
+      "sha256": "1ee353c30f8d9f7b77fceb4468d5c1fac83581ed2003f02175599625619de546"
+    },
+    {
+      "name": "rolling252.csv.xz.part003",
+      "bytes": 110000,
+      "sha256": "add0bbd47d2d9df5adc74427b2560e12b7dd570856ca4ba9646c5a275bf38db5"
+    },
+    {
+      "name": "rolling252.csv.xz.part004",
+      "bytes": 110000,
+      "sha256": "ec8e20537767b02242d89bdc191b901181363f55703cf0a2d3544e29e3feba39"
+    },
+    {
+      "name": "rolling252.csv.xz.part005",
+      "bytes": 110000,
+      "sha256": "1df43a74dae68629d5977073f69f8def873169b5f281e604f5c6516567802683"
+    },
+    {
+      "name": "rolling252.csv.xz.part006",
+      "bytes": 88588,
+      "sha256": "65b4932b61c8f533ba7b437e9f9d8e7ceb1da41840cecafcb5e8fa82db33d571"
+    }
+  ]
+}

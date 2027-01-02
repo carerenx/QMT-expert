@@ -1,0 +1,7 @@
+{
+  "exact_2020_dates": 223,
+  "intraday_reconstruction_max_error": 4.440892098500626e-16,
+  "exact_jump_dates": 49,
+  "close_proxy_dates": 1665,
+  "source_nav_sha": "50b605b2474c738eca54425364c759d7f5b3e747a5384b53c7b8b4ab7e7718b6"
+}

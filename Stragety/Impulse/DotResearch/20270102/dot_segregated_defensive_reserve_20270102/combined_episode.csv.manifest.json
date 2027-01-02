@@ -1,0 +1,12 @@
+{
+  "source": "combined_episode.csv",
+  "bytes": 446346,
+  "sha256": "cf54ba33ca59d44582736c111faae16d126412da0b175bdd8aac0bade425e3d7",
+  "parts": [
+    {
+      "name": "combined_episode.csv.xz.part000",
+      "bytes": 65772,
+      "sha256": "e443e96daf7db5a79df0506da0a4c7d4ffbaaf89922c29511aa1485df377a2ff"
+    }
+  ]
+}

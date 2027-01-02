@@ -1,0 +1,9 @@
+{
+  "accounts": 960,
+  "daily_paths": 1393920,
+  "orders": 71550,
+  "max_ledger_error": 0.0,
+  "family_tests": 576,
+  "positive_sim_ci": 0,
+  "benchmark_days": 1697
+}

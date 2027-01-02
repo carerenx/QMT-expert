@@ -1,0 +1,10 @@
+{
+  "windows": 600,
+  "active": 600,
+  "verified_refs": 600,
+  "frozen_seats": 40,
+  "frozen_ref_match": 40,
+  "actions": 6,
+  "unknown_actions": 0,
+  "issues": 0
+}

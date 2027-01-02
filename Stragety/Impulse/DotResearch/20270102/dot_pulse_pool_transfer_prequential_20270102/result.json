@@ -1,0 +1,12 @@
+{
+  "groups": 7,
+  "candidates": 7,
+  "nominal_dates": 19,
+  "common_dates": 15,
+  "complete_paths": 420,
+  "paired_rows": 4116,
+  "prequential_rows": 420,
+  "frozen_rows": 196,
+  "later_rows": 176,
+  "max_baseline_spread": 0.0004800000000000082
+}

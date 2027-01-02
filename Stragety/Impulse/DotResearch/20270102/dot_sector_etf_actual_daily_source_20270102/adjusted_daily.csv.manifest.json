@@ -1,0 +1,32 @@
+{
+  "source": "adjusted_daily.csv",
+  "bytes": 2061468,
+  "sha256": "47b1c53b22076fd440360c358ad1c6963609dd9d5635247820270d8e0f37d0db",
+  "parts": [
+    {
+      "name": "adjusted_daily.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "4a011f3e268bfac0fce14775de19438a2e0b2d6ac28c8d567eb2b59c889b2222"
+    },
+    {
+      "name": "adjusted_daily.csv.xz.part001",
+      "bytes": 110000,
+      "sha256": "9d4619df3db5d56ca44665a7ae3de3bc196d80b061351e5fb73a3e9bf507b4bf"
+    },
+    {
+      "name": "adjusted_daily.csv.xz.part002",
+      "bytes": 110000,
+      "sha256": "571c7bddb5ccc72a76b93fc26e0a65c9f8215f76e746611600751df66bae9946"
+    },
+    {
+      "name": "adjusted_daily.csv.xz.part003",
+      "bytes": 110000,
+      "sha256": "7dfa01ebb679af95d2f9385b581cd32f4d600581baae4d32138ee0a62d936a6f"
+    },
+    {
+      "name": "adjusted_daily.csv.xz.part004",
+      "bytes": 17116,
+      "sha256": "dadf6258768a44821ac1905aeacab424e6a151e04b17dccc57966e2cf3b02f4b"
+    }
+  ]
+}

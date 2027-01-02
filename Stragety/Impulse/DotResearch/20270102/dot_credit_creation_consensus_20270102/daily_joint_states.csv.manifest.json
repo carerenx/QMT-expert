@@ -1,0 +1,22 @@
+{
+  "source": "daily_joint_states.csv",
+  "bytes": 1311107,
+  "sha256": "1c0c485b01629240ed3457e57687f3a76f9c3a47e1ddc4b6ee897f9a585697fd",
+  "parts": [
+    {
+      "name": "daily_joint_states.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "01cd56b93f891fe0f7a638a21a6b7e91ee7c37b20a20d9cad94cf00f73a9f702"
+    },
+    {
+      "name": "daily_joint_states.csv.xz.part001",
+      "bytes": 110000,
+      "sha256": "227914ea7b59e01794be73a7f13cb8f950e7376d39210fce5ddae8bd2c0ff68a"
+    },
+    {
+      "name": "daily_joint_states.csv.xz.part002",
+      "bytes": 40228,
+      "sha256": "447cf5a93dbe33d972f7161751ad8155eb9cefef386d84532de1a0844961a4ed"
+    }
+  ]
+}

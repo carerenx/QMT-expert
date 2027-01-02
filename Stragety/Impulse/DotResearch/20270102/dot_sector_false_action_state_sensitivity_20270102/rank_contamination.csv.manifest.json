@@ -1,0 +1,12 @@
+{
+  "source": "rank_contamination.csv",
+  "bytes": 255358,
+  "sha256": "a8988e9076a352f5faaebd554145a76046fa6e5432897613ae7476892218afd4",
+  "parts": [
+    {
+      "name": "rank_contamination.csv.xz.part000",
+      "bytes": 21668,
+      "sha256": "207fa3fe27ea58e027124e64a91678e6842366c23fec5ec095132acf655807c9"
+    }
+  ]
+}

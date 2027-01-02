@@ -1,0 +1,12 @@
+{
+  "source": "actual_clock_tick_daily.csv",
+  "bytes": 195221,
+  "sha256": "681972e5c12ca46e6e6b386f2d8d6da146213c497323535634555821167a9dbe",
+  "parts": [
+    {
+      "name": "actual_clock_tick_daily.csv.xz.part000",
+      "bytes": 45936,
+      "sha256": "454528f45afe5ead459cac3ec16afafc09dbd86397a0b6f0ee10f110fa81a1e0"
+    }
+  ]
+}

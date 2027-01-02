@@ -1,0 +1,12 @@
+{
+  "source": "primary_orders.csv",
+  "bytes": 532096,
+  "sha256": "66d593c2be73cda3060f24a6b0d3ff0595915325b2e87cdc6aa821ca9eca27f8",
+  "parts": [
+    {
+      "name": "primary_orders.csv.xz.part000",
+      "bytes": 91620,
+      "sha256": "d61093ee71b5c2878b39222f78cba6d56fddb5aef0985ca8333fc5d55c577e66"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+res,mode,period,candidates,dates,settings,max_baseline_spread
+1m,dip,old,8,19,4,0.000373333333333406
+5m,dip,old,15,19,4,0.0
+5m,jump,old,5,22,4,0.0

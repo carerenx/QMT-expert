@@ -1,0 +1,12 @@
+{
+  "days": 1353,
+  "state_counts": {
+    "cash": 971,
+    "dip": 271,
+    "jump": 111
+  },
+  "proof_both_idle": 902,
+  "proof_idle_in_cash": 902,
+  "accounts": 32,
+  "max_ledger": 0.0
+}

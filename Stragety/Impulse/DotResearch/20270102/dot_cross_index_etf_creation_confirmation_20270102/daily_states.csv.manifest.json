@@ -1,0 +1,22 @@
+{
+  "source": "daily_states.csv",
+  "bytes": 1496309,
+  "sha256": "fa6147f98b9582836b80a3d0bfa6c435bed1339a0db0224510bb75e9ec91c83d",
+  "parts": [
+    {
+      "name": "daily_states.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "6da23481290c6b6322325806b83c0c3f7eae65aa0764a3fdafa0800fedb25302"
+    },
+    {
+      "name": "daily_states.csv.xz.part001",
+      "bytes": 110000,
+      "sha256": "9c2578d9eb71dc47fa0705e64c8c4dc1dd5dac464e5483be6b870dbb6e19eefc"
+    },
+    {
+      "name": "daily_states.csv.xz.part002",
+      "bytes": 7344,
+      "sha256": "918b0ec5f01ff8eb9671259e1189964e4f8652762f423b5b86b6e7877126eeb7"
+    }
+  ]
+}

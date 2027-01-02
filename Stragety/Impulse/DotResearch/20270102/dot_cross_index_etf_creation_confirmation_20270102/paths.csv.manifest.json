@@ -1,0 +1,42 @@
+{
+  "source": "paths.csv",
+  "bytes": 28145016,
+  "sha256": "55e271b00bf92d62b606e3f1a11664e2f31cceab4894f39802a31ce32f8c775d",
+  "parts": [
+    {
+      "name": "paths.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "a2f6def660e30d078a4fe02cfa118709bd65847ea3b4e7298142a62d4255847d"
+    },
+    {
+      "name": "paths.csv.xz.part001",
+      "bytes": 110000,
+      "sha256": "c3702a2cf4c7d439f7b93524b3149a42350f97085743bc72b0f2637c7ea405fd"
+    },
+    {
+      "name": "paths.csv.xz.part002",
+      "bytes": 110000,
+      "sha256": "52708cdfaf0c306d7003676d474f8c89d1ab75cdd7873ae020c42c3313597262"
+    },
+    {
+      "name": "paths.csv.xz.part003",
+      "bytes": 110000,
+      "sha256": "28452ab9f0ffd5268c19e790e86414e77e417ee9eb69317f491f58b9ac4e6044"
+    },
+    {
+      "name": "paths.csv.xz.part004",
+      "bytes": 110000,
+      "sha256": "a7481693cb8c209c8cac9e149bc3da0a80b183c1e5ad72b8a8423b284a9decdb"
+    },
+    {
+      "name": "paths.csv.xz.part005",
+      "bytes": 110000,
+      "sha256": "021701ef9004fec5413b341eec9cec474b5201f24cbd94f5c241714f9437b1d8"
+    },
+    {
+      "name": "paths.csv.xz.part006",
+      "bytes": 109764,
+      "sha256": "f00f75ff189f1fdd069c72de38cbcbf09aaea9bf7e321469237f25816768e180"
+    }
+  ]
+}

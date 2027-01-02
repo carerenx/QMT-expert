@@ -1,0 +1,10 @@
+{
+  "code": "002281",
+  "ex": "2026-11-19",
+  "payment": "2026-11-19",
+  "gross": 0.37,
+  "virtual": 0.37,
+  "split": 1.0,
+  "source": "https://static.cninfo.com.cn/finalpage/2026-11-11/1225665597.PDF",
+  "note": "Issuer2026-069, record11/18, exclude repurchased0, cash .37; signal-day before any new holding, no entitlement."
+}

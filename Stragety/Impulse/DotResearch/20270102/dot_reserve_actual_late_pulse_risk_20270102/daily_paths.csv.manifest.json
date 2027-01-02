@@ -1,0 +1,12 @@
+{
+  "source": "daily_paths.csv",
+  "bytes": 475369,
+  "sha256": "8d2fd55bef4f4210c73640ed4361c1f9dd94bbd673a3311286119a0298c3b6b4",
+  "parts": [
+    {
+      "name": "daily_paths.csv.xz.part000",
+      "bytes": 29792,
+      "sha256": "a8cbb937d74a36aefeccb4f1b2aa756935bebf1d27a7bd47e791f1f67fc0ee9f"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+date,group,mode,downloaded_seats,quality_seats,fully_verified,scheduled_verified,scheduled_tick_verified,missing,nontrading_days,reasons
+2020-02-07,hs300,dip,2,0,False,False,False,3,0,sz.002411:not downloaded;sz.002739:not downloaded;sh.601808:audit;sh.601698:audit;sh.600637:not downloaded
+2020-02-07,zz500,dip,0,0,False,False,False,5,0,sz.002385:not downloaded;sh.603888:not downloaded;sz.000998:not downloaded;sh.600699:not downloaded;sz.002280:not downloaded
+2020-03-04,hs300,jump,3,0,False,False,False,2,0,sh.601698:audit;sh.600438:not downloaded;sh.600588:audit;sz.000938:not downloaded;sz.002460:audit
+2020-03-04,zz500,jump,1,0,False,False,False,4,0,sz.002544:not downloaded;sz.000021:audit;sh.600804:not downloaded;sz.000636:not downloaded;sz.002385:not downloaded
+2020-03-16,hs300,dip,1,0,False,False,False,4,0,sh.601236:not downloaded;sh.600703:not downloaded;sz.000100:not downloaded;sz.002456:not downloaded;sh.600183:audit
+2020-03-16,zz500,dip,1,0,False,False,False,4,0,sz.002503:not downloaded;sz.002056:not downloaded;sz.000158:not downloaded;sz.000636:not downloaded;sz.000021:audit
+2020-04-07,hs300,jump,4,0,False,False,False,1,0,sh.600522:audit;sh.600498:audit;sh.600487:audit;sh.600299:not downloaded;sz.002607:audit
+2020-04-07,zz500,jump,1,0,False,False,False,4,0,sz.002093:not downloaded;sh.600216:not downloaded;sh.600026:audit;sz.002075:not downloaded;sz.002375:not downloaded
+2020-04-30,hs300,jump,3,0,False,False,False,2,0,sz.002938:audit;sz.002411:not downloaded;sh.601698:audit;sh.600118:audit;sh.601899:not downloaded
+2020-04-30,zz500,jump,1,0,False,False,False,4,0,sh.600079:not downloaded;sz.002603:not downloaded;sh.600511:not downloaded;sh.600126:audit;sz.002075:not downloaded
+2020-06-02,hs300,jump,3,0,False,False,False,2,0,sh.601236:not downloaded;sz.002468:not downloaded;sh.603019:audit;sz.002607:audit;sh.601808:audit
+2020-06-02,zz500,jump,2,0,False,False,False,3,0,sh.600859:not downloaded;sh.603317:not downloaded;sh.600143:audit;sz.002946:not downloaded;sh.600584:audit
+2020-07-02,hs300,jump,2,0,False,False,False,3,0,sh.600233:audit;sz.002153:not downloaded;sz.002352:not downloaded;sz.002466:audit;sz.002555:not downloaded
+2020-07-02,zz500,jump,0,0,False,False,False,5,0,sz.000959:not downloaded;sh.600415:not downloaded;sh.600037:not downloaded;sh.600521:not downloaded;sz.002382:not downloaded
+2020-07-08,hs300,jump,1,0,False,False,False,4,0,sz.002153:not downloaded;sz.002773:not downloaded;sz.002555:not downloaded;sz.002007:not downloaded;sz.002475:audit
+2020-07-08,zz500,jump,1,0,False,False,False,4,0,sh.600859:not downloaded;sz.000959:not downloaded;sh.600884:audit;sh.600282:not downloaded;sz.002030:not downloaded
+2020-07-20,hs300,dip,0,0,False,False,False,5,0,sh.601788:not downloaded;sh.601878:not downloaded;sz.002129:not downloaded;sh.601628:not downloaded;sz.002958:not downloaded
+2020-07-20,zz500,dip,0,0,False,False,False,5,0,sh.600827:not downloaded;sz.000501:not downloaded;sz.000564:not downloaded;sh.600859:not downloaded;sh.600415:not downloaded
+2020-08-17,hs300,jump,2,0,False,False,False,3,0,sh.601216:audit;sh.600196:not downloaded;sh.601108:not downloaded;sh.600438:not downloaded;sz.002241:audit
+2020-08-17,zz500,jump,0,0,False,False,False,5,0,sz.002625:not downloaded;sz.002030:not downloaded;sz.002285:not downloaded;sz.002946:not downloaded;sh.600161:not downloaded
+2020-08-25,hs300,jump,1,0,False,False,False,4,0,sh.601216:audit;sh.600893:not downloaded;sh.600690:not downloaded;sh.601066:not downloaded;sh.600085:not downloaded
+2020-08-25,zz500,jump,0,0,False,False,False,5,0,sz.002625:not downloaded;sz.002506:not downloaded;sz.002081:not downloaded;sh.601969:not downloaded;sh.603486:not downloaded
+2020-08-31,hs300,jump,0,0,False,False,False,5,0,sh.600893:not downloaded;sh.600038:not downloaded;sh.600690:not downloaded;sh.600926:not downloaded;sh.601336:not downloaded
+2020-08-31,zz500,jump,1,0,False,False,False,4,0,sz.002506:not downloaded;sh.600316:not downloaded;sz.002081:not downloaded;sz.000738:not downloaded;sh.601689:audit
+2020-09-11,hs300,dip,3,0,False,False,False,2,0,sh.601216:audit;sh.603156:audit;sh.600118:audit;sh.601628:not downloaded;sz.002027:not downloaded
+2020-09-11,zz500,dip,0,0,False,False,False,5,0,sh.600158:not downloaded;sh.600291:not downloaded;sh.600823:not downloaded;sz.002625:not downloaded;sz.002506:not downloaded
+2020-10-12,hs300,jump,1,0,False,False,False,4,0,sh.601633:not downloaded;sz.000625:not downloaded;sz.002938:audit;sz.002601:not downloaded;sh.600660:not downloaded
+2020-10-12,zz500,jump,0,0,False,False,False,5,0,sh.600515:not downloaded;sz.002285:not downloaded;sz.002390:not downloaded;sz.002056:not downloaded;sh.601717:not downloaded
+2020-11-05,hs300,jump,0,0,False,False,False,5,0,sh.601633:not downloaded;sz.000625:not downloaded;sz.000786:not downloaded;sz.000001:not downloaded;sz.002027:not downloaded
+2020-11-05,zz500,jump,1,0,False,False,False,4,0,sh.600166:not downloaded;sh.601865:not downloaded;sz.002407:audit;sz.000690:not downloaded;sh.603486:not downloaded
+2022-02-08,hs300,dip,1,0,False,False,False,4,0,sh.601669:not downloaded;sh.600011:not downloaded;sh.601865:not downloaded;sh.600085:not downloaded;sz.002466:audit
+2022-02-08,zz500,dip,0,0,False,False,False,5,0,sz.002603:not downloaded;sz.000537:not downloaded;sz.002815:not downloaded;sh.600765:not downloaded;sz.000778:not downloaded
+2022-04-22,hs300,dip,0,0,False,False,False,5,0,sh.601155:not downloaded;sh.600606:not downloaded;sz.002568:not downloaded;sh.601696:not downloaded;sh.600196:not downloaded
+2022-04-22,zz500,dip,0,0,False,False,False,5,0,sh.600657:not downloaded;sz.002603:not downloaded;sh.600056:not downloaded;sh.600062:not downloaded;sz.002424:not downloaded
+2022-07-18,hs300,dip,2,2,False,False,False,3,0,sz.000625:not downloaded;sz.002074:not downloaded;sh.601238:not downloaded
+2022-07-18,zz500,dip,1,1,False,False,False,4,0,sz.000629:not downloaded;sh.600348:not downloaded;sz.002056:not downloaded;sh.600259:not downloaded
+2023-07-27,hs300,jump,1,1,False,False,False,4,0,sz.002236:not downloaded;sh.600188:not downloaded;sz.000625:not downloaded;sh.600426:not downloaded
+2023-07-27,zz500,jump,1,1,False,False,False,4,0,sz.000988:not downloaded;sh.600699:not downloaded;sh.603596:not downloaded;sz.000581:not downloaded
+2023-08-14,hs300,dip,3,1,False,False,False,2,0,sh.601236:not downloaded;sz.000977:audit;sh.601138:audit;sz.000625:not downloaded
+2023-08-14,zz500,dip,1,1,False,False,False,4,0,sh.601136:not downloaded;sh.603000:not downloaded;sh.600095:not downloaded;sz.000988:not downloaded
+2023-10-20,hs300,dip,3,0,False,False,False,2,0,sz.000977:audit;sz.002241:audit;sh.600732:audit;sh.601633:not downloaded;sz.002714:not downloaded
+2023-10-20,zz500,dip,1,1,False,False,False,4,0,sh.600155:not downloaded;sz.002192:not downloaded;sh.603160:not downloaded;sh.600418:not downloaded
+2023-12-05,hs300,dip,1,1,False,False,False,4,0,sz.000625:not downloaded;sh.601901:not downloaded;sz.000800:not downloaded;sh.600383:not downloaded
+2023-12-05,zz500,dip,1,1,False,False,False,4,0,sz.002195:not downloaded;sh.600895:not downloaded;sh.600418:not downloaded;sh.600667:not downloaded
+2024-01-15,hs300,dip,3,3,False,False,False,2,0,sz.002555:not downloaded;sh.603806:not downloaded
+2024-01-15,zz500,dip,1,1,False,False,False,4,0,sz.002517:not downloaded;sz.002518:not downloaded;sz.002850:not downloaded;sh.600764:not downloaded
+2024-02-07,hs300,jump,2,2,False,False,False,3,0,sh.603259:not downloaded;sh.603806:not downloaded;sz.002129:not downloaded
+2024-02-07,zz500,jump,1,0,False,False,False,4,0,sz.002670:audit;sh.601156:not downloaded;sh.600095:not downloaded;sz.002056:not downloaded;sz.002463:not downloaded
+2024-02-23,hs300,jump,1,1,False,False,False,4,0,sh.601800:not downloaded;sh.601857:not downloaded;sh.601186:not downloaded;sh.601898:not downloaded
+2024-02-23,zz500,jump,1,1,False,False,False,4,0,sz.002423:not downloaded;sh.600373:not downloaded;sh.600970:not downloaded;sh.601928:not downloaded
+2024-04-30,hs300,jump,1,1,False,False,False,4,0,sh.600547:not downloaded;sz.000425:not downloaded;sh.601857:not downloaded;sz.000157:not downloaded
+2024-04-30,zz500,jump,1,0,False,False,False,4,0,sh.600988:not downloaded;sh.601179:audit;sh.600066:not downloaded;sz.000933:not downloaded;sh.603026:not downloaded
+2024-09-13,hs300,dip,3,2,False,False,False,2,0,sz.002410:not downloaded;sz.002460:audit;sz.000999:not downloaded
+2024-09-13,zz500,dip,3,2,False,False,False,2,0,sh.603883:not downloaded;sz.002261:audit;sh.603826:not downloaded
+2024-10-21,hs300,dip,4,4,False,False,False,1,0,sz.002410:not downloaded
+2024-10-21,zz500,dip,3,3,False,False,False,2,0,sz.000750:not downloaded;sh.603883:not downloaded
+2024-11-21,hs300,dip,5,5,True,True,True,0,0,
+2024-11-21,zz500,dip,5,4,False,False,False,0,0,sh.601828:audit
+2025-01-06,hs300,dip,5,4,False,False,False,0,0,sh.603296:audit
+2025-01-06,zz500,dip,5,5,True,True,True,0,0,
+2025-02-10,hs300,jump,5,3,False,False,False,0,0,sz.002050:audit;sh.601100:audit
+2025-02-10,zz500,jump,5,4,False,False,False,0,0,sz.002472:audit
+2025-03-18,hs300,jump,5,1,False,False,False,0,0,sz.002709:audit;sh.603799:audit;sz.002422:audit;sh.601100:audit
+2025-03-18,zz500,jump,5,4,False,False,False,0,0,sz.002025:audit
+2025-04-07,hs300,dip,5,5,True,True,True,0,0,
+2025-04-07,zz500,dip,5,4,False,False,False,0,0,sh.603688:audit
+2025-08-25,hs300,jump,5,5,True,True,True,0,0,
+2025-08-25,zz500,jump,5,5,True,True,True,0,0,
+2025-09-01,hs300,jump,5,4,False,False,False,0,0,sh.603993:audit
+2025-09-01,zz500,jump,5,5,True,True,True,0,0,
+2025-09-12,hs300,jump,5,5,True,True,True,0,0,
+2025-09-12,zz500,jump,5,5,True,True,True,0,0,
+2025-10-27,hs300,jump,5,5,True,True,True,0,0,
+2025-10-27,zz500,jump,5,5,True,True,True,0,0,
+2025-11-24,hs300,dip,5,5,True,True,True,0,0,
+2025-11-24,zz500,dip,5,5,True,True,True,0,0,
+2026-01-07,hs300,jump,5,3,False,False,False,0,0,sh.600115:audit;sh.601698:audit
+2026-01-07,zz500,jump,5,4,False,False,True,0,0,sh.600487:audit
+2026-03-24,hs300,dip,5,2,False,False,False,0,0,sh.600026:audit;sh.600875:audit;sh.601808:audit
+2026-03-24,zz500,dip,5,5,True,True,True,0,0,
+2026-05-06,hs300,jump,5,3,False,False,False,0,0,sz.002475:audit;sz.002466:audit
+2026-05-06,zz500,jump,5,2,False,False,True,0,0,sz.000967:audit;sz.002273:audit;sz.000703:audit
+2026-05-26,hs300,jump,5,4,False,False,False,0,0,sz.000338:audit
+2026-05-26,zz500,jump,5,4,False,False,True,0,0,sz.002156:audit
+2026-06-09,hs300,dip,5,5,True,True,True,0,0,
+2026-06-09,zz500,dip,5,4,False,False,False,0,0,sz.000539:audit
+2026-07-09,hs300,dip,5,5,True,True,True,0,0,
+2026-07-09,zz500,dip,5,4,False,False,True,0,0,sz.002407:audit

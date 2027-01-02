@@ -1,0 +1,58 @@
+[
+  {
+    "name": "historical_daily_2020.parquet",
+    "rows": 62694,
+    "codes": 258,
+    "source_bytes": 40433021,
+    "sha": "cd86e767fe1b2beb1abab2c7f3847e1675d4bfcfd8777b5387901630212591cf",
+    "url": "https://huggingface.co/datasets/panxy1019/qtrade/resolve/382b312d486153a9ae89aefcbd25e1d3c0204f8e/data/historical_daily/historical_daily_2020.parquet"
+  },
+  {
+    "name": "historical_daily_2021.parquet",
+    "rows": 62694,
+    "codes": 258,
+    "source_bytes": 44958861,
+    "sha": "16403f5f71f5ea13fb46fed30207e6c4b48564f01b9613669ac528f3c93ef603",
+    "url": "https://huggingface.co/datasets/panxy1019/qtrade/resolve/382b312d486153a9ae89aefcbd25e1d3c0204f8e/data/historical_daily/historical_daily_2021.parquet"
+  },
+  {
+    "name": "historical_daily_2022.parquet",
+    "rows": 62436,
+    "codes": 258,
+    "source_bytes": 48684650,
+    "sha": "c967b7c93d7b81a74c18de949b296fd42752a210e27fa5fe8c07cd01ef8bfafe",
+    "url": "https://huggingface.co/datasets/panxy1019/qtrade/resolve/382b312d486153a9ae89aefcbd25e1d3c0204f8e/data/historical_daily/historical_daily_2022.parquet"
+  },
+  {
+    "name": "historical_daily_2023.parquet",
+    "rows": 62436,
+    "codes": 258,
+    "source_bytes": 50286082,
+    "sha": "d14e469a7500547b20d41e99c8c7f66af74ee75f1461d8f2ea68b88ecbcf09af",
+    "url": "https://huggingface.co/datasets/panxy1019/qtrade/resolve/382b312d486153a9ae89aefcbd25e1d3c0204f8e/data/historical_daily/historical_daily_2023.parquet"
+  },
+  {
+    "name": "historical_daily_2024.parquet",
+    "rows": 62436,
+    "codes": 258,
+    "source_bytes": 52949555,
+    "sha": "479b6da156827dc8a52654e19b17037b0831b7ae3c0596a5eb38a2ec274df500",
+    "url": "https://huggingface.co/datasets/panxy1019/qtrade/resolve/382b312d486153a9ae89aefcbd25e1d3c0204f8e/data/historical_daily/historical_daily_2024.parquet"
+  },
+  {
+    "name": "historical_daily_2025.parquet",
+    "rows": 62694,
+    "codes": 258,
+    "source_bytes": 53860276,
+    "sha": "8a08fb21230c81e5615da3115064a0a8225db0ce2f8e36dc8f592f04adb807c0",
+    "url": "https://huggingface.co/datasets/panxy1019/qtrade/resolve/382b312d486153a9ae89aefcbd25e1d3c0204f8e/data/historical_daily/historical_daily_2025.parquet"
+  },
+  {
+    "name": "historical_daily_2026.parquet",
+    "rows": 54954,
+    "codes": 258,
+    "source_bytes": 49743709,
+    "sha": "683b179b29b0f615da4a01e5b491109a8b1bd14f0c63c2f9dcea48ea66b9265d",
+    "url": "https://huggingface.co/datasets/panxy1019/qtrade/resolve/382b312d486153a9ae89aefcbd25e1d3c0204f8e/data/historical_daily/historical_daily_2026.parquet"
+  }
+]

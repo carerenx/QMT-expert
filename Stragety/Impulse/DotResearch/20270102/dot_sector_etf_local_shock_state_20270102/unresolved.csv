@@ -1,0 +1,4 @@
+group,date,entry,exit,h,clock,scope,missing
+six,2021-03-25,2021-03-26,2021-04-14,12,9,unrestricted,['512480']
+A,2021-03-25,2021-03-26,2021-04-14,12,9,unrestricted,['512480']
+B,2021-04-12,2021-04-13,2021-05-14,20,0,unrestricted,['512690']

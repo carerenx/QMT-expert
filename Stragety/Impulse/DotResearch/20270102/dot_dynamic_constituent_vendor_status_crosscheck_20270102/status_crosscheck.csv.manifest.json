@@ -1,0 +1,17 @@
+{
+  "source": "status_crosscheck.csv",
+  "bytes": 1265528,
+  "sha256": "33aa3e9a97c36b92b201b26725418ec263c3aa14dd0d90e5218efef6cdd90bd1",
+  "parts": [
+    {
+      "name": "status_crosscheck.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "3f7536b2c93fa8f70a3cfd0990e4034e078dda7d93b98ab9488c1d81e1e679fe"
+    },
+    {
+      "name": "status_crosscheck.csv.xz.part001",
+      "bytes": 99692,
+      "sha256": "ea48d314a849cb8fa33a09c258544a0c7096712ac681b0719705920994888ca8"
+    }
+  ]
+}

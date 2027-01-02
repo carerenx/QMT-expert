@@ -1,0 +1,12 @@
+{
+  "source": "cross_scale_pairs.csv",
+  "bytes": 758779,
+  "sha256": "a80ea0e0860009f3255518aea7f70b8a821ee15dd02fb8df736c7a946558cd31",
+  "parts": [
+    {
+      "name": "cross_scale_pairs.csv.xz.part000",
+      "bytes": 30592,
+      "sha256": "966666976cff38344faba7e1161eb5f83a2abd468567fa823a737be5aa52272a"
+    }
+  ]
+}

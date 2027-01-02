@@ -1,0 +1,13 @@
+{
+  "codes": 3,
+  "rows": 5091,
+  "coverage": {
+    "159915": 1697,
+    "159919": 1697,
+    "159922": 1697
+  },
+  "expected_days": 1697,
+  "missing": 0,
+  "pages": 390,
+  "source_sha": "07a148e345543a16c4f9a874df89723872f42f724d51b62eb92ab72432faa6a6"
+}

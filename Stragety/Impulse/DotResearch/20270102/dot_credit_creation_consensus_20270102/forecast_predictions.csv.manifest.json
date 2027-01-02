@@ -1,0 +1,72 @@
+{
+  "source": "forecast_predictions.csv",
+  "bytes": 9955401,
+  "sha256": "e74a7d18ce79e483df0e43df1cde3da6991738c6ffbc6abcbb19a7111cf11f6c",
+  "parts": [
+    {
+      "name": "forecast_predictions.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "a75529308d305e579cfdcdf63ac8b0cf6964a989058fb348e20c9cace00f4a01"
+    },
+    {
+      "name": "forecast_predictions.csv.xz.part001",
+      "bytes": 110000,
+      "sha256": "f0718db80378a2426a3d90f401446a5daa7119b2defd717f99df22891c2023e3"
+    },
+    {
+      "name": "forecast_predictions.csv.xz.part002",
+      "bytes": 110000,
+      "sha256": "2f6577b5ec4e3190d26596bc48dbbe18795146a217a68dd1b20fbfed8f94a72c"
+    },
+    {
+      "name": "forecast_predictions.csv.xz.part003",
+      "bytes": 110000,
+      "sha256": "7c0c8737e098c23f186a7f7cb9b9b8b6d53a046acf1f6e347dcfa3cf44f6954d"
+    },
+    {
+      "name": "forecast_predictions.csv.xz.part004",
+      "bytes": 110000,
+      "sha256": "f044eacec378223f4a84ab044bf3c21782dbfe24c8c230c1ac6a452b9addeedc"
+    },
+    {
+      "name": "forecast_predictions.csv.xz.part005",
+      "bytes": 110000,
+      "sha256": "0568581d6a8dda6f93d40148f56ceea72c68ad94432f9c00dd789eb23d648df1"
+    },
+    {
+      "name": "forecast_predictions.csv.xz.part006",
+      "bytes": 110000,
+      "sha256": "ee94a5eefe705da14896b6ed9777c6d5b35a1a125e0645eba76f7abf3a7f62c3"
+    },
+    {
+      "name": "forecast_predictions.csv.xz.part007",
+      "bytes": 110000,
+      "sha256": "f5df8d6fc92c3374cfa1e1ccca2d1c9a74fa31dcf691c8b2e3248f5dac6d3bf4"
+    },
+    {
+      "name": "forecast_predictions.csv.xz.part008",
+      "bytes": 110000,
+      "sha256": "0259c0acb1229d142cc106ea28ec608d1040cd9c2bbc2c0682efec0b4bcb3b5b"
+    },
+    {
+      "name": "forecast_predictions.csv.xz.part009",
+      "bytes": 110000,
+      "sha256": "7439763e3eb8ea78eb9662261ba92af16c78ab858e03967af1ffe14c18733afd"
+    },
+    {
+      "name": "forecast_predictions.csv.xz.part010",
+      "bytes": 110000,
+      "sha256": "ae7e0b5dab5e731f8beaf46d96b104075bdcee396fe0959ccb1c5b07516e5bf6"
+    },
+    {
+      "name": "forecast_predictions.csv.xz.part011",
+      "bytes": 110000,
+      "sha256": "a3f560bdb283ed416d1a96aa81730958c6ba42a4765eb2d9c8a8ebf62324bff9"
+    },
+    {
+      "name": "forecast_predictions.csv.xz.part012",
+      "bytes": 984,
+      "sha256": "05b3054c6282e6e0a5b3a7e0b34f3caa738f3c0c7c4aa429438f5528291c8f05"
+    }
+  ]
+}

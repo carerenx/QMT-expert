@@ -1,0 +1,17 @@
+{
+  "source": "same_date_equal_pairs.csv",
+  "bytes": 3021962,
+  "sha256": "89d15ae9cbc185a87e73a5b54d03780ba5ff1e0890dbec5b908e43692538bbb7",
+  "parts": [
+    {
+      "name": "same_date_equal_pairs.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "e63dedb1cfac03fbbf7d93f0f12ca76a80c6dc155df7ddd90000c12173fb718c"
+    },
+    {
+      "name": "same_date_equal_pairs.csv.xz.part001",
+      "bytes": 34248,
+      "sha256": "58c08ccbb0b682b57ae4c7b42ad8d148b29260dc3760c0b27f8c09880861fcaf"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "source": "paired_native_episodes.csv",
+  "bytes": 341133,
+  "sha256": "200254581dc923abc4575a36ec988d70bfa45986847c3d42642c1e9d3b189fb5",
+  "parts": [
+    {
+      "name": "paired_native_episodes.csv.xz.part000",
+      "bytes": 26528,
+      "sha256": "06a3f4657bf570e1f587513b9311dd2525adf815322b2a43ff64887bf61724a9"
+    }
+  ]
+}

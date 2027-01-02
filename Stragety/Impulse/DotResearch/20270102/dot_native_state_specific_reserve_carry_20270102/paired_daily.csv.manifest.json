@@ -1,0 +1,42 @@
+{
+  "source": "paired_daily.csv",
+  "bytes": 5885050,
+  "sha256": "79d033d1f0685846c8d8a5a76d7b72f3faafa1bc6f45db3f5cd5002f690780df",
+  "parts": [
+    {
+      "name": "paired_daily.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "f9dc74421ba56eea7da143cb5122c9ae9f8b7f3a5a47bcf6a12fe0955938e6b9"
+    },
+    {
+      "name": "paired_daily.csv.xz.part001",
+      "bytes": 110000,
+      "sha256": "f840764168e1c8ef7edb7342e5ca3e76472e82cbd0b4bdb65f9c7fdd040f29fe"
+    },
+    {
+      "name": "paired_daily.csv.xz.part002",
+      "bytes": 110000,
+      "sha256": "7a5e4b59766cec1382410e742e04379fa089d6e80055b50b469522a2178c501d"
+    },
+    {
+      "name": "paired_daily.csv.xz.part003",
+      "bytes": 110000,
+      "sha256": "e2652765e612af000b8a20cd6b294ed21c55d6edba5ee84d20fe4d31c1c31c91"
+    },
+    {
+      "name": "paired_daily.csv.xz.part004",
+      "bytes": 110000,
+      "sha256": "6c3d12d92b8adc609a8ee2f7d61acedddd50955738276d3491d25b4a93dc7981"
+    },
+    {
+      "name": "paired_daily.csv.xz.part005",
+      "bytes": 110000,
+      "sha256": "c8796acafbef521ca930f8a27d7ed6d326baffa5931b96dad3719e6fdc05d5b7"
+    },
+    {
+      "name": "paired_daily.csv.xz.part006",
+      "bytes": 26444,
+      "sha256": "752f2c9de194425576dd9d0c9b36527867783324ff088ccfcc132de401094f0f"
+    }
+  ]
+}

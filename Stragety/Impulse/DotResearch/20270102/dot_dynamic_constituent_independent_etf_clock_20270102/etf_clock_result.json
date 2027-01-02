@@ -1,0 +1,9 @@
+{
+  "source_url": "https://huggingface.co/datasets/neigezhu/china-etf-1min-ohlcv/resolve/4b7e48c1e8265cc7d25baee55879dd5bbb24f74d/data/etf_1m/SH/510300.parquet",
+  "source_sha": "a1503d8f91ef6f47524799b7126f30a7e3cbf3f2622cd813429cb7680eb112ec",
+  "complete_days": 1608,
+  "exact_daily": 1608,
+  "events": 44,
+  "mode_match": 44,
+  "confirm_match": 44
+}

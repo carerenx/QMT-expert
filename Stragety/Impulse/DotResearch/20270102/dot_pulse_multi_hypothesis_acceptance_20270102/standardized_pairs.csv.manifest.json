@@ -1,0 +1,12 @@
+{
+  "source": "standardized_pairs.csv",
+  "bytes": 440947,
+  "sha256": "587bcbcb4cc2cf74423074d4c497ef450a0bbd869605a7ebecb0c798f08b3324",
+  "parts": [
+    {
+      "name": "standardized_pairs.csv.xz.part000",
+      "bytes": 44396,
+      "sha256": "c2dd05c218823c8f1c51eb7e372175634c550fceeca70980e043132d7732453e"
+    }
+  ]
+}

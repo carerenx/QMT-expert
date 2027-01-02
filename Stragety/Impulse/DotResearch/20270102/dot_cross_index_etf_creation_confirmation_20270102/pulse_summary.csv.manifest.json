@@ -1,0 +1,12 @@
+{
+  "source": "pulse_summary.csv",
+  "bytes": 380718,
+  "sha256": "1260257ca0e2812911f331abb89e530e72f6c2531707eac86de9e94a2ef24224",
+  "parts": [
+    {
+      "name": "pulse_summary.csv.xz.part000",
+      "bytes": 38948,
+      "sha256": "08556e82d0bf3ef102b2854c3860b5b27e24b5adc643f0a85810d08dcd4bd9f1"
+    }
+  ]
+}

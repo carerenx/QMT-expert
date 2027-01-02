@@ -1,0 +1,10 @@
+{
+  "paired_rows": 2732,
+  "sources": 6,
+  "family_panels": 20,
+  "tests": 165,
+  "min_adjusted_p": 0.10422260190383208,
+  "simultaneous_positive": 0,
+  "max_baseline_spread": 0.000373333333333406,
+  "prequential_rows": 256
+}

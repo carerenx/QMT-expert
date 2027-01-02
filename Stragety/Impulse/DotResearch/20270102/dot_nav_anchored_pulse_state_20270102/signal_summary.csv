@@ -1,0 +1,5 @@
+kind,lag,days,raw_direction_diff,raw_clock_reconstruction_failures,state_clock_diff,old_fresh,new_fresh,old_dip,new_dip,old_jump,new_jump,max_abs_short,max_abs_long,nav_close_diff
+exact2020,1,223,4,0.0,24.0,16.0,18.0,4.0,4.0,12.0,14.0,0.019559625512482366,0.02223086093810278,
+exact2020,2,223,7,0.0,25.0,16.0,17.0,4.0,4.0,12.0,13.0,0.016434495230841735,0.022057230182159326,
+close_proxy,1,1665,21,,,,,,,,,0.03471374752486778,0.042149154655052534,24.0
+close_proxy,2,1665,18,,,,,,,,,0.020978333296328033,0.038937204491673816,24.0

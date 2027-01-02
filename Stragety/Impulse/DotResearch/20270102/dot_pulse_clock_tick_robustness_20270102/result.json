@@ -1,0 +1,16 @@
+{
+  "source_days": 1694,
+  "decision_days": 1684,
+  "raw_dip": 129,
+  "raw_jump": 103,
+  "float_decimal_diff": 0,
+  "one_tick_ambiguous": 11,
+  "two_tick_ambiguous": 17,
+  "bar_range_ambiguous": 20,
+  "exact_cross_endpoints": 63,
+  "cross_pairs": 75,
+  "actual_event_dates": 80,
+  "actual_one_tick_dates": 4,
+  "actual_bar_range_dates": 7,
+  "missing_event_rows": 0
+}

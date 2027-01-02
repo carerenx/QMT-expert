@@ -1,0 +1,12 @@
+{
+  "source": "family_tests.csv",
+  "bytes": 215107,
+  "sha256": "818c23dc0645308612830313eb4b431cddc325197d725ce8d02ad5e2a837e965",
+  "parts": [
+    {
+      "name": "family_tests.csv.xz.part000",
+      "bytes": 28956,
+      "sha256": "de6fc7a05036b123294b434c995ea9f92583781411038de197dc608f478c05a7"
+    }
+  ]
+}

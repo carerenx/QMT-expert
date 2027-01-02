@@ -1,0 +1,8 @@
+file,rows,exact_equal
+summary.csv,2772,True
+daily_states.csv,2845,True
+pulse_paired.csv,360,True
+family_tests.csv,1512,True
+pulse_summary.csv,756,True
+paths.csv,54824,True
+block_ci.csv,2420,True

@@ -1,0 +1,9 @@
+{
+  "candidates": 28,
+  "scenarios": 840,
+  "positive_all_settings": 8,
+  "trim3_all_positive": 1,
+  "risk_all_improve": 24,
+  "family_positive": 0,
+  "source_sha": "587bcbcb4cc2cf74423074d4c497ef450a0bbd869605a7ebecb0c798f08b3324"
+}

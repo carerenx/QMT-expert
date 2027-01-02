@@ -1,0 +1,58 @@
+{
+  "research/dot_dynamic_constituent_independent_hf_20270102/download.py": {
+    "sha256": "4991c2616dcc13add934a17e1d4020a53adfcdce8f18035ebc721e7baf89ab30",
+    "bytes": 5943
+  },
+  "research/dot_dynamic_constituent_independent_hf_20270102/daily_reference.py": {
+    "sha256": "756eb8d30f94099aba973ab47a4610c13139e73815df20158be676b3e5925688",
+    "bytes": 6161
+  },
+  "research/dot_dynamic_constituent_independent_hf_20270102/status_audit.py": {
+    "sha256": "6cb733bd816f345a6143d8ebd7741610941124db4e60064be05a8c5f429c29e9",
+    "bytes": 2549
+  },
+  "research/dot_dynamic_constituent_independent_hf_20270102/hf_audit.py": {
+    "sha256": "5a33bc215336f37feee658c60da3317f59bb6f1ab4d48443801e0e2c6adbf699",
+    "bytes": 7107
+  },
+  "research/dot_dynamic_constituent_independent_execution_20270102/study.py": {
+    "sha256": "915394b9c57354dbf659fbe9b33ba4ff3ecb2c9f75d3e656e6858c7278a25919",
+    "bytes": 12727
+  },
+  "checkpoint/result.json": {
+    "sha256": "daf7a395d53f8c3628a1481fc1f7d743c0648a0636bf80cb89b80bf32f3906e4",
+    "bytes": 176
+  },
+  "checkpoint/rounds.csv": {
+    "sha256": "3959178dec0df9c0c75e4125d1440b14d36c38c822bfac6673cd23ea0a8c22bc",
+    "bytes": 30867
+  },
+  "checkpoint/native_same_date_pairs.csv": {
+    "sha256": "39f998aa8b8985c06c457b6dd8999c8c5cef91e96c2d7a3959cb00e8434025cb",
+    "bytes": 9053
+  },
+  "checkpoint/eligibility.csv": {
+    "sha256": "875ab271962f303e1114c77721d07c884aa802ddb1a5ad914923f61b51f7726a",
+    "bytes": 21413
+  },
+  "checkpoint/ledger_checks.csv": {
+    "sha256": "9fc1f7e57d1b8a174893cdc2da718f4bfdaa849342f7afdf87e31324a5e8fa9d",
+    "bytes": 11452
+  },
+  "checkpoint/hf_audit_result.json": {
+    "sha256": "62f08dac23fd3e6a3500c29c01a362fd1203dd64fc3c83e3a708495b8801d780",
+    "bytes": 398
+  },
+  "checkpoint/hf_group_audit.csv": {
+    "sha256": "fc0a153e439c78980f5f77886c8c9d6bb29846cb2643a7e65acc8010b98366ac",
+    "bytes": 13446
+  },
+  "checkpoint/hf_signal_crosscheck.csv": {
+    "sha256": "03faee8d7e0c609afad8bfd52bc6eb030914f65454cb796ad83b696f28b49601",
+    "bytes": 10315
+  },
+  "checkpoint/hf_daily_audit.csv": {
+    "sha256": "c3085fa034c780d54535cbafe54bcb213c53732d377ad27dd4eeea073887f053",
+    "bytes": 145624
+  }
+}

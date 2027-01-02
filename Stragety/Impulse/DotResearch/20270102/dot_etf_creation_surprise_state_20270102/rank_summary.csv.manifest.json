@@ -1,0 +1,12 @@
+{
+  "source": "rank_summary.csv",
+  "bytes": 128397,
+  "sha256": "f88f94978ca10c455e964f3a290b9d7a53d027f54175543a41c7f03cf9ab1457",
+  "parts": [
+    {
+      "name": "rank_summary.csv.xz.part000",
+      "bytes": 21080,
+      "sha256": "c84e629066b2b9b71dd10c0f5a654db6dbf5b4c63b2aabb68b87c18f6f7b4079"
+    }
+  ]
+}

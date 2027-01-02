@@ -1,0 +1,12 @@
+{
+  "source": "paired_events.csv",
+  "bytes": 297824,
+  "sha256": "e30defaf6dd449dea8e066a6d4fd8c475bf4863ff38844adfb682a1f51607439",
+  "parts": [
+    {
+      "name": "paired_events.csv.xz.part000",
+      "bytes": 53216,
+      "sha256": "91c4b65407db137b879befbd028ffe0a9b630584f78331f9fa228f8871905052"
+    }
+  ]
+}

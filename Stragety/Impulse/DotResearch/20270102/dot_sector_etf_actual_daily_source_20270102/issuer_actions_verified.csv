@@ -1,0 +1,9 @@
+code,accounting_date,effective,split,cash,payment,accepted,issuer_url,proof
+512000,2025-08-01,2025-08-04,2.0,0.0,,True,https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-07-29/512000_20250729_PP6C.pdf,issuer notice exact 1:2 next ex date
+512170,2021-02-24,2021-02-25,3.0,0.0,,True,https://www.sse.com.cn/disclosure/fund/announcement/c/2021-02-25/512170_20210225_1.pdf,issuer result & interim confirm 3:1 units and resume
+512480,2021-03-26,2021-03-29,2.0,0.0,,True,https://www.sse.com.cn/disclosure/fund/announcement/c/new/2021-08-31/512480_20210831_1_iEpxMOQa.pdf,issuer interim actual 1:2 and March26 clearing
+512480,2026-07-02,2026-07-03,2.0,0.0,,True,https://www.kysec.cn/uploadfile/2026/0701/1782885319259946.pdf,"issuer-authored notice 1:2 ex date, reproduced by broker"
+512690,2021-05-14,2021-05-17,2.0,0.0,,True,https://pdf.dfcfw.com/pdf/H2_AN202105171492198104_1.pdf,issuer result exact units and resume May17
+512690,2021-12-30,2021-12-31,1.0,0.35,2022-01-06,True,https://pdf.dfcfw.com/pdf/H2_AN202112291537271726_1.pdf,issuer declared 3.50 per10 payable Jan6
+512800,2025-07-04,2025-07-07,2.0,0.0,,True,https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-07-07/512800_20250707_PJ9L.pdf,issuer result reconciles 6.955b to13.910b exact 2
+512660,2021-06-24,2021-06-24,4.0,0.0,,False,https://st.gtfund.com/report_root/2022/03/%E5%9B%BD%E6%B3%B0%E4%B8%AD%E8%AF%81%E5%86%9B%E5%B7%A5%E4%BA%A4%E6%98%93%E5%9E%8B%E5%BC%80%E6%94%BE%E5%BC%8F%E6%8C%87%E6%95%B0%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%912021%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf#page=85,"REJECT vendor: issuer annual section10 explicit no split, start7,995,079,995+38,824,000,000-38,667,000,000=8,152,079,995 end; raw trade no reference discontinuity"

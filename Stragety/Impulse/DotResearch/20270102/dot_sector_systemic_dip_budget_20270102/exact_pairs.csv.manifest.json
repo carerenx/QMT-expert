@@ -1,0 +1,12 @@
+{
+  "source": "exact_pairs.csv",
+  "bytes": 365756,
+  "sha256": "cf42b3b81327bcadc749604c5fa81c1d6131f6b1f1218a7c75659037a83f78d8",
+  "parts": [
+    {
+      "name": "exact_pairs.csv.xz.part000",
+      "bytes": 20908,
+      "sha256": "1331d29b4ead39e07142d0de8703ad9a7702436ee80d3a05b76a03d4ea039748"
+    }
+  ]
+}

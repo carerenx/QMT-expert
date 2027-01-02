@@ -1,0 +1,22 @@
+{
+  "daily_paths.csv": {
+    "bytes": 184935680,
+    "sha256": "5364dfd349f146109056575791a94662b9c43d0e9aea7e438393976ca1fd8ea6",
+    "retained_cloud": true
+  },
+  "orders.csv": {
+    "bytes": 7353322,
+    "sha256": "8f82db1d85251124267cd85097c13d4927edc74df4ebbf579127142fde33e695",
+    "retained_cloud": true
+  },
+  "targets.csv": {
+    "bytes": 3884152,
+    "sha256": "1ed0a0c5851b46d3dec48062eedca775f9e92de16ed2cf9613af6fa7cb633cdf",
+    "retained_cloud": true
+  },
+  "actions.csv": {
+    "bytes": 227407,
+    "sha256": "70af9b296dc1d69884b71250d2c64982ea341265bf53c7da05cc040cecef918f",
+    "retained_cloud": true
+  }
+}

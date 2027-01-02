@@ -1,0 +1,12 @@
+{
+  "source": "seat_decimal_audit.csv",
+  "bytes": 125298,
+  "sha256": "3d4ed0b780f897854a5b3f61aa38b542b9fc0b585d7061231e2599a76c6e093c",
+  "parts": [
+    {
+      "name": "seat_decimal_audit.csv.xz.part000",
+      "bytes": 24116,
+      "sha256": "babc3ce60747bfbae37f29c800e168ddb03a32f6aa3b8470834fea901ca6cd8b"
+    }
+  ]
+}

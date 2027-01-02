@@ -1,0 +1,12 @@
+{
+  "source": "cross_resolution.csv",
+  "bytes": 130679,
+  "sha256": "b5cfa1dfe91c002af7e09537a71561dfe0582b384a2dd7c19ebf89bea372ca49",
+  "parts": [
+    {
+      "name": "cross_resolution.csv.xz.part000",
+      "bytes": 13964,
+      "sha256": "b35615323c49c15096420cf0c99ff0f6da642ae96a0963de0e7ae2966e042dad"
+    }
+  ]
+}

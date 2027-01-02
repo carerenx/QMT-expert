@@ -1,0 +1,17 @@
+{
+  "source": "daily_raw.csv",
+  "bytes": 660181,
+  "sha256": "df422027842e6f0e88e4e8f8ebfa9a5f35831fd285ce4d6410b08a66098d9c7b",
+  "parts": [
+    {
+      "name": "daily_raw.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "22bfeaa15052ea2429d0f22a6c9caa258bc767a0b5a7474873391176d3194bed"
+    },
+    {
+      "name": "daily_raw.csv.xz.part001",
+      "bytes": 47808,
+      "sha256": "8ed6c40083e979f16d7da423d77b40ccf0950bd6b9ec8eb80808758e2f2571ca"
+    }
+  ]
+}

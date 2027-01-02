@@ -1,0 +1,17 @@
+{
+  "source": "tdx_window_daily.csv",
+  "bytes": 697409,
+  "sha256": "4a42a15ae9e5757e6d93c466516d51e82a7c3c6076d6506b0290fb4bebe3ebb9",
+  "parts": [
+    {
+      "name": "tdx_window_daily.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "797794897b7728c252ec1962eb6d9b72c907019aeda09d8ce3fbe2d481413923"
+    },
+    {
+      "name": "tdx_window_daily.csv.xz.part001",
+      "bytes": 29436,
+      "sha256": "646a68582b7601912c36b5af54fceb56e2614cdb8b11f50e7e27fc4138fef40d"
+    }
+  ]
+}
