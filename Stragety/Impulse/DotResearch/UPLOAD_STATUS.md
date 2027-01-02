@@ -768,3 +768,5 @@ Study 428: 19/19 independent novel dip portfolios, 95 seats and verified signal 
 Study 429: Prior trend excluding shock window, 79 actual continuous ETF events, countertrend not robust versus same-active or best3. [Python and report](20270102/dot_v2_pre_shock_trend_pulse_20270102/report.md).
 Study 430: Predeclared full 79-event hybrid transfer, novel-only common coverage controls; no outcome yet. [Protocol and Python](20270102/dot_v2_full_state_exact_fresh_hybrid_20270102/report.md).
 Study 431: Two-ETF actual continuous sleeve diversification and cross-index allocation, 24 accounts, no robust improvement. [Python and report](20270102/dot_v2_pulse_two_etf_sleeves_20270102/report.md).
+Study 432: Standardized daily stock tail imbalance causal pulse state, actual continuous ETF, no robust same-active edge. [Python and report](20270102/dot_v2_standardized_tail_pulse_state_20270102/report.md).
+Study 433: Non-pulse standardized tail sign transition 83 actual dates, 48 continuous ETF accounts, both directions fail. [Python and report](20270102/dot_v2_tail_dominance_transition_20270102/report.md).

@@ -1,0 +1,182 @@
+[
+  {
+    "date": "2019-11-20",
+    "rows": 3730,
+    "bytes": 541645,
+    "sha": "ef14d7b7413245686d9e086b7968282c09b8dd50b4027f41a7a254392eea262b"
+  },
+  {
+    "date": "2019-11-21",
+    "rows": 3732,
+    "bytes": 540566,
+    "sha": "fb4b242270b479187e7b2ad933593028ea2b2e505b4f0239909d2a91ff0b0664"
+  },
+  {
+    "date": "2019-11-22",
+    "rows": 3733,
+    "bytes": 542326,
+    "sha": "de4ebf802cb683179d6c65e03da14537374828aaa6544c3ab688d96c8d2295ae"
+  },
+  {
+    "date": "2019-11-25",
+    "rows": 3735,
+    "bytes": 541437,
+    "sha": "1afaa92a6793f6463375feabf467b89db35214ecff144d8719453fc94dbc457f"
+  },
+  {
+    "date": "2019-11-26",
+    "rows": 3736,
+    "bytes": 541294,
+    "sha": "3e3f43d51ac1a38483c5252484118730477eda71cac91f9c8721a9cb71830ed7"
+  },
+  {
+    "date": "2019-11-27",
+    "rows": 3736,
+    "bytes": 541086,
+    "sha": "5a3ef86de09c733639b78d854edce6f22bac9f3629c71117277be770dc3f2e05"
+  },
+  {
+    "date": "2019-11-28",
+    "rows": 3736,
+    "bytes": 541022,
+    "sha": "d793df43548468de35a8e55bde9ba800f0134f753bb02701ca818b5c9170cc50"
+  },
+  {
+    "date": "2019-11-29",
+    "rows": 3737,
+    "bytes": 540379,
+    "sha": "0f39ab78e526d3ff1a234ebaaa426460c02b7304442a5d384d82f583601f16c8"
+  },
+  {
+    "date": "2019-12-02",
+    "rows": 3737,
+    "bytes": 540728,
+    "sha": "c9f70fea27e9a2f21a58f2a6e368d7b6e02a2bd64c2e8d2409cffee7dfec854c"
+  },
+  {
+    "date": "2019-12-03",
+    "rows": 3740,
+    "bytes": 540723,
+    "sha": "10a36bedfe05b07facdfe14813b7285eb379e30e23f5ad94414ee0411594f379"
+  },
+  {
+    "date": "2019-12-04",
+    "rows": 3743,
+    "bytes": 541801,
+    "sha": "fbbb91bc79ea2d37e347fae77ca9811313ba5f64373eceee0d3b89295e3ebc8f"
+  },
+  {
+    "date": "2019-12-05",
+    "rows": 3744,
+    "bytes": 541613,
+    "sha": "5d6a38b3a6965fb75592289289a9686e2eba610364ece5f13cb201fab88a7611"
+  },
+  {
+    "date": "2019-12-06",
+    "rows": 3745,
+    "bytes": 542205,
+    "sha": "6b837aaae4ce7da10582b4dcc52f70859494bff5240a534f7122e50e0c3e5b61"
+  },
+  {
+    "date": "2019-12-09",
+    "rows": 3747,
+    "bytes": 543411,
+    "sha": "554aefc1a8bf2fc55e20bb3cfcfd5ba3ea9be525e4d052841d56e12199bf04cc"
+  },
+  {
+    "date": "2019-12-10",
+    "rows": 3748,
+    "bytes": 543558,
+    "sha": "1dbc6c48829e5feae85050f3ecc9cdf7a04c19b8ed25050b52d8d8c238b5b12a"
+  },
+  {
+    "date": "2019-12-11",
+    "rows": 3750,
+    "bytes": 544584,
+    "sha": "14cdd76f31d0baf8d937c65f1415eefe823e80cb59270c1f010a36dc41498917"
+  },
+  {
+    "date": "2019-12-12",
+    "rows": 3750,
+    "bytes": 544674,
+    "sha": "af7e36f3181f6d1bd9270145ea507ec3915b52769c3f3130ef41ea0fdb779cf2"
+  },
+  {
+    "date": "2019-12-13",
+    "rows": 3749,
+    "bytes": 543617,
+    "sha": "6f27ef45cdcef7febf21dc16a538ff7b8f9a22e98f43fd0247f7529f099b5aa9"
+  },
+  {
+    "date": "2019-12-16",
+    "rows": 3750,
+    "bytes": 544277,
+    "sha": "1739d620c6c988cb6b8cecff2c5b70ffd1fb15455705185e3c6c690fbf7f9c24"
+  },
+  {
+    "date": "2019-12-17",
+    "rows": 3751,
+    "bytes": 545531,
+    "sha": "6d554fe46411d2d10afdef940e49c6ade1ba31ac6606cf8039e8d7b5de7de8d5"
+  },
+  {
+    "date": "2019-12-18",
+    "rows": 3751,
+    "bytes": 546605,
+    "sha": "89c4f536abcdaba04f6725893930b687beb64ac9db4e9391a40b2c06535c87bb"
+  },
+  {
+    "date": "2019-12-19",
+    "rows": 3753,
+    "bytes": 545621,
+    "sha": "c7f57c23f7cc7374b39d927c96857ec50b90e5f8f50981b403b31d222687992c"
+  },
+  {
+    "date": "2019-12-20",
+    "rows": 3754,
+    "bytes": 547426,
+    "sha": "5b0a3e39385e72916e7b6094c29d5ac7bf14eae86f411860f6286592b2ba7fd4"
+  },
+  {
+    "date": "2019-12-23",
+    "rows": 3755,
+    "bytes": 547861,
+    "sha": "6c68faced611f671a79edbf409d292dfe0e561838c07371507c73ade91c42d68"
+  },
+  {
+    "date": "2019-12-24",
+    "rows": 3756,
+    "bytes": 544440,
+    "sha": "0c8f8584a45cd4e2bf76bc8f89bb20a7230eceec85921862a298ace76cb9217c"
+  },
+  {
+    "date": "2019-12-25",
+    "rows": 3756,
+    "bytes": 546147,
+    "sha": "4794796b5c35ac5581e6cbb2d7db3198344abe448a3012922edff9744508bb42"
+  },
+  {
+    "date": "2019-12-26",
+    "rows": 3757,
+    "bytes": 545564,
+    "sha": "f5cf555ee00a4bc3bf368880b0703bad8f2381901a4025db8aca732ee29bae82"
+  },
+  {
+    "date": "2019-12-27",
+    "rows": 3758,
+    "bytes": 548082,
+    "sha": "386d09fe65c3c5fcff9b0c7e7eca836ad85fc01e66f8470ed4af17bf43cc2e5f"
+  },
+  {
+    "date": "2019-12-30",
+    "rows": 3760,
+    "bytes": 546935,
+    "sha": "3561a29d1aa584dc87c28dacae7b07019dbdb033312b983992a573845804b869"
+  },
+  {
+    "date": "2019-12-31",
+    "rows": 3761,
+    "bytes": 546811,
+    "sha": "836b556d3a477eb29e5498f403f0b6bd104975e67b0f500324c3a175d8ab4e3f"
+  }
+]
