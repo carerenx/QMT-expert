@@ -9,7 +9,9 @@ def pdfrow(b,month):
  for i in range(4,min(14,len(d))):
   p=d[i];t=p.get_textpage().get_text_range();p.close()
   if "Monthly Overview" not in t or "Trading Value" not in t:continue
-  s=t[t.index("Trading Value"):].splitlines()[0]
+  z=re.search(r"Trading Value\s*\u4ebf\s*\u5143\s*([^\r\n]+)",t)
+  if not z:continue
+  s=z.group(1)
   s=re.sub(r"(?<=\d)\.\s+(?=\d{2}\b)",".",s)
   a=[float(x.replace(",","")) for x in re.findall(r"\d+(?:[,\d]*)(?:\.\d+)?",s)]
   if len(a)<4:continue
@@ -46,3 +48,4 @@ def main():
  proof=dict(months=len(t),rounding_checks=len(c),rounding_agree=int(c.rounding_agree.sum()),max_abs_diff=c.difference.abs().max(),source_sha=sha((o/"monthly_turnover.csv").read_bytes()),units="100 million CNY",scope="SSE ordinary A-share main plus STAR, no B share/preferred",publication="next month-end conservative")
  (o/"proof.json").write_text(json.dumps(proof,indent=2));print(proof)
 if __name__=="__main__":main()
+
