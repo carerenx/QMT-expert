@@ -1,0 +1,16 @@
+{
+  "accounts": 168,
+  "daily": 284508,
+  "fills": 3136,
+  "maxerr": 1.4551915228366852e-11,
+  "decision_rows": 168,
+  "states": {
+    "both_contract": 44,
+    "mfg_expand_only": 22,
+    "both_expand": 17,
+    "nonmfg_expand_only": 1
+  },
+  "vintage_sha": "310e81efaa77bed43b56568c015d26454fdcd13422785b966b98d97fd9116487",
+  "prefix_future_tests": true,
+  "strict_after_publication": true
+}

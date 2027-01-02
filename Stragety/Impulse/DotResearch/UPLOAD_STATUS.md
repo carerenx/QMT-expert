@@ -794,3 +794,4 @@ Study 454 actual: cbd40a2/61b3952 pre-outcome, 320 accounts and all 20 phases, c
 Study 455: 1786caf prereg, 1200 accounts, 1492920 daily, 21420 proxy fills, disjoint earlier evidence provisional only.
 Study 456 point-in-time NBS source: 86 months, 151 candidates, 510 adjacent fields exact, raw HTML retained local.
 Study 457: abe31eb prereg, af4044f comparator fix, 104 accounts, causal PMI source, rejected mapping.
+Study 459: b32eb91 prereg, 168 accounts, 284508 actual daily, rejected joint gate.
