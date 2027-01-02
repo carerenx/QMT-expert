@@ -780,3 +780,4 @@ Study 390: Genuine 2026 equity/bond/gold state-defense sleeve actual replay, 640
 Study 391: Actual 2026 continuous pulse idle bond sweep; apparent profit explained by liquidity-blocked stock signals, matched cash fails. [Python, report and evidence](20270102/dot_v2_pulse_idle_bond_sweep_20270102/report.md).
 Study 392: Interleaved bond and stock fills eliminate missed-pulse bias; reconstructed actual bond carry below trading friction. [Python, report and evidence](20270102/dot_v2_pulse_interleaved_bond_sweep_20270102/report.md).
 Study 393: Causal roundtrip-cost hurdle suppresses negative idle bond trades; no validated profit. [Python, report and evidence](20270102/dot_v2_pulse_bond_cost_hurdle_20270102/report.md).
+Study 394: Fixed state-specific stock buy authorization expiry; 3420 actual paths, slight risk reduction but no robust returns. [Python, report and evidence](20270102/dot_v2_pulse_entry_deadline_20270102/report.md).
