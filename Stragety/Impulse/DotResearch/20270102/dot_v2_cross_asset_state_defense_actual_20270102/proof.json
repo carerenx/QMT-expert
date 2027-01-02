@@ -1,0 +1,13 @@
+{
+  "actual_accounts": 640,
+  "actual_days": 154880,
+  "actual_fills": 13271,
+  "max_ledger_error": 0.0,
+  "proxy_accounts": 160,
+  "proxy_days": 130880,
+  "prefix_pass": true,
+  "future_mutation_pass": true,
+  "source_matrix_sha": "6f7a84f4916a37a38e7e80ab081331d78ce7f7ceb68b66fd1f362ad2203dafd8",
+  "actual_dates": 242,
+  "decision_sha": "f70adfac0ea241df9d5447b105fdf6463c8299b3e159a5ba304ad6076bec0646"
+}

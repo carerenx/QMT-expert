@@ -726,3 +726,4 @@ Study 386: Four-state synchrony/trend low-turnover ETF rotation fails same-activ
 Study 387: Overnight/intraday accumulation versus distribution four-state strategy fails both execution clocks and same-active controls. [Python, report and evidence](20270102/dot_v2_overnight_intraday_pressure_state_20270102/report.md).
 Study 388: Causal walk-forward learned market state and action underperform same-active simple controls. [Python, report and evidence](20270102/dot_v2_walkforward_cluster_regime_20270102/report.md).
 Study 389: Real 2026 gold/bond ETF 5m source and exchange closing convention recover all 242 dates, preserving strict masks. [Python, report and evidence](20270102/dot_v2_defensive_etf_actual_source_20270102/report.md).
+Study 390: Genuine 2026 equity/bond/gold state-defense sleeve actual replay, 640 accounts; fails both-clock same-active robustness. [Python, report and evidence](20270102/dot_v2_cross_asset_state_defense_actual_20270102/report.md).
