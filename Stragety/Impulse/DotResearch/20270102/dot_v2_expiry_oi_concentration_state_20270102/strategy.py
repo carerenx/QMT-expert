@@ -13,7 +13,7 @@ def source(r):
  # Same study167 total-date quarantine. Do not impute contract-level open interest.
  quarantine={"2020-03-31","2022-12-20"};rows=[];count=0;bad=0
  for a in sorted(man,key=lambda x:x["date"]):
-  day=a["date"];dt=pd.Timestamp(day);b=(root/"raw"/(day+".csv")).read_bytes();assert hashlib.sha256(b).hexdigest()==a["sha256"]
+  rawday=a["date"];dt=pd.Timestamp(rawday);day=str(dt.date());b=(root/"raw"/(rawday+".csv")).read_bytes();assert hashlib.sha256(b).hexdigest()==a["sha256"]
   q=pd.read_csv(io.StringIO(b.decode("gb18030")),dtype=str);assert len(q)==a["rows"];q.columns=["contract","open","high","low","volume","amount","oi","oi_change","close","settle","pre_settle","chg1","chg2","delta"]
   q.contract=q.contract.str.strip();q=q[q.contract.str.match(r"^(IO|HO|MO)\d{4}-[CP]-\d+$",na=False)].copy()
   q[["product","month","side","strike"]]=q.contract.str.extract(r"^(IO|HO|MO)(\d{4})-([CP])-(\d+)$")
