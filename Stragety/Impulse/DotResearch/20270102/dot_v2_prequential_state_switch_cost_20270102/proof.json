@@ -1,0 +1,12 @@
+{
+  "accounts": 72,
+  "days": 117612,
+  "fills": 1983,
+  "exact_plain_rows": 13068,
+  "decisions": 6560,
+  "matured_models": 328,
+  "prefix": true,
+  "future_mutation": true,
+  "maxerr": 7.275957614183426e-12,
+  "source_exact": true
+}

@@ -787,3 +787,4 @@ Study 447 actual outcome: bf580ab prereg, 8 recovery paths, 968 old exact, 72 ac
 Study 448: c5ab45f prereg, 80 actual accounts, 31 strict source recoveries; strategy failed.
 Study 449 exact P&L attribution: 130680 ledger rows, 4991 fills, max error 2.74e-11.
 Study 450 actual: 0aa5d93 prereg, 80 accounts, source proof exact, no promotion.
+Study 451: c917d10 freeze, 72 accounts, 13068 baseline exact, no promotion.
