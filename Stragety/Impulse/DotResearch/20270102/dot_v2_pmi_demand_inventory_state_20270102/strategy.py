@@ -41,7 +41,8 @@ def targets(E,policy):
  if policy=="inventory500":return np.where(E.inventory_delta<=0,"510500","")
  if policy=="lagged500":return np.where(E.prev_state.eq("contraction_inventory_rise"),"","510500")
  if policy=="local500":return np.where(E.local_trend,"510500","")
- if policy.startswith("passive"):return np.repeat(policy[len("passive"):],len(E))
+ if policy.startswith("passive"):
+  c=policy[len("passive"):];c="510"+c if len(c)==3 else c;return np.repeat(c,len(E))
  raise ValueError(policy)
 def plan(adj,E,policy):
  idx=adj.index;t=pd.Series("",index=idx);state=pd.Series("warmup",index=idx);valid=np.arange(len(idx))>=int(E["index"].iloc[0]);t.loc[E.signal_date]=targets(E,policy);state.loc[E.signal_date]=E.state.to_numpy()
@@ -55,7 +56,7 @@ def main():
  V=classify(pd.read_csv(vfile));cut=50;pd.testing.assert_frame_equal(V.iloc[:cut],classify(pd.read_csv(vfile).iloc[:cut]))
  v2=pd.read_csv(vfile);v2.loc[cut:,"finished_inventory"]=99.;pd.testing.assert_frame_equal(V.iloc[:cut],classify(v2).iloc[:cut])
  m=module(r/"dot_v2_regime_etf_strategy_20270102"/"strategy.py");x=module(r/"dot_v2_global_vol_curve_regime_20270102"/"strategy.py");extra=module(r/"dot_v2_shock_cross_instrument_20270102"/"strategy.py")
- cl,adj,bars,acts,q,audit=m.load(r);x.repair_sources(r,o,cl,bars,q);c,z,ac,qual,au=extra.load_extra(r,"159915",m.GRID);assert c.index.equals(cl.index);cl["159915"]=c;bars["159915"]=z;acts["159915"]=ac;q["159915"]=qual;audit.append(au)
+ cl,adj,bars,acts,q,audit=m.load(r);x.repair_sources(r,o,cl,bars,q);(o/"base_source_recovery_proof.json").write_bytes((o/"source_recovery_proof.json").read_bytes());(o/"base_source_recovery.csv").write_bytes((o/"source_recovery.csv").read_bytes());c,z,ac,qual,au=extra.load_extra(r,"159915",m.GRID);assert c.index.equals(cl.index);cl["159915"]=c;bars["159915"]=z;acts["159915"]=ac;q["159915"]=qual;audit.append(au)
  repair=inspect.getsource(x.repair_sources).replace('for c in CODES:','for c in ("159915",):').replace('["sh"+c]','["sz"+c]')
  exec(compile(repair,"fixed_source_repair","exec"),globals());meta=repair_sources(r,o,cl,bars,q);pd.DataFrame(audit).to_csv(o/"source_audit.csv",index=False)
  # Same witnessed trade engine, only change schedule gating from fixed sessions to publication decision indices.
