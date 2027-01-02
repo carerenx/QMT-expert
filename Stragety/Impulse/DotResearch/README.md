@@ -709,3 +709,6 @@ Study 361: Cross-instrument shock repair replication; four correlated ETF return
 
 Study 362: Executable compression-breakout strategy has weak, small-sample evidence; no reliable advantage of compression gate. [Python, report and evidence](20270102/dot_v2_compression_breakout_strategy_20270102/report.md).
 
+
+Study 363: Independent 2015-2019 daily proxy stress contradicts the prior-uptrend repair gate, despite exact cross-provider OHLC and calibrated 2020+ proxy. [Python, report and evidence](20270102/dot_v2_older_independent_source_20270102/report.md).
+
