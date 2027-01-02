@@ -766,3 +766,6 @@ Study 380: Third daily-source adjudication of 34 remaining conflicts confirms of
 
 Study 381: Hash-verified missing raw official trade/ST/reference evidence; fresh regular actual minute coverage 91/96 and new 16 paths, dynamic dip still materially poorer. [Python, report and evidence](20270102/dot_v2_recovered_official_status_20270102/report.md).
 
+
+Study 382: PIT beta-residual resilience alternative to high-vol dip ranking; promising daily proxy, requires frozen actual-minute validation. [Python, report and evidence](20270102/dot_v2_pit_residual_dip_screen_20270102/report.md).
+
