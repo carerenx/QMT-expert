@@ -760,3 +760,6 @@ Study 378: Python reproducibility catalog, static syntax preflight of 34 files a
 
 Study 379: Independent whole-day actual minute source complement recovers 27 regular/17 strict fresh stock groups and 176 paths; expanded dynamic dip evidence worsens. [Python, report and evidence](20270102/dot_v2_hybrid_minute_source_coverage_20270102/report.md).
 
+
+Study 380: Third daily-source adjudication of 34 remaining conflicts confirms official and HF daily OHLC, identifies 29 missing-status cases to resolve. [Python, report and evidence](20270102/dot_v2_hybrid_remaining_daily_adjudication_20270102/report.md).
+
