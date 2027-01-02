@@ -1,0 +1,21 @@
+{
+  "rows": 3242,
+  "matched_shibor_dates": 3242,
+  "fdr_public_start": "2017-05-31",
+  "pre_public_nonmissing_excluded": 0,
+  "full_fdr_rows": 2393,
+  "alias_errors": 13,
+  "alias_exact_years": 0,
+  "potential_fallback_counts": {
+    "FR_possible_fallback_001": 1,
+    "FDR_possible_fallback_001": 3,
+    "FR_possible_fallback_007": 2,
+    "FDR_possible_fallback_007": 2,
+    "FR_possible_fallback_014": 6,
+    "FDR_possible_fallback_014": 3
+  },
+  "vintage_sha": "6507efd6f9b5fe0e7dfd5a954f08190e0035f6318da0025ee3f453aa434e276c",
+  "time": "FR and FDR 11:30; Shibor 11:00. Public latest historical fixes, not original realtime archive; possible fallback equality not definite flag.",
+  "alias_exact_years_shibor_host": 13,
+  "alternate_org_tls_errors_retained": 13
+}

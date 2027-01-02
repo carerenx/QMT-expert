@@ -1,0 +1,15 @@
+{
+  "accounts": 1050,
+  "daily": 1772400,
+  "fills": 24466,
+  "states": {
+    "other": 913,
+    "rising_without_inversion": 735,
+    "confirmed_funding_stress": 27,
+    "transient_inversion": 22
+  },
+  "source_sha": "72e6d125011803c81cc3a79d619ddc9b9f23c6a3ba11189f4c17c4689ac88db9",
+  "maxerr": 1.4551915228366852e-11,
+  "prefix_future_test": true,
+  "all5_and20_phases": true
+}

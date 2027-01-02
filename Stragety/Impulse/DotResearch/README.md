@@ -887,3 +887,7 @@ Study 480: 240 independent older M2 proxy and recent actual accounts; older all 
 Study 482: 3242 official daily Shibor fixing dates 2014-26, 25936 alias exact, all 2017+ rates recomputed within rounding tolerance using public panel quotes. [Source and Python](20270102/dot_v2_shibor_official_daily_20270102/report.md).
 
 Study 481: 288 online adaptive conditional M2 accounts, strict matured-label rule defaults passive, recent underperforms. [Python and report](20270102/dot_v2_m2_adaptive_state_20270102/report.md).
+
+Study 483: 1050 true daily funding stress accounts; confirmed inversion stress rare 27 days, no robust alpha. [Python and report](20270102/dot_v2_shibor_funding_stress_gate_20270102/report.md).
+
+Study 484: 3242 official FR days,2393 FDR after launch, exact Shibor calendar and 13 official alias year crosschecks. [Python and report](20270102/dot_v2_repo_official_daily_20270102/report.md).

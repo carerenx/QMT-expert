@@ -837,3 +837,7 @@ Study 480: 032e9a1 prereg,341760 days5214fills,59850 prior exact. Independent ol
 Study 482: complete Shibor official daily benchmark and quote verification; earlier roster caveat and no archival realtime vintage proof retained.
 
 Study 481: 4595239 freeze,9d51863 diagnostic missing marker fix; 387216 days5058 fills193608 baseline exact, reject adaptive mechanism.
+
+Study 483: c1d784e prereg,1772400 rows24466fills; all five/20 phases no robust acceptance.
+
+Study 484: complete public FR/FDR sources and exact calendar, no TLS weakening.
