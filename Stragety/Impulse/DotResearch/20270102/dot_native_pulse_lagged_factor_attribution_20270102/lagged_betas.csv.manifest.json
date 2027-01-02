@@ -1,0 +1,12 @@
+{
+  "source": "lagged_betas.csv",
+  "bytes": 117177,
+  "sha256": "fdb7538e9f31977a50977d75bdde937aac1d7e570d585ba0ec62755b1a19ef86",
+  "parts": [
+    {
+      "name": "lagged_betas.csv.xz.part000",
+      "bytes": 39588,
+      "sha256": "42b4e35af640950b5c4acc1eb6070e15eee956b64ca77763b5ca6ee325887e2a"
+    }
+  ]
+}

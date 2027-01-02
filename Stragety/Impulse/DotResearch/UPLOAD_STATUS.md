@@ -537,3 +537,7 @@ Study 274: Exact native continuous comparison of full-market and size cohort ris
 Study 275: 最低三席可交易性门槛的独立真实分钟检验. [Report and aggregate evidence](20270102/dot_narrow_budget_minimum_seat_gate_20270102/report.md).
 
 Study 276: 原策略逐笔同金额同时间宽基市场收益归因. [Report and aggregate evidence](20270102/dot_native_matched_market_attribution_20270102/report.md).
+
+Study 277: 事前60/120日市场风格暴露与原持仓残差归因. [Report and aggregate evidence](20270102/dot_native_pulse_lagged_factor_attribution_20270102/report.md).
+
+Study 278: 同原脉冲市场时钟真实整手ETF控制组. [Report and aggregate evidence](20270102/dot_native_pulse_integer_etf_control_20270102/report.md).

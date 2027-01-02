@@ -1,0 +1,9 @@
+{
+  "source_lots": 2140,
+  "fit_rows": 600,
+  "excluded_fits": 0,
+  "lot_models": 4280,
+  "expected_lot_models": 4280,
+  "episode_rows": 678,
+  "source_sha": "d7864c0bda4a548fc918625ddbcac58f3cbe0297fe9c161b15643a8a89ba8eb0"
+}

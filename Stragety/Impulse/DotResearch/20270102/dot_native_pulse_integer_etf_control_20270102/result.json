@@ -1,0 +1,12 @@
+{
+  "continuous_accounts": 84,
+  "continuous_daily": 113652,
+  "reset_paths": 1220,
+  "reset_settled": 1220,
+  "orders": 15891,
+  "actions": 96,
+  "quality_regular": 5089,
+  "quality_total": 5091,
+  "rank_missing": 1,
+  "ledger_max_error": 0.0
+}

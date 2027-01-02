@@ -1,0 +1,12 @@
+{
+  "source": "frozen_choice.csv",
+  "bytes": 155361,
+  "sha256": "6cde157e1aa1f2d841bd22f1d32e8cdfa5ac43b89dcdc4f5d4f7beff4e15be35",
+  "parts": [
+    {
+      "name": "frozen_choice.csv.xz.part000",
+      "bytes": 7480,
+      "sha256": "a3bc25dfa6ad6cc484ec45ef0cd4a33eef30528fefb4d2f5b591ff7be3cf91de"
+    }
+  ]
+}
