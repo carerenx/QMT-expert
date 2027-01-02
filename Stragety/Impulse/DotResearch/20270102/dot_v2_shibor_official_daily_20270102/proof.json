@@ -1,0 +1,9 @@
+{
+  "fix_rows": 3242,
+  "alias_exact_fields": 25936,
+  "year_ranges": 13,
+  "raw_source": "CFETS public historic UI",
+  "quote_reconstruction_only": "current 18 member roster, historical changes possible",
+  "date_time": "published 11:00 per rule public page, strategy close or later; no vintage archive proof",
+  "vintage_sha": "72e6d125011803c81cc3a79d619ddc9b9f23c6a3ba11189f4c17c4689ac88db9"
+}

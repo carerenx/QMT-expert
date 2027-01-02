@@ -833,3 +833,5 @@ Study 478: complete 61 months, 85 local parsed reports plus2 verified factual we
 Study 479: 2877f0f prereg,319200 actual days4903fills, fiscal divergence gate rejected.
 
 Study 480: 032e9a1 prereg,341760 days5214fills,59850 prior exact. Independent old M2 severe adverse evidence.
+
+Study 482: complete Shibor official daily benchmark and quote verification; earlier roster caveat and no archival realtime vintage proof retained.

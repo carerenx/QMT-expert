@@ -883,3 +883,5 @@ Study 478: 61 consecutive independent earlier PBOC M2 original-release months, 5
 Study 479: 192 actual accounts fiscal-led real-economy lending slowdown gate, all primary CI and trimmed robustness fail. [Python and report](20270102/dot_v2_tsf_credit_composition_gate_20270102/report.md).
 
 Study 480: 240 independent older M2 proxy and recent actual accounts; older all 6 primary full-period arms under passive, rejects universal gate. [Python and report](20270102/dot_v2_m2_stable_rising_older_independent_20270102/report.md).
+
+Study 482: 3242 official daily Shibor fixing dates 2014-26, 25936 alias exact, all 2017+ rates recomputed within rounding tolerance using public panel quotes. [Source and Python](20270102/dot_v2_shibor_official_daily_20270102/report.md).
