@@ -8,8 +8,8 @@ GRID=np.r_[575:691:5,785:901:5]
 def module(p):
  s=importlib.util.spec_from_file_location("base",p);m=importlib.util.module_from_spec(s);s.loader.exec_module(m);return m
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
-def metrics(v,total=50000,reserve=0):
- n=v.nav.to_numpy()+reserve;ret=np.r_[n[0]/total-1,n[1:]/n[:-1]-1];eq=(v.nav.to_numpy()-v.cash.to_numpy()-(v.receivable.to_numpy() if "receivable" in v else 0))
+def metrics(v,total=50000,reserve=0,price=None):
+ n=v.nav.to_numpy()+reserve;ret=np.r_[n[0]/total-1,n[1:]/n[:-1]-1];eq=(v.nav.to_numpy()-v.cash.to_numpy()-v.receivable.to_numpy()) if price is None else v.qty.to_numpy()*price.loc[v.date].to_numpy()
  return dict(net=n[-1]/total-1,dd=float(np.min(n/np.maximum.accumulate(np.r_[total,n])[1:]-1)),active=float((v.qty>0).mean()),exposure=float(np.mean(eq/n)),nav_final=float(n[-1])),pd.Series(ret,index=v.date)
 def plan(F,code,first,mask):
  target=pd.Series("",index=F.index);valid=np.arange(len(F))>=first
@@ -42,7 +42,7 @@ def main():
  oldd=pd.read_csv(r/"dot_v2_rates_gate_older_independent_20270102"/"daily.csv",dtype={"code":str});oldg=oldd[(oldd.period=="old_2015_19")&(oldd.capital==50000)&(oldd.slip==.0015)&(oldd.policy=="rates")].copy();del oldd
  S=[];A=[];H=[];counts=dict(accounts=0,rows=0,fills=0,maxerr=0.)
  def record(v,b,era,off,code,policy,shift,reserve,base_ret,base_mask,k,initial_cap):
-  met,ret=metrics(v,50000,reserve);assert ret.index.equals(base_ret.index)
+  met,ret=metrics(v,50000,reserve,data0[code].close if era=="old_proxy" else None);assert ret.index.equals(base_ret.index)
   assert (v.error<1e-6).all() and (v.cash>=-1e-6).all()
   if len(b):assert (b.signal_date<b.date).all() and (b[b.side==1].qty%100==0).all()
   key=dict(era=era,offset=off,code=code,policy=policy,shift=shift,initial_equity=initial_cap,planned_blocks=int(np.sum(k)),planned_switches=transitions(k))
@@ -59,7 +59,7 @@ def main():
    exposure_target=sum(int(v)*min(20,len(FF)-1-j) for j,v in zip(idx,mask))/(len(FF)-first-1)
    for code in CODES:
     b0=g0[(g0.offset==off)&(g0.code==code)].copy();br=b0.set_index("date").ret;assert len(br)==len(FF)-first-1
-    met,_=metrics(b0)
+    met,_=metrics(b0,price=data0[code].close if era=="old_proxy" else None)
     for window,win in [("all",np.ones(len(br),bool)),("later",br.index>=("2017-01-01" if era=="old_proxy" else "2024-01-01"))]:
      qv=np.cumprod(1+br[win].to_numpy());A.append(dict(era=era,offset=off,code=code,window=window,base_net=qv[-1]-1,base_dd=float(np.min(qv/np.maximum.accumulate(np.r_[1.,qv])[1:]-1)),base_exposure=met["exposure"],planned_exposure=exposure_target,shifts=len(cand)))
     for k,v in cand:
