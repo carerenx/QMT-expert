@@ -84,5 +84,5 @@ def main():
   T.append(dict(kind="relative",source=src,code=code,capital=cap,slip=slip,window=win,policy=p,median=g.log_alpha.median(),best=g.log_alpha.max(),worst=g.log_alpha.min(),positive=int((g.log_alpha>0).sum()),ci_positive=int((g.lo>0).sum()),trim_positive=int((g.trim3>0).sum())))
  T=pd.DataFrame(T)
  for n,a in [("daily",R),("orders",B),("summary",S),("paired",K),("decisions",D),("proxy_calibration",CAL),("phase_summary",T)]:a.to_csv(o/(n+".csv"),index=False)
- proof=dict(accounts=len(S[S.window=="all"]),daily=len(R),fills=len(B),maxerr=float(R.error.max()),prefix_future_mutation=True,source_sha=sha(src),older_proxy_not_actual=True,phase_count=5);(o/"proof.json").write_text(json.dumps(proof,indent=2));print(proof);print(T[(T.capital==50000)&(T.slip==.0015)&(T.window=="all")].round(4).to_string(index=False))
+ proof=dict(accounts=len(S[S.window=="all"]),daily=len(R),fills=len(B),maxerr=float(R.error.max()),prefix_future_mutation=True,source_sha=sha(r/"dot_v2_repo_official_daily_20270102"/"joint_funding.csv"),older_proxy_not_actual=True,phase_count=5);(o/"proof.json").write_text(json.dumps(proof,indent=2));print(proof);print(T[(T.capital==50000)&(T.slip==.0015)&(T.window=="all")].round(4).to_string(index=False))
 if __name__=="__main__":main()
