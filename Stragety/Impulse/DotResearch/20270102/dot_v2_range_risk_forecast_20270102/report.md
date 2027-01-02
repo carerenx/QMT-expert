@@ -1,0 +1,3 @@
+# Study535: frozen historical verification
+
+Actual verified risk forecast: 20 phases, 360 phase summaries, 16122 predictions including early/late overlapping subsets. Older close60 MSLE .14453 vs EWMA .11589 (-19.8%) and YZ .13060; actual recent close60 .19623 vs EWMA .15931 (-18.8%) and YZ .19017. EWMA gain positive all20 phases each period, lower block CI positive9 old/10 actual, trim3 positive19/18; YZ 20 phase median gains but zero CI positive and recent trim2. Old late EWMA 14 positive, CI2, trim1; recent late 17/4/8, no universal risk accuracy. Actual verified OHLC using prior corporate adjustments and strict quality, prefix test. Forecast not trading alpha, compare actual execution before deployment. No orders.

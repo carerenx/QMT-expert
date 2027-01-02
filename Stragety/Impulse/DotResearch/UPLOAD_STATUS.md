@@ -924,3 +924,7 @@ Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candid
 528 cloud checkpoint SHA verified on Windows, Quarterly Northbound share style preliminary proxy,360 accounts349560 days3672 fills, recent adverse, no actual minute.
 
 533 cloud checkpoint SHA verified on Windows, Downside volatility target preview1600 accounts2220000 days27176 fills zero ledger error,360 prior fixed summaries exact, recent fails full/standard controls.
+
+534 completed verified historical run and scoped artifacts, Exact actual HSAHP rotation fails: 50k recent -4.72% versus equal +17.76%, fixed500 +26.17%, fixed300 +10.12%; DD -44.96 vs equal -35.61.
+
+535 completed verified historical run and scoped artifacts, Actual verified risk forecast: 20 phases, 360 phase summaries, 16122 predictions including early/late overlapping subsets.

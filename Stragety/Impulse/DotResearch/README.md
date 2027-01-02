@@ -981,3 +981,7 @@ Study 527: Official Northbound quarterly activity 48 quarters and 12 public rece
 Study 528: Quarterly Northbound share style preliminary proxy,360 accounts349560 days3672 fills, recent adverse, no actual minute. [Python and report](20270102/dot_v2_stock_connect_activity_proxy_20270102/report.md).
 
 Study 533: Downside volatility target preview1600 accounts2220000 days27176 fills zero ledger error,360 prior fixed summaries exact, recent fails full/standard controls. [Python and report](20270102/dot_v2_downside_vol_target_proxy_20270102/report.md).
+
+Study 534: Exact actual HSAHP rotation fails: 50k recent -4.72% versus equal +17.76%, fixed500 +26.17%, fixed300 +10.12% [Python and proof](20270102/dot_v2_hsahp_style_actual_20270102/report.md).
+
+Study 535: Actual verified risk forecast: 20 phases, 360 phase summaries, 16122 predictions including early/late overlapping subsets. Older close60 MSLE .14453 vs EWMA .11589 (-19.8%) and YZ .13060 [Python and proof](20270102/dot_v2_range_risk_forecast_20270102/report.md).
