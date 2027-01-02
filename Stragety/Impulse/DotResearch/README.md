@@ -721,3 +721,6 @@ Study 365: Rebound price-path attribution and matched execution drag; stricter p
 
 Study 366: Executable 09:35 opening-gap repair; causal intraday signals fail both fund controls under pressure. [Python, report and evidence](20270102/dot_v2_intraday_gap_repair_strategy_20270102/report.md).
 
+
+Study 367: Reusable point-in-time pulse stock-selection Python kernel exactly reproduces 61 frozen dates and 610 seats; no performance promotion. [Python, report and evidence](20270102/dot_v2_pit_impulse_selection_kernel_20270102/report.md).
+
