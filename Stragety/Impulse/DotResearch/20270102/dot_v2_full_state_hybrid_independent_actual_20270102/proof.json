@@ -1,0 +1,12 @@
+{
+  "events": 79,
+  "eligible": {
+    "regular": 57,
+    "strict": 30
+  },
+  "accounts": 144,
+  "fills": 26153,
+  "issues": 0,
+  "schedule_sha": "586417e9d101e37602c508c0302bdfcc88ae6af1349b46efb3d3a2e3608bd5ae",
+  "all_settled": true
+}
