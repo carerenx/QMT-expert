@@ -967,3 +967,7 @@ Study 520: normalized turnover velocity improves old raw amount but loses to fix
 Study 521: causal online state conditional premium learns only matured labels; does not beat pooled learner/static/risk parity robustly. [Python and report](20270102/dot_v2_online_conditional_style_premium_20270102/report.md).
 
 Study 522: exact option activity source, relative PCR rotation fails simple equal/static across disjoint pair/time transfer. [Python and report](20270102/dot_v2_relative_option_pressure_rotation_20270102/report.md).
+
+Study 523: option trading intensity with price confirmation reduces cost but fails simple allocations across pair/time transfer. [Python and report](20270102/dot_v2_option_turnover_price_pressure_20270102/report.md).
+
+Study 524: exact 8-study attribution; 680 equal-control sensitivity paths, paid fees rescue only96, no robust cross-period alpha. [Python and report](20270102/dot_v2_style_rotation_failure_attribution_20270102/report.md).

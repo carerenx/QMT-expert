@@ -1,0 +1,16 @@
+{
+  "dates": 1697,
+  "rows": 6171,
+  "three_codes": 4433,
+  "exact_prior_rows": 6171,
+  "source_sha": "502093bd9c422e4360ddb54991afefdad1ce37c4f280f6b5d580c5b41cb7cfae",
+  "aggregate_sha": "9bcbe7870fa9dce40d1e6b219a5ca4555af2b9a5b631d5ac10f892005b4c3ca9",
+  "accounts": 1440,
+  "daily": 1111680,
+  "fills": 26077,
+  "maxerr": 7.275957614183426e-12,
+  "prefix_future_mutation": true,
+  "strict_previous_option_session": true,
+  "distinct_nonoverlapping_period_pair_transfer": true,
+  "not_identical_asset_independent_sample": true
+}

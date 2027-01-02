@@ -910,3 +910,7 @@ Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candid
 521 f8655e6 freeze,1360 accounts1829640 rows24746fills757880 exact513 zero ledger error, reject.
 
 522 1313289 freeze,1697 official dates6171 exact rows,1440 accounts1113120 rows27825fills, reject.
+
+523 b96cc0a freeze,1440 accounts1111680 rows26077fills6171 exact source rows, reject.
+
+524 3e903ff freeze,3320 pairs3635380 relative daily observations exact prior, error6.94e-18;680 equal comparisons,96 fee rescue,7 addback CI positive,31 trim positive.

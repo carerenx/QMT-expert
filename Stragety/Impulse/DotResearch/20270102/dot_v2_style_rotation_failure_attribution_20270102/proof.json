@@ -1,0 +1,9 @@
+{
+  "studies": 8,
+  "pairs": 3320,
+  "matched_daily_rows": 3635380,
+  "max_identity_error": 6.938893903907228e-18,
+  "prior_paired_exact": true,
+  "fee_addback_not_frictionless": true,
+  "does_not_remove_adverse_fill_price_or_replay_cash": true
+}
