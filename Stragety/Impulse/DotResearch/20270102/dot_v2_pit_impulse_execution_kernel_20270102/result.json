@@ -1,0 +1,16 @@
+{
+  "paths": 1640,
+  "settled": 1640,
+  "fills": 16319,
+  "issues": 0,
+  "source_skipped_groups": 40,
+  "verified": {
+    "summary": 1640,
+    "orders_local": 16319,
+    "daily_local": 12150,
+    "ledger_checks": 1640,
+    "skipped": 40
+  },
+  "max_ledger_error": 0.0,
+  "min_cash": 1657.6691199999987
+}

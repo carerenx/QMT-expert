@@ -674,3 +674,6 @@ Study 366: Executable 09:35 opening-gap repair; causal intraday signals fail bot
 
 Study 367: Reusable point-in-time pulse stock-selection Python kernel exactly reproduces 61 frozen dates and 610 seats; no performance promotion. [Python, report and evidence](20270102/dot_v2_pit_impulse_selection_kernel_20270102/report.md).
 
+
+Study 368: Standalone point-in-time dynamic pulse execution Python kernel reproduces 1640 paths/16319 fills with causal confirmation and T+1 regression tests. [Python, report and evidence](20270102/dot_v2_pit_impulse_execution_kernel_20270102/report.md).
+

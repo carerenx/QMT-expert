@@ -1,0 +1,13 @@
+# Study 368: independent dynamic pulse execution Python kernel
+
+Implementation/verification, not a newly profitable strategy. Combined with Study367 point-in-time selection, this covers the historical dynamic-stock impulse rules through selection, buy/hold/confirmation/refill/exit, state-dependent sizing, fills, cash and corporate actions. No live account, broker API or real orders; old dynamic strategy was not accepted for historical profitability. Original fee assumptions reproduced exactly, not claims about actual live costs.
+
+Executable strategy.py is self-contained (numpy/pandas) and does not dynamically load generated Python or rely on global mutable per-event variables. Inputs are verified frozen five-minute matrices, event targets, historical issuer proof and actual trading calendar in prior research output. Buy after completed 10am bar; prior quote cap, actual 5m bar high/low, volume participation, max lots, daily price limits, cash and T+1. Dip initial half; at t+3 evaluate known t+2 close recovery, optionally refill; scheduled 12-session dip/3-session jump exit and retries. Corporate entitlement/reference reconciliation, listing lock, delayed cash and settlement included. Five exact earlier sizing variants, initial 3w/5w, normal/joint. Full-day data quality is retrospective quarantine, not a real-time decision signal. No price interpolation.
+
+Reproduce: python strategy.py --root PATH/output/impulse --out PATH/output/study368
+Then python test_strategy.py --root PATH/output/impulse --out PATH/output/study368
+The second script runs eight future-confirmation mutation tests plus full recorded fill invariants.
+
+Results: all 1,640 paths settled, exactly matched earlier result rows, 16,319 fills, 12,150 daily ledgers, 1,640 ledger rows and 40 excluded source groups (all numeric tolerance <=1e-8). Zero issues, zero maximum ledger discrepancy, minimum cash 1657.67. Eight dip cases flip future t+2 confirmation without changing any prior orders or daily ledgers; 16,319 recorded orders satisfy round-lot buy, available volume, nonnegative cash and no same-day sell. This verifies code fidelity and causal decision timing; it does NOT validate original 105-stock selection or overcome poor independent dynamic-pool outcomes. The complete original minute coverage limitation and 40 excluded groups remain explicit. Raw full orders/daily results are local; compact result, tests and ledger evidence included. No live deployment.
+
+Next: use these kernels to test distinct point-in-time portfolio architecture (capacity-aware but fixed rules, selection diversification and realistic common-capital control). Avoid retesting arbitrary parameters or overfitting these same events.
