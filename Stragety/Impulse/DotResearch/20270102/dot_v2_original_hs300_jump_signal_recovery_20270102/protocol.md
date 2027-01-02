@@ -1,0 +1,2 @@
+# Study 421 missing original fresh HS300 2025-03-18 coverage
+Only this one unresolved original cohort, frozen exact original 10am price AND volume and official day close/size/reference. Compare whole-day native, pinned archive, cached public, then new public 5m for missing source cells; if mismatch do not substitute even if future execution is improved. Keep original matrix immutable, recover to separate gate-specific files. Strict requires full OHLC and no malformed VWAP. No new selection or return investigation before coverage. No broker.

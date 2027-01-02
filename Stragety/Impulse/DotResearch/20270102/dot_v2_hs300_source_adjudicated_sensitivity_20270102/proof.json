@@ -1,0 +1,9 @@
+{
+  "stock_paths": 4,
+  "settled": 4,
+  "etf_paths": 8,
+  "etf_settled": 8,
+  "issues": 0,
+  "pairs": 8,
+  "exact_original": false
+}
