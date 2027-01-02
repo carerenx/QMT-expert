@@ -1,0 +1,44 @@
+{
+  "accounts": 160,
+  "rows": 260240,
+  "fills": 5190,
+  "exact_unchanged_rows": 234280,
+  "affected_accounts": 16,
+  "decisions": 8,
+  "maxerr": 1.4551915228366852e-11,
+  "strict_source": {
+    "510300": {
+      "ths_sha": "3ddf1134f7f3064edcedaae54087988fbd84ede8f9ae1fa8115342ab229dce43",
+      "daily_sha": "31f54b2d0a953406d6b8c5be5b66bd22683b4bcfbab26a04770601e82a382022",
+      "recovered": 7,
+      "old_strict": 1687,
+      "new_strict": 1694,
+      "recovered_matrix_sha": "50f029f7ce84fdc281528ff41095b1017a1699496c99b9f0e91835730f6733aa"
+    },
+    "510500": {
+      "ths_sha": "b42b0fe9a67ad799e9713823cb924a7a440b77dc5e9ddedca8c5d24d2939b621",
+      "daily_sha": "bf16c56de089e66b40b88f08d4009d9d6442b361e3c1bca3d8727648759feae6",
+      "recovered": 24,
+      "old_strict": 1654,
+      "new_strict": 1678,
+      "recovered_matrix_sha": "ceea840d727ef73740b857bdc5f6a3ffa53578cc9b4707bd797d75b48c6111b4"
+    },
+    "510050": {
+      "ths_sha": "43edf81d312fed6fe93df2370f587ee9b1abda98faf6703664572d77d8ac2021",
+      "daily_sha": "4889899b4fe9ef543951e86e376a641a483da5c6d176eb3e75b65283aa9ba577",
+      "recovered": 5,
+      "old_strict": 1689,
+      "new_strict": 1694,
+      "recovered_matrix_sha": "6174633f8e13a7f5f8561c12460df7124fd8e7bfa8b63685b0605af2432ca021"
+    },
+    "159915": {
+      "ths_sha": "ffd9574f5a23642615b0d03cb25368b81dc91b1d5a9c2074910b5d783c65b034",
+      "daily_sha": "6d2d9c52a7167004fcfe55f1c21492075800059ea3d410440b363236de735621",
+      "recovered": 8,
+      "old_strict": 1678,
+      "new_strict": 1686,
+      "recovered_matrix_sha": "aaf2d5eeda315f51f4235f4dbcdd8aa7b03d93c1dd4353fb51a75c0e5f07d6ce"
+    }
+  },
+  "calendar_sha": "9fd319715263b29cd7dcbfbde01fb7cb5c88a562f6a527bb1aa6ffc97912bb9f"
+}

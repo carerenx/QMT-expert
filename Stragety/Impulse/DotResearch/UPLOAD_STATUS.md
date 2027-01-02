@@ -801,3 +801,5 @@ Study 461: 3bf3403 prereg, 2560 controls/3552000 rows, stronger timing attributi
 Study 462: Treasury XML 498 matched, ALFRED 535 snapshot checks, 5 missing asof dates disclosed.
 Study 463: d935a9f prereg, 144 accounts, 243864 actual rows, rejected price pressure gate.
 Study 464: a46fd78 prereg, 1629 dated source vintages all reconstructed, 2 pure gate days corrected, actual replay pending.
+
+Study 465: 3eef962 freeze, 8caf00a CSV dtype-only fix, 160 accounts, 260240 rows, 5190 fills. Strict data correction complete but no alpha acceptance.

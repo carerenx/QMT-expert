@@ -851,3 +851,5 @@ Study 461: Within-year and local-trend matched placebo 2560 accounts materially 
 Study 462: Official 2025–26 Treasury crosscheck 498/498 exact, dated ALFRED 530/535 values exact, five published-vintage omissions require causal repair. [Source proof and Python](20270102/dot_v2_treasury_vintage_source_20270102/report.md).
 Study 463: First-release domestic input-output price diffusion pressure gate, 144 actual accounts, fixed ETFs underperform passive. [Python and report](20270102/dot_v2_pmi_price_margin_state_20270102/report.md).
 Study 464: complete dated ALFRED reconstruction 1629 vintages; eight state calendar rows corrected, two pure bear-flatten decision-day labels changed. [Source and Python](20270102/dot_v2_treasury_full_vintage_calendar_20270102/report.md).
+
+Study 465: ALFRED strict dated vintage correction only, 160 actual accounts; 234280 unchanged rows exact, 16 affected accounts, robust acceptance unchanged. [Python and report](20270102/dot_v2_rates_gate_strict_vintage_replay_20270102/report.md).
