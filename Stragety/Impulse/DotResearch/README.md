@@ -1023,3 +1023,5 @@ Study 548: Actual matured annual HAR sizing, 18235 forecast overlaps exact, 2640
 Study 549 official OI expiry state 892306 rows,156 events, raw risk compression only preliminary. [Python and evidence](20270102/dot_v2_expiry_oi_concentration_state_20270102/report.md).
 
 Study 551 strict matched expiry OI risk compression limited to few supported HO/MO late pairs, directional no edge. [Python and evidence](20270102/dot_v2_expiry_oi_matched_risk_20270102/report.md).
+
+Study 550: 15600 actual risk-target pairs15369400 matched days, fee addback fails robust stronger controls. [Python and evidence](20270102/dot_v2_forecast_target_actual_attribution_20270102/report.md).
