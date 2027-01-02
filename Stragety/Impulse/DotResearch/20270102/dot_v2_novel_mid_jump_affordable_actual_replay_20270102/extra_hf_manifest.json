@@ -1,0 +1,296 @@
+[
+  {
+    "symbol": "sh.600032",
+    "path": "data/stock_1m/SH/600032.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 3615909,
+    "raw_sha": "1a6adc99ea600b5ecd1e078c63f0f67f01735b9b7f269cdb0fc06f91518b825e"
+  },
+  {
+    "symbol": "sh.600295",
+    "path": "data/stock_1m/SH/600295.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 11708179,
+    "raw_sha": "882843251513c12768c13e332d23d096c786c0e5bc51ab802d093e26ac2fe1b5"
+  },
+  {
+    "symbol": "sh.600329",
+    "path": "data/stock_1m/SH/600329.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 12780307,
+    "raw_sha": "adb055bfc0e34b2a0317c2acd78cd0b5079f2633274b218cdca7da70cb2dcd12"
+  },
+  {
+    "symbol": "sh.600378",
+    "path": "data/stock_1m/SH/600378.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 12387680,
+    "raw_sha": "7683aaa0456d350daa2368be5218cd1378519f3506f70aea7b0aac3fce3f2ae1"
+  },
+  {
+    "symbol": "sh.600435",
+    "path": "data/stock_1m/SH/600435.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 12539921,
+    "raw_sha": "ea67a6a702459fcad1990b8571062c2a0458c0e086c4d5a5bb4c141c0313a389"
+  },
+  {
+    "symbol": "sh.600546",
+    "path": "data/stock_1m/SH/600546.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 12261190,
+    "raw_sha": "82caa20ee93364a987e432a14f697aaf6e6c32471bda7a8bf786f83c75c46910"
+  },
+  {
+    "symbol": "sh.600699",
+    "path": "data/stock_1m/SH/600699.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 12406509,
+    "raw_sha": "9b80de30050d2f5678e83333245de4128b7c8619e908fd6bd75239f7c3cbce3c"
+  },
+  {
+    "symbol": "sh.600801",
+    "path": "data/stock_1m/SH/600801.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 12812695,
+    "raw_sha": "78f70693efe26a3270bd24f4d77d65f91238fb12b55f6674e84f165aa91b7602"
+  },
+  {
+    "symbol": "sh.600808",
+    "path": "data/stock_1m/SH/600808.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 10689760,
+    "raw_sha": "0c335e62aab54e959d3e9eac57d2784ff32f22bec25fc580fd0a98fc20ee7c73"
+  },
+  {
+    "symbol": "sh.600859",
+    "path": "data/stock_1m/SH/600859.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 12425429,
+    "raw_sha": "caed1e13e1ebe74681bed5148343d564656fe35c8fdef11bfee029d6388159e9"
+  },
+  {
+    "symbol": "sh.600879",
+    "path": "data/stock_1m/SH/600879.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 11961814,
+    "raw_sha": "d39e31d11e727247a567a2da04ef2a3f0a9cc1f50f53dd8caadcc785af1f0272"
+  },
+  {
+    "symbol": "sh.600895",
+    "path": "data/stock_1m/SH/600895.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 12806562,
+    "raw_sha": "7a3c2c1b3ce7195d626237e46e0c6daa96454f1ce20f5743b532a94e056c5246"
+  },
+  {
+    "symbol": "sh.601179",
+    "path": "data/stock_1m/SH/601179.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 11131858,
+    "raw_sha": "7b142ab1cc748e468e3b118a2958f7e9018b23e5d1c3851a87c0941a3c7101b9"
+  },
+  {
+    "symbol": "sh.601608",
+    "path": "data/stock_1m/SH/601608.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 8887073,
+    "raw_sha": "0ff158f171b45ce6d1e7d775f51d3a73280b9247336071c12ee86f8cd444de53"
+  },
+  {
+    "symbol": "sh.603129",
+    "path": "data/stock_1m/SH/603129.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 8400425,
+    "raw_sha": "6988115339501d98095806def468faf3ca2d94c1cdc60d4b01a66c9633e4b19a"
+  },
+  {
+    "symbol": "sh.603228",
+    "path": "data/stock_1m/SH/603228.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 8318683,
+    "raw_sha": "54a41291c267339db6d807b1f24886b59218866e82e41826be9b244c66df8f5b"
+  },
+  {
+    "symbol": "sh.603317",
+    "path": "data/stock_1m/SH/603317.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 5878299,
+    "raw_sha": "a132c8bf5db1b5a26aad5778602c2522c8c780a7a19199e0b6c98950412268da"
+  },
+  {
+    "symbol": "sh.603338",
+    "path": "data/stock_1m/SH/603338.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 10278700,
+    "raw_sha": "ff4a86c44ffce0ac89615fe45fb1139abc83afc19e0df09f54b3176581761285"
+  },
+  {
+    "symbol": "sh.603379",
+    "path": "data/stock_1m/SH/603379.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 6234049,
+    "raw_sha": "b89b947d7dd1af578790fcf1af5d87e71ada60759c4590bb4071577ea0fd83f1"
+  },
+  {
+    "symbol": "sh.603688",
+    "path": "data/stock_1m/SH/603688.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 10102519,
+    "raw_sha": "d65e6769033cc725cb47853d5154344e8ec37b440532ad5c9a5aabfbc850cb15"
+  },
+  {
+    "symbol": "sh.603699",
+    "path": "data/stock_1m/SH/603699.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 9265395,
+    "raw_sha": "2ca82e195f2ad91070bacfbe98a8055ccb03b7d3b20419d96d3c48cf26e9dd4d"
+  },
+  {
+    "symbol": "sh.603728",
+    "path": "data/stock_1m/SH/603728.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 7732092,
+    "raw_sha": "a2b3bd363a816b30ab4091d381ffaeb10329bad6a2bc44933855c7295e5a6a11"
+  },
+  {
+    "symbol": "sh.603786",
+    "path": "data/stock_1m/SH/603786.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 6278065,
+    "raw_sha": "7a8733c87227cc820fa498e2b8a99316bcf832421ef24731fbc293e442298eda"
+  },
+  {
+    "symbol": "sh.603893",
+    "path": "data/stock_1m/SH/603893.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 6451849,
+    "raw_sha": "33b29c1baa48a3f39c00ad91c04ca293d4575f532c382cef9744ab527f45d6aa"
+  },
+  {
+    "symbol": "sh.603939",
+    "path": "data/stock_1m/SH/603939.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 9636984,
+    "raw_sha": "0aeb0e387c5efeed073f208d7a0bdab00fe8fc426a0e2ada6f9aab775830ff8b"
+  },
+  {
+    "symbol": "sh.603979",
+    "path": "data/stock_1m/SH/603979.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 8822147,
+    "raw_sha": "3ca5988641122f3715ce6ead28aba5ce6c7d62fffba4c0967d4b547d15639c8f"
+  },
+  {
+    "symbol": "sz.000062",
+    "path": "data/stock_1m/SZ/000062.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 12142317,
+    "raw_sha": "c84c03e8b98965ced9f7ab1d53baf2e65ba0267a5e3e201b5c65540c0e00af77"
+  },
+  {
+    "symbol": "sz.000158",
+    "path": "data/stock_1m/SZ/000158.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 11844732,
+    "raw_sha": "999bf58643bae8e2bb48716e0abfdf84badd175cfb4575af5365df8483054781"
+  },
+  {
+    "symbol": "sz.000423",
+    "path": "data/stock_1m/SZ/000423.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 14531126,
+    "raw_sha": "551bb47c6121f14b6ec7dad69dda26db1c1195464c26395c5652d80043e79f2f"
+  },
+  {
+    "symbol": "sz.000426",
+    "path": "data/stock_1m/SZ/000426.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 11707889,
+    "raw_sha": "ff8930db07c82b63412950d0880d98a441d4f52997f3709f93fafee5ea79dd8e"
+  },
+  {
+    "symbol": "sz.000539",
+    "path": "data/stock_1m/SZ/000539.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 10394316,
+    "raw_sha": "e13b2e5140b57c049c6145478d20b2bdfd8a9869c68ee4d5e6e9bda1dbba726d"
+  },
+  {
+    "symbol": "sz.000559",
+    "path": "data/stock_1m/SZ/000559.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 12021824,
+    "raw_sha": "803ee45d7a95101786ed497149c5150473b30c37abf1c1ac21a71fedb9aab3ee"
+  },
+  {
+    "symbol": "sz.000581",
+    "path": "data/stock_1m/SZ/000581.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 13142340,
+    "raw_sha": "4398f713cc16ff95ad02076fe3fa25da83fcee2f7fad9fbed6c7e2fbab11936e"
+  },
+  {
+    "symbol": "sz.000933",
+    "path": "data/stock_1m/SZ/000933.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 12684807,
+    "raw_sha": "7f584557e0a016bb3f800d275a89b376ddd8cbee8f197fc0a6b4ee4fdb255671"
+  },
+  {
+    "symbol": "sz.000975",
+    "path": "data/stock_1m/SZ/000975.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 11944637,
+    "raw_sha": "b61c2a9c3f1ee591c3efaf78a91105c06db91241483055f996eb6853d1df0d00"
+  },
+  {
+    "symbol": "sz.002281",
+    "path": "data/stock_1m/SZ/002281.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 14165550,
+    "raw_sha": "50d0c32f421d5a8c4f018096dfe0ce1b8db22fd76ba05fd170a6cc9e4e795c9d"
+  },
+  {
+    "symbol": "sz.002436",
+    "path": "data/stock_1m/SZ/002436.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 11985448,
+    "raw_sha": "1124a29cd9db68b672ad8e1930d63bb7d5691f6b56a1833470233349c59c5b41"
+  },
+  {
+    "symbol": "sz.002532",
+    "path": "data/stock_1m/SZ/002532.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 11095120,
+    "raw_sha": "d220af46bf001a37eecef1f11dd199e847f4ef84b5b47f2192314e13851579dd"
+  },
+  {
+    "symbol": "sz.002625",
+    "path": "data/stock_1m/SZ/002625.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 10925323,
+    "raw_sha": "21c118d4d5d14825081b5eba3bf3a2e288c75d5e6661b0d30ddf1555ab8c4338"
+  },
+  {
+    "symbol": "sz.002837",
+    "path": "data/stock_1m/SZ/002837.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 8286531,
+    "raw_sha": "ac7e11380053558958781d79282a4562a5ff392addeba8f37718655af5e893fd"
+  },
+  {
+    "symbol": "sz.002920",
+    "path": "data/stock_1m/SZ/002920.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 8452263,
+    "raw_sha": "dec5da1e21093ee3b74d24b90464fda5d1932a99580a84add3db1ea5acdd40f4"
+  },
+  {
+    "symbol": "sz.002946",
+    "path": "data/stock_1m/SZ/002946.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 5594077,
+    "raw_sha": "2d4af648ab25ccfb8b06c6e2312da89a8d801076ecf3d0dc30796dcd8e4cfe72"
+  }
+]
