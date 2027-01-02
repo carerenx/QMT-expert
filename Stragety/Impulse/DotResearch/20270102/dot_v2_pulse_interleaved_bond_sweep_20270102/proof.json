@@ -1,0 +1,9 @@
+{
+  "fixed_event_exact": 40,
+  "continuous_accounts": 48,
+  "future_event_prefix_pass": true,
+  "stock_source_groups": 10,
+  "bond_source_sha": "6f7a84f4916a37a38e7e80ab081331d78ce7f7ceb68b66fd1f362ad2203dafd8",
+  "max_bond_ledger_error": 0.0,
+  "full_year_accounts": 48
+}
