@@ -680,3 +680,6 @@ Study 368: Standalone point-in-time dynamic pulse execution Python kernel reprod
 
 Study 369: Executable point-in-time inverse-vol/ bounded ERC stock weights; mixed capital effects, no robust alpha. [Python, report and evidence](20270102/dot_v2_dynamic_stock_risk_weights_20270102/report.md).
 
+
+Study 370: Executable cross-asset flight/squeeze state equity strategy; weak exploratory flight effect, not accepted. [Python, report and evidence](20270102/dot_v2_cross_asset_flight_state_strategy_20270102/report.md).
+
