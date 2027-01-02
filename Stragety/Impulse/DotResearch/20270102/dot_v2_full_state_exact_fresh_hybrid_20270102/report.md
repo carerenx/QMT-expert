@@ -1,0 +1,2 @@
+# Study 430: preregistered full 79-event continuous hybrid transfer (pending)
+Frozen protocol and executable Python are recorded before the novel 19 dip outcomes. This will test all exact-fresh matched dates and 40 disjoint novel dates where source is valid, the fixed dip-stock/jump-ETF hybrid against all-stock, all-ETF, cash, and full/unmatched ETF scope controls. No performance claim yet. Pending Study425/428 actual holding-window quality and issuer entitlements.
