@@ -948,3 +948,5 @@ Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candid
 541 1697 actual dates, 1543 common eval, 18516 forecast comparisons; prior535 all rows exact. No strategy promotion.
 
 542 1697 dates, 3 option/index products, 55881 forecast comparisons; IO/MO fallback loss improves 8.25/13.55%, actual ETF decision test pending.
+
+543 actual 1920 accounts2343360 rows17149 fills zero ledger, no standalone acceptance; IO/MO option forecast mechanism documented.

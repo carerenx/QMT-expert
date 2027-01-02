@@ -1,0 +1,11 @@
+{
+  "accounts": 1920,
+  "rows": 2343360,
+  "fills": 17149,
+  "maxerr": 0.0,
+  "actual_5min": true,
+  "prefix_mutation": true,
+  "feature_sha": "dca1f32f783db21a5d7720d7c50ad0a27cdff2a331693f5b1bd7f84461a26165",
+  "index_sha": "c1727393596f056acfae1614e4a32a64abf27346373372b78dc321c1f956ad0f",
+  "oracle_not_executable": true
+}

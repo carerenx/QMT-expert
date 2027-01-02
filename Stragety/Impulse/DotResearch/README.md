@@ -1005,3 +1005,5 @@ Study 539: Repair-state EWMA floor rare and unsuccessful, 1440 accounts1998000 r
 Study 541: Actual 5/15min realized risk forecast improves late but fails full robust incremental tests vs EWMA. [Python and evidence](20270102/dot_v2_realized_intraday_risk_forecast_20270102/report.md).
 
 Study 542: Official IO/MO option IV plus close EWMA reduces risk forecast loss; HO and early regimes weaker; not trading alpha. [Python and evidence](20270102/dot_v2_option_implied_risk_forecast_20270102/report.md).
+
+Study 543: Actual option-blended risk ETF target improves MO vs EWMA, but fails simpler passive/matched/close60/static alternatives. [Python and evidence](20270102/dot_v2_option_blend_risk_target_actual_20270102/report.md).
