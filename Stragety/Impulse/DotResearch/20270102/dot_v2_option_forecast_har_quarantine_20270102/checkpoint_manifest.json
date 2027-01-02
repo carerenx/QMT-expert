@@ -1,0 +1,42 @@
+[
+  {
+    "file": "annual_training.csv",
+    "bytes": 1476,
+    "sha256": "1A33E31B78744146C903AE28936736D765912C5C6BDB61B6057138C9EDBD83B7"
+  },
+  {
+    "file": "predictions_local.csv",
+    "bytes": 1406736,
+    "sha256": "6996DD108B539AA552844A7408E535E1D149EBE3DF8EB9787E49AD5612CB92A4"
+  },
+  {
+    "file": "proof.json",
+    "bytes": 438,
+    "sha256": "A5DB2F9555AFE51B1E79B1E5E8919C6C85DF2F5F2A63B904BE5636B62E383557"
+  },
+  {
+    "file": "protocol.md",
+    "bytes": 1436,
+    "sha256": "311907A1370BDAC560C5493E924EDF706D7379E5624B0B950669434CA9F8881A"
+  },
+  {
+    "file": "quarantine_audit.csv",
+    "bytes": 267,
+    "sha256": "2536F71A14A967813607BBD986610171B36DE49931A4486DD919963C0FCE528E"
+  },
+  {
+    "file": "report.md",
+    "bytes": 2095,
+    "sha256": "8AC85719CA9AE9977368A3AFC765E4B5C3126C00A63FECED803A2EE7D8EB9902"
+  },
+  {
+    "file": "strategy.py",
+    "bytes": 6076,
+    "sha256": "1CB202FBC6FFF0C92104F97CAE5E838116AEDFA3B996E706CE21B1D534263368"
+  },
+  {
+    "file": "summary.csv",
+    "bytes": 16046,
+    "sha256": "D00DC2F0EFF83049C0BC87B5FECAE38382C6C9C718D4276E7A7B65E02CE09D28"
+  }
+]

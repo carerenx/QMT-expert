@@ -1,0 +1,11 @@
+{
+  "source_dates": 1697,
+  "prior_usable_forecasts_exact": true,
+  "quarantine_sha": "484e4f9175eb54ae03ecd2c111c27202e1dab3ee3ae5f9b4a10cd87ef4c9149c",
+  "feature_sha": "dca1f32f783db21a5d7720d7c50ad0a27cdff2a331693f5b1bd7f84461a26165",
+  "index_sha": "c1727393596f056acfae1614e4a32a64abf27346373372b78dc321c1f956ad0f",
+  "predictions": 18235,
+  "training_runs": 11,
+  "all_labels_mature": true,
+  "forecast_not_trade": true
+}

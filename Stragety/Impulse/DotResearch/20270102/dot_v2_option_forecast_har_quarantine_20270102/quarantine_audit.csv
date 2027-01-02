@@ -1,0 +1,4 @@
+product,source_usable_rows,usable_exact,excluded_changed_dates,official_overlap,official_max_abs,official_within_cent
+IO,1637,True,2020-03-31,1697,0.006000000000312866,1697
+HO,1637,True,,1697,0.005099999999856664,1697
+MO,1637,True,,1697,0.006000000000312866,1697

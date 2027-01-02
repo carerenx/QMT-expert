@@ -1,0 +1,60 @@
+def load(root):
+    sys.path.insert(0,str(root/"lib"))
+    import pyarrow.parquet as pq
+    src=root/"dot_etf_expansion_20270102"; late=root/"dot_etf_new_time_20270102"
+    bars=root/"dot_baostock_5m_etf_full_20270102"
+    ac=pd.read_csv(src/"actions_effective.csv",dtype={"code":str})
+    ap=pd.read_csv(src/"actions_parsed.csv",dtype={"code":str})
+    dailies={}; mats={}; actions={}; quality={}; audit=[]
+    for c in CODES:
+        p=src/(c+".parquet")
+        v=pq.ParquetFile(p).read(columns=["timestamp","open","high","low","close","volume","turnover"]).to_pandas()
+        v=v[(v.timestamp>="2020-01-01")&(v.timestamp<"2026-08-07")].copy()
+        v["date"]=v.timestamp.dt.strftime("%Y-%m-%d")
+        m=v.timestamp.dt.hour*60+v.timestamp.dt.minute
+        v["tick"]=np.where(m<=690,np.maximum(575,570+((m-570+4)//5)*5),780+((m-780+4)//5)*5)
+        old=v.groupby(["date","tick"]).agg(open=("open","first"),high=("high","max"),low=("low","min"),close=("close","last"),volume=("volume","sum"),amount=("turnover","sum")).reset_index()
+        t=pd.read_csv(bars/("sz."+c+"_local.csv"),dtype={"time":str})
+        t=t[t.date>="2026-08-07"].copy()
+        t["tick"]=t.time.str[8:10].astype(int)*60+t.time.str[10:12].astype(int)
+        q=pd.concat([old,t[old.columns]]).sort_values(["date","tick"])
+        assert q.groupby("date").size().eq(48).all()
+        assert np.array_equal(q.tick.to_numpy().reshape(-1,48),np.tile(GRID,(len(q)//48,1)))
+        z=q[["open","high","low","close","volume","amount"]].to_numpy(float).reshape(-1,48,6)
+        daily=old.groupby("date").agg(open=("open","first"),high=("high","max"),low=("low","min"),close=("close","last"),volume=("volume","sum"),amount=("amount","sum"))
+        s=(late/(c+"_tx.json")).read_text(encoding="utf8")
+        j=json.loads(s[s.index("{"):].rstrip(";\r\n "))["data"]["sz"+c]["day"]
+        independent=pd.DataFrame([[r[0],*map(float,r[1:6]),float(r[8])*1e4] for r in j],columns=["date","open","close","high","low","vol_lot","amount"]).set_index("date")
+        overlap=daily.join(independent,lsuffix="_old",rsuffix="_new",how="inner")
+        assert (abs(overlap.close_old-overlap.close_new)<=.0011).mean()>=.995
+        ext=independent.loc[independent.index>daily.index[-1]].copy()
+        ext["volume"]=ext.vol_lot*100
+        daily=pd.concat([daily,ext[daily.columns]])
+        assert daily.index.tolist()==q.date.drop_duplicates().tolist()
+        a={}
+        for r in ac[ac.code==c].itertuples():
+            pay=ap[(ap.code==c)&(ap.date==r.reported)]
+            assert len(pay)==1
+            a[str(r.effective)]=(float(r.cash),float(r.split),str(pay.iloc[0].payment))
+        for r in ap[(ap.code==c)&(ap.date>"2026-08-20")&(ap.date<="2026-12-31")].itertuples():
+            assert r.split==1
+            a[str(r.date)]=(float(r.cash),1.,str(r.payment))
+        close=daily.close.to_numpy()
+        cash=np.array([a.get(dt,(0.,1.,""))[0] for dt in daily.index])
+        split=np.array([a.get(dt,(0.,1.,""))[1] for dt in daily.index])
+        reference=(np.r_[close[0],close[:-1]]-cash)/split
+        assert (reference>0).all()
+        daily["adj"]=np.cumprod(close/reference)
+        close_err=abs(z[:,-1,3]-close)
+        hl_err=np.maximum(abs(z[:,:,1].max(1)-daily.high.to_numpy()),abs(z[:,:,2].min(1)-daily.low.to_numpy()))
+        volume_err=abs(z[:,:,4].sum(1)/daily.volume.to_numpy()-1)
+        amount_err=abs(z[:,:,5].sum(1)/daily.amount.to_numpy()-1)
+        regular=(close_err<=.0011)&(volume_err<=.01)&(amount_err<=.01)
+        strict=regular&(hl_err<=.0011)
+        quality[c]=strict
+        audit.append(dict(code=c,days=len(daily),regular=int(regular.sum()),strict=int(strict.sum()),new_days=len(ext),independent_close_match=float((abs(overlap.close_old-overlap.close_new)<=.0011).mean()),minute_sha256=hashlib.sha256(p.read_bytes()).hexdigest()))
+        dailies[c]=daily;mats[c]=z;actions[c]=a
+    assert all(dailies[c].index.equals(dailies[BASE].index) for c in CODES)
+    close=pd.DataFrame({c:dailies[c].close for c in CODES})
+    adj=pd.DataFrame({c:dailies[c].adj for c in CODES})
+    return close,adj,mats,actions,quality,audit

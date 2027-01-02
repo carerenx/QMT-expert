@@ -956,3 +956,7 @@ Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candid
 544 actual option-risk parity size allocation, joint 1068/1079 strict,1040 accounts1111240 rows6090 fills; no strategy acceptance.
 
 545 joint portfolio risk error improves 14.2/11.2/10.6% across three pairs, relative ratio weak; forecast only.
+
+546 actual joint option target 2160 accounts2161080 rows30803 fills zero ledger; rejects stronger comparators.
+
+547 prior usable forecasts exact with 167 quarantine; three official indices1697 exact cent overlap, stronger price HAR weakens option evidence.

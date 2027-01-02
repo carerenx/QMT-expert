@@ -1,0 +1,92 @@
+[
+  {
+    "file": "510300_repair_matrix.npz",
+    "bytes": 6645,
+    "sha256": "50F029F7CE84FDC281528FF41095B1017A1699496C99B9F0E91835730F6733AA"
+  },
+  {
+    "file": "510500_repair_matrix.npz",
+    "bytes": 22267,
+    "sha256": "CEEA840D727EF73740B857BDC5F6A3FFA53578CC9B4707BD797D75B48C6111B4"
+  },
+  {
+    "file": "actual_source_audit.csv",
+    "bytes": 372,
+    "sha256": "25B750AA06D8EBAC07737A13A0A162FF95B8D671F37DA5E48CCC440E400AF889"
+  },
+  {
+    "file": "daily.csv",
+    "bytes": 405284386,
+    "sha256": "F4F2E8C84984CCCAAD4FAEB53078A66373E83FBD2688A88F6FCE1BFE921F3782"
+  },
+  {
+    "file": "decisions.csv",
+    "bytes": 15774758,
+    "sha256": "984382225E229732F0DE8A5C3CDD34A605C7C474BB2F55B200BACFB8CAAB4F79"
+  },
+  {
+    "file": "engine_513_risk_target.py.txt",
+    "bytes": 4242,
+    "sha256": "8B3F1FDEFAA16A76E846B568444E3FC386C5530DA9681B01849305D25035D10B"
+  },
+  {
+    "file": "loader_159845.py.txt",
+    "bytes": 4187,
+    "sha256": "729F3714B0193020E15B3159C69A97CB8AF5428CDCCB70D26E8EB2074B10B87D"
+  },
+  {
+    "file": "orders.csv",
+    "bytes": 3719227,
+    "sha256": "3638CC9094842E0C1D3C80E680261B5DF5D122D7902DFA232230823BA876A7C3"
+  },
+  {
+    "file": "paired.csv",
+    "bytes": 617933,
+    "sha256": "9A6EEA7E83C9DB43D6A0AFD762C790FFDD060B7016F1C3455F931A39656040D7"
+  },
+  {
+    "file": "phase_summary.csv",
+    "bytes": 67544,
+    "sha256": "E0ACF75C866B217133181E8E130FBF97B45BBF23BCAE9B1985A77FF0BFC2C3B3"
+  },
+  {
+    "file": "proof.json",
+    "bytes": 337,
+    "sha256": "A3A2DFFF6EF46540D8DE401CCE5A12623901D154BF8121EDADE5A18564F2421B"
+  },
+  {
+    "file": "protocol.md",
+    "bytes": 1368,
+    "sha256": "E5610C093B7F8AE9D658E5BC2AECF57077588A59D125FC22D558B23CE19EC189"
+  },
+  {
+    "file": "report.md",
+    "bytes": 1395,
+    "sha256": "7891127C9AFC3DE740D189DC1F1B25F7CCABA8A657C6A904EC8D69F6D5BF875F"
+  },
+  {
+    "file": "source_pairs.csv",
+    "bytes": 224,
+    "sha256": "DD69EA7C1022432D2537886D47B4EBBE76A6812561731C2F4F91A996B56122E6"
+  },
+  {
+    "file": "source_recovery_proof.json",
+    "bytes": 720,
+    "sha256": "8D5EE0DEA07D2564CCDDDF6B7F35F5613494F9F5B6B167AF2778BB0922F29145"
+  },
+  {
+    "file": "source_recovery.csv",
+    "bytes": 7149,
+    "sha256": "7AE29D8E37A984DBA9ACA64D2D8D2E806E31805FFBB515AADCC68FAF0BA693EB"
+  },
+  {
+    "file": "strategy.py",
+    "bytes": 5656,
+    "sha256": "3DF2E16660EF3BB5FF6E400DD8088675DF9ABE117E80EEC70F3C176F41502EBB"
+  },
+  {
+    "file": "summary.csv",
+    "bytes": 1447708,
+    "sha256": "F6D6AE0322B69A8A506FB95A2CF3FDA9DF75AD1EF6DFAD17A3AEA1DC0A5D7EC1"
+  }
+]

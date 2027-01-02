@@ -1013,3 +1013,7 @@ Study 540: Nearest risk-band boundary saves turnover compared to same trigger ce
 Study 544 actual option-risk parity size allocation, joint 1068/1079 strict,1040 accounts1111240 rows6090 fills; no strategy acceptance. [Python and evidence](20270102/dot_v2_option_risk_parity_size_actual_20270102/report.md).
 
 Study 545 joint portfolio risk error improves 14.2/11.2/10.6% across three pairs, relative ratio weak; forecast only. [Python and evidence](20270102/dot_v2_joint_option_risk_forecast_20270102/report.md).
+
+Study 546 actual joint option target 2160 accounts2161080 rows30803 fills zero ledger; rejects stronger comparators. [Python and evidence](20270102/dot_v2_joint_option_risk_target_actual_20270102/report.md).
+
+Study 547 prior usable forecasts exact with 167 quarantine; three official indices1697 exact cent overlap, stronger price HAR weakens option evidence. [Python and evidence](20270102/dot_v2_option_forecast_har_quarantine_20270102/report.md).
