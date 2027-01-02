@@ -1003,3 +1003,5 @@ Study 538 matured-label calibration worsens loss all120 sensitivity paths despit
 Study 539: Repair-state EWMA floor rare and unsuccessful, 1440 accounts1998000 rows34468 fills. [Python and report](20270102/dot_v2_repair_state_risk_floor_proxy_20270102/report.md).
 
 Study 541: Actual 5/15min realized risk forecast improves late but fails full robust incremental tests vs EWMA. [Python and evidence](20270102/dot_v2_realized_intraday_risk_forecast_20270102/report.md).
+
+Study 542: Official IO/MO option IV plus close EWMA reduces risk forecast loss; HO and early regimes weaker; not trading alpha. [Python and evidence](20270102/dot_v2_option_implied_risk_forecast_20270102/report.md).
