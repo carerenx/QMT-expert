@@ -1,0 +1,9 @@
+# Study 362: compression-to-breakout market-state strategy
+
+**Not accepted.** Hypothesis distinct from range low-buy: compressed state might transition to a sustained uptrend. First close above prior20-window highs, preceding 60-day directional efficiency <0.2 plus preceding20 realized vol below its prior252 median defines compressed state. Compare compressed, other, unconditional; fixed 10-session holding vs early exit when close falls below previous20 mean, max10. Common 11-session episode lock. Actual next-session 5m execution, T+1, corporate actions, minimum commission, pressure costs, 2w/3w/5w, 510300/510500. Frozen parameters. Prefix and mutated-future checks passed.
+
+Run python strategy.py --root PATH/output/impulse --out PATH/output/study362 (adjacent Study357 loader). 72 accounts, 102,456 account-days, 3,648 simulated orders, 2,736 event intervals, all flat; no negative cash, signal precedes execution and buys round lots.
+
+5w pressure compressed fixed10: 510300 14 events mean +0.39%, mean log-return block CI [-1.36%,+1.90%]; 510500 14 +0.66%, CI [-0.73%,+1.73%]. Other state means +0.44%/+0.09%, suggesting no robust common compression benefit. Removing best3 both compressed means negative. Mean-exit compressed +0.03%/+0.13%, does not robustly improve. Continuous compressed fixed annual +0.82%/+1.46%, DD -14.68%/-17.82%. Since2024 compressed fixed mean +1.93%/+1.80% only five/four events, late99 days zero compressed setups. Recent 510300 lower CI modestly above zero in five events is not robust out-of-sample evidence. No qualified strategy; do not fit breakout threshold or duration to these outcomes.
+
+Next: less-correlated diversified states, point-in-time universe and interval exposure-matched comparisons, or independent source dates. Do not multiply variants of weak ETF signals.

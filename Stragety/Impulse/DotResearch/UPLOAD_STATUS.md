@@ -656,3 +656,6 @@ Study 360: Executable range-state mean reversal fails on both broad ETFs; settle
 
 Study 361: Cross-instrument shock repair replication; four correlated ETF returns favor prior-uptrend state, but 32 independent dates still lack statistically reliable edge. [Python, report and evidence](20270102/dot_v2_shock_cross_instrument_20270102/report.md).
 
+
+Study 362: Executable compression-breakout strategy has weak, small-sample evidence; no reliable advantage of compression gate. [Python, report and evidence](20270102/dot_v2_compression_breakout_strategy_20270102/report.md).
+
