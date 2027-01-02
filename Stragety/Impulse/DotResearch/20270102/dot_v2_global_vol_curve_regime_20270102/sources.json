@@ -1,0 +1,50 @@
+[
+  {
+    "name": "vix9d_cboe",
+    "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX9D_History.csv",
+    "status": 200,
+    "bytes": 204314,
+    "sha256": "e9d0eb87137409f52666d66e5c412e34b5d533f7f8e207de4cc2e2fba73415ba",
+    "rows": 4022,
+    "columns": [
+      "DATE",
+      "OPEN",
+      "HIGH",
+      "LOW",
+      "CLOSE"
+    ],
+    "first": "01/04/2011",
+    "last": "12/31/2026"
+  },
+  {
+    "name": "vix3m_cboe",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv",
+    "status": 200,
+    "bytes": 221773,
+    "sha256": "9f0e419d402b110a6ef7c52c86c80eabbf707469df61c5921aca4461aae14f16",
+    "rows": 4348,
+    "columns": [
+      "DATE",
+      "OPEN",
+      "HIGH",
+      "LOW",
+      "CLOSE"
+    ],
+    "first": "09/18/2009",
+    "last": "12/31/2026"
+  },
+  {
+    "name": "vix3m_fred",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VXVCLS&cosd=2019-01-01&coed=2026-12-31",
+    "status": 200,
+    "bytes": 35082,
+    "sha256": "07a2814d8484529f797457e5d52348665a77efd3742e6f0d8962ad88bc1af540",
+    "rows": 2084,
+    "columns": [
+      "observation_date",
+      "VXVCLS"
+    ],
+    "first": "2019-01-02",
+    "last": "2026-12-30"
+  }
+]
