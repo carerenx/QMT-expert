@@ -701,3 +701,6 @@ Study 375: Point-in-time lower-turnover industry-diversified dispersion rotation
 
 Study 376: Executable relative index-futures basis ETF rotation; contemporaneous coverage guard and same-active controls, no robust return. [Python, report and evidence](20270102/dot_v2_relative_basis_rotation_20270102/report.md).
 
+
+Study 377: Ring-fenced cross-asset flight ETF sleeve plus pulse; modest return/drawdown improvement vs equal-cash baseline, confidence interval crosses zero. [Python, report and evidence](20270102/dot_v2_ringfenced_flight_sleeve_20270102/report.md).
+
