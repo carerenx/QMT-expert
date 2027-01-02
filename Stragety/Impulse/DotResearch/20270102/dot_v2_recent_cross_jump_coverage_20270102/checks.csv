@@ -1,0 +1,13 @@
+date,group,cohort,fresh,capital,scenario,policy,orders,fills,max_error,min_cash,gate
+2026-01-12,zz500,recent_cross,True,30000,normal,base,11,11,0.0,5200.40736,regular
+2026-01-12,zz500,recent_cross,True,30000,normal,base,11,11,0.0,5200.40736,strict
+2026-01-12,zz500,recent_cross,True,30000,joint,base,10,10,0.0,8056.90524,regular
+2026-01-12,zz500,recent_cross,True,30000,joint,base,10,10,0.0,8056.90524,strict
+2026-01-12,zz500,recent_cross,True,50000,normal,base,10,10,0.0,4277.645439999995,regular
+2026-01-12,zz500,recent_cross,True,50000,normal,base,10,10,0.0,4277.645439999995,strict
+2026-01-12,zz500,recent_cross,True,50000,joint,base,10,10,0.0,4270.113200000005,regular
+2026-01-12,zz500,recent_cross,True,50000,joint,base,10,10,0.0,4270.113200000005,strict
+2026-08-04,zz500,recent_cross,True,30000,normal,base,10,10,0.0,6445.289120000001,regular
+2026-08-04,zz500,recent_cross,True,30000,joint,base,10,10,0.0,6391.7195200000015,regular
+2026-08-04,zz500,recent_cross,True,50000,normal,base,10,10,0.0,3953.1529599999994,regular
+2026-08-04,zz500,recent_cross,True,50000,joint,base,10,10,0.0,3854.0674000000017,regular

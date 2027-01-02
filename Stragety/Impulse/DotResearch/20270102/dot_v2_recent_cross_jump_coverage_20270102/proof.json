@@ -1,0 +1,13 @@
+{
+  "stock_paths": 12,
+  "stock_settled": 12,
+  "stock_fills": 122,
+  "etf_paths": 16,
+  "etf_settled": 16,
+  "etf_fills": 32,
+  "matched_pairs": 24,
+  "issues": 0,
+  "max_error": 0.0,
+  "target_sha": "456842fcc2f065f042679a0642094df130c5803b0e7d8468c4fc09e0f4c0c72a",
+  "matrix_sha": "fc9b8222132d6eee59e13332b3a1b557eba2cda60fc715401782062fcf0eff9e"
+}

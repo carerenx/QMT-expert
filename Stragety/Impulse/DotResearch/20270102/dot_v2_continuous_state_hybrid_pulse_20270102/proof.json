@@ -1,0 +1,13 @@
+{
+  "original_dates": 61,
+  "lock_admitted": 52,
+  "eligible": {
+    "regular": 38,
+    "strict": 23
+  },
+  "accounts": 64,
+  "fully_settled": 64,
+  "fills": 10153,
+  "issues": 0,
+  "freeze_sha": "8b82ee6af390388ef5dedc0e197f4af04832fced1ea339db72930474f93ef0a2"
+}

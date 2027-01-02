@@ -759,3 +759,5 @@ Study 419: 19 disjoint novel jump dates, 30/50k direct ETF relative gain survive
 Study 421: Original HS300 2025-03-18 frozen signal volume and official daily conflict persists; fail closed. [Source audit](20270102/dot_v2_original_hs300_jump_signal_recovery_20270102/report.md).
 Study 422: Separate dual-source adjudicated signal preserves five seats, regular replay only; never exact original. [Code and report](20270102/dot_v2_hs300_source_adjudicated_sensitivity_20270102/report.md).
 Study 423: Continuous 41-event actual trigger ETF accounts and strictly prequential state gate; baseline small net, state gate fails. [Code and report](20270102/dot_v2_jump_etf_prequential_continuous_20270102/report.md).
+Study 420: 2 remaining fresh recent-cross jumps, actual source complete and 24 pairs, sparse; full exact-fresh coverage 30/41. [Code and report](20270102/dot_v2_recent_cross_jump_coverage_20270102/report.md).
+Study 424: Continuous 64 state-specific hybrid accounts and same-calendar ETF comparison; gains promising but sensitive to coverage and best-three events. [Code and report](20270102/dot_v2_continuous_state_hybrid_pulse_20270102/report.md).

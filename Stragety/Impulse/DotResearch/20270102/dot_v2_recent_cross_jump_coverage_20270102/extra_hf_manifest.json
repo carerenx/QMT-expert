@@ -1,0 +1,23 @@
+[
+  {
+    "symbol": "sh.600095",
+    "path": "data/stock_1m/SH/600095.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 11661090,
+    "raw_sha": "ef2771d104f63be6f8f24ba41b9b29f4f4c27916ad755fff091010b09965a93e"
+  },
+  {
+    "symbol": "sz.000729",
+    "path": "data/stock_1m/SZ/000729.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 11737329,
+    "raw_sha": "cede3276678c70f09aed234a7046792d750237ab97d6e272217a342fc8916d2e"
+  },
+  {
+    "symbol": "sz.002432",
+    "path": "data/stock_1m/SZ/002432.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 12591472,
+    "raw_sha": "df6c37d431c7913399d74075798bfbc16a9a037e8389cc97a4c7042489061fa7"
+  }
+]

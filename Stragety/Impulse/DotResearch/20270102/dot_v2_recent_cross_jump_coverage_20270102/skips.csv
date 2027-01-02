@@ -1,0 +1,5 @@
+date,gate,capital,scenario,reason
+2026-08-04,strict,30000,normal,stock_source_coverage
+2026-08-04,strict,30000,joint,stock_source_coverage
+2026-08-04,strict,50000,normal,stock_source_coverage
+2026-08-04,strict,50000,joint,stock_source_coverage

@@ -1,0 +1,2 @@
+# Study 420 coverage completion, not performance-driven selection
+Freeze remaining two fresh recent-cross jump dates of Study401, both triggered 510500, not in original calendar. Same prior-day exact ZZ500 ranks/top5 original quote eligibility, no affordability rule, 30k and 50k both, original 3-day hold, genuine actual bars/entitlements, same cost/ETF comparisons only as calendar completeness. Unknown prices block rather than skip; first 8 prefix prefetch fixed, targeted further only as needed. This cohort is two dates, never infer profitability. No broker.
