@@ -857,3 +857,5 @@ Study 490: 2fde0dd freeze; 690 accounts, 968100 rows, 34525 fills; all 18 old/re
 Study 491: bd16e77 freeze, 576 pairs 746532 matched rows; exact log reconciliation max 7.36e-15. Archive diagnostic, not new strategy.
 
 Study 492: 243b047 freeze,1120 accounts1582960 days44652fills,328280 exact fixed proxy rows; reject.
+
+Study 493: d2f065c freeze a91a079 mechanical grid; 1360 accounts1911240 days56128 fills328280 exact proxy baseline rows; reject.
