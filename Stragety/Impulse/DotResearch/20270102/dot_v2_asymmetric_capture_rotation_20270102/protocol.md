@@ -1,0 +1,5 @@
+# Study 443 preregistered: asymmetric market-conditioned capture
+
+Frozen 2027-01-02 15:58 Beijing, before outcome.
+CSI300 and CSI500 traded ETFs: average prior 60 daily log returns defines broad positive/negative trend. Relative ETF log performance separately sums on market-positive and market-negative sessions, with at least 15 of each; otherwise carry last valid state/rank. Each 20 sessions at prior-close, offset 0/10, positive state selects stronger upside capture and negative state stronger downside capture (lower loss). Next actual tradable session execution, integer 100-share lots, normal/pressure modeled fees, 20/30/50k. Compare identical exposure fixed300/fixed500, opposite mapping, always upside and always downside. Strict prefix and mutation, pre2024 vs 2024+, late2026, monthly 3-block bootstrap and best-three month deletion. No pulse, no cash gate, no broker, no tuning. Require superiority to both benchmarks robust across offsets and periods, absolute profitability and trim, not only relative. Existing data already used for other mechanisms, exploratory, must independently validate before acceptance.
+
