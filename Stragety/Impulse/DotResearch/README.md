@@ -897,3 +897,5 @@ Study 485: joint funding stress failed independent 2017-19 proxy and robustness 
 Study 486: official USD/CNY parity and spot reference 2760 dates, 24 alias checks exact. [Source and report](20270102/dot_v2_usdcny_fix_spot_official_20270102/report.md).
 
 Study 487: FX spot/fix premium and intraday weakness exit fails across old and recent, all 18 paired medians negative. [Python and report](20270102/dot_v2_usdcny_fix_spot_stress_20270102/report.md).
+
+Study 488: calendar-adjusted segmented funding stress fails all 18 old/recent paired median comparisons; 360 raw baseline summary rows exact. [Python and report](20270102/dot_v2_repo_calendar_segmentation_20270102/report.md).

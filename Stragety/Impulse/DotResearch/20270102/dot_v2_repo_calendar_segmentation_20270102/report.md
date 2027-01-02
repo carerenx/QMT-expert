@@ -1,0 +1,5 @@
+# Study488: remove predictable calendar funding stress (rejected)
+
+Frozen 9b06b2b, using prior study485 source/engine and explicit civil-date month turn (days 25 through 5). 690 accounts, 700,980 daily rows, 15,614 fills; max reconciliation 1.46e-11; prefix mutation passed; 360 study485 raw-joint/passive historical summary rows exactly reproduced. Recent 2020–26 actual joint stress 73 days, of which 43 around month turn and 30 off-calendar; older 2017–19 daily proxy has 9 calendar and21 off-calendar stress days (636 prior/warmup unknowns). Primary exits only off-calendar stress.
+
+50k cumulative phase medians actual recent growth +22.03%, 300 +8.79%, 500 +30.08% vs passive +24.16%, +9.49%, +32.61%; all three below raw joint. Older 0.15% proxy -9.53%, +3.17%, -22.94% vs passive +1.16%, +13.15%, -14.25%, less adverse than raw joint but still below baseline. All 18 primary old/recent vs passive paired phase medians negative; old CI/trim zero, recent growth only 1/5 CI and trim at each capital. 98.2% invested recent, 96.5% old. Calendar explains some clustering but removing expected stress does not create alpha; reject as tradable strategy. No real orders.
