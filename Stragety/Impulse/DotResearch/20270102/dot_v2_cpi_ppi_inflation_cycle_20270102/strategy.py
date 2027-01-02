@@ -13,10 +13,10 @@ def classify(V):
  v=V.copy().sort_values("month").reset_index(drop=True);assert v.month.tolist()==pd.period_range(v.month.iloc[0],v.month.iloc[-1],freq="M").astype(str).tolist()
  assert v[["cpi_yoy","ppi_yoy","cpi_mom","ppi_mom"]].notna().all().all()
  v["cpi_delta"]=(v.cpi_yoy-v.cpi_yoy.shift(1)).round(1);v["ppi_delta"]=(v.ppi_yoy-v.ppi_yoy.shift(1)).round(1)
- v["ppi_contraction"]=(v.ppi_yoy<0)&(v.ppi_delta<0)
- v["contraction"]=v.ppi_contraction&(v.cpi_delta<0)
+ v["producer_contract_condition"]=(v.ppi_yoy<0)&(v.ppi_delta<0)
+ v["contraction"]=v.producer_contract_condition&(v.cpi_delta<0)
  v["inflation_shock"]=(v.ppi_yoy>0)&(v.ppi_delta>0)&(v.cpi_delta>0)
- v["state"]=np.select([v.contraction,v.inflation_shock,v.ppi_contraction],["contraction","inflation_shock","ppi_only_contraction"],default="mixed")
+ v["state"]=np.select([v.contraction,v.inflation_shock,v.producer_contract_condition],["contraction","inflation_shock","ppi_only_contraction"],default="mixed")
  v.loc[v.ppi_delta.isna(),"state"]="unknown";v["lag_state"]=v.state.shift(1);return v
 def schedule(adj,V,offset):
  D=pd.Index(adj.index);out=[]
@@ -26,14 +26,14 @@ def schedule(adj,V,offset):
   if j>=len(D)-1:continue
   assert D[j]>z.release_date
   local=bool(j>=60 and np.log(adj[["510300","510500"]].iloc[j]/adj[["510300","510500"]].iloc[j-60]).mean()>0)
-  out.append(dict(index=j,month=z.month,release_date=z.release_date,signal_date=D[j],state=z.state,lag_state=z.lag_state,ppi_contraction=z.ppi_contraction,cpi_yoy=z.cpi_yoy,ppi_yoy=z.ppi_yoy,cpi_delta=z.cpi_delta,ppi_delta=z.ppi_delta,local_trend=local))
+  out.append(dict(index=j,month=z.month,release_date=z.release_date,signal_date=D[j],state=z.state,lag_state=z.lag_state,producer_contract_condition=z.producer_contract_condition,cpi_yoy=z.cpi_yoy,ppi_yoy=z.ppi_yoy,cpi_delta=z.cpi_delta,ppi_delta=z.ppi_delta,local_trend=local))
  E=pd.DataFrame(out);assert E["index"].is_unique and E["index"].is_monotonic_increasing;return E
 
 def active(E,p):
  if p=="contraction":return E.state.ne("contraction")
  if p=="inflation_shock":return E.state.ne("inflation_shock")
  if p=="both_extremes":return ~E.state.isin(["contraction","inflation_shock"])
- if p=="ppi_contraction":return ~E.ppi_contraction
+ if p=="ppi_contraction":return ~E.producer_contract_condition
  if p=="lagged_contraction":return E.lag_state.ne("contraction")
  if p=="local_only":return E.local_trend
  if p=="passive":return np.ones(len(E),bool)
@@ -54,10 +54,11 @@ def main():
  R=[];O=[];S=[];K=[];D=[];T=[]
  for off in (0,5):
   E=schedule(adj,V,off);assert len(E)==83;Q=set(E["index"]);pd.testing.assert_frame_equal(E[E["index"]<899].reset_index(drop=True),schedule(adj.iloc[:900],V,off).reset_index(drop=True))
-  for p in POLICIES:E[p]=active(E,p)
+  for p in POLICIES:E["active_"+p]=active(E,p)
   E["offset"]=off;D.append(E)
   for code in CODES:
    W={p:plan(adj,E,p,code) for p in POLICIES}
+   for p in POLICIES:assert np.array_equal(W[p].loc[E.signal_date].state_target.ne(''),E['active_'+p])
    for cap in (30000,50000):
     for pressure in (False,True):
      paths={}
