@@ -1,0 +1,10 @@
+{
+  "total_1030": 82,
+  "no_overlap": 4,
+  "disjoint_fresh": 3,
+  "disjoint_modes": {
+    "jump": 3
+  },
+  "studied_days": 1118,
+  "sha": "d6fae77f2b324d9268b693d819a59e998335562fdfb5ddb38e75449300adc3ec"
+}

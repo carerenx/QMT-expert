@@ -1,0 +1,4 @@
+date,j,mode,state,trigger,hold,signal1030,overlap_studied,fresh,group
+2020-11-30,219,jump,isolated_large,510300,3,1.2318630995420559,False,True,hs300
+2021-03-29,298,jump,isolated_large,510300,3,1.2388455765316186,False,True,hs300
+2025-02-21,1242,jump,isolated_mid,510500,3,1.2195735928212257,False,True,zz500

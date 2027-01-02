@@ -775,3 +775,4 @@ Study 435: All 19 independent novel dip dates actual 208 matched cost pairs. Bot
 Study 436: Actual result of preregistered 430, full 79-event 57/30 exact-fresh and 40/20 novel continuous accounts; novel hybrid fails, ETF relative benchmark only. [Code and report](20270102/dot_v2_full_state_hybrid_independent_actual_20270102/report.md).
 Study 437: Exact novel dip FIFO/Beta attribution, regular residual loss and strict fee/price drag distinguished. [Python and report](20270102/dot_v2_novel_dip_fifo_beta_attribution_20270102/report.md).
 Study 438: 10am beta-residual ranking 37 event alternatives pre-outcome frozen, 74 actual regular/38 strict holding matrices. [Protocol, Python, source proof](20270102/dot_v2_signal_beta_residual_rank_frozen_20270102/report.md).
+Study 439: Fixed 10:30 fully disjoint external sample limited to three fresh jumps; no outcomes opened. [Code and freeze](20270102/dot_v2_1030_disjoint_external_calendar_20270102/report.md).
