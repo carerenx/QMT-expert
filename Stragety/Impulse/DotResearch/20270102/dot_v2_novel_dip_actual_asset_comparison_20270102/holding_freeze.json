@@ -1,0 +1,8 @@
+{
+  "matrix_manifest_sha": "87bc2f8b789064b2c89836ea799374c6a948add4e92a0659a38d542721e1c70c",
+  "coverage_sha": "fbdd25296077b6be4920f55f8251b47b61aa2147315b571330ed5fa473ad3590",
+  "target_sha": "c383aa428925e36a0a1da015f97b5d1b53ed000edca5444858d2fe82f7c71a64",
+  "issuer_sha": "9c50b6147b57ce10342556ad6f3590996e48be8e461fa41ee881add4ef40660f",
+  "regular": 19,
+  "strict": 7
+}

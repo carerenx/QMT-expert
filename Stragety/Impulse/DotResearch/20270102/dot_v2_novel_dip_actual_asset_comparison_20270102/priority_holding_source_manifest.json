@@ -1,0 +1,16 @@
+[
+  {
+    "symbol": "sh.603000",
+    "path": "data/stock_1m/SH/603000.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 11779239,
+    "raw_sha": "9337db188c1894c0ddfaf4a133bcb11205608db69a8bbc66039d85947050ac34"
+  },
+  {
+    "symbol": "sz.002373",
+    "path": "data/stock_1m/SZ/002373.parquet",
+    "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+    "bytes": 11754872,
+    "raw_sha": "2fbcc26516fbdf8367291a059c82af1f37de1794f0d0d02438cb47dd6d277663"
+  }
+]
