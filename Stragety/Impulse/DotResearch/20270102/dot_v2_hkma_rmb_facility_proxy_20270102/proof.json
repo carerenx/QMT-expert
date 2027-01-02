@@ -1,0 +1,12 @@
+{
+  "accounts": 360,
+  "rows": 429480,
+  "fills": 9496,
+  "maxerr": 7.275957614183426e-12,
+  "actual_minute": false,
+  "one_vendor_proxy_only": true,
+  "source_sha": "a191ac58fed876ce32ed82659786ea024ce6b1602c5efbea62b4d9b65bfdcda0",
+  "prefix_mutation": true,
+  "strict_prior_hk_date": true,
+  "stale_fail_closed": true
+}

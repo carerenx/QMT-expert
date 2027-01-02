@@ -1,0 +1,8 @@
+{
+  "predictions": 8268,
+  "eligible": 7548,
+  "prefix_future_mutation": true,
+  "explicit_maturity": true,
+  "exploratory": true,
+  "source_sha": "0ee7e51bf8eec6507ebe9c1aa9032de09f4e4da79da4fafa4298f83c427fc235"
+}

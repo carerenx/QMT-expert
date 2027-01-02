@@ -1,0 +1,16 @@
+{
+  "checkpoint": "dot_studies536_538_risk_forecast_checkpoint.zip",
+  "sha256": "74822996ba14f18c78dd48fdd155e5b417ccf25085b83e97031a7cf94a3035e5",
+  "local_only": [
+    {
+      "name": "decisions.csv",
+      "sha256": "15d3178e4440a3e3097970180e28987984146c231d46fc8b050b025af1aef43b",
+      "bytes": 12578308
+    },
+    {
+      "name": "orders.csv",
+      "sha256": "82791e37f648de96c48439a38a9c2a8f6ce53c29b91f61c2e5055ab8d5965a95",
+      "bytes": 3382440
+    }
+  ]
+}

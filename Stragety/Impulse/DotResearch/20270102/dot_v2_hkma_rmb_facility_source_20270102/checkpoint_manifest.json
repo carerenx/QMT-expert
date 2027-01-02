@@ -1,0 +1,11 @@
+{
+  "checkpoint": "dot_studies531_532_rmb_facility_checkpoint.zip",
+  "sha256": "ff577844c1a4d695a98e68eb484fe1cd8745a5b0c4489b1b00e4e47f2f876809",
+  "local_only": [
+    {
+      "name": "snapshots_local.csv",
+      "sha256": "a191ac58fed876ce32ed82659786ea024ce6b1602c5efbea62b4d9b65bfdcda0",
+      "bytes": 143538
+    }
+  ]
+}

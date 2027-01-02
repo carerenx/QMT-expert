@@ -1,0 +1,7 @@
+date,disc_win_base_rate,hibor_overnight,hibor_fixing_1m,opening_balance,closing_balance,ir_overnight,ir_1m,market_close,rate_match,balance_match,valid
+2013-06-11,0.5,0.02,0.20714,163988,163988,0.07571,0.20786,163988.0,False,True,False
+2014-02-10,0.5,0.04,0.22214,163876,163876,0.06429,0.21214,163876.0,False,True,False
+2019-09-19,2.25,0.27,199.286,54255,54257,0.33143,1.99286,54257.0,False,True,False
+2020-09-23,0.5,0.06,0.52634,224652,241529,0.07929,0.52643,241529.0,False,True,False
+2021-12-31,0.5,0.03,0.16,377516,377516,0.05566,0.15911,377516.0,False,True,False
+2023-10-25,5.75,4.07,4.1975,45265,45014,4.1975,4.94821,45014.0,False,True,False

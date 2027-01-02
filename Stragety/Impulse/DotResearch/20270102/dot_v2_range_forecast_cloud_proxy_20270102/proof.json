@@ -1,0 +1,11 @@
+{
+  "phases": 20,
+  "phase_results": 360,
+  "forecast_comparisons": 16536,
+  "prefix_future_mutation": true,
+  "quality_mask": true,
+  "actual_recent_ohlc": false,
+  "one_vendor_daily_ohlc": true,
+  "actual_replay_pending_535": true,
+  "forecast_not_trade": true
+}

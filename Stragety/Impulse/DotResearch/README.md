@@ -985,3 +985,17 @@ Study 533: Downside volatility target preview1600 accounts2220000 days27176 fill
 Study 534: Exact actual HSAHP rotation fails: 50k recent -4.72% versus equal +17.76%, fixed500 +26.17%, fixed300 +10.12% [Python and proof](20270102/dot_v2_hsahp_style_actual_20270102/report.md).
 
 Study 535: Actual verified risk forecast: 20 phases, 360 phase summaries, 16122 predictions including early/late overlapping subsets. Older close60 MSLE .14453 vs EWMA .11589 (-19.8%) and YZ .13060 [Python and proof](20270102/dot_v2_range_risk_forecast_20270102/report.md).
+
+Study 529 HKMA3413 corroborated dates; six rate discrepancies excluded, balances3432 exact. [Python and report](20270102/dot_v2_hkma_liquidity_source_20270102/report.md).
+
+Study 530 external funding drain rotation proxy rejected, 360 accounts523800 rows8360 fills. [Python and report](20270102/dot_v2_hkma_funding_pressure_proxy_20270102/report.md).
+
+Study 531 HKMA2510 RMB facility snapshot dates 72 independent historic HTML fields exact. [Python and report](20270102/dot_v2_hkma_rmb_facility_source_20270102/report.md).
+
+Study 532 offshore RMB ordinary repo stress proxy rejected in old/recent,360 accounts429480 rows9496 fills. [Python and report](20270102/dot_v2_hkma_rmb_facility_proxy_20270102/report.md).
+
+Study 536 cloud forecast corroborates EWMA error reduction, YZ weak CI; true OHLC assessed separately by535. [Python and report](20270102/dot_v2_range_forecast_cloud_proxy_20270102/report.md).
+
+Study 537 range/standard/EWMA risk target proxy1120 accounts1554000 rows29962 fills zero ledger, no robust incremental benefit. [Python and report](20270102/dot_v2_range_risk_target_proxy_20270102/report.md).
+
+Study 538 matured-label calibration worsens loss all120 sensitivity paths despite lower bias. [Python and report](20270102/dot_v2_matured_risk_calibration_proxy_20270102/report.md).

@@ -1,0 +1,19 @@
+{
+  "dates": 3454,
+  "main_rows": 3454,
+  "fixing_rows": 3419,
+  "market_rows": 3432,
+  "rate_intersection": 3419,
+  "rate_exact_tolerance": 3413,
+  "balance_intersection": 3432,
+  "balance_tolerance": 3432,
+  "valid": 3413,
+  "first_valid": "2013-01-02",
+  "last_valid": "2026-11-30",
+  "max_rate_diff": 197.29314,
+  "max_balance_diff": 0.0,
+  "data_sha": "f049bac91634cb2adb79758ee14ffb85d68e985b6ae346fd42a9917b0cddf062",
+  "historical_vintage_caveat": true,
+  "forecast_fields_excluded": true,
+  "overnight_quotes_not_fixing": true
+}

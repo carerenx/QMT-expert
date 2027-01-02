@@ -1,0 +1,3 @@
+# Study531 official HKMA offshore RMB facility snapshots
+
+2510 daily dates 2016-11-01–2026-12-31, all12 snapshot fields present, exact 72 numeric fields at six fixed official historic dates independent HTML vs API, max diff0. Source SHA a191ac58fed876ce32ed82659786ea024ce6b1602c5efbea62b4d9b65bfdcda0. Four daily snapshots are outstanding quantities (RMB million), not flows; don't sum them. Sampled ordinary intraday facility cap was 10bn in 2017/2020, 20bn 2022/2024, 30bn 2026. PLP capacity changes and new RMB financing facilities 2025 are structural confounds, explicitly exclude PLP in strategy and report post2025 separately. No paid benchmark or real trades. Daily stats updated around19:00 HK time, strictly prior date.

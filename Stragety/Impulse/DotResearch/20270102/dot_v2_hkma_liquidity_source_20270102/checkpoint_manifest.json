@@ -1,0 +1,11 @@
+{
+  "checkpoint": "dot_studies529_530_hkma_checkpoint.zip",
+  "sha256": "338e8090b9662dd2fe028f075f0c5d952e2ab8db0a286a4e18bd66d5d4173ba9",
+  "local_only": [
+    {
+      "name": "liquidity_local.csv",
+      "sha256": "f049bac91634cb2adb79758ee14ffb85d68e985b6ae346fd42a9917b0cddf062",
+      "bytes": 120179
+    }
+  ]
+}

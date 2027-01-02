@@ -928,3 +928,17 @@ Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candid
 534 completed verified historical run and scoped artifacts, Exact actual HSAHP rotation fails: 50k recent -4.72% versus equal +17.76%, fixed500 +26.17%, fixed300 +10.12%; DD -44.96 vs equal -35.61.
 
 535 completed verified historical run and scoped artifacts, Actual verified risk forecast: 20 phases, 360 phase summaries, 16122 predictions including early/late overlapping subsets.
+
+529 HKMA3413 corroborated dates; six rate discrepancies excluded, balances3432 exact. Cloud checkpoint verified exact SHA after transfer. Proxy not actual where applicable.
+
+530 external funding drain rotation proxy rejected, 360 accounts523800 rows8360 fills. Cloud checkpoint verified exact SHA after transfer. Proxy not actual where applicable.
+
+531 HKMA2510 RMB facility snapshot dates 72 independent historic HTML fields exact. Cloud checkpoint verified exact SHA after transfer. Proxy not actual where applicable.
+
+532 offshore RMB ordinary repo stress proxy rejected in old/recent,360 accounts429480 rows9496 fills. Cloud checkpoint verified exact SHA after transfer. Proxy not actual where applicable.
+
+536 cloud forecast corroborates EWMA error reduction, YZ weak CI; true OHLC assessed separately by535. Cloud checkpoint verified exact SHA after transfer. Proxy not actual where applicable.
+
+537 range/standard/EWMA risk target proxy1120 accounts1554000 rows29962 fills zero ledger, no robust incremental benefit. Cloud checkpoint verified exact SHA after transfer. Proxy not actual where applicable.
+
+538 matured-label calibration worsens loss all120 sensitivity paths despite lower bias. Cloud checkpoint verified exact SHA after transfer. Proxy not actual where applicable.

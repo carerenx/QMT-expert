@@ -1,0 +1,13 @@
+{
+  "rows": 2510,
+  "valid": 2510,
+  "first": "2016-11-01",
+  "last": "2026-12-31",
+  "checked_html_fields": 72,
+  "checked_dates": 6,
+  "max_diff": 0.0,
+  "source_sha": "a191ac58fed876ce32ed82659786ea024ce6b1602c5efbea62b4d9b65bfdcda0",
+  "outstanding_not_flow": true,
+  "plp_scheme_structural_changes": true,
+  "trade_facility_structural_break_2025": true
+}
