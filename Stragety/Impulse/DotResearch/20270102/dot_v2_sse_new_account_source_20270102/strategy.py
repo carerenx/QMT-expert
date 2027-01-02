@@ -15,6 +15,7 @@ def parse_pdf(b,month):
  for i in range(len(d)-1,-1,-1):
   p=d[i];tp=p.get_textpage();t=tp.get_text_range();tp.close();p.close()
   if "New Shareholder" not in t and "\u80a1\u7968\u8d26\u6237\u65b0\u5f00\u6237" not in t and "\u80a1\u7968\u5e10\u6237\u65b0\u5f00\u6237" not in t:continue
+  t=re.sub(r"(?<=\d)\.\s+(?=\d{4}\b)",".",t)
   a=pattern.findall(t)
   if any(x[0].replace(".","-")==month for x in a):
    rows.extend((i+1,x) for x in a);break
@@ -67,3 +68,4 @@ def main():
  proof=dict(months=len(t),original_pdf_months=96,same_month_api_months=71,crosscheck=c.groupby("source").exact.agg(["sum","count"]).to_dict("index"),maxdiff=c.groupby("source").maxdiff.max().to_dict(),source_sha=sha((o/"monthly_accounts.csv").read_bytes()),publication="SSE says monthly 15th; use conservative after next month end",definitions="new stock accounts not unique persons; 2015-04 and 2016-10 multi-account policy breaks",historical_revision_caveat=True)
  (o/"proof.json").write_text(json.dumps(proof,indent=2));print(proof)
 if __name__=="__main__":main()
+
