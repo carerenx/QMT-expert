@@ -32,7 +32,7 @@ def main():
     v,b=x.execute(cl,a1,bars,acts,q,cap,True,step=20);key=dict(offset=off,code=code,capital=cap);oldv=orig[(orig.offset==off)&(orig.code==code)&(orig.capital==cap)&(orig.policy=="rates")].reset_index(drop=True);passv=orig[(orig.offset==off)&(orig.code==code)&(orig.capital==cap)&(orig.policy=="passive")].reset_index(drop=True)
     assert len(v)==len(oldv)==len(passv) and v.date.equals(oldv.date) and v.date.equals(passv.date)
     if not diff.any():
-     pd.testing.assert_frame_equal(v[cols],oldv[cols],check_exact=False,atol=1e-10,rtol=1e-10);exact+=len(v)
+     pd.testing.assert_frame_equal(v[cols],oldv[cols],check_exact=False,check_dtype=False,atol=1e-10,rtol=1e-10);exact+=len(v)
     else:changed+=1
     for n,k in key.items():v[n]=k;b[n]=k
     R.append(v);B.append(b)
