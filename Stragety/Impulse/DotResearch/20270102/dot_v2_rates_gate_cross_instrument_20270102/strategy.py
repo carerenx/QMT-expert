@@ -5,6 +5,7 @@ from pathlib import Path
 import argparse,importlib.util,json,hashlib
 import numpy as np,pandas as pd
 CODES=("510050","159915")
+GRID=np.r_[575:691:5,785:901:5]
 POLICIES=("rates","passive","lagged","local_only")
 def module(p):
  s=importlib.util.spec_from_file_location("base",p);m=importlib.util.module_from_spec(s);s.loader.exec_module(m);return m
