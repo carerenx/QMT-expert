@@ -1,0 +1,17 @@
+month,url,error
+2020-09,https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202010/t20201010_1793054.html,URL date versus visible mismatch
+2022-01,https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202202/t20220208_1827251.html,URL date versus visible mismatch
+2023-01,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901737.html,URL date versus visible mismatch
+2023-04,https://www.stats.gov.cn/sj/zxfb/202304/t20230429_1939136.html,URL date versus visible mismatch
+2023-09,https://www.stats.gov.cn/sj/zxfb/202309/t20230928_1943291.html,URL date versus visible mismatch
+2023-12,https://www.stats.gov.cn/sj/zxfb/202312/t20231229_1946102.html,URL date versus visible mismatch
+2025-04,https://www.stats.gov.cn/zwfwck/sjfb/202504/t20250430_1959521.html,no independent visible release date
+2025-10,https://www.stats.gov.cn/zwfwck/sjfb/202510/t20251031_1961740.html,no independent visible release date
+2025-12,https://www.stats.gov.cn/zwfwck/sjfb/202512/t20251231_1962218.html,no independent visible release date
+2026-02,https://www.stats.gov.cn/zwfwck/sjfb/202603/t20260304_1962699.html,no independent visible release date
+2026-04,https://www.stats.gov.cn/zwfwck/sjfb/202604/t20260430_1963473.html,no independent visible release date
+2026-08,https://www.stats.gov.cn/zwfwck/sjfb/202608/t20260831_1965154.html,no independent visible release date
+2026-09,https://www.stats.gov.cn/zwfwck/sjfb/202609/t20260930_1965449.html,no independent visible release date
+2026-10,https://www.stats.gov.cn/zwfwck/sjfb/202610/t20261031_1965718.html,no independent visible release date
+2026-11,https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html,no independent visible release date
+2026-12,https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261231_1966220.html,no independent visible release date

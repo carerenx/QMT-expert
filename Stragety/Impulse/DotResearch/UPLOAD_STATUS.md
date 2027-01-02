@@ -792,3 +792,4 @@ Study 452: d074d75 prereg, 80 accounts, source proof exact, cash gate phase sens
 Study 453 actual result: 695f3e8 prereg; 400 accounts, 26096 phase baseline exact, combined cash gate not robust.
 Study 454 actual: cbd40a2/61b3952 pre-outcome, 320 accounts and all 20 phases, cash gate lead only.
 Study 455: 1786caf prereg, 1200 accounts, 1492920 daily, 21420 proxy fills, disjoint earlier evidence provisional only.
+Study 456 point-in-time NBS source: 86 months, 151 candidates, 510 adjacent fields exact, raw HTML retained local.
