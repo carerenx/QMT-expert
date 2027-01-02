@@ -1,0 +1,4 @@
+{
+  "scope": "native unchanged target selection/clock, mature rolling 120 observations of forward index tails: next3 below -2% and next12 below -5%, fixed half budget if risk >10%; use previous-day forecast only, no future labels and no fitting; neutral if unavailable. Compare prior event-matched constant mean separately by pulse mode, fixed .75, dip-only, full baseline. 3w/5w, exact native journal historical 2021-26. No actual broker.",
+  "reason": "rolling prior calibration improves historic 20d downside forecast, but recent out of time evidence mixed; direct trading test required. Different horizons are prespecified economically useful risk thresholds."
+}

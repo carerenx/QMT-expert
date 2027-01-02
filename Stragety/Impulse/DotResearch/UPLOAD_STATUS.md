@@ -481,3 +481,9 @@ Study 246: Actual daily close-location and liquidity absorption state strategy. 
 Study 247: Nonduplicated cross-resolution and external narrow-dip evidence ledger. [Report and aggregate evidence](20270102/dot_breadth_budget_multisource_evidence_20270102/report.md).
 
 Study 248: Listing-age and continuity sensitivity of real market breadth. [Report and aggregate evidence](20270102/dot_actual_listing_age_breadth_stability_20270102/report.md).
+
+Study 249: Past-only uncertainty-aware market-state strategy ensembles. [Report and aggregate evidence](20270102/dot_actual_daily_state_uncertainty_ensemble_20270102/report.md).
+
+Study 250: Prior-close partial profit taking, trailing protection and calendar exit. [Report and aggregate evidence](20270102/dot_true_5m_dip_partial_exit_20270102/report.md).
+
+Study 251: Exact continuous native budget with rolling matured tail frequencies. [Report and aggregate evidence](20270102/dot_native_mature_tail_risk_budget_20270102/report.md).

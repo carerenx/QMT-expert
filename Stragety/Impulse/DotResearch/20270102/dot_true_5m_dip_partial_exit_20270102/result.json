@@ -1,0 +1,13 @@
+{
+  "paired": 408,
+  "paths": 544,
+  "valid": 408,
+  "partial_paths": 148,
+  "source_sha": {
+    "dot_native_old_5m_breadth_budget_20270102/generated.py": "5d887418d79d63de050049fe9fc101b1c524b6044144ec1e2c4e9e938b2c6467",
+    "dot_native_late_5m_breadth_budget_20270102/generated.py": "1031f3cb98f1d47b59a2fa5aabbdaad92669ced34f2b3cfcb2f55892d0649845",
+    "dot_late_5m_external_breadth_budget_20270102/study.py": "22a25dea7765e1ac0e8158f3cfbcc5deb302f5dca802d21c9faad43581811d20"
+  },
+  "fills": 5856,
+  "post_trigger_buys": 0
+}
