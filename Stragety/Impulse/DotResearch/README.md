@@ -895,3 +895,5 @@ Study 484: 3242 official FR days,2393 FDR after launch, exact Shibor calendar an
 Study 485: joint funding stress failed independent 2017-19 proxy and robustness in 2020-26 actual execution. [Python and report](20270102/dot_v2_repo_segmentation_independent_20270102/report.md).
 
 Study 486: official USD/CNY parity and spot reference 2760 dates, 24 alias checks exact. [Source and report](20270102/dot_v2_usdcny_fix_spot_official_20270102/report.md).
+
+Study 487: FX spot/fix premium and intraday weakness exit fails across old and recent, all 18 paired medians negative. [Python and report](20270102/dot_v2_usdcny_fix_spot_stress_20270102/report.md).

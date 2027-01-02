@@ -845,3 +845,5 @@ Study 484: complete public FR/FDR sources and exact calendar, no TLS weakening.
 Study 485: 45d6991 freeze, a319cf4 path fix; 690 accounts, 700980 rows, 24034 fills; old 12/12 negative vs passive, recent CI/trim 0. Reject.
 
 Study 486: official FX source complete, 2760 dates, 24 alias checks; Excel 403 not bypassed.
+
+Study 487: 59819e3 freeze; 690 accounts 880320 rows 34778 fills; independent old and actual recent all 18 primary vs passive medians negative, reject.

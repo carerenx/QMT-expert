@@ -1,0 +1,5 @@
+# Study487: spot premium and intraday depreciation FX state (rejected)
+
+Frozen 59819e3. Official study486 rates, equity close knows 14:00 reference. Joint elevated rolling spot/fix premium with positive 10-14 depreciation exits to cash; neutral for unknown. 690 accounts, 880,320 daily rows, 34,778 fills, reconciliation 1.46e-11, chronological prefix mutation passed. 2020-26 actual minute execution; independent 2015-19 older daily opening proxy, both slippage settings and recent proxy calibration. Source hash in proof.
+
+50k phase median recent cumulative joint vs passive: growth -24.05% vs +24.16%; CSI300 -19.60% vs +9.49%; CSI500 -11.09% vs +32.61%. Earlier 0.15% proxy: -47.95% vs -32.95%, -8.49% vs +14.10%, -41.30% vs -27.68%. All 18 older/recent primary vs passive paired phase medians negative, all confidence and trimmed positive phase counts zero. High premium plus intraday depreciation therefore appears a particularly poor cash-timing trigger across periods. Older fixing-only control had positive unconditional cumulative returns but mixed recent outcomes; no post hoc promotion. Source remains available for independent future mechanism. No real trading.
