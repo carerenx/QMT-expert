@@ -700,3 +700,6 @@ Study 358: Executable slow fractional risk-budget regime strategy; not better th
 
 Study 359: Executable normalized ETF shock/repair strategy; earlier uptrend vs downtrend difference promising but insufficient independent proof. [Python, report and evidence](20270102/dot_v2_standardized_shock_repair_20270102/report.md).
 
+
+Study 360: Executable range-state mean reversal fails on both broad ETFs; settled event mean lower/upper bounds negative. [Python, report and evidence](20270102/dot_v2_range_reversion_strategy_20270102/report.md).
+
