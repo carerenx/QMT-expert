@@ -1,0 +1,73 @@
+[
+  {
+    "code": "002025",
+    "ex": "2026-07-17",
+    "payment": "2026-07-17",
+    "gross": 0.13,
+    "split": 1,
+    "virtual": 0.13,
+    "source": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12438329&stockid=002025",
+    "note": "Issuer 2025 distribution implementation notice; cash per eligible share .13, no share conversion, ex/pay July17."
+  },
+  {
+    "code": "002056",
+    "ex": "2026-06-18",
+    "payment": "2026-06-18",
+    "gross": 0.6,
+    "split": 1,
+    "virtual": 0.5906404,
+    "source": "https://stock.stockstar.com/notice/SN2026061000035714.shtml",
+    "crosscheck": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12385456&stockid=002056",
+    "note": "Issuer differentiated cash distribution actual .60, exchange reference virtual .5906404, ex/pay Jun18."
+  },
+  {
+    "code": "600316",
+    "ex": "2020-07-31",
+    "payment": "2020-07-31",
+    "gross": 0.015,
+    "split": 1,
+    "virtual": 0.015,
+    "source": "https://financialfilings.com/filings/jiangxi-hongdu-aviation-industry-coltd/notice-of-dividend-amount/2020/40711502/",
+    "note": "Issuer 2019 distribution notice 2020-017, .015 per share, ex/pay Jul31, no differentiated distribution."
+  },
+  {
+    "code": "600378",
+    "ex": "2026-06-12",
+    "payment": "2026-06-12",
+    "gross": 0.392,
+    "split": 1,
+    "virtual": 0.392,
+    "source": "https://static.cninfo.com.cn/finalpage/2026-06-05/1225351443.PDF",
+    "note": "Official issuer June5 2026 notice, .392 per share, ex/pay Jun12, no differential distribution."
+  },
+  {
+    "code": "600549",
+    "ex": "2026-06-11",
+    "payment": "2026-06-11",
+    "gross": 0.4,
+    "split": 1,
+    "virtual": 0.4,
+    "source": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12371445&stockid=600549",
+    "note": "Issuer cash dividend 0.40, ex/payment Jun11, no special differential distribution."
+  },
+  {
+    "code": "601877",
+    "ex": "2022-07-19",
+    "payment": "2022-07-19",
+    "gross": 0.4,
+    "split": 1,
+    "virtual": 0.3959,
+    "source": "https://financialfilings.com/filings/zhejiang-chint-electrics-coltd/notice-of-dividend-amount/2022/35525549/",
+    "note": "Issuer 2021 annual distribution notice with eligible 2,128,164,476 shares of 2,149,973,551, virtual 0.3959, holder 0.40, no split."
+  },
+  {
+    "code": "000513",
+    "ex": "2026-10-14",
+    "payment": "2026-10-14",
+    "gross": 1.02,
+    "split": 1,
+    "virtual": 1.02,
+    "source": "https://static.cninfo.com.cn/finalpage/2026-09-30/1225588771.PDF",
+    "note": "2026 interim A-share distribution 10.20 per 10 shares, virtual .1.02, ex/pay Oct14."
+  }
+]

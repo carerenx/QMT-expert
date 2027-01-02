@@ -1,0 +1,8 @@
+date,group,policy,selected,reason
+2023-12-05,hs300,resilience,2,unverified_rank_public_daily_conflict
+2024-01-15,zz500,resilience,2,unverified_rank_public_invalid_bar
+2024-09-13,hs300,resilience,3,unverified_rank_public_daily_conflict
+2024-11-21,zz500,resilience,2,unverified_rank_public_daily_conflict
+2025-01-06,zz500,resilience,4,unverified_rank_public_invalid_bar
+2026-03-24,zz500,resilience,1,unverified_rank_public_invalid_bar
+2026-10-13,zz500,resilience,3,unverified_rank_public_invalid_bar
