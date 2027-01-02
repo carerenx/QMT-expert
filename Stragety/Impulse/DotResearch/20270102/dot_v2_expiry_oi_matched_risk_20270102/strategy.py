@@ -2,7 +2,38 @@
 from pathlib import Path
 import argparse,hashlib,json
 import numpy as np,pandas as pd
-from scipy.optimize import linear_sum_assignment
+def linear_sum_assignment(C):
+ # Hungarian primal-dual rectangular min-cost assignment, rows<=columns.
+ a=np.asarray(C,float);n,m=a.shape;assert n<=m
+ u=np.zeros(n+1);v=np.zeros(m+1);p=np.zeros(m+1,dtype=int);way=np.zeros(m+1,dtype=int)
+ for i in range(1,n+1):
+  p[0]=i;j0=0;minv=np.full(m+1,np.inf);used=np.zeros(m+1,dtype=bool)
+  while True:
+   used[j0]=True;i0=p[j0];delta=np.inf;j1=0
+   for j in range(1,m+1):
+    if used[j]:continue
+    cur=a[i0-1,j-1]-u[i0]-v[j]
+    if cur<minv[j]:minv[j]=cur;way[j]=j0
+    if minv[j]<delta:delta=minv[j];j1=j
+   assert np.isfinite(delta)
+   for j in range(m+1):
+    if used[j]:u[p[j]]+=delta;v[j]-=delta
+    else:minv[j]-=delta
+   j0=j1
+   if p[j0]==0:break
+  while True:
+   j1=way[j0];p[j0]=p[j1];j0=j1
+   if j0==0:break
+ jj=np.zeros(n,dtype=int)
+ for j in range(1,m+1):
+  if p[j]>0:jj[p[j]-1]=j-1
+ assert len(set(jj))==n
+ return np.arange(n),jj
+# Small exhaustive assignment verification independent of research data.
+from itertools import permutations
+for A0 in (np.array([[3,1,2],[2,3,1]]),np.array([[1000,100,100],[1000,100,100]]),np.array([[4,2,3,9],[2,8,3,1],[5,0,4,7]])):
+ i0,j0=linear_sum_assignment(A0);assert abs(A0[i0,j0].sum()-min(sum(A0[k,j] for k,j in enumerate(perm)) for perm in permutations(range(A0.shape[1]),A0.shape[0])))<1e-9
+
 def matching(g):
  # Greedy chronology is avoided; maximize valid pairs then minimize predeclared covariate distance.
  H=g[g.high].reset_index(drop=True);L=g[~g.high].reset_index(drop=True)
