@@ -1,0 +1,16 @@
+{
+  "downloaded_codes": 25,
+  "daily_rows": 519,
+  "active_days": 519,
+  "quality_days": 394,
+  "signal_checks": 17,
+  "signal_price_exact": 11,
+  "signal_volume_within1pct": 13,
+  "signal_full_quality": 8,
+  "complete_groups": 6,
+  "fully_verified_groups": 0,
+  "scheduled_verified_groups": 0,
+  "scheduled_tick_verified_groups": 0,
+  "frozen_groups": 8,
+  "unique_fully_verified_dates": 0
+}

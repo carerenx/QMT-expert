@@ -1,0 +1,3 @@
+{
+  "scope": "Same date, group, actual target sequence, capital, cost, policy paired independently sourced windows. Windows true 5m and HF true 1m aggregated to 5m; both frozen. Compare strict source group and one-tick sensitivity separately; Windows quality whole scheduled+retry vs HF scheduled plus held retry, separate. No variants tuned. Compare actual journal rows by ticker, side, clock and occurrence; full equality requires size, price, fee and cash same. Distinguish data disagreement from engine entitlement/payment convention, no claim source independence as temporal performance evidence. Chronologic verification and known actions separated."
+}

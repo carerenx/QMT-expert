@@ -1,0 +1,7 @@
+{
+  "scope": "Recover independent public raw historical actual minute source in Dot cloud while user Windows offline. Same exact target hash271, 44 strict freshness 2020\u2013Aug2026 event dates/88 groups/440 seats/281 unique stock codes, old archive ends Aug7 so late dates not requested. Public HF pinned revision already used previously (82), not native Codex, no new selection. Metadata 40 public file paths per query, full file exact size+official LFS SHA, one normal request per file, sequential 1s spacing; stop on denial/auth/service failure, never bypass. Deterministic latest required event date first then ticker, report incomplete groups separately. Preserve only actual downloaded rows; check full daily against independently previously verified TDX official exact snapshot if available, signal-day completed 10am 5m compare to frozen BaoStock quote. No fabricated minute, no changing frozen targets.",
+  "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188",
+  "source": "https://huggingface.co/datasets/neigezhu/china-a-share-1min-ohlcv",
+  "target_sha": "c5ab2e3a7b82c04e5813f66a6d9041ca3b94fd8f97e370be4621d5256f526835",
+  "requested_codes": 281
+}

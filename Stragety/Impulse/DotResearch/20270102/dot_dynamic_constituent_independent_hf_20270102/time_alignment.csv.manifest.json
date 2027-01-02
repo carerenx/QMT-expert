@@ -1,0 +1,12 @@
+{
+  "source": "time_alignment.csv",
+  "bytes": 271109,
+  "sha256": "ab3a4252cf6000cf8acbb215b3bee93ac7eb5b91a0d4554a8cc4329da82e759b",
+  "parts": [
+    {
+      "name": "time_alignment.csv.xz.part000",
+      "bytes": 39476,
+      "sha256": "bede32609b1df2cf8c8294bde15952e22c68342b36ba944e885c90f10cab916f"
+    }
+  ]
+}

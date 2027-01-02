@@ -1,0 +1,12 @@
+{
+  "source": "union_paths.csv",
+  "bytes": 502133,
+  "sha256": "92ae5360535f36a10d9cf51361556bac59b68eda55556c91bcc0f1a2520cb457",
+  "parts": [
+    {
+      "name": "union_paths.csv.xz.part000",
+      "bytes": 25004,
+      "sha256": "5e89540353f5279ef24b28bd39527abf612dfce14ce2f9dd4a3fb7287f7657a7"
+    }
+  ]
+}

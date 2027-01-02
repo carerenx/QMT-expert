@@ -1,0 +1,8 @@
+{
+  "benchmark_pairs": 144,
+  "strict_dates": 11,
+  "tick_dates": 14,
+  "both_pool_pairs": 44,
+  "paired_budget_paths": 648,
+  "capital_feasibility_pairs": 216
+}

@@ -1,0 +1,12 @@
+{
+  "source": "hf_daily_audit.csv",
+  "bytes": 654275,
+  "sha256": "de839f4517490ed0b100591511c03e4e32481afe503edefe16d47ccd869fbb8a",
+  "parts": [
+    {
+      "name": "hf_daily_audit.csv.xz.part000",
+      "bytes": 82572,
+      "sha256": "e7c433258bb9b2f2e677d92eb9b439e411014dd67394d5d0ac9f992b1bd468dc"
+    }
+  ]
+}

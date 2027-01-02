@@ -1,0 +1,14 @@
+{
+  "frozen_groups": 96,
+  "frozen_dates": 48,
+  "win_strict": 38,
+  "hf_strict": 20,
+  "union": 58,
+  "union_no_invalid": 54,
+  "union_dates": 34,
+  "union_no_invalid_dates": 33,
+  "both_pool_dates": 24,
+  "both_pool_no_invalid_dates": 21,
+  "unique_paths": 696,
+  "late_strict_groups": 0
+}

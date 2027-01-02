@@ -1,0 +1,12 @@
+{
+  "source": "daily.csv",
+  "bytes": 904852,
+  "sha256": "e2973b7f438dab3c3d7c9bcaf8871b4f5e789c778b1aaebb531bd687d053ce0f",
+  "parts": [
+    {
+      "name": "daily.csv.xz.part000",
+      "bytes": 35996,
+      "sha256": "c4b4fdbfe0ccfcd0d10ebe56a23b36c7d3656b3925e55434b1ba28801d660be6"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "base_expected": 100,
+  "base_matched": 100,
+  "base_ret_error": 0.0,
+  "base_dd_error": 0.0,
+  "previous_expected": 456,
+  "previous_matched": 456,
+  "previous_ret_error": 0.0,
+  "previous_dd_error": 0.0
+}

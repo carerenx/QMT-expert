@@ -1,0 +1,12 @@
+{
+  "source": "all_calendar_paths.csv",
+  "bytes": 136800,
+  "sha256": "fcc7611a515acb06115c80e82f27fb86d1d9c69c42be36de856a2bd5c747ab59",
+  "parts": [
+    {
+      "name": "all_calendar_paths.csv.xz.part000",
+      "bytes": 10656,
+      "sha256": "5ef87e1629b9138c40b8a4d530be21926de9ea0e790b0ac3304af51bba828a2b"
+    }
+  ]
+}

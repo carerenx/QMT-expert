@@ -1,0 +1,12 @@
+{
+  "source": "journal_pairs.csv",
+  "bytes": 247394,
+  "sha256": "a4f7f41a95dc0ec2a6e5b1d6147f003c9adcf164710fb2cf7ead2a67619106b4",
+  "parts": [
+    {
+      "name": "journal_pairs.csv.xz.part000",
+      "bytes": 11944,
+      "sha256": "aae412ae2a6ff4687d111a57d2595524019977a8243338f78f607d21f286dd25"
+    }
+  ]
+}

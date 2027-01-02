@@ -1,0 +1,12 @@
+{
+  "source": "budget_pairs.csv",
+  "bytes": 114371,
+  "sha256": "4978de90dafb185592dac0b0c815a63d11b04dd6709a68ce224a77e9810ff950",
+  "parts": [
+    {
+      "name": "budget_pairs.csv.xz.part000",
+      "bytes": 10100,
+      "sha256": "e640b8b4206d897570fb54c52abe5e3d69b4e0c2ad7ab07fc37443ed9b59223f"
+    }
+  ]
+}

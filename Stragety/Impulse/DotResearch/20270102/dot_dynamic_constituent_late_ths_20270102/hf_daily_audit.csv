@@ -1,0 +1,520 @@
+symbol,date,active,minute_rows,quality,reference_verified,reason,ohlc,volume_rel,amount_rel,quality_tick,max_price_diff,logic
+sh.600026,2026-10-09,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600026,2026-10-12,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600026,2026-10-13,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600026,2026-10-14,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600026,2026-10-15,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600026,2026-10-16,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600026,2026-10-19,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600026,2026-10-20,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600026,2026-10-21,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600026,2026-10-22,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600026,2026-10-23,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600026,2026-10-26,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600026,2026-10-27,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600026,2026-10-28,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600026,2026-10-29,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600026,2026-10-30,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600026,2026-11-02,True,241,True,True,ok,True,0.0,2.9199822115799634e-08,True,0.0,True
+sh.600026,2026-11-03,True,241,True,True,ok,True,0.0,6.1763079095555895e-09,True,0.0,True
+sh.600026,2026-11-04,True,241,True,True,ok,True,0.0,5.452323681431892e-08,True,0.0,True
+sh.600026,2026-11-05,True,241,True,True,ok,True,0.0,1.5477150672182916e-08,True,0.0,True
+sh.600026,2026-11-06,True,241,True,True,ok,True,0.0,6.252927065020231e-09,True,0.0,True
+sh.600026,2026-11-09,True,241,True,True,ok,True,0.0,1.9288144859075373e-08,True,0.0,True
+sh.600026,2026-11-10,True,241,True,True,ok,True,0.0,5.519392498598563e-08,True,0.0,True
+sh.600026,2026-11-11,True,241,True,True,ok,True,0.0,6.270374997008332e-09,True,0.0,True
+sh.600026,2026-11-12,True,241,True,True,ok,True,0.0,9.30180776848033e-09,True,0.0,True
+sh.600026,2026-11-13,True,241,True,True,ok,True,0.0,1.4814302229382292e-08,True,0.0,True
+sh.600026,2026-11-16,True,241,True,True,ok,True,0.0,4.900797656581801e-09,True,0.0,True
+sh.600026,2026-11-17,True,241,True,True,ok,True,0.0,4.516354989991811e-08,True,0.0,True
+sh.600026,2026-11-18,True,241,True,True,ok,True,0.0,6.494159210390649e-09,True,0.0,True
+sh.600026,2026-11-19,True,241,True,True,ok,True,0.0,4.4963968770517226e-08,True,0.0,True
+sh.600105,2026-10-09,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600105,2026-10-12,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600105,2026-10-13,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600105,2026-10-14,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600105,2026-10-15,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600105,2026-10-16,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600105,2026-10-19,True,241,True,True,ok,True,0.0,1.414706796154519e-09,True,0.0,True
+sh.600105,2026-10-20,True,241,True,True,ok,True,0.0,1.9792799399453997e-08,True,0.0,True
+sh.600105,2026-10-21,True,241,True,True,ok,True,0.0,1.7140822095029762e-09,True,0.0,True
+sh.600105,2026-10-22,True,241,True,True,ok,True,0.0,2.2117890519091077e-08,True,0.0,True
+sh.600105,2026-10-23,True,241,True,True,ok,True,0.0,8.475503521232497e-09,True,0.0,True
+sh.600105,2026-10-26,True,241,True,True,ok,True,0.0,3.608614962402612e-08,True,0.0,True
+sh.600105,2026-10-27,True,241,True,True,ok,True,0.0,2.480190053333331e-08,True,0.0,True
+sh.600105,2026-10-28,True,241,True,True,ok,True,0.0,5.0972494003431734e-08,True,0.0,True
+sh.600105,2026-10-29,True,241,True,True,ok,True,0.0,2.0110402343398448e-08,True,0.0,True
+sh.600105,2026-10-30,True,241,True,True,ok,True,0.0,1.712743580295495e-08,True,0.0,True
+sh.600105,2026-11-02,True,241,True,True,ok,True,0.0,2.5525751290444987e-08,True,0.0,True
+sh.600105,2026-11-03,True,241,True,True,ok,True,0.0,2.077117455812072e-08,True,0.0,True
+sh.600176,2026-10-09,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600176,2026-10-12,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600176,2026-10-13,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600176,2026-10-14,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600176,2026-10-15,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600176,2026-10-16,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600176,2026-10-19,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600176,2026-10-20,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600176,2026-10-21,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600176,2026-10-22,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600176,2026-10-23,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600176,2026-10-26,True,241,True,True,ok,True,0.0,2.0819862833754144e-08,True,0.0,True
+sh.600176,2026-10-27,True,241,True,True,ok,True,0.0,1.8185255301617076e-08,True,0.0,True
+sh.600176,2026-10-28,True,241,True,True,ok,True,0.0,8.516481964093714e-09,True,0.0,True
+sh.600176,2026-10-29,True,241,True,True,ok,True,0.0,3.484627253413919e-08,True,0.0,True
+sh.600176,2026-10-30,True,241,True,True,ok,True,2.7555759452013717e-08,2.6478634396198686e-08,True,0.0,True
+sh.600176,2026-11-02,True,241,True,True,ok,True,0.0,3.430398043402505e-08,True,0.0,True
+sh.600176,2026-11-03,True,241,True,True,ok,True,1.4550486593378764e-08,2.5601960107479727e-08,True,0.0,True
+sh.600183,2026-11-19,True,241,True,True,ok,True,0.0,1.7638946525622146e-08,True,0.0,True
+sh.600183,2026-11-20,True,241,True,True,ok,True,0.0,1.773715885278193e-08,True,0.0,True
+sh.600183,2026-11-23,True,241,True,True,ok,True,0.0,1.4051440677675942e-08,True,0.0,True
+sh.600183,2026-11-24,True,241,True,True,ok,True,0.0,2.021870892932043e-09,True,0.0,True
+sh.600183,2026-11-25,True,241,True,True,ok,True,0.0,3.356267219700726e-08,True,0.0,True
+sh.600183,2026-11-26,True,241,True,True,ok,True,0.0,3.794310643456811e-09,True,0.0,True
+sh.600183,2026-11-27,True,241,True,True,ok,True,0.0,2.9383843136443488e-08,True,0.0,True
+sh.600183,2026-11-30,True,241,True,True,ok,True,0.0,3.006128324045676e-08,True,0.0,True
+sh.600183,2026-12-01,True,241,True,True,ok,True,0.0,4.3987070208473256e-08,True,0.0,True
+sh.600183,2026-12-02,True,241,True,True,ok,True,0.0,1.1425723034363955e-08,True,0.0,True
+sh.600183,2026-12-03,True,241,True,True,ok,True,0.0,3.244366886256955e-08,True,0.0,True
+sh.600183,2026-12-04,True,241,True,True,ok,True,0.0,1.4448293117474975e-08,True,0.0,True
+sh.600183,2026-12-07,True,241,True,True,ok,True,0.0,4.438393941263996e-08,True,0.0,True
+sh.600183,2026-12-08,True,241,True,True,ok,True,0.0,5.745146802738077e-09,True,0.0,True
+sh.600183,2026-12-09,True,241,True,True,ok,True,0.0,4.760847194251738e-08,True,0.0,True
+sh.600183,2026-12-10,True,241,True,True,ok,True,0.0,1.0007001893796996e-09,True,0.0,True
+sh.600183,2026-12-11,True,241,True,True,ok,True,0.0,2.0585036675235813e-08,True,0.0,True
+sh.600183,2026-12-14,True,241,True,True,ok,True,0.0,6.475535774264074e-09,True,0.0,True
+sh.600663,2026-10-27,True,241,True,True,ok,True,0.0,8.254194328038977e-09,True,0.0,True
+sh.600663,2026-10-28,True,241,True,True,ok,True,0.0,7.693441217426766e-09,True,0.0,True
+sh.600663,2026-10-29,True,241,True,True,ok,True,0.0,2.7559099335938697e-08,True,0.0,True
+sh.600663,2026-10-30,True,241,True,True,ok,True,0.0,9.647862286854547e-09,True,0.0,True
+sh.600663,2026-11-02,True,241,True,True,ok,True,0.0,9.166562842111148e-09,True,0.0,True
+sh.600663,2026-11-03,True,241,True,True,ok,True,0.0,2.4611776283656184e-08,True,0.0,True
+sh.600663,2026-11-04,True,241,True,True,ok,True,0.0,3.3520209274939816e-08,True,0.0,True
+sh.600663,2026-11-05,True,241,True,True,ok,True,0.0,2.3417213279586235e-08,True,0.0,True
+sh.600663,2026-11-06,True,241,True,True,ok,True,0.0,1.969868423934429e-08,True,0.0,True
+sh.600663,2026-11-09,True,241,True,True,ok,True,0.0,0.0,True,0.0,True
+sh.600663,2026-11-10,True,241,True,True,ok,True,0.0,1.337092170317078e-08,True,0.0,True
+sh.600663,2026-11-11,True,241,True,True,ok,True,0.0,2.8324847023419863e-08,True,0.0,True
+sh.600663,2026-11-12,True,241,True,True,ok,True,0.0,2.3952352767864227e-08,True,0.0,True
+sh.600663,2026-11-13,True,241,True,True,ok,True,0.0,1.0697306929152717e-08,True,0.0,True
+sh.600663,2026-11-16,True,241,True,True,ok,True,0.0,1.196585497353908e-08,True,0.0,True
+sh.600663,2026-11-17,True,241,True,True,ok,True,0.0,4.245884022147095e-08,True,0.0,True
+sh.600663,2026-11-18,True,241,True,True,ok,True,0.0,0.0,True,0.0,True
+sh.600663,2026-11-19,True,241,True,True,ok,True,0.0,3.0165959841177425e-08,True,0.0,True
+sh.600699,2026-10-09,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600699,2026-10-12,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600699,2026-10-13,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600699,2026-10-14,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600699,2026-10-15,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600699,2026-10-16,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600699,2026-10-19,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600699,2026-10-20,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600699,2026-10-21,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600699,2026-10-22,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600699,2026-10-23,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600699,2026-10-26,True,241,True,True,ok,True,0.0,1.3120125430532426e-08,True,0.0,True
+sh.600699,2026-10-27,True,241,True,True,ok,True,0.0,1.163119867086948e-08,True,0.0,True
+sh.600699,2026-10-28,True,241,True,True,ok,True,0.0,9.537828971062368e-09,True,0.0,True
+sh.600699,2026-10-29,True,241,True,True,ok,True,0.0,6.497585158804497e-08,True,0.0,True
+sh.600699,2026-10-30,True,241,True,True,ok,True,0.0,9.328069650038628e-09,True,0.0,True
+sh.600699,2026-11-02,True,241,True,True,ok,True,0.0,1.987911590894953e-08,True,0.0,True
+sh.600699,2026-11-03,True,241,True,True,ok,True,0.0,3.0644593751461e-08,True,0.0,True
+sh.600699,2026-11-04,True,241,True,True,ok,True,0.0,1.2471325971930014e-08,True,0.0,True
+sh.600699,2026-11-05,True,241,True,True,ok,True,0.0,1.3997058179171518e-08,True,0.0,True
+sh.600699,2026-11-06,True,241,True,True,ok,True,0.0,1.3807355925266052e-08,True,0.0,True
+sh.600699,2026-11-09,True,241,True,True,ok,True,0.0,6.090070225894806e-09,True,0.0,True
+sh.600699,2026-11-10,True,241,True,True,ok,True,0.0,0.0,True,0.0,True
+sh.600699,2026-11-11,True,241,True,True,ok,True,0.0,4.732899405723856e-09,True,0.0,True
+sh.600699,2026-11-12,True,241,True,True,ok,True,0.0,1.3345559546351637e-08,True,0.0,True
+sh.600699,2026-11-13,True,241,True,True,ok,True,0.0,1.516998515693757e-08,True,0.0,True
+sh.600699,2026-11-16,True,241,True,True,ok,True,0.0,6.390626139385347e-09,True,0.0,True
+sh.600699,2026-11-17,True,241,True,True,ok,True,0.0,1.2325690135206457e-08,True,0.0,True
+sh.600699,2026-11-18,True,241,True,True,ok,True,0.0,1.2276274663491904e-08,True,0.0,True
+sh.600699,2026-11-19,True,241,True,True,ok,True,0.0,2.436640289538161e-08,True,0.0,True
+sh.600707,2026-10-27,True,241,True,True,ok,True,0.0,2.9622944985874256e-08,True,0.0,True
+sh.600707,2026-10-28,True,241,True,True,ok,True,0.0,1.946064587254881e-08,True,0.0,True
+sh.600707,2026-10-29,True,241,True,True,ok,True,0.0,5.116274959249267e-09,True,0.0,True
+sh.600707,2026-10-30,True,241,True,True,ok,True,0.0,0.0,True,0.0,True
+sh.600707,2026-11-02,True,241,True,True,ok,True,0.0,2.775410246069754e-08,True,0.0,True
+sh.600707,2026-11-03,True,241,True,True,ok,True,0.0,3.82437324031315e-08,True,0.0,True
+sh.600707,2026-11-04,True,241,True,True,ok,True,0.0,1.6727823570761302e-08,True,0.0,True
+sh.600707,2026-11-05,True,241,True,True,ok,True,0.0,2.8316624156587977e-08,True,0.0,True
+sh.600707,2026-11-06,True,241,True,True,ok,True,0.0,5.369885869299651e-09,True,0.0,True
+sh.600707,2026-11-09,True,241,True,True,ok,True,0.0,0.0,True,0.0,True
+sh.600707,2026-11-10,True,241,True,True,ok,True,0.0,2.9114644695127367e-08,True,0.0,True
+sh.600707,2026-11-11,True,241,True,True,ok,True,0.0,2.6478361059290023e-08,True,0.0,True
+sh.600707,2026-11-12,True,241,True,True,ok,True,0.0,1.598953236481293e-08,True,0.0,True
+sh.600707,2026-11-13,True,241,True,True,ok,True,0.0,3.7643738903803126e-08,True,0.0,True
+sh.600707,2026-11-16,True,241,True,True,ok,True,0.0,0.0,True,0.0,True
+sh.600707,2026-11-17,True,241,True,True,ok,True,0.0,1.6394972157662835e-08,True,0.0,True
+sh.600707,2026-11-18,True,241,True,True,ok,True,0.0,6.298141586036365e-08,True,0.0,True
+sh.600707,2026-11-19,True,241,True,True,ok,True,0.0,7.763217180212223e-09,True,0.0,True
+sh.600737,2026-10-09,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600737,2026-10-12,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600737,2026-10-13,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600737,2026-10-14,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600737,2026-10-15,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600737,2026-10-16,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600737,2026-10-19,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600737,2026-10-20,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600737,2026-10-21,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600737,2026-10-22,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600737,2026-10-23,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600737,2026-10-26,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600737,2026-10-27,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600737,2026-10-28,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600737,2026-10-29,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600737,2026-10-30,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.600737,2026-11-02,True,241,True,True,ok,True,0.0,2.465370418924806e-08,True,0.0,True
+sh.600737,2026-11-03,True,241,True,True,ok,True,0.0,5.008956360796901e-09,True,0.0,True
+sh.601118,2026-10-09,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601118,2026-10-12,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601118,2026-10-13,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601118,2026-10-14,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601118,2026-10-15,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601118,2026-10-16,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601118,2026-10-19,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601118,2026-10-20,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601118,2026-10-21,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601118,2026-10-22,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601118,2026-10-23,True,241,True,True,ok,True,1.4806438519698872e-08,4.951667409436311e-09,True,0.0,True
+sh.601118,2026-10-26,True,241,True,True,ok,True,0.0,2.4790284047782052e-08,True,0.0,True
+sh.601118,2026-10-27,True,241,True,True,ok,True,0.0,5.8930236246368395e-09,True,0.0,True
+sh.601118,2026-10-28,True,241,True,True,ok,True,0.0,3.2234100277861444e-08,True,0.0,True
+sh.601118,2026-10-29,True,241,True,True,ok,True,7.179486782860067e-09,1.9414699403697e-08,True,0.0,True
+sh.601118,2026-10-30,True,241,True,True,ok,True,0.0,2.4654968511228503e-08,True,0.0,True
+sh.601118,2026-11-02,True,241,True,True,ok,True,0.0,2.025701939523117e-08,True,0.0,True
+sh.601118,2026-11-03,True,241,True,True,ok,True,0.0,1.0828452912114983e-08,True,0.0,True
+sh.601118,2026-11-04,True,241,True,True,ok,True,0.0,5.826101590056254e-08,True,0.0,True
+sh.601118,2026-11-05,True,241,True,True,ok,True,0.0,0.0,True,0.0,True
+sh.601118,2026-11-06,True,241,True,True,ok,True,0.0,0.0,True,0.0,True
+sh.601118,2026-11-09,True,241,True,True,ok,True,0.0,4.98175523055977e-09,True,0.0,True
+sh.601118,2026-11-10,True,241,True,True,ok,True,0.0,1.842599406387535e-08,True,0.0,True
+sh.601118,2026-11-11,True,241,True,True,ok,True,1.3427843947866336e-08,3.601812781361957e-08,True,0.0,True
+sh.601118,2026-11-12,True,241,True,True,ok,True,0.0,6.7564507322259715e-09,True,0.0,True
+sh.601118,2026-11-13,True,241,True,True,ok,True,0.0,5.850870432588806e-08,True,0.0,True
+sh.601118,2026-11-16,True,241,True,True,ok,True,0.0,4.1358299229798945e-08,True,0.0,True
+sh.601118,2026-11-17,True,241,True,True,ok,True,0.0,5.459345420177897e-09,True,0.0,True
+sh.601118,2026-11-18,True,241,True,True,ok,True,0.0,2.263713039241111e-08,True,0.0,True
+sh.601118,2026-11-19,True,241,True,True,ok,True,0.0,3.974068296663802e-08,True,0.0,True
+sh.601127,2026-10-27,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601127,2026-10-28,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601127,2026-10-29,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601127,2026-10-30,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601127,2026-11-02,True,241,True,True,ok,True,0.0,0.0,True,0.0,True
+sh.601127,2026-11-03,True,241,True,True,ok,True,0.0,3.0616011947870447e-09,True,0.0,True
+sh.601127,2026-11-04,True,241,True,True,ok,True,0.0,4.12317303633003e-08,True,0.0,True
+sh.601127,2026-11-05,True,241,True,True,ok,True,0.0,2.8107423721834834e-08,True,0.0,True
+sh.601127,2026-11-06,True,241,True,True,ok,True,0.0,2.6886458837083183e-08,True,0.0,True
+sh.601127,2026-11-09,True,241,True,True,ok,True,0.0,1.3544780741447937e-08,True,0.0,True
+sh.601127,2026-11-10,True,241,True,True,ok,True,0.0,3.980949125903521e-09,True,0.0,True
+sh.601127,2026-11-11,True,241,True,True,ok,True,0.0,2.7287315518265132e-08,True,0.0,True
+sh.601127,2026-11-12,True,241,True,True,ok,True,0.0,5.036584016515633e-08,True,0.0,True
+sh.601127,2026-11-13,True,241,True,True,ok,True,0.0,8.131547879486334e-09,True,0.0,True
+sh.601127,2026-11-16,True,241,True,True,ok,True,0.0,1.2488142964173221e-08,True,0.0,True
+sh.601127,2026-11-17,True,241,True,True,ok,True,0.0,7.845373573012182e-09,True,0.0,True
+sh.601127,2026-11-18,True,241,True,True,ok,True,0.0,1.3287847044907153e-08,True,0.0,True
+sh.601127,2026-11-19,True,241,True,True,ok,True,0.0,2.3649938563075068e-08,True,0.0,True
+sh.601872,2026-10-09,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601872,2026-10-12,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601872,2026-10-13,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601872,2026-10-14,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601872,2026-10-15,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601872,2026-10-16,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601872,2026-10-19,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601872,2026-10-20,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601872,2026-10-21,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601872,2026-10-22,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601872,2026-10-23,True,0,False,True,incomplete actual minute grid,False,,,,,
+sh.601872,2026-10-26,True,241,True,True,ok,True,0.0,2.2857464809789008e-09,True,0.0,True
+sh.601872,2026-10-27,True,241,True,True,ok,True,0.0,2.0031913905427245e-09,True,0.0,True
+sh.601872,2026-10-28,True,241,True,True,ok,True,0.0,7.88853959932112e-09,True,0.0,True
+sh.601872,2026-10-29,True,241,True,True,ok,True,0.0,2.3269073778919847e-08,True,0.0,True
+sh.601872,2026-10-30,True,241,True,True,ok,True,0.0,9.886587437613059e-09,True,0.0,True
+sh.601872,2026-11-02,True,241,True,True,ok,True,0.0,3.717363772359761e-08,True,0.0,True
+sh.601872,2026-11-03,True,241,True,True,ok,True,0.0,0.0,True,0.0,True
+sh.601872,2026-11-04,True,241,True,True,ok,True,0.0,3.772564993731464e-08,True,0.0,True
+sh.601872,2026-11-05,True,241,True,True,ok,True,2.239561958106151e-08,2.0108672171836872e-08,True,0.0,True
+sh.601872,2026-11-06,True,241,True,True,ok,True,0.0,2.30362395825523e-09,True,0.0,True
+sh.601872,2026-11-09,True,241,True,True,ok,True,0.0,1.4864692032823257e-08,True,0.0,True
+sh.601872,2026-11-10,True,241,True,True,ok,True,0.0,1.0175053244410037e-08,True,0.0,True
+sh.601872,2026-11-11,True,241,True,True,ok,True,0.0,1.9186452426822598e-08,True,0.0,True
+sh.601872,2026-11-12,True,241,True,True,ok,True,0.0,5.456986462704094e-08,True,0.0,True
+sh.601872,2026-11-13,True,241,True,True,ok,True,0.0,1.4123546998590086e-08,True,0.0,True
+sh.601872,2026-11-16,True,241,True,True,ok,True,0.0,4.6924168772832786e-08,True,0.0,True
+sh.601872,2026-11-17,True,241,True,True,ok,True,0.0,2.8481468405949784e-08,True,0.0,True
+sh.601872,2026-11-18,True,241,True,True,ok,True,0.0,6.252989348531912e-09,True,0.0,True
+sh.601872,2026-11-19,True,241,True,True,ok,True,0.0,8.503031945217288e-09,True,0.0,True
+sh.603920,2026-11-19,True,241,True,True,ok,True,0.0,3.0141399376404365e-08,True,0.0,True
+sh.603920,2026-11-20,True,241,True,True,ok,True,0.0,1.365230162253539e-08,True,0.0,True
+sh.603920,2026-11-23,True,241,True,True,ok,True,0.0,2.1307170028350697e-08,True,0.0,True
+sh.603920,2026-11-24,True,241,True,True,ok,True,0.0,2.7073756569961915e-09,True,0.0,True
+sh.603920,2026-11-25,True,241,True,True,ok,True,0.0,6.402304020269867e-09,True,0.0,True
+sh.603920,2026-11-26,True,241,True,True,ok,True,0.0,5.352469389929837e-08,True,0.0,True
+sh.603920,2026-11-27,True,241,True,True,ok,True,0.0,3.467974429849363e-08,True,0.0,True
+sh.603920,2026-11-30,True,241,True,True,ok,True,0.0,0.0,True,0.0,True
+sh.603920,2026-12-01,True,241,True,True,ok,True,0.0,1.9557980346363024e-08,True,0.0,True
+sh.603920,2026-12-02,True,241,True,True,ok,True,0.0,3.1604478700764105e-08,True,0.0,True
+sh.603920,2026-12-03,True,241,True,True,ok,True,0.0,7.662733336744054e-09,True,0.0,True
+sh.603920,2026-12-04,True,241,True,True,ok,True,0.0,4.796912178584023e-08,True,0.0,True
+sh.603920,2026-12-07,True,241,True,True,ok,True,0.0,7.062980089678206e-09,True,0.0,True
+sh.603920,2026-12-08,True,241,True,True,ok,True,0.0,4.081298943248157e-08,True,0.0,True
+sh.603920,2026-12-09,True,241,True,True,ok,True,0.0,1.246696745837994e-08,True,0.0,True
+sh.603920,2026-12-10,True,241,True,True,ok,True,0.0,1.4618615429284887e-08,True,0.0,True
+sh.603920,2026-12-11,True,241,True,True,ok,True,0.0,4.7344933973292314e-08,True,0.0,True
+sh.603920,2026-12-14,True,241,True,True,ok,True,0.0,6.230192139966562e-08,True,0.0,True
+sz.000002,2026-10-09,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000002,2026-10-12,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000002,2026-10-13,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000002,2026-10-14,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000002,2026-10-15,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000002,2026-10-16,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000002,2026-10-19,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000002,2026-10-20,True,241,True,True,ok,True,0.0,9.613662976803994e-09,True,0.0,True
+sz.000002,2026-10-21,True,241,True,True,ok,True,0.0,1.2103175572875102e-08,True,0.0,True
+sz.000002,2026-10-22,True,241,True,True,ok,True,1.2985410746679804e-08,1.2819250660989212e-08,True,0.0,True
+sz.000002,2026-10-23,True,241,True,True,ok,True,4.12980594166612e-09,1.4911137991013845e-08,True,0.0,True
+sz.000002,2026-10-26,True,241,True,True,ok,True,0.0,1.886935585559968e-08,True,0.0,True
+sz.000002,2026-10-27,True,241,True,True,ok,True,4.408942100297963e-09,2.6131570129983572e-08,True,0.0,True
+sz.000002,2026-10-28,True,241,True,True,ok,True,5.507191147557933e-09,4.6871184933294785e-08,True,0.0,True
+sz.000002,2026-10-29,True,241,True,True,ok,True,5.132206881697243e-09,6.372059324633028e-09,True,0.0,True
+sz.000002,2026-10-30,True,241,True,True,ok,True,1.8905379373101994e-08,2.3590913222903964e-08,True,0.0,True
+sz.000002,2026-11-02,True,241,True,True,ok,True,2.1013536910530206e-08,3.3206324356882533e-09,True,0.0,True
+sz.000002,2026-11-03,True,241,True,True,ok,True,1.710020991474437e-08,3.5525242747525e-09,True,0.0,True
+sz.000002,2026-11-04,True,241,True,True,ok,True,7.412171543208501e-09,3.536061221609543e-08,True,0.0,True
+sz.000002,2026-11-05,True,241,True,True,ok,True,9.824269620040127e-09,1.395177906537981e-08,True,0.0,True
+sz.000002,2026-11-06,True,241,True,True,ok,True,6.224603166238296e-09,1.9106453752470998e-08,True,0.0,True
+sz.000002,2026-11-09,True,241,True,True,ok,True,0.0,1.948917915939319e-08,True,0.0,True
+sz.000002,2026-11-10,True,241,True,True,ok,True,0.0,1.7485408010387005e-08,True,0.0,True
+sz.000002,2026-11-11,True,241,True,True,ok,True,0.0,2.982675662011047e-08,True,0.0,True
+sz.000002,2026-11-12,True,241,True,True,ok,True,3.485672683822827e-08,1.316422004737916e-08,True,0.0,True
+sz.000002,2026-11-13,True,241,True,True,ok,True,2.3876790433696726e-08,1.9282089258609858e-08,True,0.0,True
+sz.000002,2026-11-16,True,241,True,True,ok,True,2.020089961973781e-08,2.671162580014652e-08,True,0.0,True
+sz.000002,2026-11-17,True,241,True,True,ok,True,2.9010844171395433e-08,3.905708423346255e-09,True,0.0,True
+sz.000002,2026-11-18,True,241,True,True,ok,True,0.0,4.046365154053433e-08,True,0.0,True
+sz.000002,2026-11-19,True,241,True,True,ok,True,0.0,1.3932882736433783e-08,True,0.0,True
+sz.000737,2026-10-09,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000737,2026-10-12,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000737,2026-10-13,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000737,2026-10-14,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000737,2026-10-15,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000737,2026-10-16,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000737,2026-10-19,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000737,2026-10-20,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000737,2026-10-21,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000737,2026-10-22,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000737,2026-10-23,True,241,True,True,ok,True,0.0,3.50660394055069e-08,True,0.0,True
+sz.000737,2026-10-26,True,241,True,True,ok,True,0.0,3.174717133624938e-08,True,0.0,True
+sz.000737,2026-10-27,True,241,True,True,ok,True,0.0,5.307082406869057e-08,True,0.0,True
+sz.000737,2026-10-28,True,241,True,True,ok,True,0.0,1.391509885095843e-08,True,0.0,True
+sz.000737,2026-10-29,True,241,True,True,ok,True,0.0,2.6883466341942608e-08,True,0.0,True
+sz.000737,2026-10-30,True,241,True,True,ok,True,0.0,2.539432308878986e-08,True,0.0,True
+sz.000737,2026-11-02,True,241,True,True,ok,True,0.0,1.9482511826041105e-08,True,0.0,True
+sz.000737,2026-11-03,True,241,True,True,ok,True,0.0,3.946047122393992e-08,True,0.0,True
+sz.000988,2026-10-09,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000988,2026-10-12,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000988,2026-10-13,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000988,2026-10-14,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000988,2026-10-15,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000988,2026-10-16,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000988,2026-10-19,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000988,2026-10-20,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000988,2026-10-21,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000988,2026-10-22,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.000988,2026-10-23,True,241,True,True,ok,True,0.0,8.008391283453875e-09,True,0.0,True
+sz.000988,2026-10-26,True,241,True,True,ok,True,0.0,7.231352960879178e-09,True,0.0,True
+sz.000988,2026-10-27,True,241,True,True,ok,True,0.0,6.033297128560378e-08,True,0.0,True
+sz.000988,2026-10-28,True,241,True,True,ok,True,0.0,3.826407235507645e-08,True,0.0,True
+sz.000988,2026-10-29,True,241,True,True,ok,True,0.0,4.6202698777975115e-08,True,0.0,True
+sz.000988,2026-10-30,True,241,True,True,ok,True,0.0,4.3524209458745133e-08,True,0.0,True
+sz.000988,2026-11-02,True,241,True,True,ok,True,0.0,4.0117162036779064e-08,True,0.0,True
+sz.000988,2026-11-03,True,241,True,True,ok,True,0.0,5.342842357425326e-08,True,0.0,True
+sz.001389,2026-11-19,True,241,True,True,ok,True,0.0,6.852199474494114e-09,True,0.0,True
+sz.001389,2026-11-20,True,241,True,True,ok,True,0.0,2.1574976249993938e-08,True,0.0,True
+sz.001389,2026-11-23,True,241,True,True,ok,True,0.0,2.3467084053763188e-08,True,0.0,True
+sz.001389,2026-11-24,True,241,True,True,ok,True,0.0,8.037686738404659e-09,True,0.0,True
+sz.001389,2026-11-25,True,241,True,True,ok,True,0.0,5.76730752044341e-09,True,0.0,True
+sz.001389,2026-11-26,True,241,True,True,ok,True,0.0,1.740210753276017e-08,True,0.0,True
+sz.001389,2026-11-27,True,241,True,True,ok,True,0.0,1.3901381601399976e-08,True,0.0,True
+sz.001389,2026-11-30,True,241,True,True,ok,True,0.0,4.849880674839824e-08,True,0.0,True
+sz.001389,2026-12-01,True,241,True,True,ok,True,0.0,1.0401277394933572e-08,True,0.0,True
+sz.001389,2026-12-02,True,241,True,True,ok,True,0.0,4.225304295335519e-08,True,0.0,True
+sz.001389,2026-12-03,True,241,True,True,ok,True,0.0,3.0877813195218096e-08,True,0.0,True
+sz.001389,2026-12-04,True,241,True,True,ok,True,0.0,1.6922370504879325e-08,True,0.0,True
+sz.001389,2026-12-07,True,241,True,True,ok,True,0.0,0.0,True,0.0,True
+sz.001389,2026-12-08,True,241,True,True,ok,True,0.0,0.0,True,0.0,True
+sz.001389,2026-12-09,True,241,True,True,ok,True,0.0,5.064143759891948e-08,True,0.0,True
+sz.001389,2026-12-10,True,241,True,True,ok,True,0.0,1.3668593701332554e-08,True,0.0,True
+sz.001389,2026-12-11,True,241,True,True,ok,True,0.0,5.639615274777299e-08,True,0.0,True
+sz.001389,2026-12-14,True,241,True,True,ok,True,0.0,2.6433443434115134e-08,True,0.0,True
+sz.002074,2026-10-27,True,241,True,True,ok,True,0.0,6.345519665273969e-09,True,0.0,True
+sz.002074,2026-10-28,True,241,True,True,ok,True,0.0,3.594099073911394e-08,True,0.0,True
+sz.002074,2026-10-29,True,241,True,True,ok,True,0.0,4.749244930657426e-08,True,0.0,True
+sz.002074,2026-10-30,True,241,True,True,ok,True,0.0,1.820617168135641e-08,True,0.0,True
+sz.002074,2026-11-02,True,241,True,True,ok,True,0.0,3.755337907307421e-08,True,0.0,True
+sz.002074,2026-11-03,True,241,True,True,ok,True,0.0,7.728872875034654e-09,True,0.0,True
+sz.002074,2026-11-04,True,241,True,True,ok,True,0.0,3.4693471873126214e-08,True,0.0,True
+sz.002074,2026-11-05,True,241,True,True,ok,True,0.0,5.012236092838407e-08,True,0.0,True
+sz.002074,2026-11-06,True,241,True,True,ok,True,0.0,1.351015432859981e-08,True,0.0,True
+sz.002074,2026-11-09,True,241,True,True,ok,True,0.0,2.2259058152229727e-08,True,0.0,True
+sz.002074,2026-11-10,True,241,True,True,ok,True,0.0,5.340401898479286e-09,True,0.0,True
+sz.002074,2026-11-11,True,241,True,True,ok,True,0.0,3.86424633402882e-08,True,0.0,True
+sz.002074,2026-11-12,True,241,True,True,ok,True,0.0,2.2575393665569266e-08,True,0.0,True
+sz.002074,2026-11-13,True,241,True,True,ok,True,0.0,4.757474969530051e-09,True,0.0,True
+sz.002074,2026-11-16,True,241,True,True,ok,True,0.0,4.2871839411873225e-09,True,0.0,True
+sz.002074,2026-11-17,True,241,True,True,ok,True,0.0,1.6610732012090068e-08,True,0.0,True
+sz.002074,2026-11-18,True,241,True,True,ok,True,0.0,5.317358375833692e-08,True,0.0,True
+sz.002074,2026-11-19,True,241,True,True,ok,True,0.0,3.114041691176794e-08,True,0.0,True
+sz.002281,2026-11-19,True,241,True,True,ok,True,0.0,2.5532263636662833e-08,True,0.0,True
+sz.002281,2026-11-20,True,241,True,True,ok,True,0.0,4.1160082009383814e-08,True,0.0,True
+sz.002281,2026-11-23,True,241,True,True,ok,True,0.0,1.6698483262800323e-08,True,0.0,True
+sz.002281,2026-11-24,True,241,True,True,ok,True,0.0,2.0896026242667176e-08,True,0.0,True
+sz.002281,2026-11-25,True,241,True,True,ok,True,0.0,2.701994517018136e-08,True,0.0,True
+sz.002281,2026-11-26,True,241,True,True,ok,True,0.0,1.3404291010488123e-08,True,0.0,True
+sz.002281,2026-11-27,True,241,True,True,ok,True,0.0,3.089125222288658e-08,True,0.0,True
+sz.002281,2026-11-30,True,241,True,True,ok,True,0.0,2.6973705491428746e-09,True,0.0,True
+sz.002281,2026-12-01,True,241,True,True,ok,True,0.0,1.888934919591634e-08,True,0.0,True
+sz.002281,2026-12-02,True,241,True,True,ok,True,0.0,2.13308082308572e-08,True,0.0,True
+sz.002281,2026-12-03,True,241,True,True,ok,True,0.0,3.903873291299931e-08,True,0.0,True
+sz.002281,2026-12-04,True,241,True,True,ok,True,0.0,4.904157080432014e-10,True,0.0,True
+sz.002281,2026-12-07,True,241,True,True,ok,True,0.0,3.2219180434722716e-08,True,0.0,True
+sz.002281,2026-12-08,True,241,True,True,ok,True,0.0,4.0975524751019066e-08,True,0.0,True
+sz.002281,2026-12-09,True,241,True,True,ok,True,0.0,3.397516212810814e-08,True,0.0,True
+sz.002281,2026-12-10,True,241,True,True,ok,True,0.0,3.6729755903408545e-09,True,0.0,True
+sz.002281,2026-12-11,True,241,True,True,ok,True,0.0,4.228197381106469e-08,True,0.0,True
+sz.002281,2026-12-14,True,241,True,True,ok,True,0.0,2.3362473400290185e-08,True,0.0,True
+sz.002384,2026-11-19,True,241,True,True,ok,True,0.0,5.687193382897249e-09,True,0.0,True
+sz.002384,2026-11-20,True,241,True,True,ok,True,0.0,1.2732804810511311e-08,True,0.0,True
+sz.002384,2026-11-23,True,241,True,True,ok,True,1.2955460704233701e-08,3.3188922166083046e-08,True,0.0,True
+sz.002384,2026-11-24,True,241,True,True,ok,True,1.5548990317526545e-08,5.130350910764747e-08,True,0.0,True
+sz.002384,2026-11-25,True,241,True,True,ok,True,0.0,4.27500503885625e-08,True,0.0,True
+sz.002384,2026-11-26,True,241,True,True,ok,True,0.0,2.3705222451653185e-08,True,0.0,True
+sz.002384,2026-11-27,True,241,True,True,ok,True,6.255710616187571e-09,4.237144368701706e-08,True,0.0,True
+sz.002384,2026-11-30,True,241,True,True,ok,True,2.7492266685413824e-08,3.069365817065517e-08,True,0.0,True
+sz.002384,2026-12-01,True,241,True,True,ok,True,5.960526627823981e-09,1.1287404233506493e-08,True,0.0,True
+sz.002384,2026-12-02,True,241,True,True,ok,True,1.4402669945567936e-08,2.7935487145747118e-08,True,0.0,True
+sz.002384,2026-12-03,True,241,True,True,ok,True,0.0,4.1828922991982154e-08,True,0.0,True
+sz.002384,2026-12-04,True,241,True,True,ok,True,0.0,1.4224376676530426e-08,True,0.0,True
+sz.002384,2026-12-07,True,241,True,True,ok,True,6.704784172306688e-09,1.9702494746809407e-08,True,0.0,True
+sz.002384,2026-12-08,True,241,True,True,ok,True,0.0,2.5037763862201246e-08,True,0.0,True
+sz.002384,2026-12-09,True,241,True,True,ok,True,0.0,3.351879906965394e-08,True,0.0,True
+sz.002384,2026-12-10,True,241,True,True,ok,True,0.0,2.5418923854658715e-08,True,0.0,True
+sz.002384,2026-12-11,True,241,True,True,ok,True,0.0,3.316848229406588e-08,True,0.0,True
+sz.002384,2026-12-14,True,241,True,True,ok,True,0.0,5.3758023033090296e-08,True,0.0,True
+sz.002436,2026-11-19,True,241,True,True,ok,True,0.0,5.9237754590490965e-08,True,0.0,True
+sz.002436,2026-11-20,True,241,True,True,ok,True,0.0,1.8757356667897795e-08,True,0.0,True
+sz.002436,2026-11-23,True,241,True,True,ok,True,0.0,1.0027515040533785e-08,True,0.0,True
+sz.002436,2026-11-24,True,241,True,True,ok,True,0.0,9.192190786322385e-09,True,0.0,True
+sz.002436,2026-11-25,True,241,True,True,ok,True,0.0,3.700164707964859e-08,True,0.0,True
+sz.002436,2026-11-26,True,241,True,True,ok,True,0.0,4.991267510412456e-09,True,0.0,True
+sz.002436,2026-11-27,True,241,True,True,ok,True,0.0,2.8223223313972312e-08,True,0.0,True
+sz.002436,2026-11-30,True,241,True,True,ok,True,2.9202109397274967e-08,1.4154980965130903e-08,True,0.0,True
+sz.002436,2026-12-01,True,241,True,True,ok,True,5.653925994053566e-09,4.173096634918494e-08,True,0.0,True
+sz.002436,2026-12-02,True,241,True,True,ok,True,3.29475038363114e-08,2.05275664244553e-08,True,0.0,True
+sz.002436,2026-12-03,True,241,True,True,ok,True,9.651448418246389e-09,7.219909781142064e-09,True,0.0,True
+sz.002436,2026-12-04,True,241,True,True,ok,True,0.0,1.9112398219611748e-08,True,0.0,True
+sz.002436,2026-12-07,True,241,True,True,ok,True,0.0,6.023475607186413e-09,True,0.0,True
+sz.002436,2026-12-08,True,241,True,True,ok,True,3.171758566899996e-08,4.819825916158038e-08,True,0.0,True
+sz.002436,2026-12-09,True,241,True,True,ok,True,0.0,2.4310874202626565e-08,True,0.0,True
+sz.002436,2026-12-10,True,241,True,True,ok,True,0.0,1.4941110459965046e-08,True,0.0,True
+sz.002436,2026-12-11,True,241,True,True,ok,True,0.0,2.332648918468294e-08,True,0.0,True
+sz.002436,2026-12-14,True,241,True,True,ok,True,0.0,1.498789936604794e-08,True,0.0,True
+sz.002463,2026-11-19,True,241,True,True,ok,True,0.0,4.053715341179043e-08,True,0.0,True
+sz.002463,2026-11-20,True,241,True,True,ok,True,0.0,3.994737296508788e-08,True,0.0,True
+sz.002463,2026-11-23,True,241,True,True,ok,True,0.0,3.282742333521327e-08,True,0.0,True
+sz.002463,2026-11-24,True,241,True,True,ok,True,0.0,1.2567919926986804e-08,True,0.0,True
+sz.002463,2026-11-25,True,241,True,True,ok,True,0.0,1.0091902646891526e-08,True,0.0,True
+sz.002463,2026-11-26,True,241,True,True,ok,True,0.0,5.792716528674191e-09,True,0.0,True
+sz.002463,2026-11-27,True,241,True,True,ok,True,0.0,3.873043930013864e-08,True,0.0,True
+sz.002463,2026-11-30,True,241,True,True,ok,True,0.0,2.1750948708820772e-08,True,0.0,True
+sz.002463,2026-12-01,True,241,True,True,ok,True,0.0,5.863239560532918e-09,True,0.0,True
+sz.002463,2026-12-02,True,241,True,True,ok,True,0.0,7.1041843519026315e-09,True,0.0,True
+sz.002463,2026-12-03,True,241,True,True,ok,True,0.0,1.422205586631975e-08,True,0.0,True
+sz.002463,2026-12-04,True,241,True,True,ok,True,0.0,2.474526628049034e-08,True,0.0,True
+sz.002463,2026-12-07,True,241,True,True,ok,True,0.0,6.455767032065296e-10,True,0.0,True
+sz.002463,2026-12-08,True,241,True,True,ok,True,0.0,2.5939296044441562e-08,True,0.0,True
+sz.002463,2026-12-09,True,241,True,True,ok,True,0.0,3.6472821429711644e-08,True,0.0,True
+sz.002463,2026-12-10,True,241,True,True,ok,True,0.0,2.976002355659091e-08,True,0.0,True
+sz.002463,2026-12-11,True,241,True,True,ok,True,0.0,2.6397313668269362e-08,True,0.0,True
+sz.002463,2026-12-14,True,241,True,True,ok,True,0.0,5.286665039072602e-08,True,0.0,True
+sz.002487,2026-10-27,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.002487,2026-10-28,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.002487,2026-10-29,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.002487,2026-10-30,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.002487,2026-11-02,True,241,True,True,ok,True,0.0,1.7923287298771129e-09,True,0.0,True
+sz.002487,2026-11-03,True,241,True,True,ok,True,0.0,2.063983539635217e-08,True,0.0,True
+sz.002487,2026-11-04,True,241,True,True,ok,True,0.0,4.209126602816582e-09,True,0.0,True
+sz.002487,2026-11-05,True,241,True,True,ok,True,0.0,2.648073282873753e-08,True,0.0,True
+sz.002487,2026-11-06,True,241,True,True,ok,True,0.0,1.4062069064735283e-08,True,0.0,True
+sz.002487,2026-11-09,True,241,True,True,ok,True,0.0,5.44558653725602e-08,True,0.0,True
+sz.002487,2026-11-10,True,241,True,True,ok,True,0.0,2.3641658630779716e-08,True,0.0,True
+sz.002487,2026-11-11,True,241,True,True,ok,True,0.0,1.6429200222489726e-09,True,0.0,True
+sz.002487,2026-11-12,True,241,True,True,ok,True,0.0,2.939344045937986e-08,True,0.0,True
+sz.002487,2026-11-13,True,241,True,True,ok,True,0.0,1.0685605511540075e-08,True,0.0,True
+sz.002487,2026-11-16,True,241,True,True,ok,True,0.0,2.522150044370619e-09,True,0.0,True
+sz.002487,2026-11-17,True,241,True,True,ok,True,0.0,5.432491012591356e-09,True,0.0,True
+sz.002487,2026-11-18,True,241,True,True,ok,True,0.0,1.0447738230112691e-08,True,0.0,True
+sz.002487,2026-11-19,True,241,True,True,ok,True,0.0,4.507224860006431e-08,True,0.0,True
+sz.002837,2026-09-22,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.002837,2026-09-23,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.002837,2026-09-24,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.002837,2026-09-28,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.002837,2026-09-29,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.002837,2026-09-30,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.002837,2026-10-08,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.002837,2026-10-09,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.002837,2026-10-12,True,0,False,True,incomplete actual minute grid,False,,,,,
+sz.002837,2026-11-19,True,241,True,True,ok,True,0.0,5.1752607754806945e-09,True,0.0,True
+sz.002837,2026-11-20,True,241,True,True,ok,True,0.0,4.3295452778480126e-09,True,0.0,True
+sz.002837,2026-11-23,True,241,True,True,ok,True,0.0,2.755736772108719e-08,True,0.0,True
+sz.002837,2026-11-24,True,241,True,True,ok,True,0.0,8.320098165981449e-09,True,0.0,True
+sz.002837,2026-11-25,True,241,True,True,ok,True,0.0,9.936754530315284e-09,True,0.0,True
+sz.002837,2026-11-26,True,241,True,True,ok,True,0.0,2.991784797679031e-08,True,0.0,True
+sz.002837,2026-11-27,True,241,True,True,ok,True,0.0,2.4014061628108152e-08,True,0.0,True
+sz.002837,2026-11-30,True,241,True,True,ok,True,0.0,3.9432321408128246e-08,True,0.0,True
+sz.002837,2026-12-01,True,241,True,True,ok,True,0.0,4.197274972028708e-09,True,0.0,True
+sz.002837,2026-12-02,True,241,True,True,ok,True,0.0,6.686424747215369e-09,True,0.0,True
+sz.002837,2026-12-03,True,241,True,True,ok,True,0.0,4.449784773985499e-08,True,0.0,True
+sz.002837,2026-12-04,True,241,True,True,ok,True,0.0,0.0,True,0.0,True
+sz.002837,2026-12-07,True,241,True,True,ok,True,0.0,2.4768388229290395e-08,True,0.0,True
+sz.002837,2026-12-08,True,241,True,True,ok,True,0.0,5.154067839185927e-09,True,0.0,True
+sz.002837,2026-12-09,True,241,True,True,ok,True,0.0,4.216565674397543e-08,True,0.0,True
+sz.002837,2026-12-10,True,241,True,True,ok,True,0.0,3.823217853415883e-09,True,0.0,True
+sz.002837,2026-12-11,True,241,True,True,ok,True,0.0,6.50983167371777e-09,True,0.0,True
+sz.002837,2026-12-14,True,241,True,True,ok,True,0.0,2.2596580828704305e-08,True,0.0,True
+sz.002938,2026-11-19,True,241,True,True,ok,True,0.0,7.27903981534439e-09,True,0.0,True
+sz.002938,2026-11-20,True,241,True,True,ok,True,0.0,1.8582950511714103e-08,True,0.0,True
+sz.002938,2026-11-23,True,241,True,True,ok,True,0.0,5.449824569403461e-08,True,0.0,True
+sz.002938,2026-11-24,True,241,True,True,ok,True,0.0,4.804728648277745e-08,True,0.0,True
+sz.002938,2026-11-25,True,241,True,True,ok,True,0.0,2.7401758195821913e-08,True,0.0,True
+sz.002938,2026-11-26,True,241,True,True,ok,True,0.0,3.468001308348789e-08,True,0.0,True
+sz.002938,2026-11-27,True,241,True,True,ok,True,0.0,3.3298377055679396e-08,True,0.0,True
+sz.002938,2026-11-30,True,241,True,True,ok,True,0.0,3.807110082743037e-08,True,0.0,True
+sz.002938,2026-12-01,True,241,True,True,ok,True,0.0,2.2062088822494275e-08,True,0.0,True
+sz.002938,2026-12-02,True,241,True,True,ok,True,0.0,1.5724314739173906e-08,True,0.0,True
+sz.002938,2026-12-03,True,241,True,True,ok,True,0.0,2.2227248486217377e-08,True,0.0,True
+sz.002938,2026-12-04,True,241,True,True,ok,True,0.0,4.668390785056431e-09,True,0.0,True
+sz.002938,2026-12-07,True,241,True,True,ok,True,0.0,1.343963473843246e-08,True,0.0,True
+sz.002938,2026-12-08,True,241,True,True,ok,True,0.0,1.0613793177682851e-08,True,0.0,True
+sz.002938,2026-12-09,True,241,True,True,ok,True,0.0,0.0,True,0.0,True
+sz.002938,2026-12-10,True,241,True,True,ok,True,0.0,1.1016352940984575e-08,True,0.0,True
+sz.002938,2026-12-11,True,241,True,True,ok,True,0.0,2.3290786299590138e-08,True,0.0,True
+sz.002938,2026-12-14,True,241,True,True,ok,True,0.0,3.707334061964218e-08,True,0.0,True
+sz.003021,2026-11-19,True,241,True,True,ok,True,0.0,1.112987157991796e-08,True,0.0,True
+sz.003021,2026-11-20,True,241,True,True,ok,True,0.0,1.3854408842384203e-08,True,0.0,True
+sz.003021,2026-11-23,True,241,True,True,ok,True,0.0,1.193892440465305e-08,True,0.0,True
+sz.003021,2026-11-24,True,241,True,True,ok,True,0.0,1.8266843926362242e-08,True,0.0,True
+sz.003021,2026-11-25,True,241,True,True,ok,True,0.0,4.543842191395697e-09,True,0.0,True
+sz.003021,2026-11-26,True,241,True,True,ok,True,0.0,4.005547526997333e-08,True,0.0,True
+sz.003021,2026-11-27,True,241,True,True,ok,True,0.0,2.073617744180467e-08,True,0.0,True
+sz.003021,2026-11-30,True,241,True,True,ok,True,0.0,5.742877506875743e-09,True,0.0,True
+sz.003021,2026-12-01,True,241,True,True,ok,True,0.0,1.7961363507623673e-08,True,0.0,True
+sz.003021,2026-12-02,True,241,True,True,ok,True,0.0,1.0693360974478594e-08,True,0.0,True
+sz.003021,2026-12-03,True,241,True,True,ok,True,0.0,3.4811414084678916e-08,True,0.0,True
+sz.003021,2026-12-04,True,241,True,True,ok,True,0.0,1.2487657907733762e-08,True,0.0,True
+sz.003021,2026-12-07,True,241,True,True,ok,True,0.0,7.966772574974357e-09,True,0.0,True
+sz.003021,2026-12-08,True,241,True,True,ok,True,0.0,3.3137379729097916e-08,True,0.0,True
+sz.003021,2026-12-09,True,241,True,True,ok,True,0.0,2.0884920792774153e-08,True,0.0,True
+sz.003021,2026-12-10,True,241,True,True,ok,True,0.0,3.5535237419281884e-08,True,0.0,True
+sz.003021,2026-12-11,True,241,True,True,ok,True,0.0,1.591937848210989e-08,True,0.0,True
+sz.003021,2026-12-14,True,241,True,True,ok,True,0.0,2.1570173092122502e-08,True,0.0,True

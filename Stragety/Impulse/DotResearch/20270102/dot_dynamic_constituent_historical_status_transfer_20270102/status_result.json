@@ -1,0 +1,10 @@
+{
+  "stock_days": 5703,
+  "daily_activity_agrees": 5703,
+  "actual_nonst_active": 5703,
+  "vendor_nonst_active": 5249,
+  "vendor_missing_recovered": 454,
+  "source_sha": "b23c7c39b2d5fdf54cf4d34dd7c01bdba729736cb27b764103845be77843bff4",
+  "original_engine_sha": "915394b9c57354dbf659fbe9b33ba4ff3ecb2c9f75d3e656e6858c7278a25919",
+  "new_engine_sha": "8480a332b97b8de15c87461bb57effa9f834ab6169880b8b15907bbab10fe8b1"
+}

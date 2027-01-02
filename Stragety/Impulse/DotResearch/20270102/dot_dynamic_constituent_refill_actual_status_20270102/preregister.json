@@ -1,0 +1,5 @@
+{
+  "scope": "Reproduce pre-frozen variant with unchanged logic, only restored historical BaoStock status replaces vendor auxiliary coverage; confirm all prior outcomes invariant, no new filter or outcome tuning.",
+  "old_variant_sha": "4b2478a677f057bb29018ea0495915755dffafdf620cd07d8e25d915e83b3f81",
+  "new_variant_sha": "a9b976156e7d365a368e42cd2e008ca9710fd6808854bff46ec0276c044d5ef8"
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "symbol": "sz.002916",
+    "date": "2026-11-19",
+    "rows": 241,
+    "source": "new-single-day",
+    "sha": "92a6c32fdde1f149e34c76e52fcba08c0102d8b296b5a8f4a6e26ed9349ef844"
+  },
+  {
+    "symbol": "sh.601869",
+    "date": "2026-11-19",
+    "rows": 241,
+    "source": "new-single-day",
+    "sha": "0546898e39f89c6ae189e44a7fbe64411c807ba8fcc6dc885da2c0604602f6f0"
+  },
+  {
+    "symbol": "sh.603083",
+    "date": "2026-11-19",
+    "rows": 241,
+    "source": "new-single-day",
+    "sha": "69854949f3371e44e374ed3f2b97db610fc27ff82775650f33d60a24dfddc050"
+  },
+  {
+    "symbol": "sh.603893",
+    "date": "2026-11-19",
+    "rows": 241,
+    "source": "new-single-day",
+    "sha": "7192f61d20d3f73ecfe4036b05c63bc341a332087f5f108f889f006983ea4ad7"
+  },
+  {
+    "symbol": "sz.001389",
+    "date": "2026-10-27",
+    "rows": 0,
+    "source": "new-single-day",
+    "sha": "773260ff19f089757393a84b1ab3f3a871b5e9f6b50ca3a9ea5d09b949ffc154"
+  },
+  {
+    "symbol": "sz.002384",
+    "date": "2026-10-27",
+    "rows": 241,
+    "source": "new-single-day",
+    "sha": "9d4eb7a3cf0c9cb6d0a37c7b414ea1ccd3c30cf80e540d8dac88eb9a1775ce62"
+  },
+  {
+    "symbol": "sz.003021",
+    "date": "2026-10-27",
+    "rows": 241,
+    "source": "new-single-day",
+    "sha": "26f590eafb380a7d993ce1a30a6c2e6547c4e00e1fd5a6d1a462298764b6c3c7"
+  },
+  {
+    "symbol": "sh.603893",
+    "date": "2026-10-27",
+    "rows": 241,
+    "source": "new-single-day",
+    "sha": "0d1f09b796798f8af8b3f4b65c89f0997b8ae8e73b2b6f5e5c6e47ad1bbd3655"
+  },
+  {
+    "symbol": "sz.001389",
+    "date": "2026-10-09",
+    "rows": 0,
+    "source": "new-single-day",
+    "sha": "97c93303165ca578edfa1bb8f8d28d6be1e7b2cce9db69596d31c8932aa5fee5"
+  },
+  {
+    "symbol": "sz.002281",
+    "date": "2026-10-09",
+    "rows": 0,
+    "source": "new-single-day",
+    "sha": "5119b7293fd99e3970d72f9ec30aecb559610c83bea1b3f6735122f2e59ceff5"
+  },
+  {
+    "symbol": "sz.002384",
+    "date": "2026-10-09",
+    "rows": 0,
+    "source": "new-single-day",
+    "sha": "43a6b02b1702ebcb92474c026766888a636e396528132e9dedae2ddb636961b9"
+  },
+  {
+    "symbol": "sh.603893",
+    "date": "2026-10-09",
+    "rows": 0,
+    "source": "new-single-day",
+    "sha": "3fcb4cf77046749e2a23e834a64f2c509fd5d75e4e0c2848f32368b332d2e98c"
+  },
+  {
+    "symbol": "sh.600183",
+    "date": "2026-09-22",
+    "rows": 0,
+    "source": "new-single-day",
+    "sha": "680cc78658a41786981cbf52ba3a62b9cf13d3e0b63047cda545ccca8a56d3c0"
+  }
+]

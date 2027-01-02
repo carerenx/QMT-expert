@@ -649,3 +649,17 @@ Study 327: 本地历史动态股池五分钟数据完整性与真实日线审计
 Study 328: 本地历史动态真实五分钟历史成交：1640路径全结算，严格时效双池29日. [Report and aggregate evidence](20270102/dot_historical_constituent_true_5m_execution_20270102/report.md).
 
 Study 329: 本地动态股池严格高低及异常报价分层：状态选池优势消失. [Report and aggregate evidence](20270102/dot_historical_constituent_true_5m_strict_evaluation_20270102/report.md).
+
+Study 330: 独立公开真实一分钟全281股：440冻结席位、137万条实际历史窗与高低缺失审计. [Report and aggregate evidence](20270102/dot_dynamic_constituent_independent_hf_20270102/report.md).
+Study 331: 独立真实分钟聚合动态股池完整成交与原/ETF同日对照（供应商状态阶段）. [Report and aggregate evidence](20270102/dot_dynamic_constituent_independent_execution_20270102/report.md).
+Study 332: 冻结第三日确认与替代追加在动态池真实5分钟迁移. [Report and aggregate evidence](20270102/dot_dynamic_constituent_refill_transfer_20270102/report.md).
+Study 333: 冻结排名偏权与反向偏权只在原整手可买席位中重新分配. [Report and aggregate evidence](20270102/dot_dynamic_constituent_rank_budget_transfer_20270102/report.md).
+Study 334: 恢复Windows后独立真实分钟及本地真5分钟成交账对照，严格源36路径338单精确一致. [Report and aggregate evidence](20270102/dot_dynamic_constituent_cross_source_execution_20270102/report.md).
+Study 335: Windows恢复真实历史日ST状态：5703股日全匹配，846路径全结算，198新增. [Report and aggregate evidence](20270102/dot_dynamic_constituent_historical_status_transfer_20270102/report.md).
+Study 336: 严格来源互补合并：48新鲜日期中34有至少一组；24双池同日动态策略仍败原基线. [Report and aggregate evidence](20270102/dot_dynamic_constituent_strict_source_union_20270102/report.md).
+Study 337: 恢复真实历史ST后第三日追加候选600路径复验，仍无升级. [Report and aggregate evidence](20270102/dot_dynamic_constituent_refill_actual_status_20270102/report.md).
+Study 338: 恢复真实历史ST后排名资金倾斜564路径，等权原机制稳定性更优. [Report and aggregate evidence](20270102/dot_dynamic_constituent_rank_actual_status_20270102/report.md).
+Study 339: 新增真实THS一分钟晚段34股源，11月19日10股180日OHLC全精确但10点报价差异. [Report and aggregate evidence](20270102/dot_dynamic_constituent_late_ths_20270102/report.md).
+Study 340: 真实10点报价不完全相同时，完整冻结排名资格原样复现：11月19日14/14排名及两组. [Report and aggregate evidence](20270102/dot_dynamic_constituent_late_eligibility_consensus_20270102/report.md).
+Study 341: 11月19日独立实际一分钟选股资格一致回放，5万动态不及原，3万中证500可一席. [Report and aggregate evidence](20270102/dot_dynamic_constituent_late_eligibility_execution_20270102/report.md).
+Study 342: 低资本零初始可买席状态备用池机制：48日期仅2触发正收益，广义倾斜失败. [Report and aggregate evidence](20270102/dot_dynamic_constituent_affordability_fallback_20270102/report.md).

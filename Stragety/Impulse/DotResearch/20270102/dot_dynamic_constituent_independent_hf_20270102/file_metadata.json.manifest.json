@@ -1,0 +1,12 @@
+{
+  "source": "file_metadata.json",
+  "bytes": 117896,
+  "sha256": "1570b282ba6d6db86394d080e2821a76249e8f3f739d49ed4d8f90ad838af869",
+  "parts": [
+    {
+      "name": "file_metadata.json.xz.part000",
+      "bytes": 29384,
+      "sha256": "535737c0d3a4ffb0106fe227c5a69f7406ec8e513b41575b6568daebfe0f5fe8"
+    }
+  ]
+}

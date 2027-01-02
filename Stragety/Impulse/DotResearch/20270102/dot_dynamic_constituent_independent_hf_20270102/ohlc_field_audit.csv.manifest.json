@@ -1,0 +1,17 @@
+{
+  "source": "ohlc_field_audit.csv",
+  "bytes": 837454,
+  "sha256": "0ef2382f8a3f97114d1c1414386b3c1ed8c4ae7f2e17b946dddeb8ae023a4ac9",
+  "parts": [
+    {
+      "name": "ohlc_field_audit.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "709cf0e7e9e858178c29dee11f1e7037881761ead263d381428e4a11546e0489"
+    },
+    {
+      "name": "ohlc_field_audit.csv.xz.part001",
+      "bytes": 272,
+      "sha256": "21f805311c411430c6aa29d7dc153a3f9d408f6044aabc1bc91baccdec3e6828"
+    }
+  ]
+}
