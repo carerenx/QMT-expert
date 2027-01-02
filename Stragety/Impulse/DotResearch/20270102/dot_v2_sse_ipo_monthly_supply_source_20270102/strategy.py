@@ -28,7 +28,7 @@ def api(o,month):
   f.write_bytes(b);time.sleep(.6)
  t=b.decode("utf-8");j=json.loads(t[t.find("{"):t.rfind("}")+1]);v=j["result"];assert v and all(str(x.get("TRADE_DATE",x.get("TX_MONTH",""))).replace("-","")[:6]==month.replace("-","") for x in v)
  if month<"2022-01":
-  a=[x for x in v if x["PRODUCT_TYPE"].strip()=="\u80a1\u7968" and x["CAP_RAISE_METHOD_NEW"].strip()=="\u9996\u53d1\u516c\u5f00\u53d1\u884c"];assert len(a)==1;a=a[0];return (float(a["MONTH_COM_CNT"]),float(a["MONTH_MAIN_BOARD_ISS_AMT"]),float(a["MONTH_INNOVATION_BOARD_ISS_AMT"]),float(a["MONTH_ISS_AMT"])),url,sha(b)
+  a=[x for x in v if x["PRODUCT_TYPE"].strip()=="\u666e\u901a\u80a1" and x["CAP_RAISE_METHOD_NEW"].strip()=="\u9996\u53d1\u516c\u5f00\u53d1\u884c"];assert len(a)==1;a=a[0];return (float(a["MONTH_COM_CNT"]),float(a["MONTH_MAIN_BOARD_ISS_AMT"]),float(a["MONTH_INNOVATION_BOARD_ISS_AMT"]),float(a["MONTH_ISS_AMT"])),url,sha(b)
  selected=[x for x in v if x["SEC_TYPE"]=="\u80a1\u7968" and x["RAISING_FORM"]=="\u9996\u53d1\uff1a\u516c\u5f00\u53d1\u884c"];assert len(selected)==1,(month,[(x["SEC_TYPE"],x["RAISING_FORM"]) for x in v]);a=selected[0]
  def n(x):return 0. if x=="-" else float(x)
  y=(n(a["MONTH_COM_CNT"]),n(a["M_MAIN_RAISED_AMT"]),n(a["M_STAR_RAISED_AMT"]),n(a["MONTH_ISS_AMT"]));assert abs(y[1]+y[2]-y[3])<.05 and min(y)>=0
