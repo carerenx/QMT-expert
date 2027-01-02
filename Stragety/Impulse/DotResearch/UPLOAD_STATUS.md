@@ -819,3 +819,5 @@ Study 471: 520c742 prereg, 840 accounts, 22021 fills, no primary robust advantag
 Study 472: eb55a11 prereg, be3e78f imports, 204 controls and 320700 rows; earlier matched timing evidence rejected.
 
 Study 473: 9cc73fa prereg, 150 episode rows/450 leave-one checks; concentration and inactive avoidance explained.
+
+Study 474: Complete 84 monthly M1/M2 government publication vintages, value checks and publication-date limits documented.

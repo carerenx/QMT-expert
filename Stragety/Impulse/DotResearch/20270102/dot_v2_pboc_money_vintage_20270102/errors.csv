@@ -1,0 +1,29 @@
+month,url,error
+2020-01,https://jr.sz.gov.cn/sjrb/ydmh/isz/sjtj/content/post_6926401.html,<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1010)>
+2021-02,https://www.sheitc.sh.gov.cn/yjbg/20210312/ed760d8d94004baf8700b984ae85e6a2.html,PBOC attribution absent
+2021-04,https://jrj.wuhan.gov.cn/ynzx_57/xwzx/202105/t20210513_1684466.shtml,PBOC attribution absent
+2021-05,https://www.zjsjw.gov.cn/shizhengzhaibao/202106/t20210611_4222127_ext.html,HTTP Error 404: Not Found
+2023-08,https://jrj.beijing.gov.cn/jrgzdt/202309/t20230912_3257508.html,HTTP Error 404: Not Found
+2023-09,https://jrj.beijing.gov.cn/jrgzdt/202310/t20231018_3281068.html,HTTP Error 404: Not Found
+2023-10,https://jrj.beijing.gov.cn/jrgzdt/202311/t20231115_3301565.html,HTTP Error 404: Not Found
+2023-10,https://jrjgj.suzhou.gov.cn/szdfjr/jrsx/202311/7397cba2e9a44f3a95d94fbf39684a7e.shtml,PBOC attribution absent
+2023-11,https://jrj.beijing.gov.cn/jrgzdt/202312/t20231215_3501028.html,HTTP Error 404: Not Found
+2023-12,https://price.mofcom.gov.cn/article/yjzx/jmjx/202401/60993.html,published date absent
+2024-01,https://jrj.beijing.gov.cn/jrgzdt/202402/t20240218_3564507.html,HTTP Error 404: Not Found
+2024-02,https://jrj.beijing.gov.cn/jrgzdt/202403/t20240321_3595855.html,HTTP Error 404: Not Found
+2024-07,https://jrj.wuhan.gov.cn/ztzl_57/xyrd/yxy/202408/t20240815_2442156.shtml,M1 balance absent
+2024-08,https://jrj.wuhan.gov.cn/ynzx_57/xwzx/202409/t20240918_2456365.shtml,annual growth absent 305.05万亿元，同比增6.3%，增速环比持平;人民币贷款余额252.02万亿元，同比增8.5%，增速环比下降0.2个
+2024-08,https://jr.jl.gov.cn/jrsj/202409/t20240925_3302309.html,annual growth absent 305.05万亿元，同比增长6.3％
+2024-09,https://hgt.nc.gov.cn/hgtqrmzf/hgtqsthjjzwdtggb/202411/7a5f29cc45c94c1e8fb7a82bf0e58a77.shtml,HTTP Error 403: Forbidden
+2024-10,https://jrj.wuhan.gov.cn/ztzl_57/xyrd/yxy/202411/t20241112_2483260.shtml,annual growth absent 309.71万亿元，同比增长7.5％，环比增长0.7个百分点，增速继续企稳
+2024-11,https://jrj.wuhan.gov.cn/ynzx_57/xwzx/202412/t20241216_2498558.shtml,annual growth absent 311.96万亿元，同比增长7.1％，环比下滑0.4个百分点
+2024-12,https://jrj.wuhan.gov.cn/ynzx_57/xwzx/202501/t20250115_2518628.shtml,annual growth absent 313.53万亿元，同比增长7.3％，环比增长0.2个百分点
+2025-04,https://jrjgj.suzhou.gov.cn/szdfjr/jrsx/202505/201f2479cda042d480d823c4ebfbb04a.shtml,PBOC attribution absent
+2025-08,https://jrj.wuhan.gov.cn/ynzx_57/xwzx/202509/t20250915_2647619.shtml,M2 balance absent
+2025-09,https://jrj.wuhan.gov.cn/ynzx_57/xwzx/202510/t20251017_2661537.shtml,annual growth absent 335.38万亿元，同比增长8.4％，环比下降0.4个百分点
+2025-10,https://jrj.wuhan.gov.cn/ztzl_57/xyrd/yxy/202511/t20251114_2677337.shtml,M1 balance absent
+2026-03,https://jrj.wuhan.gov.cn/ynzx_57/xwzx/202604/t20260414_2752806.shtml,PBOC attribution absent
+2026-07,https://czt.xinjiang.gov.cn/xjczt/c114970/202608/6852ecf1b1944b6da5006450c2dda9fb.shtml,M2 balance absent
+2026-09,https://jrj.wuhan.gov.cn/ztzl_57/xyrd/yxy/202610/t20261015_2861897.shtml,M1 balance absent
+2026-09,https://www.gdjr.gov.cn/gdjr/jrzx/jryw/content/post_45871.html,PBOC attribution absent
+2026-09,https://jrj.wuhan.gov.cn/ynzx_57/xwzx/202610/t20261015_2861991.shtml,PBOC attribution absent

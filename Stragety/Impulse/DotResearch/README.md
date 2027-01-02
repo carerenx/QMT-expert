@@ -869,3 +869,5 @@ Study 471: H10 China-specific relative currency stress gate, 840 accounts/141666
 Study 472: PPI contrarian exact risk-day/switch/year and local-trend matched controls, 204 accounts; old independent matched effect negative. [Python and report](20270102/dot_v2_ppi_contrarian_matched_20270102/report.md).
 
 Study 473: PPI state contiguous episode attribution, 12 groups; only 3 earlier/9 recent events, advantage primarily cash-off intervals. [Python and report](20270102/dot_v2_ppi_contrarian_episode_20270102/report.md).
+
+Study 474: 84 monthly PBOC monetary original release values via contemporaneous government pages, conservative dated availability, M1 definition guard. [Source and Python](20270102/dot_v2_pboc_money_vintage_20270102/report.md).
