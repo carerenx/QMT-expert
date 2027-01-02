@@ -763,3 +763,6 @@ Study 379: Independent whole-day actual minute source complement recovers 27 reg
 
 Study 380: Third daily-source adjudication of 34 remaining conflicts confirms official and HF daily OHLC, identifies 29 missing-status cases to resolve. [Python, report and evidence](20270102/dot_v2_hybrid_remaining_daily_adjudication_20270102/report.md).
 
+
+Study 381: Hash-verified missing raw official trade/ST/reference evidence; fresh regular actual minute coverage 91/96 and new 16 paths, dynamic dip still materially poorer. [Python, report and evidence](20270102/dot_v2_recovered_official_status_20270102/report.md).
+
