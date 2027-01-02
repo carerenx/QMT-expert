@@ -1,0 +1,26 @@
+{
+  "sessions": 2258,
+  "em_pair": 2257,
+  "em_agree": 2257,
+  "us_pair": 2295,
+  "us_agree": 2295,
+  "source_sha": {
+    "vxeem_cboe.csv": "18b2513ab09ec3ad73038f88c3e6cc30ec4c7ff8d4e701855f3caafab263a0c6",
+    "vix_cboe.csv": "4214d5c81cdb473f1f01977fedd82fe3f1e74555c1f8721322efe31d87697576",
+    "vxeem_fred.csv": "9bbb1e544e77333e7d9ff981991bb4e5b5d1f00ff177806ea1b1aeaff3c21d84",
+    "vix_fred_warmup.csv": "6ed7385863471a1dc3ee3af71fbd9449215bc3c4ae56167d44c70bdc549f469c"
+  },
+  "states": {
+    "em_only": 760,
+    "global_only": 560,
+    "combined": 230,
+    "calm": 147
+  },
+  "accounts": 80,
+  "days": 130480,
+  "fills": 1593,
+  "maxerr": 7.275957614183426e-12,
+  "decisions": 164,
+  "prefix": true,
+  "source_recovery_exact": true
+}
