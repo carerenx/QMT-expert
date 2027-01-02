@@ -1,0 +1,11 @@
+{
+  "accounts": 2560,
+  "rows": 3552000,
+  "fills": 73777,
+  "maxerr": 1.4551915228366852e-11,
+  "all20_phases": true,
+  "exact_year_target_days_and_transitions": true,
+  "local_trend_matched_secondary": true,
+  "shifts_noncausal_diagnostic_only": true,
+  "older_daily_proxy_only": true
+}

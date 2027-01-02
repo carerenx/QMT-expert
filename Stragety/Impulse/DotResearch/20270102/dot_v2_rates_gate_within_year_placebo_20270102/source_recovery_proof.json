@@ -1,0 +1,18 @@
+{
+  "510050": {
+    "ths_sha": "43edf81d312fed6fe93df2370f587ee9b1abda98faf6703664572d77d8ac2021",
+    "daily_sha": "4889899b4fe9ef543951e86e376a641a483da5c6d176eb3e75b65283aa9ba577",
+    "recovered": 5,
+    "old_strict": 1689,
+    "new_strict": 1694,
+    "recovered_matrix_sha": "6174633f8e13a7f5f8561c12460df7124fd8e7bfa8b63685b0605af2432ca021"
+  },
+  "159915": {
+    "ths_sha": "ffd9574f5a23642615b0d03cb25368b81dc91b1d5a9c2074910b5d783c65b034",
+    "daily_sha": "6d2d9c52a7167004fcfe55f1c21492075800059ea3d410440b363236de735621",
+    "recovered": 8,
+    "old_strict": 1678,
+    "new_strict": 1686,
+    "recovered_matrix_sha": "aaf2d5eeda315f51f4235f4dbcdd8aa7b03d93c1dd4353fb51a75c0e5f07d6ce"
+  }
+}
