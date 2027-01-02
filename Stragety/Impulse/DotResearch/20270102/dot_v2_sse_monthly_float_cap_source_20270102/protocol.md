@@ -1,0 +1,2 @@
+# Study519 prereg: monthly tradable capitalization source
+Use existing 108 original SSE monthly PDFs 2013–2021 and 59 official same-month SSE trading-overview API responses 2022–November 2026, using ordinary main A and STAR columns on both. Parse Total and Tradable Market Capitalization in 100m CNY; exclude B/preferred; no inference from total. Modern NEGO_VALUE is tradable cap (not index-method free float); TOTAL_VALUE for total. Crosscheck Dec2021 original/API and all page/unit and float<=total invariants. File hashes and exact source URL. No strategy results involved.
