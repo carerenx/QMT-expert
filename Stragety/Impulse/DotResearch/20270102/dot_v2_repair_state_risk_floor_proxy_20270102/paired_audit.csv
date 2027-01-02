@@ -1,0 +1,17 @@
+source,control,paths,median_log_alpha,positive,ci_positive,trim_positive
+old_proxy,equal_hold,80,0.1986314811550206,80,0,0
+old_proxy,floor75,80,0.0913386531622131,80,0,7
+old_proxy,inverse,80,0.1034958791556545,80,0,5
+old_proxy,oracle_matched,80,0.14906794086491093,80,0,8
+old_proxy,recovery_only,80,0.07614614909913064,69,4,5
+old_proxy,standard,80,0.009208827644438599,48,0,0
+old_proxy,static75,80,0.13193727251003168,80,0,14
+old_proxy,vanilla,80,0.0,29,1,1
+recent_proxy,equal_hold,80,-0.04414147227710295,12,0,0
+recent_proxy,floor75,80,-0.01751924059688055,8,0,0
+recent_proxy,inverse,80,-0.01751924059688055,12,0,1
+recent_proxy,oracle_matched,80,-0.027212910186821898,24,0,0
+recent_proxy,recovery_only,80,-0.0051688096133599495,23,1,1
+recent_proxy,standard,80,-0.027016042115784948,14,0,0
+recent_proxy,static75,80,0.013155326118383399,55,0,0
+recent_proxy,vanilla,80,0.0,8,2,3

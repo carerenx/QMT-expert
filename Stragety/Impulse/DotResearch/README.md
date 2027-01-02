@@ -999,3 +999,5 @@ Study 536 cloud forecast corroborates EWMA error reduction, YZ weak CI; true OHL
 Study 537 range/standard/EWMA risk target proxy1120 accounts1554000 rows29962 fills zero ledger, no robust incremental benefit. [Python and report](20270102/dot_v2_range_risk_target_proxy_20270102/report.md).
 
 Study 538 matured-label calibration worsens loss all120 sensitivity paths despite lower bias. [Python and report](20270102/dot_v2_matured_risk_calibration_proxy_20270102/report.md).
+
+Study 539: Repair-state EWMA floor rare and unsuccessful, 1440 accounts1998000 rows34468 fills. [Python and report](20270102/dot_v2_repair_state_risk_floor_proxy_20270102/report.md).

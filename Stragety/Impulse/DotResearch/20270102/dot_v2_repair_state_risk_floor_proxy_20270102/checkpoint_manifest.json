@@ -1,0 +1,67 @@
+{
+  "summary.csv": {
+    "sha256": "cea3efaf376267cf1b3b0ab4cc97245d8beb9134de22d5e80c55c2ffa6a2ec2a",
+    "bytes": 927824,
+    "checkpointed": true
+  },
+  "paired.csv": {
+    "sha256": "6b87cf1dd24fa00e6df869d187c205d86a9534c3782907bbdd64977a0a3e2c7c",
+    "bytes": 472676,
+    "checkpointed": true
+  },
+  "phase_summary.csv": {
+    "sha256": "73d9437b95fb987a837e94c318be00d5a9f01c61cd340316b5ab79f363fbacdc",
+    "bytes": 46197,
+    "checkpointed": true
+  },
+  "proof.json": {
+    "sha256": "19406ef2adc8f6fbbef93d4aaa7ddb183870857a766dff5f2340a209b2736cb2",
+    "bytes": 216,
+    "checkpointed": true
+  },
+  "effective_audit.csv": {
+    "sha256": "8320faad8c296367f8e49bab7b20d8e4173dc736dc0dfdf92ad881a92e00ef1a",
+    "bytes": 181,
+    "checkpointed": true
+  },
+  "effective_audit.py": {
+    "sha256": "2ac621483bb1650254beb6318ad00ac33e1e47d7bc618042fa4e12769d543ee4",
+    "bytes": 1517,
+    "checkpointed": true
+  },
+  "strategy.py": {
+    "sha256": "e377aba4ba7e29ec253551f9c5ed961690b462f216d1465549273b696666acf3",
+    "bytes": 11753,
+    "checkpointed": true
+  },
+  "paired_audit.csv": {
+    "sha256": "09671eecb2ecdb968c8c65a82adf57a0424b875cc5233273023f27ed68ba854e",
+    "bytes": 877,
+    "checkpointed": true
+  },
+  "protocol.md": {
+    "sha256": "c83d7ee53a4269c657faf60f44d447f026ed8bc363a891e5f2f082a95e540f2a",
+    "bytes": 1338,
+    "checkpointed": true
+  },
+  "orders.csv": {
+    "sha256": "ff0a155fba2a07d683fd501e1cb3e882502768c40f26952cb9cc6a299d0f6694",
+    "bytes": 3880317,
+    "checkpointed": true
+  },
+  "report.md": {
+    "sha256": "c7aa0fd864dd3055d864d658b86564597e8195134d24444e37573c6891b15f70",
+    "bytes": 1981,
+    "checkpointed": true
+  },
+  "daily.csv": {
+    "sha256": "00681e9759fc35cdfd455f060a78d85a171c3c35c439f51932d1821334759bd4",
+    "bytes": 355119557,
+    "checkpointed": false
+  },
+  "decisions.csv": {
+    "sha256": "43e77c1f4ad7f0aff88af9e2720d6bd4b9e27bba9299a497fec8c01aaeaf6d90",
+    "bytes": 20897619,
+    "checkpointed": true
+  }
+}
