@@ -1,0 +1,13 @@
+kind,case,name,capital,arm,scenario,days,fills,ledger_error,min_cash,remaining_shares,due,delayed,no_buy,actions
+reset,deferred,2026-10-27,20000,300,normal,10,2,0.0,10181.295600000001,0,0,0,0,0
+reset,deferred,2026-10-27,20000,500,normal,10,2,0.0,10402.206,0,0,0,0,0
+reset,deferred,2026-10-27,20000,300,joint,10,2,0.0,10176.294,0,0,0,0,0
+reset,deferred,2026-10-27,20000,500,joint,10,2,0.0,10389.6135,0,0,0,0,0
+reset,deferred,2026-11-19,20000,300,normal,10,2,0.0,10219.7148,0,0,0,0,0
+reset,deferred,2026-11-19,20000,500,normal,10,2,0.0,10555.2825,0,0,0,0,0
+reset,deferred,2026-11-19,20000,300,joint,10,2,0.0,10219.558799999999,0,0,0,0,0
+reset,deferred,2026-11-19,20000,500,joint,10,2,0.0,10572.888,0,0,0,0,0
+reset,deferred,2026-11-19,30000,300,normal,10,2,0.0,15332.072200000002,0,0,0,0,0
+reset,deferred,2026-11-19,30000,500,normal,10,2,0.0,15520.7665,0,0,0,0,0
+reset,deferred,2026-11-19,30000,300,joint,10,2,0.0,15331.8382,0,0,0,0,0
+reset,deferred,2026-11-19,30000,500,joint,10,2,0.0,15547.7616,0,0,0,0,0

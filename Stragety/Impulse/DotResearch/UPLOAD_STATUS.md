@@ -619,3 +619,7 @@ Study 343: 小资金2万元零初始整手备用动态池：五事件真实成�
 Study 344: 同零席事件的ETF与现金备用对照，真实整数180路径，去最佳事件收益不稳. [Report and aggregate evidence](20270102/dot_zero_seat_etf_fallback_20270102/report.md).
 
 Study 345: 纯零原席ETF备用规则覆盖61个真实事件：2万6触发、3万2、5万0，去极值不通过. [Report and aggregate evidence](20270102/dot_zero_seat_etf_all_events_20270102/report.md).
+
+Study 346: 零整手席状态预测精确金额与报价噪声审计：61真实重置日期无零席错判. [Report and aggregate evidence](20270102/dot_zero_seat_quote_robustness_20270102/report.md).
+
+Study 347: 延迟至第四日且原无成交无恢复的ETF备用候选：两个时间，原确认组保留. [Report and aggregate evidence](20270102/dot_zero_seat_deferred_etf_fallback_20270102/report.md).

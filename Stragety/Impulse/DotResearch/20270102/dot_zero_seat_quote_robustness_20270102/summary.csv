@@ -1,0 +1,7 @@
+capital,scenario,dates,same_seats,underforecast,overforecast,zero_forecast,actual_zero,forecast_zero_actual_nonzero,forecast_nonzero_actual_zero,later_trade_after_zero,zero_tick_unstable,zero_pct_reprice
+20000,joint,6,6,0,0,6,6,0,0,4,0,0
+20000,normal,6,6,0,0,6,6,0,0,4,0,0
+30000,joint,61,58,3,0,2,2,0,0,1,0,0
+30000,normal,61,58,3,0,2,2,0,0,1,0,0
+50000,joint,61,59,1,1,0,0,0,0,0,0,0
+50000,normal,61,59,1,1,0,0,0,0,0,0,0

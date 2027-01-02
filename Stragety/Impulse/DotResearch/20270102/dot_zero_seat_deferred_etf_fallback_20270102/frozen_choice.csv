@@ -1,0 +1,25 @@
+kind,case,name,capital,scenario,arm,date,mode,weights
+reset,deferred,2026-10-27,20000,normal,300,2026-10-30,dip,1.0 0.0 0.0
+reset,deferred,2026-10-27,20000,normal,300,2026-11-12,cash,0.0 0.0 0.0
+reset,deferred,2026-10-27,20000,normal,500,2026-10-30,dip,0.0 1.0 0.0
+reset,deferred,2026-10-27,20000,normal,500,2026-11-12,cash,0.0 0.0 0.0
+reset,deferred,2026-10-27,20000,joint,300,2026-10-30,dip,1.0 0.0 0.0
+reset,deferred,2026-10-27,20000,joint,300,2026-11-12,cash,0.0 0.0 0.0
+reset,deferred,2026-10-27,20000,joint,500,2026-10-30,dip,0.0 1.0 0.0
+reset,deferred,2026-10-27,20000,joint,500,2026-11-12,cash,0.0 0.0 0.0
+reset,deferred,2026-11-19,20000,normal,300,2026-11-24,dip,1.0 0.0 0.0
+reset,deferred,2026-11-19,20000,normal,300,2026-12-07,cash,0.0 0.0 0.0
+reset,deferred,2026-11-19,20000,normal,500,2026-11-24,dip,0.0 1.0 0.0
+reset,deferred,2026-11-19,20000,normal,500,2026-12-07,cash,0.0 0.0 0.0
+reset,deferred,2026-11-19,20000,joint,300,2026-11-24,dip,1.0 0.0 0.0
+reset,deferred,2026-11-19,20000,joint,300,2026-12-07,cash,0.0 0.0 0.0
+reset,deferred,2026-11-19,20000,joint,500,2026-11-24,dip,0.0 1.0 0.0
+reset,deferred,2026-11-19,20000,joint,500,2026-12-07,cash,0.0 0.0 0.0
+reset,deferred,2026-11-19,30000,normal,300,2026-11-24,dip,1.0 0.0 0.0
+reset,deferred,2026-11-19,30000,normal,300,2026-12-07,cash,0.0 0.0 0.0
+reset,deferred,2026-11-19,30000,normal,500,2026-11-24,dip,0.0 1.0 0.0
+reset,deferred,2026-11-19,30000,normal,500,2026-12-07,cash,0.0 0.0 0.0
+reset,deferred,2026-11-19,30000,joint,300,2026-11-24,dip,1.0 0.0 0.0
+reset,deferred,2026-11-19,30000,joint,300,2026-12-07,cash,0.0 0.0 0.0
+reset,deferred,2026-11-19,30000,joint,500,2026-11-24,dip,0.0 1.0 0.0
+reset,deferred,2026-11-19,30000,joint,500,2026-12-07,cash,0.0 0.0 0.0

@@ -1,0 +1,3 @@
+{
+  "scope": "Verify zero-initial-lot signal defined using conservative actual completed 10am quote-limit/fee. Reproduce 80 date-pools independently in exact fen, compare plus/minus one/two stock quote ticks and plausible 1% reduced quote sensitivity WITHOUT interpreting as executable price; 61 actual original historical reset events, three capitals, matching actual first seat count. No choosing sensitivity after return; no new trading rule. Distinguish conservative threshold from actual inability to fill, entire-round returns and later first trade."
+}
