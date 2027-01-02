@@ -12,7 +12,7 @@ def features(A):
  va=a.rolling(60).var();vb=b.rolling(60).var();co=a.rolling(60).cov(b);corr=co/np.sqrt(va*vb)
  rp=np.sqrt(vb)/(np.sqrt(va)+np.sqrt(vb));c=.5*co;mv=(vb-c)/(va+vb-2*c)
  F=pd.DataFrame(dict(corr=corr,parity=rp.clip(.25,.75),minvar=mv.clip(.25,.75)),index=A.index)
- F["valid"]=F.notna().all(axis=1);F["common"]=F.corr>=.8;F["adaptive"]=np.where(F.common,F.minvar,F.parity)
+ F["valid"]=F.notna().all(axis=1);F["common"]=F["corr"]>=.8;F["adaptive"]=np.where(F.common,F.minvar,F.parity)
  return F
 def targets(F,p):
  if p.startswith("adaptive"):w=F.adaptive
@@ -38,7 +38,7 @@ def simulate(A,F,data,cl,bars,q,acts,off,cap,slip,p):
    desired0=des[i-1];assert np.isfinite(desired0).all() and abs(desired0.sum()-1)<1e-12
    trigger=not initialized or (not p.endswith("_hold") and (p.endswith("_monthly") or np.max(abs(w-desired0))>BAND))
    if trigger:desired=desired0.copy();signal=dates[i-1];pending=i+2;target=None;initialized=True
-   dec.append(dict(date=dt,signal_date=dates[i-1],common_state=bool(F.common.iloc[i-1]),corr=float(F.corr.iloc[i-1]),desired300=desired0[0],prior300=w[0],prior500=w[1],trigger=trigger))
+   dec.append(dict(date=dt,signal_date=dates[i-1],common_state=bool(F.common.iloc[i-1]),corr=float(F["corr"].iloc[i-1]),desired300=desired0[0],prior300=w[0],prior500=w[1],trigger=trigger))
   for k,c in enumerate(CODES):
    if dt in acts[c] and qty[k]:
     div,split,pay=acts[c][dt]
@@ -124,3 +124,4 @@ def main():
  for name,f in [("daily",R),("orders",O),("summary",S),("paired",K),("decisions",D),("phase_summary",T),("proxy_calibration",CAL)]:f.to_csv(o/(name+".csv"),index=False)
  proof=dict(accounts=len(S[S.window=="all"]),daily=len(R),fills=len(O),maxerr=float(R.error.max()),prefix_future_mutation=True,old_proxy_not_actual=True,phases=STEP,multi_asset_exact_integer_ledger=True);(o/"proof.json").write_text(json.dumps(proof,indent=2));print(proof);print(T[(T.capital==50000)&(T.slip==.0015)&(T.window=="all")].round(4).to_string(index=False))
 if __name__=="__main__":main()
+
