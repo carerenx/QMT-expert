@@ -791,3 +791,4 @@ Study 451: c917d10 freeze, 72 accounts, 13068 baseline exact, no promotion.
 Study 452: d074d75 prereg, 80 accounts, source proof exact, cash gate phase sensitivity.
 Study 453 actual result: 695f3e8 prereg; 400 accounts, 26096 phase baseline exact, combined cash gate not robust.
 Study 454 actual: cbd40a2/61b3952 pre-outcome, 320 accounts and all 20 phases, cash gate lead only.
+Study 455: 1786caf prereg, 1200 accounts, 1492920 daily, 21420 proxy fills, disjoint earlier evidence provisional only.

@@ -1,0 +1,19 @@
+{
+  "accounts": 1200,
+  "daily": 1492920,
+  "fills": 21420,
+  "maxerr": 2.9103830456733704e-11,
+  "older_rate_source": {
+    "sessions": 1502,
+    "archive_pairs": 1502,
+    "source_sha": {
+      "dgs2_older.csv": "7bb9f5124e5b7449bb4b86761cd3605ac822ed51927ea1da2616429b2b4d6fc8",
+      "dgs10_older.csv": "2e69af80674ad8dbd244d5ac46faa7bc595eba136116fa89d763c43add485d40",
+      "treasury_archive.csv": "258a594eb64e9d21d9e8574b0b8580b0a5230dce56bb284ec6aa49a9a260897f"
+    }
+  },
+  "overlap_2019": 231,
+  "older_not_actual_minute": true,
+  "all20_phases": true,
+  "actual_calibration": 240
+}
