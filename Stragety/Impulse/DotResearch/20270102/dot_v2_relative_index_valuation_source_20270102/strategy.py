@@ -17,7 +17,7 @@ def main():
   for nm,k0 in (("hs300",300),("zz500",500)):
    k=idx.index(nm);request=str(requests[j,k]);assert not request or request<d
    mem=members[j,:,k];count=int(all_members[j,:,k].sum());bm=mem&quality[j]&np.isfinite(b0[j])&np.isfinite(b1[j]);em=mem&quality[j]&np.isfinite(e0[j])&np.isfinite(e1[j])
-   common=bm&em;known=int(common.sum());req_ok=bool(request) and (pd.Timestamp(d)-pd.Timestamp(request)).days<=45 and count==k0 and not(nm=="zz500" and request=="2021-09-30")
+   common=bm&em;known=int(common.sum());req_ok=bool(request) and (pd.Timestamp(str(d))-pd.Timestamp(request)).days<=45 and count==k0 and not(nm=="zz500" and request=="2021-09-30")
    valid=req_ok and known>=.8*k0
    rr=dict(date=d,index=nm,request=request,membership_count=count,fixed_list_count=int(mem.sum()),book_pair=int(bm.sum()),earn_pair=int(em.sum()),common_count=known,coverage=known/k0,valid=valid,valid90=req_ok and known>=.9*k0)
    for field,x,y in [("book",b0,b1),("earn",e0,e1)]:
@@ -36,3 +36,4 @@ def main():
  proof=dict(months=len(v),both_valid80=int(v.valid.sum()),both_valid90=int(v.valid90.sum()),coverage_min={k:float(g.coverage.min()) for k,g in t.groupby("index")},coverage_median={k:float(g.coverage.median()) for k,g in t.groupby("index")},membership_prior_request=True,month_end_source_causal_availability_assumed_next_session=True,source_sha={p.name:sha(p) for p in (pm,pv,pf)},official_index_valuation=False,original_archive_vintage=False)
  (o/"proof.json").write_text(json.dumps(proof,indent=2));print(proof);print(t.groupby("index")[["coverage","book_relative_median_error","earn_relative_median_error"]].median())
 if __name__=="__main__":main()
+
