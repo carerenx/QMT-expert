@@ -1,0 +1,17 @@
+date,group,capital,arm,mode,selected,blocked_symbol,reason,rank
+2020-02-03,hs300,30000,baseline,dip,0,sz.002411,unknown_quote,1
+2020-10-26,zz500,30000,baseline,dip,0,sh.601865,unknown_quote,1
+2022-04-15,zz500,30000,baseline,dip,1,sz.000671,unknown_quote,2
+2023-04-26,zz500,30000,baseline,dip,1,sh.603000,unknown_quote,2
+2024-03-29,zz500,30000,baseline,dip,3,sh.603000,unknown_quote,4
+2024-07-25,zz500,30000,baseline,dip,2,sh.600361,unknown_quote,3
+2024-08-27,zz500,30000,baseline,dip,1,sh.600316,unknown_quote,3
+2025-01-03,zz500,30000,baseline,dip,2,sz.002670,unknown_quote,3
+2025-10-23,zz500,30000,baseline,dip,2,sh.601212,unknown_quote,3
+2026-02-06,zz500,30000,baseline,dip,0,sh.601212,unknown_quote,1
+2026-03-16,zz500,30000,baseline,dip,0,sz.002429,unknown_quote,1
+2026-06-08,zz500,30000,baseline,dip,3,sh.600863,unknown_quote,4
+2026-07-08,zz500,30000,baseline,dip,0,sh.600707,unknown_quote,1
+2026-08-25,zz500,30000,baseline,dip,0,sz.002851,unknown_quote,1
+2026-10-13,hs300,30000,baseline,dip,2,sz.002384,unknown_quote,3
+2026-11-18,zz500,30000,baseline,dip,0,sh.603920,unknown_quote,1
