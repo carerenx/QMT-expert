@@ -1,0 +1,18 @@
+[
+  {
+    "key": "dgs2_older",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2014-01-01&coed=2020-01-03",
+    "rows": 1567,
+    "sha256": "7bb9f5124e5b7449bb4b86761cd3605ac822ed51927ea1da2616429b2b4d6fc8",
+    "first": "2014-01-02",
+    "last": "2020-01-03"
+  },
+  {
+    "key": "dgs10_older",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2014-01-01&coed=2020-01-03",
+    "rows": 1567,
+    "sha256": "2e69af80674ad8dbd244d5ac46faa7bc595eba136116fa89d763c43add485d40",
+    "first": "2014-01-02",
+    "last": "2020-01-03"
+  }
+]
