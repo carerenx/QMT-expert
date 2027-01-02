@@ -1,0 +1,10 @@
+{
+  "events": 79,
+  "traded_dates": 79,
+  "paths": 948,
+  "settled": 948,
+  "fills": 2131,
+  "ledger_error": 7.275957614183426e-12,
+  "prefix": true,
+  "freeze_sha": "d59318745a20a31a81f19155722419a51e869c60aecdaa5b251dfdfe5cd300a5"
+}
