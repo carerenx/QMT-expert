@@ -1,0 +1,38 @@
+[
+  {
+    "code": "511010",
+    "rows": 685,
+    "file": "511010_bs.csv",
+    "sha256": "63e2abf5332cfc558fd1b078d2aabb317df9d0c7d84484b6fede9a0cca2478fd",
+    "source": "BaoStock daily raw adjustflag 3",
+    "start": "2017-09-01",
+    "end": "2020-06-30"
+  },
+  {
+    "code": "511260",
+    "rows": 685,
+    "file": "511260_bs.csv",
+    "sha256": "145f648732cdbda30c939c03d8b2465e1b946a68ea7b2becf3ff72dca5b865fd",
+    "source": "BaoStock daily raw adjustflag 3",
+    "start": "2017-09-01",
+    "end": "2020-06-30"
+  },
+  {
+    "code": "518880",
+    "rows": 685,
+    "file": "518880_bs.csv",
+    "sha256": "6cdbeed4f710b7ad7e6744d1e404a250c49d213f8e171d1e56dd99b5f9588ca1",
+    "source": "BaoStock daily raw adjustflag 3",
+    "start": "2017-09-01",
+    "end": "2020-06-30"
+  },
+  {
+    "code": "159934",
+    "rows": 685,
+    "file": "159934_bs.csv",
+    "sha256": "7d0a7f1942b4c453a538e2861f47c2398139d8bf129345ca440fef4be0b9f871",
+    "source": "BaoStock daily raw adjustflag 3",
+    "start": "2017-09-01",
+    "end": "2020-06-30"
+  }
+]

@@ -683,3 +683,6 @@ Study 369: Executable point-in-time inverse-vol/ bounded ERC stock weights; mixe
 
 Study 370: Executable cross-asset flight/squeeze state equity strategy; weak exploratory flight effect, not accepted. [Python, report and evidence](20270102/dot_v2_cross_asset_flight_state_strategy_20270102/report.md).
 
+
+Study 371: Disjoint 2017-2019 cross-asset flight state confirms direction but not robust net edge; older days only calibrated daily proxy. [Python, report and evidence](20270102/dot_v2_cross_asset_older_independent_20270102/report.md).
+
