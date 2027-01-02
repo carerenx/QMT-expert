@@ -694,3 +694,6 @@ Study 356: 12小时量化策略研究最终总报告：356份档案、历史交�
 
 Study 357: Executable causal ETF regime strategy v1; fails historical acceptance. [Python, report and evidence](20270102/dot_v2_regime_etf_strategy_20270102/report.md).
 
+
+Study 358: Executable slow fractional risk-budget regime strategy; not better than simple allocation controls. [Python, report and evidence](20270102/dot_v2_fractional_regime_strategy_20270102/report.md).
+

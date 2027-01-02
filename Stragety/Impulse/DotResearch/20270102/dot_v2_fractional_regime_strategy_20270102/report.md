@@ -1,0 +1,12 @@
+# Study 358: slow fractional risk-budget strategy
+
+**Rejected as a profitable standalone strategy; the smaller exposure reduces losses, but does not establish alpha.** Independent executable Python file, uses adjacent Study 357 input loader, no broker calls.
+
+Mechanism: only 510300, 10% annualized volatility target capped at 100% allocation, multiplied by 1/0.5/0.5/0.25 depending on prior-close 60-session trend and 20-session volatility relative to prior 252-session median. Update target every 20 sessions, fixed offsets 0 and 10. Daily implementation retries and rebalances only outside a 10 percentage-point exposure band (or initial/zero exit). Position size based on completed 09:35 quote, execution in later actual 5-minute bars, pressure uses high/low, 0.5% observed bar volume cap, 15bp impact and minimum commission. T+1, dividends, round lots and cash constraints. Prefix and future mutation self-tests passed; 72 paths, 102,528 account-days, 1,603 simulated orders, no negative cash, all order dates later than actual decision dates, all buy quantities round lots.
+
+Reproduce from this directory: python strategy.py --root PATH/output/impulse --out PATH/output/study358
+The adjacent Study 357 strategy.py must be available (or specify --loader). All data dependencies same as Study 357.
+
+5w pressure all-period annual, offsets 0/10: fractional state -1.83%/-1.96%, drawdown -22.66%/-29.56%; plain volatility target -2.49%/-1.91%, drawdown -34.00%/-33.28%; static50 -1.86%/-1.12%, drawdown -21.61%/-18.92%; static25 -0.43%/-0.70%, drawdown -10.03%/-8.97%. 2024+ fractional +3.63%/+4.67% annual versus target +6.99%/+7.44%. Late99 sessions fractional total -4.66%/-4.19%, static25 -4.40%/-2.98%; prior research inspected these dates, not a fresh holdout. Full-period log alpha vs static50 +0.00148/-0.04839, 3-month block 95% intervals [-0.2325,+0.2340] and [-0.2677,+0.1574]; remove best 3 months, both negative. Results sensitive to offset and average exposures: fractional state ~39%, static50 ~48–50%. Static25 lower exposure is not a return/risk-matched validation either. No recommendation.
+
+Next: isolate discrete repair-event payoff rather than force a continuous market exposure; test crash/rebound using causal features, direct ETF trading and clock/fee controls. For diversification, test independently priced assets only when real feasible execution and corporate actions are available. Do not refit these parameters to historical results.
