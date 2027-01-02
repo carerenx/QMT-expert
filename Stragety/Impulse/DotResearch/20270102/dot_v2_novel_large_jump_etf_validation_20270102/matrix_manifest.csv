@@ -1,0 +1,11 @@
+date,arm,clean,strict_clean,file,sha
+2020-07-03,baseline,True,False,2020-07-03_baseline.npz,c6811bd1c49a3eaeddf2f0b235d88d0612022df7869d6bb06438fc55e2c2f094
+2021-02-03,baseline,True,False,2021-02-03_baseline.npz,9e7de1db5cde53e27295a58d171bf757a1a8817185c66312d789c59d4eff0c79
+2021-04-20,baseline,True,True,2021-04-20_baseline.npz,a2f3bfb0743ee3905fdfe4516223a74f0e662607871d9ee6833f2f1627919c17
+2021-05-17,baseline,True,False,2021-05-17_baseline.npz,e4eff8e7e1fb6ec95806a8ab83a3be61d30c366ff1ef4f1f82215041c67ecdcf
+2021-08-25,baseline,True,True,2021-08-25_baseline.npz,f2de55cdbbd8fe3194ddfcf6cb37482a2b14d4e2458682916837638752fb9611
+2021-09-08,baseline,True,True,2021-09-08_baseline.npz,0744b70278796c6e84210763db7de8162c8c821d50951f9ebbce0fdc25a99c28
+2021-12-09,baseline,True,False,2021-12-09_baseline.npz,aeb20095bf652eab2ffb10eb6308599b0b37470fef3fb1b026e03abe0b714c7a
+2024-02-08,baseline,True,False,2024-02-08_baseline.npz,5024434142753407f8a8c5462c95ff8d710c3a85ac36841274f7ede19b49cdb5
+2024-09-25,baseline,True,True,2024-09-25_baseline.npz,f7cbd275076196e8bdfd042cf64594ad6c57cb15f9cc270eb5096d0430a5917a
+2026-04-10,baseline,True,False,2026-04-10_baseline.npz,fa354765a42366cee92e5f3ca5cb76cd45079bee126aad6f4b6e590e80c206ec

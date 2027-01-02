@@ -1,0 +1,2 @@
+event,policy,group,code,symbol,date,prior_close,reference,gap,trade,known_proof
+2021-05-17,baseline,hs300,002241,sz.002241,2021-05-20,39.31999969482422,39.16999816894531,0.15000152587890625,1,False

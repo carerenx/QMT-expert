@@ -1,0 +1,13 @@
+{
+  "candidate_file": "probe_missing.csv",
+  "candidate_sha": "375bfd1cc698740da002dc2c2a03d27fbbb5e6a3a4aed8b8bae934b8ef5c2ec6",
+  "symbols": [
+    "sh.600930",
+    "sh.600958",
+    "sh.601555",
+    "sh.601799",
+    "sz.000617",
+    "sz.000977"
+  ],
+  "revision": "ba589a11534825044fe5a6b84838f50ba8d8d188"
+}
