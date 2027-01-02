@@ -1,0 +1,13 @@
+{
+  "actual_accounts": 1120,
+  "actual_days": 271040,
+  "fills": 9604,
+  "maxerr": 0.0,
+  "proxy_accounts": 560,
+  "proxy_days": 458080,
+  "matrix_sha": "6f7a84f4916a37a38e7e80ab081331d78ce7f7ceb68b66fd1f362ad2203dafd8",
+  "phase_count": 20,
+  "switch_only_on_target_change": true,
+  "all_states_same_equity_target": true,
+  "prefix": true
+}

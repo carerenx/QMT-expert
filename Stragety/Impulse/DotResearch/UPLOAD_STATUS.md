@@ -796,3 +796,4 @@ Study 456 point-in-time NBS source: 86 months, 151 candidates, 510 adjacent fiel
 Study 457: abe31eb prereg, af4044f comparator fix, 104 accounts, causal PMI source, rejected mapping.
 Study 459: b32eb91 prereg, 168 accounts, 284508 actual daily, rejected joint gate.
 Study 458: 5609902/6f58151 prereg, 2240 controls, 3108000 actual/proxy path rows, matched exposure lead provisional.
+Study 460: ff5e401 prereg, 1120 actual and 560 proxy accounts, retain cash control.
