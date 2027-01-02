@@ -830,3 +830,4 @@ Study 440: Actual 10am beta-residual selection 432 settled paths, 224 baseline a
 Study 441: Isolated growth ETF 71 local /13 disjoint actual events, 24 continuous accounts, no robust edge. [Python and report](20270102/dot_v2_growth_local_disjoint_pulse_20270102/report.md).
 Study 442: Serial dependence market-state non-pulse rotation, 72 actual continuous ETF accounts, inferior to passive same-active benchmarks. [Python and report](20270102/dot_v2_autocorrelation_style_rotation_20270102/report.md).
 Study 443: Preregistered asymmetric upside/downside capture ETF market-state rotation, 72 actual accounts, no robust edge. [Python and report](20270102/dot_v2_asymmetric_capture_rotation_20270102/report.md).
+Study 444: Relative asset drift-band allocation, 192 genuine historical continuous accounts, 20/50k lot infeasibility generates false state triggers. [Python and report](20270102/dot_v2_cross_asset_band_rebalance_20270102/report.md).
