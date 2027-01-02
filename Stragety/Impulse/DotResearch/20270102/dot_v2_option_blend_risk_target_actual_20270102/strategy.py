@@ -16,7 +16,7 @@ def actual_sources(r,o):
  src=inspect.getsource(m.load)
  old='("sh."+c+"_local.csv")';new='("sz."+c+"_local.csv")'
  assert src.count(old)==1
- src=src.replace(old,new)
+ src=src.replace(old,new); assert src.count('["sh"+c]')==1; src=src.replace('["sh"+c]','["sz"+c]')
  ns=dict(m.__dict__);ns["CODES"]=("159845",);ns["BASE"]="159845"
  exec(compile(src,"load_159845_same_source_rules","exec"),ns)
  c2,a2,b2,ac2,q2,au2=ns["load"](r)
