@@ -1,0 +1,167 @@
+[
+  {
+    "code": "sh.510050",
+    "frequency": "d",
+    "start": "2015-01-01",
+    "end": "2020-06-30",
+    "rows": 1336,
+    "status": "0",
+    "message": "success",
+    "file": "sh.510050_d_2015-01-01.csv",
+    "sha256": "7c40b42e770d484d5270585f0f89a3de5d952d3f3b5f047f861860b30f63c0ec"
+  },
+  {
+    "code": "sh.510050",
+    "frequency": "5",
+    "start": "2015-06-15",
+    "end": "2015-07-03",
+    "rows": 0,
+    "status": "0",
+    "message": "success",
+    "file": "sh.510050_5_2015-06-15.csv",
+    "sha256": "e7265ae5c2ee446496f9ef702977b08bbaaa96aaf03647bce9652b804bd72cde"
+  },
+  {
+    "code": "sh.510050",
+    "frequency": "5",
+    "start": "2018-10-08",
+    "end": "2018-10-26",
+    "rows": 0,
+    "status": "0",
+    "message": "success",
+    "file": "sh.510050_5_2018-10-08.csv",
+    "sha256": "e7265ae5c2ee446496f9ef702977b08bbaaa96aaf03647bce9652b804bd72cde"
+  },
+  {
+    "code": "sh.510300",
+    "frequency": "d",
+    "start": "2015-01-01",
+    "end": "2020-06-30",
+    "rows": 1336,
+    "status": "0",
+    "message": "success",
+    "file": "sh.510300_d_2015-01-01.csv",
+    "sha256": "744bd9622e0b3c21534ec55e16fc3f17efad007e925e82f11ae903af4a7a4937"
+  },
+  {
+    "code": "sh.510300",
+    "frequency": "5",
+    "start": "2015-06-15",
+    "end": "2015-07-03",
+    "rows": 0,
+    "status": "0",
+    "message": "success",
+    "file": "sh.510300_5_2015-06-15.csv",
+    "sha256": "e7265ae5c2ee446496f9ef702977b08bbaaa96aaf03647bce9652b804bd72cde"
+  },
+  {
+    "code": "sh.510300",
+    "frequency": "5",
+    "start": "2018-10-08",
+    "end": "2018-10-26",
+    "rows": 0,
+    "status": "0",
+    "message": "success",
+    "file": "sh.510300_5_2018-10-08.csv",
+    "sha256": "e7265ae5c2ee446496f9ef702977b08bbaaa96aaf03647bce9652b804bd72cde"
+  },
+  {
+    "code": "sh.510500",
+    "frequency": "d",
+    "start": "2015-01-01",
+    "end": "2020-06-30",
+    "rows": 1336,
+    "status": "0",
+    "message": "success",
+    "file": "sh.510500_d_2015-01-01.csv",
+    "sha256": "a3060009643acca5c4466b97cb535b0cf5a79ab140cdb564fb7823be12dec004"
+  },
+  {
+    "code": "sh.510500",
+    "frequency": "5",
+    "start": "2015-06-15",
+    "end": "2015-07-03",
+    "rows": 0,
+    "status": "0",
+    "message": "success",
+    "file": "sh.510500_5_2015-06-15.csv",
+    "sha256": "e7265ae5c2ee446496f9ef702977b08bbaaa96aaf03647bce9652b804bd72cde"
+  },
+  {
+    "code": "sh.510500",
+    "frequency": "5",
+    "start": "2018-10-08",
+    "end": "2018-10-26",
+    "rows": 0,
+    "status": "0",
+    "message": "success",
+    "file": "sh.510500_5_2018-10-08.csv",
+    "sha256": "e7265ae5c2ee446496f9ef702977b08bbaaa96aaf03647bce9652b804bd72cde"
+  },
+  {
+    "code": "sh.510210",
+    "frequency": "d",
+    "start": "2015-01-01",
+    "end": "2020-06-30",
+    "rows": 1336,
+    "status": "0",
+    "message": "success",
+    "file": "sh.510210_d_2015-01-01.csv",
+    "sha256": "930466e49c454957204394920b25fa835f42495cba61a0710e4ecdd26a3639b4"
+  },
+  {
+    "code": "sh.510210",
+    "frequency": "5",
+    "start": "2015-06-15",
+    "end": "2015-07-03",
+    "rows": 0,
+    "status": "0",
+    "message": "success",
+    "file": "sh.510210_5_2015-06-15.csv",
+    "sha256": "e7265ae5c2ee446496f9ef702977b08bbaaa96aaf03647bce9652b804bd72cde"
+  },
+  {
+    "code": "sh.510210",
+    "frequency": "5",
+    "start": "2018-10-08",
+    "end": "2018-10-26",
+    "rows": 0,
+    "status": "0",
+    "message": "success",
+    "file": "sh.510210_5_2018-10-08.csv",
+    "sha256": "e7265ae5c2ee446496f9ef702977b08bbaaa96aaf03647bce9652b804bd72cde"
+  },
+  {
+    "code": "sz.159915",
+    "frequency": "d",
+    "start": "2015-01-01",
+    "end": "2020-06-30",
+    "rows": 1336,
+    "status": "0",
+    "message": "success",
+    "file": "sz.159915_d_2015-01-01.csv",
+    "sha256": "2c32e57b81cd5bb3b0f00085840ebafadd0130f307beb1c3a77d8cbc7906c950"
+  },
+  {
+    "code": "sz.159915",
+    "frequency": "5",
+    "start": "2015-06-15",
+    "end": "2015-07-03",
+    "rows": 0,
+    "status": "0",
+    "message": "success",
+    "file": "sz.159915_5_2015-06-15.csv",
+    "sha256": "e7265ae5c2ee446496f9ef702977b08bbaaa96aaf03647bce9652b804bd72cde"
+  },
+  {
+    "code": "sz.159915",
+    "frequency": "5",
+    "start": "2018-10-08",
+    "end": "2018-10-26",
+    "rows": 0,
+    "status": "0",
+    "message": "success",
+    "file": "sz.159915_5_2018-10-08.csv",
+    "sha256": "e7265ae5c2ee446496f9ef702977b08bbaaa96aaf03647bce9652b804bd72cde"
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "code": "510050",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh510050%2Cday%2C%2C2020-06-30%2C640%2C&r=0.751892490072597",
+    "file": "510050_daily0.json",
+    "rows": 640,
+    "first": "2017-11-10",
+    "last": "2020-06-30",
+    "sha256": "597ad88ac0e2f9d006047be70bd17940174aaaf79a1322f6dbfe76f1a7cc6d96"
+  },
+  {
+    "code": "510050",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh510050%2Cday%2C%2C2017-11-09%2C640%2C&r=0.751892490072597",
+    "file": "510050_daily1.json",
+    "rows": 640,
+    "first": "2015-03-31",
+    "last": "2017-11-09",
+    "sha256": "3050b2f54e897c9d5a7024d6950a9adcc15cb3e3139cf84b6d612d78584a227b"
+  },
+  {
+    "code": "510050",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh510050%2Cday%2C%2C2015-03-30%2C640%2C&r=0.751892490072597",
+    "file": "510050_daily2.json",
+    "rows": 640,
+    "first": "2012-08-06",
+    "last": "2015-03-30",
+    "sha256": "941d89db6ec24d5ea0bcfb90d09faf93cc2e7191577ade1b330ac9c69c9feb6b"
+  },
+  {
+    "code": "510300",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh510300%2Cday%2C%2C2020-06-30%2C640%2C&r=0.751892490072597",
+    "file": "510300_daily0.json",
+    "rows": 640,
+    "first": "2017-11-10",
+    "last": "2020-06-30",
+    "sha256": "3743155f46c59c60b8bc44ba5423c7db464a6647159feb3d6c92de3b3a64c648"
+  },
+  {
+    "code": "510300",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh510300%2Cday%2C%2C2017-11-09%2C640%2C&r=0.751892490072597",
+    "file": "510300_daily1.json",
+    "rows": 640,
+    "first": "2015-03-31",
+    "last": "2017-11-09",
+    "sha256": "bc60a839ccda99f51c55d27ff63b322a3d5e5361693fb3e0c3bbd1826265f6e9"
+  },
+  {
+    "code": "510300",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh510300%2Cday%2C%2C2015-03-30%2C640%2C&r=0.751892490072597",
+    "file": "510300_daily2.json",
+    "rows": 640,
+    "first": "2012-08-06",
+    "last": "2015-03-30",
+    "sha256": "3c23f936be11b213033b19d38c2bd6c1ddad8b915b1e12cb43b7ef0a2da0d676"
+  },
+  {
+    "code": "510500",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh510500%2Cday%2C%2C2020-06-30%2C640%2C&r=0.751892490072597",
+    "file": "510500_daily0.json",
+    "rows": 640,
+    "first": "2017-11-10",
+    "last": "2020-06-30",
+    "sha256": "2cc17828dba1384048bd7e7311420d153abbe9edabdd5fc208a047ba65584d53"
+  },
+  {
+    "code": "510500",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh510500%2Cday%2C%2C2017-11-09%2C640%2C&r=0.751892490072597",
+    "file": "510500_daily1.json",
+    "rows": 640,
+    "first": "2015-03-27",
+    "last": "2017-11-09",
+    "sha256": "f9f61d538f1854d0d43af0768338678eea90e025b33ad0061b9aa3a443c4ce2d"
+  },
+  {
+    "code": "510500",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh510500%2Cday%2C%2C2015-03-26%2C640%2C&r=0.751892490072597",
+    "file": "510500_daily2.json",
+    "rows": 492,
+    "first": "2013-03-15",
+    "last": "2015-03-26",
+    "sha256": "2ee30de4dda68b3631b5e2be4c7bbc871052ee620967023a7ca69830176e64f6"
+  },
+  {
+    "code": "510210",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh510210%2Cday%2C%2C2020-06-30%2C640%2C&r=0.751892490072597",
+    "file": "510210_daily0.json",
+    "rows": 640,
+    "first": "2017-10-31",
+    "last": "2020-06-30",
+    "sha256": "2b9552b71a9c652c10d3d3a1725a55bdb395f331c4436d78fd64db4e9e7a6ec4"
+  },
+  {
+    "code": "510210",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh510210%2Cday%2C%2C2017-10-30%2C640%2C&r=0.751892490072597",
+    "file": "510210_daily1.json",
+    "rows": 640,
+    "first": "2015-03-02",
+    "last": "2017-10-30",
+    "sha256": "714ea04b26d0b3d5bbffad892f5b898834c0b8b243a2fa4509bd1c13f455fdaf"
+  },
+  {
+    "code": "510210",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sh510210%2Cday%2C%2C2015-03-01%2C640%2C&r=0.751892490072597",
+    "file": "510210_daily2.json",
+    "rows": 640,
+    "first": "2012-05-28",
+    "last": "2015-02-27",
+    "sha256": "7e3be2ca4015f86c787185c2032135d1c1a8ddaa8be403b1b99aa623bbadc405"
+  },
+  {
+    "code": "159915",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sz159915%2Cday%2C%2C2020-06-30%2C640%2C&r=0.751892490072597",
+    "file": "159915_daily0.json",
+    "rows": 640,
+    "first": "2017-11-10",
+    "last": "2020-06-30",
+    "sha256": "dc29f3b34b06d91ade7437bf052a56c2c2b9fe7e5b658790081047b1de3e39fc"
+  },
+  {
+    "code": "159915",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sz159915%2Cday%2C%2C2017-11-09%2C640%2C&r=0.751892490072597",
+    "file": "159915_daily1.json",
+    "rows": 640,
+    "first": "2015-03-31",
+    "last": "2017-11-09",
+    "sha256": "3b54f802591a9cf50f3320c060566af8c681c536ef5ae3fc359c9f0c154f8286"
+  },
+  {
+    "code": "159915",
+    "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_day&param=sz159915%2Cday%2C%2C2015-03-30%2C640%2C&r=0.751892490072597",
+    "file": "159915_daily2.json",
+    "rows": 640,
+    "first": "2012-08-06",
+    "last": "2015-03-30",
+    "sha256": "4cd4845499963b7e48ab54c4cd94a4649671035d50c20da87dce35a96fa2f372"
+  }
+]
