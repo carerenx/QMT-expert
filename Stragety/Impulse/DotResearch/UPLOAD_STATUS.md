@@ -805,3 +805,5 @@ Study 464: a46fd78 prereg, 1629 dated source vintages all reconstructed, 2 pure 
 Study 465: 3eef962 freeze, 8caf00a CSV dtype-only fix, 160 accounts, 260240 rows, 5190 fills. Strict data correction complete but no alpha acceptance.
 
 Study 466: 252 official pages; 84 months, 336 exact headline crosschecks. Source raw retained local, reproducible URLs and hashes committed.
+
+Study 467: 45b54e2 prereg, 16d04e7 comparator-column repair; 168 actual accounts 280812 days; rejected contraction gate.

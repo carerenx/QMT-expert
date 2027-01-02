@@ -1,0 +1,16 @@
+{
+  "accounts": 168,
+  "daily": 280812,
+  "fills": 2597,
+  "maxerr": 3.637978807091713e-12,
+  "decision_rows": 166,
+  "states": {
+    "mixed": 50,
+    "contraction": 15,
+    "inflation_shock": 9,
+    "ppi_only_contraction": 9
+  },
+  "vintage_sha": "d512c0ed1e5c9a672930dd5b306995a4bbc165263b93d67c9a37bcaf4ea09be8",
+  "prefix_future_tests": true,
+  "strict_after_publication": true
+}

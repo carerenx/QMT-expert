@@ -855,3 +855,5 @@ Study 464: complete dated ALFRED reconstruction 1629 vintages; eight state calen
 Study 465: ALFRED strict dated vintage correction only, 160 actual accounts; 234280 unchanged rows exact, 16 affected accounts, robust acceptance unchanged. [Python and report](20270102/dot_v2_rates_gate_strict_vintage_replay_20270102/report.md).
 
 Study 466: NBS 84 contemporaneous CPI/PPI months, 168 original direct tables plus 84 original interpretations, 336/336 headline values and dates exact. [Source and Python](20270102/dot_v2_nbs_cpi_ppi_vintage_20270102/report.md).
+
+Study 467: NBS CPI/PPI inflation cycle, 168 actual accounts, contraction cash gate rejected; accidental inverse only exploratory needing independent proof. [Python and report](20270102/dot_v2_cpi_ppi_inflation_cycle_20270102/report.md).
