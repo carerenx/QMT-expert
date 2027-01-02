@@ -1,0 +1,5 @@
+reason,mode,queries
+eligible,dip,260
+eligible,jump,350
+price_ineligible,dip,80
+price_ineligible,jump,75

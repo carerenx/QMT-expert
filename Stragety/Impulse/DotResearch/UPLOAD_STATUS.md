@@ -503,3 +503,33 @@ Study 257: Index membership upgrades and downgrades with matched controls. [Repo
 Study 258: New public actual five-minute individual-stock coverage back to 2020. [Report and aggregate evidence](20270102/dot_baostock_historical_stock_5m_probe_20270102/report.md).
 
 Study 259: Official stale-membership counterexample and strict pre-outcome freshness gate. [Report and aggregate evidence](20270102/dot_actual_constituent_freshness_gate_20270102/report.md).
+
+Study 260: Strict fresh historical index-state ETF integer execution and settlement audit. [Report and aggregate evidence](20270102/dot_actual_constituent_etf_true_5m_20270102/report.md).
+
+Study 261: 2020 original stock pool actual aggregated five-minute comparison. [Report and aggregate evidence](20270102/dot_2020_original_true_5m_pulse_calibration_20270102/report.md).
+
+Study 262: Actual full-market dynamic industry breadth and conditional stock selection. [Report and aggregate evidence](20270102/dot_actual_dynamic_industry_breadth_state_20270102/report.md).
+
+Study 263: Transparent historical liquidity and estimated-cap size cohorts. [Report and aggregate evidence](20270102/dot_actual_size_cohort_breadth_20270102/report.md).
+
+Study 264: Transparent size cohort pulse stock selection daily proxy. [Report and aggregate evidence](20270102/dot_actual_size_cohort_pulse_selection_20270102/report.md).
+
+Study 265: Size-participation divergence and recovery ETF daily screen. [Report and aggregate evidence](20270102/dot_actual_size_cohort_divergence_etf_20270102/report.md).
+
+Study 266: True five-minute size cohort ETF selection and integer ledger. [Report and aggregate evidence](20270102/dot_actual_size_cohort_etf_true_5m_20270102/report.md).
+
+Study 267: Independent broad-dip counterexample to size-cohort risk-budget substitution. [Report and aggregate evidence](20270102/dot_size_cohort_breadth_paired_evidence_20270102/report.md).
+
+Study 268: Actual historical afternoon decision and execution quote source. [Report and aggregate evidence](20270102/dot_actual_afternoon_state_native_source_20270102/report.md).
+
+Study 269: New afternoon repair breakout fade and persistent downside state test. [Report and aggregate evidence](20270102/dot_actual_afternoon_intraday_market_state_20270102/report.md).
+
+Study 270: Actual historical round-lot minimum capital diagnostic versus narrow size budget. [Report and aggregate evidence](20270102/dot_pulse_capital_minimum_viability_20270102/report.md).
+
+Study 271: Frozen dynamic historical pulse targets before future five-minute fixtures. [Report and aggregate evidence](20270102/dot_historical_constituent_target_freeze_20270102/report.md).
+
+Study 272: Issuer-confirmed cash corporate actions across frozen dynamic stock targets. [Report and aggregate evidence](20270102/dot_historical_constituent_action_audit_20270102/report.md).
+
+Study 273: Past-only percentile calibrated afternoon states. [Report and aggregate evidence](20270102/dot_actual_afternoon_adaptive_state_20270102/report.md).
+
+Study 274: Exact native continuous comparison of full-market and size cohort risk states. [Report and aggregate evidence](20270102/dot_native_size_cohort_breadth_budget_20270102/report.md).

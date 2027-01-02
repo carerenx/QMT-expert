@@ -1,0 +1,12 @@
+{
+  "source": "signal_only_manifest.json",
+  "bytes": 184368,
+  "sha256": "8e46394bda9259028900d6a647eb4f5bbb166eecec2a40779e0de0121083d065",
+  "parts": [
+    {
+      "name": "signal_only_manifest.json.xz.part000",
+      "bytes": 31540,
+      "sha256": "910f619f01102dc059e12349712efe8985f6067bd041b7f9eb86c3dfcc46f0f0"
+    }
+  ]
+}

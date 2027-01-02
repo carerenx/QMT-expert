@@ -1,0 +1,4 @@
+{
+  "scope": "transparent prior-month size cohorts, real actual stock breadth and 510300/510500 ETF historical prices. Cohorts are not official members; broad size participation proxy. Long-only market-state divergence policy: large lead if b20_large-b20_mid>=10pp and large b20>=50%, corresponding ETF prior20>0; mid mirror. Both broad if both b20>=60% and price trend positive, equal300/500; both weak or mixed cash. Repair override if either cohort prior five-session min b5<=20%, current b5>=50% and own ETF5>0: choose largest improvement. Compare price-only, same active price leader, same active ETF300, equal ETF two, cash. Fixed 5/12/20 horizons, two non-overlap clocks and fresh locked. Actual next open proxy, .2/.4% costs, no tuning; preserve late after Aug6.",
+  "note": "same-active control isolates ETF selection from less market exposure; no fake integer fills."
+}

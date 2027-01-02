@@ -1,0 +1,12 @@
+{
+  "source": "picks_local.csv",
+  "bytes": 372318,
+  "sha256": "847e461110a82fbfa7b5cb3ec13d070df666c9d41551e33c2a56d0bf76131f1d",
+  "parts": [
+    {
+      "name": "picks_local.csv.xz.part000",
+      "bytes": 40260,
+      "sha256": "1b9c48d73021bd0303a9f6023d22197690d2d42e9a45e477f10eaffa4acd1504"
+    }
+  ]
+}

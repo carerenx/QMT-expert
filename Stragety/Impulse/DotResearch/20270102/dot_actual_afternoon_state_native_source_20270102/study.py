@@ -1,0 +1,23 @@
+from pathlib import Path
+import pandas as pd,numpy as np,sys,hashlib,json
+R=Path(r'C:\01MyProject\QMT-expert\output\impulse');O=R/'dot_actual_afternoon_state_native_source_20270102';O.mkdir(exist_ok=True);U=R/'dot_full_daily_actual_market_20270102';L=R/'dot_baostock_5m_native_stock_gap_audit_20270102';sys.path.insert(0,str(R/'lib'));import pyarrow.parquet as pq
+protocol=dict(scope='same original105 historically fixed coverage pool plus 510300; actual old 1m 2020-Aug6 aggregated genuine 5m, actual independent public 5m Aug7-Dec31 99 sessions. Need true completed 10:00, 14:00, 14:05, 14:10 bars, not synthetic minute. Preserve actual daily reference, raw trades/ST, close/volume/amount audit. Use existing verified late matrix, source old 1m full days validate actual daily. No selected event or outcomes used for data choice.')
+(O/'protocol.json').write_text(json.dumps(protocol,indent=2))
+A=np.load(U/'official_daily_safe.npz');D=A['dates'].tolist();C0=A['codes'].tolist();ci0={c:k for k,c in enumerate(C0)};di={d:j for j,d in enumerate(D)};au=pd.read_csv(R/'v64/data/audit.csv',dtype={'code':str});C=['510300']+sorted(c for c in au.loc[au.accepted,'code'] if c!='510300');assert len(C)==106
+n=len(D);g0=np.r_[575:691:5,785:901:5];times=[600,840,845,850];ix=[int(np.flatnonzero(g0==x)[0]) for x in times];old=D.index('2026-08-07');assert old==1598
+bars=np.full((n,4,len(C),6),np.nan,np.float32);price=np.full((n,len(C)),np.nan);ref=price.copy();active=np.zeros((n,len(C)),bool);st=active.copy();quality=active.copy();obs=active.copy();qa=[]
+ns={};src=R/'dot_etf_new_time_20270102/study.py';exec(compile(src.read_text(encoding='utf8').split('common=pd.DatetimeIndex')[0],'verified_etf','exec'),ns);F=ns['F']['510300'].reindex(pd.to_datetime(D));price[:,0]=F.close;ref[:,0]=F.close/(F.adj/F.adj.shift(1));ref[0,0]=price[0,0];active[:,0]=True
+Z=np.load(L/'native_5m_local.npz',allow_pickle=False);late=Z['dates'].tolist();lc=Z['codes'].tolist();li={c:k for k,c in enumerate(lc)};assert late==D[old:] and set(lc)==set(C)
+for k,c in enumerate(C):
+ p=R/'dot_etf_expansion_20270102/510300.parquet' if c=='510300' else R/'v64/data'/(c+'.pq')
+ T=pq.ParquetFile(p).read(columns=['timestamp','open','high','low','close','volume','turnover']).to_pandas();T=T[(T.timestamp>='2020-01-01')&(T.timestamp<'2026-08-07')].copy();T['date']=T.timestamp.dt.strftime('%Y-%m-%d');m=T.timestamp.dt.hour*60+T.timestamp.dt.minute;T['tick']=np.where(m<=690,np.maximum(575,570+((m-570+4)//5)*5),780+((m-780+4)//5)*5);Q=T.groupby(['date','tick'],sort=True).agg(open=('open','first'),high=('high','max'),low=('low','min'),close=('close','last'),volume=('volume','sum'),amount=('turnover','sum')).reset_index();assert Q.date.drop_duplicates().tolist()==D[:old] and Q.groupby('date').size().eq(48).all()
+ z=Q[['open','high','low','close','volume','amount']].to_numpy().reshape(old,48,6);z[:,:,:4]=z[:,:,:4].round(3 if c=='510300' else 2);bars[:old,:,k,:]=z[:,ix,:];obs[:old,k]=True
+ if c!='510300':
+  j=ci0[('sh.' if c.startswith('6') else 'sz.')+c];price[:,k]=A['close'][:,j];ref[:,k]=A['preclose'][:,j];active[:,k]=A['trade'][:,j]==1;st[:,k]=A['st'][:,j]==1;vol=A['volume'][:old,j];amt=A['amount'][:old,j]
+ else:vol=F.volume.iloc[:old].to_numpy();amt=F.amount.iloc[:old].to_numpy()
+ ce=abs(z[:,-1,3]-price[:old,k]);ve=abs(z[:,:,4].sum(1)/np.maximum(vol,1)-1);ae=abs(z[:,:,5].sum(1)/np.maximum(amt,1)-1);quality[:old,k]=active[:old,k]&(ce<= (.0011 if c=='510300' else .0051))&(ve<=.01)&(ae<=.01)
+ z0=Z['bars'][:,ix,li[c],:];bars[old:,:,k,:]=z0;obs[old:,k]=Z['observed'][:,li[c]];quality[old:,k]=Z['quality'][:,li[c]];assert np.allclose(price[old:,k],Z['price'][:,li[c]],equal_nan=True,atol=.0051)
+ qa.append(dict(code=c,old_active=int(active[:old,k].sum()),old_regular=int(quality[:old,k].sum()),late_active=int(active[old:,k].sum()),late_regular=int(quality[old:,k].sum()),old_source_sha=hashlib.sha256(p.read_bytes()).hexdigest()))
+ if (k+1)%20==0:print('afternoon source',k+1,len(C),flush=True)
+pd.DataFrame(qa).to_csv(O/'source_quality.csv',index=False);np.savez_compressed(O/'actual_afternoon_safe.npz',dates=np.array(D,dtype='U10'),codes=np.array(C,dtype='U6'),times=np.array(times),bars=bars,price=price,reference=ref,active=active,st=st,quality=quality,observed=obs);(O/'result.json').write_text(json.dumps(dict(stock_codes=len(C)-1,days=n,old_days=old,new_days=n-old,old_active=sum(x['old_active'] for x in qa),old_regular=sum(x['old_regular'] for x in qa),late_active=sum(x['late_active'] for x in qa),late_regular=sum(x['late_regular'] for x in qa),source_sha=hashlib.sha256((O/'actual_afternoon_safe.npz').read_bytes()).hexdigest()),indent=2));print(pd.DataFrame(qa)[['old_active','old_regular','late_active','late_regular']].sum().to_string(),flush=True)
+

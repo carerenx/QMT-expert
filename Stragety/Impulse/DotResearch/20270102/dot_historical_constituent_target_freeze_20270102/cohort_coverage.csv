@@ -1,0 +1,10 @@
+cohort,mode,fresh,groups
+2020_extra,dip,True,8
+2020_extra,jump,False,2
+2020_extra,jump,True,22
+late_5m,dip,True,6
+late_5m,jump,True,2
+old_exact,dip,False,6
+old_exact,dip,True,32
+old_exact,jump,False,18
+old_exact,jump,True,26

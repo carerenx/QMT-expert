@@ -1,0 +1,17 @@
+{
+  "source": "cohort_breadth.csv",
+  "bytes": 526028,
+  "sha256": "6da99bc13e1715714c9038d9b5853cb177814c1ef35a46b779a8933bed14b22b",
+  "parts": [
+    {
+      "name": "cohort_breadth.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "5b9048c9c4b1c7514a009113b48300fe821b49e0531ee7a2226df0f58b8a4642"
+    },
+    {
+      "name": "cohort_breadth.csv.xz.part001",
+      "bytes": 34532,
+      "sha256": "bb5337414b53d9f8ffa493399509525703a6e3b2ad1fa1a17dc085d0e8a3b4e0"
+    }
+  ]
+}

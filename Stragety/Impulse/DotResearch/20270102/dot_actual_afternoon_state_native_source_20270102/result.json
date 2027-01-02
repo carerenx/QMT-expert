@@ -1,0 +1,11 @@
+{
+  "stock_codes": 105,
+  "days": 1697,
+  "old_days": 1598,
+  "new_days": 99,
+  "old_active": 169264,
+  "old_regular": 169264,
+  "late_active": 10484,
+  "late_regular": 10484,
+  "source_sha": "e435d578679783f089575c2b3960a2934a3dd8dd3f06c61d970c5f486c023df0"
+}

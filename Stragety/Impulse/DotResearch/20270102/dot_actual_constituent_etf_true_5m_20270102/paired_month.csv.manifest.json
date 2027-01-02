@@ -1,0 +1,12 @@
+{
+  "source": "paired_month.csv",
+  "bytes": 113460,
+  "sha256": "3b55db7dedd30d82a1c1b551ae4ebadba23fee969a74da97f9054a860ec905e0",
+  "parts": [
+    {
+      "name": "paired_month.csv.xz.part000",
+      "bytes": 30228,
+      "sha256": "c0753f4cf35dad154682b31d2894bf0faef53d7b7e3c81a9fd396867fa5ca768"
+    }
+  ]
+}

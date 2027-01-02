@@ -1,0 +1,2 @@
+# 264 — Replace native fixed pool by actual size cohorts
+61 planned,60 tested,960 daily proxy paths. Same prior20 vol/older10 momentum and next-open delayed clock. Pressure 25 dips native105 +2.819%, equal cohort +.504%, state cohort −.332% (−3.151pp), late3 +.854% vs native−.442 but 2020 and overall worse. 35 jumps native−.224%, state selection−.391%, equal−.109%; trim3 all candidate alpha negative. Dynamic transparent membership solves stale data concern but does not produce reliable alpha. No substitution in native strategy.

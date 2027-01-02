@@ -1,0 +1,236 @@
+[
+  {
+    "code": "600415",
+    "ex": "2020-07-21",
+    "payment": "2020-07-21",
+    "gross": 0.07,
+    "split": 1,
+    "virtual": 0.07,
+    "source": "https://www.yw.gov.cn/attach/0/54d173bfbb56439b8ed9961dfafdd795.pdf",
+    "note": "Issuer 2020 annual report explicitly confirms 2019 dividend and completion on 2020-07-21; source actual reference 7.55→7.48."
+  },
+  {
+    "code": "600827",
+    "ex": "2020-08-06",
+    "payment": "2020-08-06",
+    "gross": 0.1,
+    "split": 1,
+    "virtual": 0.1,
+    "source": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=6571258&stockid=900923",
+    "crosscheck": "https://money.finance.sina.com.cn/corp/view/vISSUE_ShareBonusDetail.php?end_date=2020-07-31&stockid=600827&type=1",
+    "note": "Issuer half-year report confirms 0.10 and implementation notice 2020-029; detailed event record confirms payment and reference gap."
+  },
+  {
+    "code": "601788",
+    "ex": "2020-07-24",
+    "payment": "2020-07-24",
+    "gross": 0.037,
+    "split": 1,
+    "virtual": 0.037,
+    "source": "https://static.sse.com.cn/bond/bridge2/disclosure/announcement/c/202108/017722_20210802_7Q7U.pdf#page=117",
+    "note": "Issuer audited 2020 statements explicitly confirm 0.037 paid on 2020-07-24."
+  },
+  {
+    "code": "601808",
+    "ex": "2020-06-12",
+    "payment": "2020-06-12",
+    "gross": 0.16,
+    "split": 1,
+    "virtual": 0.16,
+    "source": "https://stockn.xueqiu.com/02883/20200605219447.pdf#page=2",
+    "note": "Issuer implementation notice 2020-020, record 2020-06-11, payment 2020-06-12, 20% short hold."
+  },
+  {
+    "code": "001979",
+    "ex": "2022-08-23",
+    "payment": "2022-08-23",
+    "gross": 0.54,
+    "split": 1,
+    "virtual": 0.54,
+    "source": "https://static.cninfo.com.cn/finalpage/2022-08-17/1214309607.PDF",
+    "note": "Issuer distribution notice explicitly provides record/ex/payment and 0.54."
+  },
+  {
+    "code": "600150",
+    "ex": "2022-08-16",
+    "payment": "2022-08-16",
+    "gross": 0.03,
+    "split": 1,
+    "virtual": 0.03,
+    "source": "https://static.cninfo.com.cn/finalpage/2022-08-31/1214483062.pdf#page=102",
+    "crosscheck": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2022-08-10/600150_20220810_1_fbN4dTlF.pdf",
+    "note": "Parent group published financial statements confirm subsidiary issuer actual payment date and amount; native archive and actual reference corroborate."
+  },
+  {
+    "code": "600418",
+    "ex": "2022-06-10",
+    "payment": "2022-06-10",
+    "gross": 0.028,
+    "split": 1,
+    "virtual": 0.028,
+    "source": "https://epaper.cs.com.cn/zgzqb/html/2022-06/06/nw.D110000zgzqb_20220606_3-B011.htm",
+    "crosscheck": "https://emweb.eastmoney.com/PC_HSF10/BonusFinancing/Index?code=SH600418&type=soft",
+    "note": "Issuer implementation notice 0.028; actual detailed distribution confirms payment."
+  },
+  {
+    "code": "601865",
+    "ex": "2020-11-09",
+    "payment": "2020-11-09",
+    "gross": 0.065,
+    "split": 1,
+    "virtual": 0.065,
+    "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0329/2021032901486_c.pdf#page=38",
+    "crosscheck": "https://longbridge.com/zh-CN/quote/601865.SH/dividends",
+    "issuer_notice": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/2020-11-03/601865_20201103_2.pdf",
+    "note": "Issuer annual report confirms distribution 0.065, date cross-check and raw reference. Exchange link returned non-PDF in this environment; no bypass."
+  },
+  {
+    "code": "000725",
+    "ex": "2026-06-18",
+    "payment": "2026-06-18",
+    "gross": 0.056,
+    "split": 1,
+    "virtual": 0.0559537,
+    "source": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-06-12/fcfc3b98-8b35-40a2-ad45-fcc67f21f02b.PDF",
+    "note": "Issuer differential repurchase cash virtual 0.0559537, actual holder .056."
+  },
+  {
+    "code": "000977",
+    "ex": "2025-01-17",
+    "payment": "2025-01-17",
+    "gross": 0.045,
+    "split": 1,
+    "virtual": 0.045,
+    "source": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12081456&stockid=000977",
+    "crosscheck": "https://emweb.securities.eastmoney.com/PC_HSF10/BonusFinancing/Index?code=SZ000977&type=web",
+    "note": "Issuer annual report confirms completed payment."
+  },
+  {
+    "code": "002156",
+    "ex": "2026-05-28",
+    "payment": "2026-05-28",
+    "gross": 0.081,
+    "split": 1,
+    "virtual": 0.081,
+    "source": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-05-21/ceb1148c-07d1-480d-a7e3-7641b44dbe53.PDF"
+  },
+  {
+    "code": "002602",
+    "ex": "2026-09-24",
+    "payment": "2026-09-24",
+    "gross": 0.08,
+    "split": 1,
+    "virtual": 0.0797012,
+    "source": "https://static.cninfo.com.cn/finalpage/2026-09-16/1225565993.PDF"
+  },
+  {
+    "code": "600026",
+    "ex": "2026-07-17",
+    "payment": "2026-07-17",
+    "gross": 0.38,
+    "split": 1,
+    "virtual": 0.38,
+    "source": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12438130&stockid=600026"
+  },
+  {
+    "code": "600026",
+    "ex": "2026-10-22",
+    "payment": "2026-10-22",
+    "gross": 0.28,
+    "split": 1,
+    "virtual": 0.28,
+    "source": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225605172.PDF"
+  },
+  {
+    "code": "600032",
+    "ex": "2026-06-11",
+    "payment": "2026-06-11",
+    "gross": 0.027,
+    "split": 1,
+    "virtual": 0.027,
+    "source": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESH_STOCK/2026/2026-6/2026-06-04/12371635.PDF"
+  },
+  {
+    "code": "600105",
+    "ex": "2026-10-14",
+    "payment": "2026-10-14",
+    "gross": 0.035,
+    "split": 1,
+    "virtual": 0.035,
+    "source": "https://data.eastmoney.com/notices/detail/600105/AN202609281829962315.html"
+  },
+  {
+    "code": "600176",
+    "ex": "2026-05-27",
+    "payment": "2026-05-27",
+    "gross": 0.19,
+    "split": 1,
+    "virtual": 0.18836119452925168,
+    "source": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225484380.PDF#page=118",
+    "issuer_notice": "https://epaper.cs.com.cn/zgzqb/html/2026-05/21/nw.D110000zgzqb_20260521_6-B016.htm"
+  },
+  {
+    "code": "600176",
+    "ex": "2026-10-16",
+    "payment": "2026-10-16",
+    "gross": 0.33,
+    "split": 1,
+    "virtual": 0.32975446439710016,
+    "source": "https://static.cninfo.com.cn/finalpage/2026-10-10/1225598740.PDF"
+  },
+  {
+    "code": "600584",
+    "ex": "2026-06-23",
+    "payment": "2026-06-23",
+    "gross": 0.1,
+    "split": 1,
+    "virtual": 0.1,
+    "source": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12394589&stockid=600584",
+    "crosscheck": "https://data.eastmoney.com/notices/detail/600584/AN202608201828218803.html"
+  },
+  {
+    "code": "600839",
+    "ex": "2024-09-27",
+    "payment": "2024-09-27",
+    "gross": 0.05,
+    "split": 1,
+    "virtual": 0.05,
+    "source": "https://paper.cnstock.com/html/2024-09/20/content_1969836.htm"
+  },
+  {
+    "code": "601872",
+    "ex": "2026-07-10",
+    "payment": "2026-07-10",
+    "gross": 0.25,
+    "split": 1,
+    "virtual": 0.25,
+    "source": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12428729&stockid=601872"
+  },
+  {
+    "code": "601872",
+    "ex": "2026-10-23",
+    "payment": "2026-10-23",
+    "gross": 0.13,
+    "split": 1,
+    "virtual": 0.13,
+    "source": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12643455&stockid=601872"
+  },
+  {
+    "code": "603156",
+    "ex": "2026-06-03",
+    "payment": "2026-06-03",
+    "gross": 1,
+    "split": 1,
+    "virtual": 1,
+    "source": "https://stockmc.xueqiu.com/202605/603156_20260526_0J8N.pdf"
+  },
+  {
+    "code": "603883",
+    "ex": "2024-10-10",
+    "payment": "2024-10-10",
+    "gross": 0.3307,
+    "split": 1,
+    "virtual": 0.3307,
+    "source": "https://pdf.dfcfw.com/pdf/H2_AN202409251640033940_1.pdf"
+  }
+]

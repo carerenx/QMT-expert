@@ -1,0 +1,2 @@
+# 261 — 2020 16 earlier original pulse date calibration
+64 actual historical five-minute reset paths, 655 audited fills, all settled, zero issues, same known original targets. 4 dip/12 jump, normal/joint 3/5w. At 5w joint dip actual5m+.430% vs earlier true1m+1.333%, absolute delta .903pp, corr .998; jump +.871% vs1.367%, MAE .496pp, corr .998. 3w joint dip−.714% vs−.225%, jump+.552% vs+.940%. Genuine aggregation of old actual1m, not a substitute for precise minute fills. Establishes identical 5m simulator comparison for forthcoming dynamic index pools across 2020.

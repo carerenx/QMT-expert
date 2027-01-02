@@ -1,0 +1,26 @@
+[
+  {
+    "key": "600150_2022-08-16",
+    "url": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2022-08-10/600150_20220810_1_fbN4dTlF.pdf",
+    "status": 200,
+    "bytes": 3872,
+    "valid": false,
+    "sha": ""
+  },
+  {
+    "key": "600827_2020-08-06",
+    "url": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/2020-07-31/600827_20200731_1.pdf",
+    "status": 200,
+    "bytes": 3872,
+    "valid": false,
+    "sha": ""
+  },
+  {
+    "key": "601865_2020-11-09",
+    "url": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/2020-11-03/601865_20201103_2.pdf",
+    "status": 200,
+    "bytes": 3872,
+    "valid": false,
+    "sha": ""
+  }
+]

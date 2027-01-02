@@ -1,0 +1,4 @@
+{
+  "scope": "same actual 14:00 state strategy, order guard, same stock and ETF candidate rank and h1/3/5 actual 14:10 price proxy as prior report. Fixed prior252-session empirical 20/80 quantile thresholds, min126 fully known dates; never on forward return. Repair = morning among lower20%, afternoon upper20%, breadth improves>=20pp to >=50%; breakout = no lower20% morning, upper20% afternoon, b14>=60%; fade symmetric, persistent down morning lower20% with afternoon nonpositive and breadth<=35%. Pair same dates and groups, no parameters tuned. This is a new hypothesis after sparse fixed magnitude repair; no implication out-of-time if same source used. Late99 separate.",
+  "source_sha": "71cc9c622df9715019262f4a4afbac16ed26a9d8e357ee3ebd799b8da72363c0"
+}

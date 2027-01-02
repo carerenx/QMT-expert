@@ -1,0 +1,3 @@
+{
+  "scope": "exact continuous native original historical 1m account, same clocks/targets/12-day exit/refill; only adjust cash budget on fresh dip by prior close transparent actual size cohort internal breadth. Both rule: full budget only if BOTH large300/mid<=500 prior5 breadth<=20%; either rule full if either <=20%, else half. Compare original full-market prior5 breadth half-narrow and uniform75. No threshold tuning; all 23 native dip events and 37 jumps unchanged. 3/5w. True original native source remains unchanged. Size cohorts are actual lagged market cap/liquidity pools, not official index."
+}

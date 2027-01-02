@@ -1,0 +1,13 @@
+{
+  "paths": 41392,
+  "dates": 352,
+  "state_rows": 7815,
+  "state_counts": {
+    "none": 5918,
+    "breakout": 895,
+    "persistent_down": 738,
+    "fade": 142,
+    "repair": 122
+  },
+  "source_sha": "e435d578679783f089575c2b3960a2934a3dd8dd3f06c61d970c5f486c023df0"
+}

@@ -1,0 +1,42 @@
+{
+  "source": "ranks_before_quote.csv",
+  "bytes": 3231781,
+  "sha256": "98c19331c37fc22bafaa951469867bbac340a5b17f40b4ab46903583e56d770c",
+  "parts": [
+    {
+      "name": "ranks_before_quote.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "97d0967c56218a06f06d8c73330fcd72437a3e5610b65d9b75191483e9ea8dae"
+    },
+    {
+      "name": "ranks_before_quote.csv.xz.part001",
+      "bytes": 110000,
+      "sha256": "d64b10b121f618278406024bfa96bccd16637084f6a057db1213233eba6a6d92"
+    },
+    {
+      "name": "ranks_before_quote.csv.xz.part002",
+      "bytes": 110000,
+      "sha256": "2bc820310c714019902a2944b49eacabf2cb25d550da050e1b2c3a61980230f5"
+    },
+    {
+      "name": "ranks_before_quote.csv.xz.part003",
+      "bytes": 110000,
+      "sha256": "1e9f4a7a1320de9f75fc5427e28c23f75d056adcfab7643e96e3b29be3dd935a"
+    },
+    {
+      "name": "ranks_before_quote.csv.xz.part004",
+      "bytes": 110000,
+      "sha256": "d5b59655ead6d862b1cee44893b21494e8e4e91e80ae07771d5378d79dc1f14b"
+    },
+    {
+      "name": "ranks_before_quote.csv.xz.part005",
+      "bytes": 110000,
+      "sha256": "e21e3855b6322e20e89d7507d7680f0e772fce0c8a558af24716a1270b13e9a1"
+    },
+    {
+      "name": "ranks_before_quote.csv.xz.part006",
+      "bytes": 66536,
+      "sha256": "fe56b683925a8a02aafba1e6419598b15b0306fa4eaef8ad61cfd3d3211c5ecb"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "source": "sector_selection.csv",
+  "bytes": 163441,
+  "sha256": "4cf317213dfb35b5a65f2d29ea0301b4773eb6e7457b246474f2b1cbfd35a833",
+  "parts": [
+    {
+      "name": "sector_selection.csv.xz.part000",
+      "bytes": 34936,
+      "sha256": "82c12dccc3d6dfa595479ec1c7010981b226b3fcdbee4a9d409c9c40032e3ffe"
+    }
+  ]
+}

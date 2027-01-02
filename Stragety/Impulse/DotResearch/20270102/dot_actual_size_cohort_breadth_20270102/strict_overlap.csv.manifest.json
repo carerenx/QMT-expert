@@ -1,0 +1,12 @@
+{
+  "source": "strict_overlap.csv",
+  "bytes": 117697,
+  "sha256": "f3c6cd0028f4390d298fe00df2f1cd77a597d3fc190cc71f12d7030af0c5d6e3",
+  "parts": [
+    {
+      "name": "strict_overlap.csv.xz.part000",
+      "bytes": 3392,
+      "sha256": "04bec4a1c7fd806a3ce2a2ca239cdd7b049f6e4d5a7bcdfa9c056577796ccc99"
+    }
+  ]
+}

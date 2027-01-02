@@ -1,0 +1,32 @@
+{
+  "source": "membership_codes.csv",
+  "bytes": 2923685,
+  "sha256": "75f595efe94564f179471a05e42bbd1eb6e8b5b16e582776a144477715bb2c73",
+  "parts": [
+    {
+      "name": "membership_codes.csv.xz.part000",
+      "bytes": 110000,
+      "sha256": "351fe88c01798a2b7e549c582c84125fdba64586e2365fe50172289d5c04df69"
+    },
+    {
+      "name": "membership_codes.csv.xz.part001",
+      "bytes": 110000,
+      "sha256": "26441c759e4a6de3eec87883de8bd64639285b4cda412a06f38653db1398c6d7"
+    },
+    {
+      "name": "membership_codes.csv.xz.part002",
+      "bytes": 110000,
+      "sha256": "6349d4eaef4be710cebc9de85d9591625109987052009d0f451e11048ac979f4"
+    },
+    {
+      "name": "membership_codes.csv.xz.part003",
+      "bytes": 110000,
+      "sha256": "43e26ed89a26cc8d8de8dd5532bc41e5ec54794607bccb555663987b29dc8644"
+    },
+    {
+      "name": "membership_codes.csv.xz.part004",
+      "bytes": 48284,
+      "sha256": "fac855abe7a307b225ae507d50850141bf00cb451b8fe27f89aa840f6d91ad46"
+    }
+  ]
+}

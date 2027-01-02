@@ -1,0 +1,10 @@
+{
+  "snapshots": 82,
+  "memberships": 65565,
+  "breadth_rows": 6644,
+  "strict_overlap_days": 1239,
+  "matrix_sha": "0f89e46de340c72f15afa6293ec071287970184f5d6e6614fc127e9cf171efc3",
+  "source_sha": "2baa0f1d800b9c01a00b729a42231d77df5528adddba1924f59aa8140737f4db",
+  "original_matrix_sha": "0f89e46de340c72f15afa6293ec071287970184f5d6e6614fc127e9cf171efc3",
+  "safe_matrix_sha": "cd0bb02783601592939e3796e6f8a67771d3d164086ff1e29fdcace73b4776f4"
+}

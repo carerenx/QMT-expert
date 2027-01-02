@@ -1,0 +1,4 @@
+{
+  "scope": "actual3 ETF 2020-26 true aggregated old1m and new actual5m bars, actual independent daily marks, real ETF corporate actions, integer 100-share orders, T+1, 1% volume stress, commissions and pessimistic fill. Strict historical constituent freshness report259, prior close state; fixed 5/12/20 hold with six-session cash separation and two offsets, plus fresh transition lock; compare breadth-confirmed, repair, relative and price all strict gate, ETF300 exactly same exposure, passive benchmark. No new target when membership stale; sell at fixed exit. All clocks, capital 3/5w and costs normal/pressure. No parameter optimization. Not live execution. State column in raw execution table is decision date, not categorical state.",
+  "source_sha": "16b493d73be648affde46739666a72712ce68b51cdfd25d8edafe1138cceac24"
+}

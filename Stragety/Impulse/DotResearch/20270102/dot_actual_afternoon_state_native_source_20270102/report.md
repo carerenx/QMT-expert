@@ -1,0 +1,2 @@
+# 268 — Genuine afternoon historical quote source
+105 original stocks plus ETF, 1697 actual sessions (1598 genuine old1m aggregate5m, 99 true late5m). Completed clock10:00,14:00,14:05,14:10 real historical bars, 169264 old active stock/ETF days all regular and10484 late active all regular. Full-day raw daily source cross-check. Actual source matrix local verified SHA, no reconstructed one-minute data. Enables separate afternoon market-state and small-capital feasibility tests.

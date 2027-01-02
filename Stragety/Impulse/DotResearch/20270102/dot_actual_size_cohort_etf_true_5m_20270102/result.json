@@ -1,0 +1,16 @@
+{
+  "accounts": 252,
+  "daily_rows": 411012,
+  "orders": 16652,
+  "actions": 576,
+  "quality": {
+    "1m_aggregated": {
+      "regular": 4794,
+      "strict": 4794
+    },
+    "actual5m": {
+      "regular": 296,
+      "strict": 236
+    }
+  }
+}
