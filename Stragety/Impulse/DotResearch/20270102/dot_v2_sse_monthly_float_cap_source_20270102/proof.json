@@ -1,0 +1,20 @@
+{
+  "months": 167,
+  "pdf_months": 108,
+  "api_months": 59,
+  "crosscheck": [
+    {
+      "month": "2021-12",
+      "pdf_total": 518800.14,
+      "api_total": 518800.14,
+      "pdf_float": 434682.14,
+      "api_float": 434682.14,
+      "max_abs_diff": 0.0
+    }
+  ],
+  "source_sha": "7fc61b8e2562814783e533cc8c1ad148db681b28ae50e550a8c59b36893a0b76",
+  "scope": "main A plus STAR, excludes B and preferred",
+  "units": "100 million CNY",
+  "not_free_float_adjusted_index_weight": true,
+  "publication": "next month-end conservative"
+}

@@ -1,0 +1,12 @@
+{
+  "accounts": 360,
+  "daily": 511020,
+  "fills": 7474,
+  "maxerr": 7.275957614183426e-12,
+  "prefix_future_mutation": true,
+  "exact_fixed_proxy_rows": 80400,
+  "source_sha": "7fc61b8e2562814783e533cc8c1ad148db681b28ae50e550a8c59b36893a0b76",
+  "turnover_source_sha": "71b28966a8b2a10c8acbd0fab9ff309fcb5c77fc26481e2f306de1be3984cdce",
+  "old_proxy_not_actual": true,
+  "publication_one_full_month_lag": true
+}

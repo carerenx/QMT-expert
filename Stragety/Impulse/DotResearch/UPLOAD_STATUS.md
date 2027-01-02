@@ -902,3 +902,7 @@ Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candid
 516 c850794 freeze, mechanical official category label fixes1f2f513, 167 months 18/18 overlap.
 
 518 1245f54 freeze,360 accounts511020 rows8039fills80400 exact fixed proxies, reject.
+
+519 4c83371 freeze,167 months, Dec2021 both total/float official source exact.
+
+520 4c83371 freeze,360 accounts511020 rows7474fills80400 exact fixed proxies, reject.

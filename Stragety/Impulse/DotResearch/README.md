@@ -959,3 +959,7 @@ Study 515: investor-account sentiment style rotation rejected all old/recent equ
 Study 516: 167 official IPO supply months, 18/18 legacy API vs original exact within rounding. [Python and audit](20270102/dot_v2_sse_ipo_monthly_supply_source_20270102/report.md).
 
 Study 518: IPO supply/market turnover rotation fails recent equal and both static ETFs, old large/equal comparisons. [Python and report](20270102/dot_v2_ipo_supply_pressure_style_rotation_20270102/report.md).
+
+Study 519: 167 official tradable capitalization months; original/API total+float exact overlap. [Python and audit](20270102/dot_v2_sse_monthly_float_cap_source_20270102/report.md).
+
+Study 520: normalized turnover velocity improves old raw amount but loses to fixed/lag; recent fails equal and both static ETFs. [Python and report](20270102/dot_v2_float_turnover_velocity_rotation_20270102/report.md).
