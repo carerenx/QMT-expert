@@ -1,0 +1,11 @@
+{
+  "accounts": 2240,
+  "rows": 3108000,
+  "fills": 55573,
+  "maxerr": 1.4551915228366852e-11,
+  "all20_phases": true,
+  "cyclic_matched_target_exposure_and_switches": true,
+  "shifts_noncausal_diagnostic_only": true,
+  "causal_fixed75": true,
+  "older_daily_proxy_only": true
+}
