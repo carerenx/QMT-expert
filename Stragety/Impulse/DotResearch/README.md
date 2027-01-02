@@ -757,3 +757,6 @@ Study 377: Ring-fenced cross-asset flight ETF sleeve plus pulse; modest return/d
 
 Study 378: Python reproducibility catalog, static syntax preflight of 34 files and actual exact selection smoke run. [Catalog, report and evidence](20270102/dot_v2_python_catalog_and_preflight_20270102/report.md).
 
+
+Study 379: Independent whole-day actual minute source complement recovers 27 regular/17 strict fresh stock groups and 176 paths; expanded dynamic dip evidence worsens. [Python, report and evidence](20270102/dot_v2_hybrid_minute_source_coverage_20270102/report.md).
+
