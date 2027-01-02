@@ -1,0 +1,10 @@
+{
+  "accounts": 1080,
+  "daily": 1450700,
+  "fills": 29389,
+  "maxerr": 0.0,
+  "prefix_future_mutation": true,
+  "old_proxy_not_actual": true,
+  "phases": 20,
+  "multi_asset_exact_integer_ledger": true
+}

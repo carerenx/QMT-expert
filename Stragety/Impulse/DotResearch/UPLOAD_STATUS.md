@@ -890,3 +890,5 @@ Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candid
 510 0cb7faf freeze,6 funds145 dates,141 valid groups,126 complete both;290 prior shares exact.
 
 511 df81975 freeze520 accounts738140 rows13870fills80400/56780 exact baselines, reject.
+
+512 8e1d7ae freeze b748285 accessor,1080 accounts;8 initial no-fill static bug. 513 bc7a7c8 operational fix,1450700 days29405 fills1441460 exact, reject adaptive risk switching.

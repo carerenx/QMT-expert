@@ -945,3 +945,7 @@ Study 509: ETF net-creation absorption style strategy fails independent old and 
 Study 510: six historical same-index issuers,141/145 dates minimum2 each,290 prior primary shares exact,14 split/extreme exclusions. [Python and audit](20270102/dot_v2_multi_issuer_etf_creation_source_20270102/report.md).
 
 Study 511: multi-issuer creation confirmation worsens single-issuer state, all old and recent equal benchmarks adverse. [Python and report](20270102/dot_v2_multi_issuer_etf_flow_consensus_rotation_20270102/report.md).
+
+Study 512: multi-asset correlation risk budget initialization defect in eight old static controls; corrected in513. [Python and diagnostic](20270102/dot_v2_equity_common_risk_budget_20270102/report.md).
+
+Study 513: exact initial-fill repair1441460 rows unchanged; adaptive risk switch does not beat static or unconditional comparators robustness. [Python and report](20270102/dot_v2_equity_common_risk_budget_init_repair_20270102/report.md).
