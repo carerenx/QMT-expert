@@ -718,3 +718,6 @@ Study 364: Executable full-market breadth-thrust strategy; breadth measurement s
 
 Study 365: Rebound price-path attribution and matched execution drag; stricter path coverage censors the worst repair dates. [Python, report and evidence](20270102/dot_v2_rebound_price_path_attribution_20270102/report.md).
 
+
+Study 366: Executable 09:35 opening-gap repair; causal intraday signals fail both fund controls under pressure. [Python, report and evidence](20270102/dot_v2_intraday_gap_repair_strategy_20270102/report.md).
+
