@@ -1,0 +1,5 @@
+# Study 518: IPO supply divided by turnover, rejected
+
+Frozen1245f54: trailing3 IPO size / trailing3 secondary stock value vs preceding12 median (min10), high -> CSI300, low -> CSI500, unknown/tie persist. All fully invested; conservative report availability strictly after next month end then eligible opening. 5 offsets, 30/50k; independent 2015–19 proxy 0.15/0.30% slip and 2020–26 minute actual plus calibrated proxy.
+
+50k old candidate -0.66/-3.86%, equal +8.21/+8.05%, CSI300 +24.42/+24.27%, inverse -0.25/-3.74%. Recent actual candidate +3.92%, equal +17.76%, CSI500 +26.17%, lagged +16.22%; max drawdown -41.88 vs equal -35.61 and fees 8.07% of initial capital vs 0.18%. All ten recent actual phase/capital comparisons below equal and both static ETFs; all four old paired group medians below equal/CSI300. No robust relative outperformance, reject. 360 accounts, 511020 ledger rows, 8039 fills, 80400 fixed proxy rows exact, max error 7.28e-12; prefix tests pass. Raw daily retained locally; no live orders.

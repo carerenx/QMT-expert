@@ -898,3 +898,7 @@ Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candid
 517 13cb5d8 frozen, 167 months, 2021Dec API crosscheck 0.0006 within rounding.
 
 515 62cb024 freeze,400 accounts567800 rows7559fills80400 exact fixed proxies, reject.
+
+516 c850794 freeze, mechanical official category label fixes1f2f513, 167 months 18/18 overlap.
+
+518 1245f54 freeze,360 accounts511020 rows8039fills80400 exact fixed proxies, reject.

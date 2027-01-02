@@ -1,0 +1,14 @@
+{
+  "months": 167,
+  "pdf_months": 108,
+  "api_months": 59,
+  "overlap": 18,
+  "rounding_agree": 18,
+  "max_abs_diff": 5.684341886080802e-14,
+  "source_sha": "da4204a354b3c876a3f74e1ef9aa39522f1f58c75ed5e449dd40b86d580007b4",
+  "units": "100 million CNY",
+  "definition": "IPO public offering (stock A or ordinary stock), exclude preferred, bond, convertibles, allotment and oversell modern API",
+  "scope_SSE_not_all_China": true,
+  "publication": "conservative next month-end",
+  "archive_revision_caveat": true
+}

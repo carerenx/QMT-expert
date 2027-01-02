@@ -955,3 +955,7 @@ Study 514: 167 official months, 166 valid, 59/59 modern crosschecks; one histori
 Study 517: 167 official monthly turnover observations; original/modern overlap agrees within 0.0006 CNY100m. [Python and audit](20270102/dot_v2_sse_monthly_a_turnover_source_20270102/report.md).
 
 Study 515: investor-account sentiment style rotation rejected all old/recent equal, large and inverse comparisons. [Python and report](20270102/dot_v2_account_opening_sentiment_style_rotation_20270102/report.md).
+
+Study 516: 167 official IPO supply months, 18/18 legacy API vs original exact within rounding. [Python and audit](20270102/dot_v2_sse_ipo_monthly_supply_source_20270102/report.md).
+
+Study 518: IPO supply/market turnover rotation fails recent equal and both static ETFs, old large/equal comparisons. [Python and report](20270102/dot_v2_ipo_supply_pressure_style_rotation_20270102/report.md).
