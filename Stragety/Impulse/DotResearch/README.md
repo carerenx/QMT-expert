@@ -903,3 +903,5 @@ Study 488: calendar-adjusted segmented funding stress fails all 18 old/recent pa
 Study 489: verified official CCDC 3249 dates, 9747 curve rows, 888 exact overlapping rows; 17:30 publication clock. [Fetch Python and audit](20270102/dot_v2_chinabond_curve_official_20270102/report.md).
 
 Study 490: domestic credit flight to quality cash gate fails all 18 old/recent relative comparisons. [Python and report](20270102/dot_v2_chinabond_credit_flight_20270102/report.md).
+
+Study 491: exact accounting attribution of six macro cash gates, 576 pairs 746532 days; failed stress gates mostly miss returns even after fee addback. [Python and report](20270102/dot_v2_macro_gate_failure_attribution_20270102/report.md).

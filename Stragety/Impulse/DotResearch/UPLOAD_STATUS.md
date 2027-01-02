@@ -853,3 +853,5 @@ Study 488: 9b06b2b freeze, 690 accounts 700980 rows 15614 fills, 360 prior summa
 Study 489: source audit and fetch code only, no raw redistribution. 3249 dates, 13 exact overlaps, Shibor dates complete.
 
 Study 490: 2fde0dd freeze; 690 accounts, 968100 rows, 34525 fills; all 18 old/recent primary vs passive paired medians negative, no CI/trim passes.
+
+Study 491: bd16e77 freeze, 576 pairs 746532 matched rows; exact log reconciliation max 7.36e-15. Archive diagnostic, not new strategy.

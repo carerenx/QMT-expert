@@ -1,0 +1,9 @@
+{
+  "studies": 6,
+  "pairs": 576,
+  "paired_days": 746532,
+  "max_reconcile": 7.355227538141662e-15,
+  "fee_addback_not_rerun": true,
+  "exposure_groups_ex_post_diagnostic_not_new_signal": true,
+  "overlapping_accounts_not_independent": true
+}
