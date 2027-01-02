@@ -5,6 +5,7 @@ import numpy as np,pandas as pd
 CODES=("510300","159915")
 P=("style","inverse","duration_only","short_only","slope_only","lagged","momentum","passive300","passive_growth","equal")
 STEP=20
+GRID=np.r_[575:691:5,785:901:5]
 def module(p):
  s=importlib.util.spec_from_file_location("base",p);m=importlib.util.module_from_spec(s);s.loader.exec_module(m);return m
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -126,4 +127,5 @@ def main():
  for name,f in [("daily",R),("orders",O),("summary",S),("paired",K),("decisions",D),("proxy_calibration",CAL),("phase_summary",T)]:f.to_csv(o/(name+".csv"),index=False)
  proof=dict(accounts=len(S[S.window=="all"]),daily=len(R),fills=len(O),maxerr=float(R.error.max()),exact_proxy_passive_rows=exact,prefix_future_mutation=True,source_sha=sha(r/"dot_v2_chinabond_curve_official_20270102"/"curve_daily.csv"),older_proxy_not_actual=True,phase_count=STEP,equal_two_separate_sleeves=True);(o/"proof.json").write_text(json.dumps(proof,indent=2));print(proof);print(T[(T.capital==50000)&(T.slip==.0015)&(T.window=="all")].round(4).to_string(index=False))
 if __name__=="__main__":main()
+
 
