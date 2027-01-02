@@ -1,0 +1,42 @@
+[
+  {
+    "component": "original2020",
+    "paths": 18,
+    "settled": 18,
+    "fully_marked": 18,
+    "old_pairs": 12,
+    "max_return_error": 0.0,
+    "max_dd_error": 0.0,
+    "max_seat_error": 0
+  },
+  {
+    "component": "original2025",
+    "paths": 6,
+    "settled": 6,
+    "fully_marked": 6,
+    "old_pairs": 4,
+    "max_return_error": 0.0,
+    "max_dd_error": 0.0,
+    "max_seat_error": 0
+  },
+  {
+    "component": "original2026",
+    "paths": 6,
+    "settled": 6,
+    "fully_marked": 6,
+    "old_pairs": 4,
+    "max_return_error": 0.0,
+    "max_dd_error": 0.0,
+    "max_seat_error": 0
+  },
+  {
+    "component": "dynamic_local",
+    "paths": 24,
+    "settled": 24,
+    "fully_marked": 24,
+    "old_pairs": 16,
+    "max_return_error": 0.0,
+    "max_dd_error": 0.0,
+    "max_seat_error": 0
+  }
+]

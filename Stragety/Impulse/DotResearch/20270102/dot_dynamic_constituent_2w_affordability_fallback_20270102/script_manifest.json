@@ -1,0 +1,22 @@
+[
+  {
+    "name": "original2020",
+    "original_sha": "a37fa8e15b5afb76c4ac35e535d3f59d38ae516ee4f364fbd7d213bc456afe7a",
+    "new_sha": "19692d3988684c935a04b1cb3db73dc7f253e5f210c1fa39d6d6ebc5e5f45a5a"
+  },
+  {
+    "name": "original2025",
+    "original_sha": "adc1ed38cabc57270982b7dabb3af36a64821f0c96e6e83a9eedf4cc22a48597",
+    "new_sha": "7b20e4bd48cdf1f8c5b26b0a0fc9b4df6b8deafc608d6dd2f53c3b394fb0b154"
+  },
+  {
+    "name": "original2026",
+    "original_sha": "90dd09898b608a68a3a79c448a5881d4fbdf200eb6887b187299a94e4beb159a",
+    "new_sha": "0541ba35c89936bd154289a5862fe5d9c353f95f51dcca08452c50ae7a5d4395"
+  },
+  {
+    "name": "dynamic_local",
+    "original_sha": "267b42fc17305412c8b1d0e2295473c7c788e235073e56c5342ae50c92989fec",
+    "new_sha": "6de7aba61e3f37ec1b1357233e54946b892155913769477ecd8652ee1b9c4290"
+  }
+]

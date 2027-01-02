@@ -663,3 +663,9 @@ Study 339: 新增真实THS一分钟晚段34股源，11月19日10股180日OHLC全
 Study 340: 真实10点报价不完全相同时，完整冻结排名资格原样复现：11月19日14/14排名及两组. [Report and aggregate evidence](20270102/dot_dynamic_constituent_late_eligibility_consensus_20270102/report.md).
 Study 341: 11月19日独立实际一分钟选股资格一致回放，5万动态不及原，3万中证500可一席. [Report and aggregate evidence](20270102/dot_dynamic_constituent_late_eligibility_execution_20270102/report.md).
 Study 342: 低资本零初始可买席状态备用池机制：48日期仅2触发正收益，广义倾斜失败. [Report and aggregate evidence](20270102/dot_dynamic_constituent_affordability_fallback_20270102/report.md).
+
+Study 343: 小资金2万元零初始整手备用动态池：五事件真实成交，早段增益与后段反例. [Report and aggregate evidence](20270102/dot_dynamic_constituent_2w_affordability_fallback_20270102/report.md).
+
+Study 344: 同零席事件的ETF与现金备用对照，真实整数180路径，去最佳事件收益不稳. [Report and aggregate evidence](20270102/dot_zero_seat_etf_fallback_20270102/report.md).
+
+Study 345: 纯零原席ETF备用规则覆盖61个真实事件：2万6触发、3万2、5万0，去极值不通过. [Report and aggregate evidence](20270102/dot_zero_seat_etf_all_events_20270102/report.md).

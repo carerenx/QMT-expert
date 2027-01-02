@@ -1,0 +1,10 @@
+{
+  "paths": 180,
+  "settled": 180,
+  "orders": 654,
+  "max_ledger_error": 0.0,
+  "old_paths": 120,
+  "old_return_error": 0.0,
+  "old_dd_error": 0.0,
+  "triggered_pairs": 14
+}

@@ -1,0 +1,25 @@
+{
+  "scope": "Freeze exact 2w zero predicted original initial seats, state-selected dynamic group predicts >=1 from report302. All five dates in 48 strict member freshness dates, selected without outcomes of 2w. Reuse actual original and dynamic true5m historical source & original conservative replay, only add 20k and limit to five target dates. Replicate existing 30/50k normal/joint to prove unchanged. 2025-11-24 local dynamic data quality failed, only actual HF strict from report335 separately; 2026-10-27 local basic not strict, report separately. Never assume missing fill is zero; no broker access.",
+  "targets": [
+    [
+      "2020-02-07",
+      "hs300"
+    ],
+    [
+      "2020-07-20",
+      "zz500"
+    ],
+    [
+      "2020-09-11",
+      "zz500"
+    ],
+    [
+      "2025-11-24",
+      "zz500"
+    ],
+    [
+      "2026-10-27",
+      "zz500"
+    ]
+  ]
+}
