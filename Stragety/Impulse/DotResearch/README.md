@@ -1017,3 +1017,5 @@ Study 545 joint portfolio risk error improves 14.2/11.2/10.6% across three pairs
 Study 546 actual joint option target 2160 accounts2161080 rows30803 fills zero ledger; rejects stronger comparators. [Python and evidence](20270102/dot_v2_joint_option_risk_target_actual_20270102/report.md).
 
 Study 547 prior usable forecasts exact with 167 quarantine; three official indices1697 exact cent overlap, stronger price HAR weakens option evidence. [Python and evidence](20270102/dot_v2_option_forecast_har_quarantine_20270102/report.md).
+
+Study 548: Actual matured annual HAR sizing, 18235 forecast overlaps exact, 2640 accounts2317480 rows17862 fills, fails stronger controls. [Python and evidence](20270102/dot_v2_har_risk_target_actual_20270102/report.md).
