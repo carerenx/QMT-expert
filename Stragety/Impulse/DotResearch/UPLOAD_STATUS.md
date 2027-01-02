@@ -877,3 +877,5 @@ Study 501: 935eda8 freeze d925103 refreshed archive length; all36 quarterly CRC 
 Study 502: 0713bb0 freeze,36 files95651 reports,96 month-ends,254708 known values per field.
 
 Study 505: 9420dae freeze,145065 valid raw rows,5564 codes,1249196 exact existing values,67/72 valid80% both.
+
+Study 506: 62dba25 freeze130 accounts154570 rows1513fills59450 exact unaffected; full coverage comparison adverse.

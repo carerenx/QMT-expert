@@ -1,0 +1,16 @@
+{
+  "accounts": 130,
+  "daily": 154570,
+  "fills": 1513,
+  "maxerr": 3.637978807091713e-12,
+  "prefix_future_mutation": true,
+  "source_sha": {
+    "relative_monthly.csv0": "e61b910f059d752466a447bbf921f6fb139352aa993abf44abdd26e55ddfd7ca",
+    "relative_monthly.csv1": "91e6fa3e8de2425548af25539ede87700b3c2a648eae76f3eba9adff76bfbe5f"
+  },
+  "offsets": 5,
+  "actual_only_2022_onward": true,
+  "independent_pre2020_not_available": true,
+  "exact_unaffected_498_rows": 59450,
+  "full_historical_finance_source": true
+}

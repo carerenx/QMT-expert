@@ -927,3 +927,5 @@ Study 501: all36 official earlier TDX quarterly raw files verified, 2019 overlap
 Study 502: earlier TDX 95651 valid reports with strict prior announcement, 254708 known TTM pairs. [Python and proof](20270102/dot_v2_older_finance_announcement_panel_20270102/report.md).
 
 Study 505: full recent historical earnings coverage, 1249196 exact prior fixed-source values and median97.3%/98.6%. [Python and audit](20270102/dot_v2_full_recent_earnings_breadth_source_20270102/report.md).
+
+Study 506: complete historical earnings coverage weakens value-growth comparator (+5.61% vs9.14%), late effectively static300, no promotion. [Python and report](20270102/dot_v2_full_recent_value_growth_sensitivity_20270102/report.md).
