@@ -879,3 +879,5 @@ Study 502: 0713bb0 freeze,36 files95651 reports,96 month-ends,254708 known value
 Study 505: 9420dae freeze,145065 valid raw rows,5564 codes,1249196 exact existing values,67/72 valid80% both.
 
 Study 506: 62dba25 freeze130 accounts154570 rows1513fills59450 exact unaffected; full coverage comparison adverse.
+
+Study 507: 48b62a1 freeze120 accounts142680 rows580fills47560 exact; full candidate actual5.61 proxy5.93/5.37%.

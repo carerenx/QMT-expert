@@ -1,0 +1,9 @@
+{
+  "accounts": 120,
+  "daily": 142680,
+  "fills": 580,
+  "exact_fixed_proxy_rows": 47560,
+  "maxerr": 3.637978807091713e-12,
+  "actual_506_calibration": true,
+  "proxy_not_actual": true
+}
