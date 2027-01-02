@@ -770,3 +770,4 @@ Study 430: Predeclared full 79-event hybrid transfer, novel-only common coverage
 Study 431: Two-ETF actual continuous sleeve diversification and cross-index allocation, 24 accounts, no robust improvement. [Python and report](20270102/dot_v2_pulse_two_etf_sleeves_20270102/report.md).
 Study 432: Standardized daily stock tail imbalance causal pulse state, actual continuous ETF, no robust same-active edge. [Python and report](20270102/dot_v2_standardized_tail_pulse_state_20270102/report.md).
 Study 433: Non-pulse standardized tail sign transition 83 actual dates, 48 continuous ETF accounts, both directions fail. [Python and report](20270102/dot_v2_tail_dominance_transition_20270102/report.md).
+Study 434: Exact FIFO and prior beta attribution of 21 novel jumps; independent mid-cap stock-specific residual loss, price friction and fees distinguished. [Python and report](20270102/dot_v2_novel_jump_fifo_beta_attribution_20270102/report.md).
