@@ -695,3 +695,6 @@ Study 373: PIT strong-stock quiet-pullback architecture fails daily-opening prox
 
 Study 374: Executable liquidity/capitulation and quiet-selloff state; small exploratory signal, no reliable acceptance evidence. [Python, report and evidence](20270102/dot_v2_liquidity_capitulation_strategy_20270102/report.md).
 
+
+Study 375: Point-in-time lower-turnover industry-diversified dispersion rotation; apparent gains mainly cash exposure, matched controls fail. [Python, report and evidence](20270102/dot_v2_pit_dispersion_rotation_20270102/report.md).
+
