@@ -1,0 +1,10 @@
+{
+  "freeze_sha": "a2c13f06f8e761229f879e1731f16b41a07e46127ad5c37a840204fc3fa71f76",
+  "events": 140,
+  "matched_paths": 544,
+  "distinct_matched": {
+    "ETF": 66,
+    "stock": 28
+  },
+  "all_matched_settled": true
+}
