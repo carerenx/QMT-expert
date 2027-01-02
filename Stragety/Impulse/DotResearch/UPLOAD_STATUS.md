@@ -841,3 +841,7 @@ Study 481: 4595239 freeze,9d51863 diagnostic missing marker fix; 387216 days5058
 Study 483: c1d784e prereg,1772400 rows24466fills; all five/20 phases no robust acceptance.
 
 Study 484: complete public FR/FDR sources and exact calendar, no TLS weakening.
+
+Study 485: 45d6991 freeze, a319cf4 path fix; 690 accounts, 700980 rows, 24034 fills; old 12/12 negative vs passive, recent CI/trim 0. Reject.
+
+Study 486: official FX source complete, 2760 dates, 24 alias checks; Excel 403 not bypassed.

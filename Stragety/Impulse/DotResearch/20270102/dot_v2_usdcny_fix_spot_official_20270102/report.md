@@ -1,0 +1,5 @@
+# Study486: official USD/CNY daily central parity and spot reference
+
+2,760 matching fixing dates from 2015-08-24 to 2026-12-31; all central parity and 10/11/14/15 spot references nonmissing, no unmatched dates. 24 same-provider official alias checks exact (full yearly reference and first parity page each year). Raw publicly served JSON retained locally, derived source and audit hashes here. Official Excel endpoint returned 403, not bypassed; normal public pages at size 10 used. Source is current official historical data, not independent real-time archived vintages.
+
+Central parity known at 09:15: https://www.chinamoney.com.cn/chinese/zgrmyh/20140702/1002496.html ; spot reference uses weighted observed market trades in the prior 30 seconds at indicated time. Source pages https://www.chinamoney.com.cn/chinese/homefxrrm/ and https://www.chinamoney.com.cn/chinese/bkccpr/ . Equity close decisions use 14:00 or earlier only, excluding 15:00 reference. Source SHA256 88a4c4336c6d47f762adcc55535bbfa61d9a0fd24a289a54414546e7886939d9. This is source infrastructure, not a profitable signal claim.

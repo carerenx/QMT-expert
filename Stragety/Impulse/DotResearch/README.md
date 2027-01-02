@@ -891,3 +891,7 @@ Study 481: 288 online adaptive conditional M2 accounts, strict matured-label rul
 Study 483: 1050 true daily funding stress accounts; confirmed inversion stress rare 27 days, no robust alpha. [Python and report](20270102/dot_v2_shibor_funding_stress_gate_20270102/report.md).
 
 Study 484: 3242 official FR days,2393 FDR after launch, exact Shibor calendar and 13 official alias year crosschecks. [Python and report](20270102/dot_v2_repo_official_daily_20270102/report.md).
+
+Study 485: joint funding stress failed independent 2017-19 proxy and robustness in 2020-26 actual execution. [Python and report](20270102/dot_v2_repo_segmentation_independent_20270102/report.md).
+
+Study 486: official USD/CNY parity and spot reference 2760 dates, 24 alias checks exact. [Source and report](20270102/dot_v2_usdcny_fix_spot_official_20270102/report.md).

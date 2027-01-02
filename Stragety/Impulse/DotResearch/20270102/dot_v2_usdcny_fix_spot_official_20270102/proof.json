@@ -1,0 +1,21 @@
+{
+  "rows": 2760,
+  "join": {
+    "both": 2760,
+    "left_only": 0,
+    "right_only": 0
+  },
+  "nonnull": {
+    "fix": 2760,
+    "rate10": 2760,
+    "rate11": 2760,
+    "rate14": 2760,
+    "rate15": 2760
+  },
+  "alias_exact": 24,
+  "alias_checks": 24,
+  "public_page_size": 10,
+  "excel_403_not_bypassed": true,
+  "source_sha": "88a4c4336c6d47f762adcc55535bbfa61d9a0fd24a289a54414546e7886939d9",
+  "known_time": "fix 09:15; spot references prior 30 sec at 10/11/14:00, use equity close or later; 15:00 excluded from decision"
+}

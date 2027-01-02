@@ -1,0 +1,10 @@
+{
+  "accounts": 690,
+  "daily": 700980,
+  "fills": 24034,
+  "maxerr": 2.9103830456733704e-11,
+  "prefix_future_mutation": true,
+  "source_sha": "6507efd6f9b5fe0e7dfd5a954f08190e0035f6318da0025ee3f453aa434e276c",
+  "older_proxy_not_actual": true,
+  "phase_count": 5
+}
