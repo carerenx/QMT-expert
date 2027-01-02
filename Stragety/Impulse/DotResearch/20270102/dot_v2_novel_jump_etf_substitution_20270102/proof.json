@@ -1,0 +1,9 @@
+{
+  "etf_paths": 36,
+  "settled": 36,
+  "fills": 72,
+  "pairs": 68,
+  "dates": 9,
+  "ledger_error": 0.0,
+  "freeze_sha": "f527ec215246b377aa1f4d0247b0238bee3be063bb19083d081ca86f4d372815"
+}
