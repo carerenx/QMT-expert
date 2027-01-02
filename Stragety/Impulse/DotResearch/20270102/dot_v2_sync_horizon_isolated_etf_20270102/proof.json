@@ -1,0 +1,10 @@
+{
+  "paths": 3792,
+  "settled": 3792,
+  "fills": 8496,
+  "base_exact": 948,
+  "unchanged_exact": 948,
+  "ledger_error": 7.275957614183426e-12,
+  "calendar_dates": 79,
+  "freeze_sha": "c99c0378df4059485f10f2c289a88418094c76b9b495ba07f7cd3e8b471efb6f"
+}

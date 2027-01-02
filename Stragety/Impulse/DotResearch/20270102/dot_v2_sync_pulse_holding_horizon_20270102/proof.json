@@ -1,0 +1,11 @@
+{
+  "paths": 4560,
+  "settled": 4560,
+  "fills": 43826,
+  "issues": 0,
+  "max_error": 0.0,
+  "base_exact": 760,
+  "unchanged_exact": 1140,
+  "groups": 190,
+  "state_sha": "f027d5fd3e262c642521f9900b158404e961e1a2b26255da749fd7edc2a381c8"
+}

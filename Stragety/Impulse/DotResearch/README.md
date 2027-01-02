@@ -797,3 +797,5 @@ Study 407: Executable price-path efficiency adaptive momentum/reversal ETF rotat
 Study 409: Full-market actual traded-value concentration state, 60 real historical ETF accounts, fails same-active controls. [Code and report](20270102/dot_v2_turnover_concentration_state_20270102/report.md).
 Study 410: Prior-close concentration rule transfer to genuine stock and ETF pulse paths, 544 matched pairs, no robust improvement. [Code and report](20270102/dot_v2_pulse_turnover_concentration_transfer_20270102/report.md).
 Study 411: 279 verified warmup days restore 1,536 early labels, 742 actual matched pulse pairs, no robust concentration rule. [Code and report](20270102/dot_v2_turnover_concentration_warmup_20270102/report.md).
+Study 412: Prior-close synchrony-dependent pulse holding horizons; 4,560 actual historical stock paths, shortened dip loses recovery. [Code and report](20270102/dot_v2_sync_pulse_holding_horizon_20270102/report.md).
+Study 413: Same frozen horizon rule on 79 independent actual ETF events, 3,792 settled paths, no robust transfer. [Code and report](20270102/dot_v2_sync_horizon_isolated_etf_20270102/report.md).
