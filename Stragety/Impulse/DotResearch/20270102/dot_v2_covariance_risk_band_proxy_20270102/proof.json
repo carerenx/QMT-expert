@@ -1,0 +1,17 @@
+{
+  "accounts": 1440,
+  "rows": 1998000,
+  "fills": 49546,
+  "maxerr": 0.0,
+  "target_vol": 0.2,
+  "risk_band": [
+    0.18,
+    0.22
+  ],
+  "minimum_target_delta": 0.02,
+  "projection_unit_tests": true,
+  "prefix_mutation": true,
+  "oracle_not_executable": true,
+  "actual_minute": false,
+  "one_vendor_proxy_only": true
+}

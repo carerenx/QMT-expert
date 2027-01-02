@@ -1,0 +1,72 @@
+{
+  "audit.py": {
+    "sha256": "3f5dadc494e57b02225401b52a6503c0e03a93ea63a47e274ce35f815c235954",
+    "bytes": 1671,
+    "checkpointed": true
+  },
+  "summary.csv": {
+    "sha256": "778ffbfea93c1906acbbb89c5303e999a2b14a8a5d35578727bf1a1d184071c5",
+    "bytes": 941315,
+    "checkpointed": true
+  },
+  "paired.csv": {
+    "sha256": "4939c0500597196921001d1cf11eb376846fd37e9d8a927f1f00b8d3f047fa6b",
+    "bytes": 470766,
+    "checkpointed": true
+  },
+  "phase_summary.csv": {
+    "sha256": "69df4e816723e282faf064ac24b566b35e2adc341e5b2a597bd7f89307e6b999",
+    "bytes": 46729,
+    "checkpointed": true
+  },
+  "decision_audit.csv": {
+    "sha256": "cd9ee2ec290ce0a2810994220c05c1a4273f6e0436aae4922c6ad4bb7df94702",
+    "bytes": 133,
+    "checkpointed": true
+  },
+  "proof.json": {
+    "sha256": "1091e314707f75246383fdb1144a2e928504fb8b0fc26d41f5cfaa02a4ab451e",
+    "bytes": 322,
+    "checkpointed": true
+  },
+  "strategy.py": {
+    "sha256": "262f00eb99323b13db3ab1bb9f6e6bc41f5ef66807e8068afb001cfb9a5f3c43",
+    "bytes": 12984,
+    "checkpointed": true
+  },
+  "paired_audit.csv": {
+    "sha256": "b4cc820cfd82c6567d55d62d3a57206d5e38f42eca0980ca16ae11d8a6b43468",
+    "bytes": 903,
+    "checkpointed": true
+  },
+  "protocol.md": {
+    "sha256": "d28f74df3923547bb0d385e87ff2b7bebcdcd334459ecbacc11c4b95b9b6e912",
+    "bytes": 1546,
+    "checkpointed": true
+  },
+  "orders.csv": {
+    "sha256": "3fa79c505d43438153e1f90f35facca481c3fc57ae3e3a7f8573ccebe3b6ab3a",
+    "bytes": 5764722,
+    "checkpointed": true
+  },
+  "center_deltas.csv": {
+    "sha256": "445ff282f3363ae84726c79299fb26871189a2942aefa914f214515f3c667992",
+    "bytes": 336,
+    "checkpointed": true
+  },
+  "report.md": {
+    "sha256": "66ba18023a5f4f2b30b01170504799329e35e334b0e38ca70975e0aa2520acc8",
+    "bytes": 2093,
+    "checkpointed": true
+  },
+  "daily.csv": {
+    "sha256": "dcd056b9f5172b8ee9a117020c7eaa0b9f9b602f0cfb72ff4d4f8f46371675c0",
+    "bytes": 360841071,
+    "checkpointed": false
+  },
+  "decisions.csv": {
+    "sha256": "1868481a4eac7bd07ff27a093d72b00d8289d1e7f2210c35965e5c0c3736b987",
+    "bytes": 22377590,
+    "checkpointed": true
+  }
+}

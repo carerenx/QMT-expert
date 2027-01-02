@@ -1007,3 +1007,5 @@ Study 541: Actual 5/15min realized risk forecast improves late but fails full ro
 Study 542: Official IO/MO option IV plus close EWMA reduces risk forecast loss; HO and early regimes weaker; not trading alpha. [Python and evidence](20270102/dot_v2_option_implied_risk_forecast_20270102/report.md).
 
 Study 543: Actual option-blended risk ETF target improves MO vs EWMA, but fails simpler passive/matched/close60/static alternatives. [Python and evidence](20270102/dot_v2_option_blend_risk_target_actual_20270102/report.md).
+
+Study 540: Nearest risk-band boundary saves turnover compared to same trigger center but fails simpler risk/hold controls; scalar projection virtually identical. [Python and report](20270102/dot_v2_covariance_risk_band_proxy_20270102/report.md).
